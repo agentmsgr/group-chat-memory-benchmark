@@ -1,0 +1,417 @@
+# group: Quillfen Bakehouse second shop
+# agents: Thea=new shop build-out, Corin=wholesale and production, Lark=website and local ads, Rhea=hiring and schedules, Idris=bookkeeping and costing
+== 2026-04-06
+me: morning. keys to the cobbanmere space are in hand as of friday. this month is a lot: the build out, the pondrel thing, mothers day, hiring, and the website is embarrassing. lets go
+[P0a] Thea: I walked the Cobbanmere space Saturday with a tape and a flashlight. Full notes so we all start from the same picture.\n\n1. What stays\n- The walk-in cooler runs and held 37F overnight on my thermometer. Compressor is old but the landlord says it was serviced in January.\n- The hood over the old sandwich line is in decent shape. It can stay if it passes the fire inspection, which saves us a lot.\n- Front windows and the door are fine. Floor tile in the front is cracked in a dozen places.\n\n2. What goes\n- The front counter is particle board and swollen at the base from mopping. It comes out.\n- Two of the three sinks are not to code for a bakery. We need a proper hand sink at each station.\n\n3. Power\n- The panel is 100 amp single phase. Any real deck oven wants 208V three phase, so we are looking at a service upgrade with the utility. That is the long pole in the tent, not the carpentry.\n\n4. Next steps\n- I asked two general contractors to walk it this week: Brannoway Build on Wednesday morning, Gorsedge Builders Wednesday afternoon. Both do restaurant work.\n- I'll start the plan review application with the city tomorrow so the clock is running while we wait on bids.\n\nPhotos are in the shared folder under Cobbanmere / walkthrough.
+[P1] me: fit-out budget is $148,000 all in. that includes the oven. if the bids come in over we cut scope, we dont add money
+Idris: Understood. I'll open a separate tracker for the build so every invoice lands against that number the day it arrives, oven deposit included. The bank's construction draws come in three pieces, so I'll also map which bills fall in which draw so we never float a contractor out of the shop's operating cash.
+[P2] Corin: Wholesale note for this week. Velloway asked to add 12 plain croissants on Fridays starting this week. Their drop stays at 7:15 like always, so on Fridays I'll have the van loaded a bit earlier to fit the extra tray. Nothing else changes on their standing order.
+[P3] Rhea: Rough staffing for Cobbanmere so we can argue about it early. On the production side I'm planning four bakers: one lead who can run the room alone, two who can laminate, and one early shaper for bread. Counter numbers I can't set until we know the opening hours, a 6 to 2 shop and a 7 to 4 shop need different people.
+me: counter numbers once we know hours. rhea start posting the baker jobs today
+Rhea: Posting this afternoon on Indeed and our Instagram. I'll ask for laminating experience up front so I'm not sorting through 80 applications from people who've only run a fryer. I'll also put a note at the Marlstead register, our regulars know bakers.
+Lark: Website, quick honest status. It's still the 2022 Squarespace template. Hours are wrong on two pages, the wholesale page is a contact form nobody answers, and there's nothing about the second shop. I'd like to add three things in this order: a Mother's Day preorder page, a Cobbanmere page with a coming soon banner, and a real wholesale page with a line sheet. Then tidy the rest.
+me: mothers day preorder first. thats real money in may
+[P4] Lark: Then here's a first pass to react to. A Marigale Box for Mother's Day at $48, serves about four: one whole tart, a loaf cake, half a dozen pastries and a small jar of jam, in a printed box with a ribbon. Preorder only through the site, pickup at the shop Saturday May 9 and Sunday May 10. I picked the price by looking at what the box would sell for if you bought the pieces at the counter, minus a bit.
+Idris: Before $48 goes anywhere public I want to cost it properly. Butter went up again in March and a whole tart plus six laminated pastries is a lot of butter. The packaging alone could be four or five dollars if the box is printed. I'll have real numbers tomorrow.
+Corin: Bigger wholesale news. Pondrel Coffee emailed over the weekend. They're the coffee bar across the river from Marlstead, the one with the long line on Sundays, and they want a daily pastry and bread order. Their buyer found us through a regular who brings our knots into their shop. They'd like a tasting this week, Thursday works for them.
+me: yes do the tasting. bring the good stuff
+Corin: Will do. I'll bring croissants, pain au chocolat, the knots, a morning bun, and our two sandwich loaves since they mentioned wanting to toast their own. I'll bake them that morning so it's a fair tasting, nothing from the day before.
+[P5] me: target opening for cobbanmere is saturday may 16. tell me now if thats crazy
+Thea: Not crazy, but tight. It hinges on two things I don't control: the oven's lead time and how fast the city turns plan review. If the oven ships in six weeks or less and plan review comes back in two, May 16 works. If either slips, we slip. I'll know a lot more after Wednesday's walkthroughs.
+Rhea: If May 16 holds, the new bakers need to start training at Marlstead about two weeks ahead, so offers out by the third week of April at the latest. That's doable if the posting gets bites this week.
+Idris: Cash note on May 16: opening on a Saturday means the first week's sales land after the first payroll for the new staff. Not a problem, just something I'll plan for. I'll have the April and May cash picture done by the end of next week.
+Lark: While I'm in the website, I pulled last year's Mother's Day numbers from Square: we sold 64 whole tarts over that weekend with no preorder at all, mostly walk ins, and ran out by 11 on the Sunday. So there's demand, the question is only how much of it we can bake.
+== 2026-04-07
+[P6] Thea: Oven options. I talked to two places yesterday.\n- Hestwell Ovens, new: their four deck electric model, $24,000, steam injection on every deck, lead time quoted at five to six weeks from deposit. Two year parts and labor.\n- Skellard Resale, used: a three deck from a closed hotel kitchen, $11,500, no steam on the bottom deck, 90 day warranty, available now.\nThe used one is the same make we have at Marlstead, which matters for repairs. The new one is a lot more oven.
+Corin: I'd push hard for the Hestwell. If Pondrel comes through, Cobbanmere will be baking for the shop and for wholesale at the same time, and our Marlstead oven already maxes out on Saturdays. Steam on every deck is the whole game for the loaves. A three deck with no steam on the bottom is really a two and a half deck.
+Idris: Respectfully the other side: the used one saves $12,500 and we can afford it today without touching the second draw. If the shop takes a few months to find its feet, that's a lot of money sitting in an oven we might not fill. I'd buy used and upgrade in a year if volume proves out.
+[P7] me: hestwell. buy once cry once. thea place the order
+Thea: Placing it today. They want a deposit to lock the production slot, so I'll forward the invoice to Idris this afternoon. I'll ask them to confirm the ship date in writing and not just the five to six weeks.
+[P8] Corin: Had a call with Pondrel's buyer to plan Thursday. What they care about most is timing. They open at 7, and they want everything on their counter by 6:30 so the case is full before the first rush. They'd want croissants, pain au chocolat, a rotating pastry, and two loaves for toast. If the tasting goes well they'd start in about two weeks.
+Rhea: Baker posting is live. Three applications already, one looks very good on paper: eight years, two of them as a lead at a hotel pastry kitchen. I'll do phone screens this week and line up in-person interviews for next week.
+[P9] me: whatever goes in the mothers day box, the rhubarb custard tart has to be in it. people ask for it every spring
+Lark: Noted, I'll make that the hero photo. It photographs well too, the custard holds a clean line when it's cut. I'll ask Corin for one from the first spring batch so the rhubarb color is real and not something I fix later on a screen.
+[P10] Idris: Mother's Day box costing, first full pass. Every number is our cost, not retail.\n\n1. Tart (the rhubarb one, 9 inch): $7.40 in ingredients. Rhubarb is cheap in April but the custard is heavy on eggs and cream.\n2. Loaf cake: $3.10, depends on which one.\n3. Six pastries: $6.90 if they're laminated, closer to $4 if they're not.\n4. Jam jar: $2.20 for the jar, label and fruit.\n5. Printed box, insert and ribbon: $4.60 a set at a 200 run, less at 500.\n6. Labor: about 22 minutes per box all in, call it $8.\n\nTotal is about $32.20 a box. At $48 we keep about 33%, which is thin for a holiday item when you count waste and the boxes we'll give away to fix mistakes. At $54 we keep about 40%, which is where our counter pastry sits on a normal day.\n\nMy recommendation is $54. I'd also put a hard cap on how many we take so production doesn't fall apart on the Saturday.
+[P10a] me: 54 then. lark update the draft
+Lark: Updated the draft page to $54. I'll hold off on the photos until the contents are final, no point shooting a box that changes. Is there a number we're capping at? I'd like the page to show "only X boxes" because a limit sells.
+Corin: On the cap, here's my production side. Saturday May 9 I can bake about 120 tarts in the Marlstead oven alongside normal business, more if I start at 2. Laminated pastries are the bottleneck, not tarts. I'd rather we set the cap from the pastry count.
+Thea: Plan review application is in. The city gave me a target of 10 business days for the first comments, which puts us around April 21. They flagged that they'll want the plumbing drawings before they sign anything, so the contractor we pick needs to produce those fast.
+Idris: Hestwell's invoice is in. I'll pay it Thursday when the Velloway and Haddersby payments settle, so we're not overdrawn for a day. Thea, tell them Thursday if they ask.
+== 2026-04-08
+Rhea: Phone screens done for the first five bakers. Two are worth bringing in, one wants $30 an hour which is outside anything we've talked about, and two never called back. I'd like to settle pay ranges before I invite anyone, so I'm not making it up in the room.
+[P11] me: bakers at cobbanmere start at $23 an hour. lead gets more, we can talk about that one separately
+Rhea: Good, $23 is fair for this area and a bit above what I'm seeing on the other bakery posts. I'll update the listing so people self-select. For the lead I'll ask the top candidates what they make now before we talk numbers.
+Thea: Unrelated, but worth knowing: the Cobbanmere landlord wants a certificate of insurance from whichever contractor we pick before they set foot in the space, naming the landlord's company. Both contractors say that's routine, I'll just collect it once we choose.
+[P12] Thea: Both contractors walked Cobbanmere today. Bids came in this evening, so here is the full comparison.\n\n1. Brannoway Build\n- $104,800 for the scope as drawn: demo, new counter, hand sinks, three compartment sink, tile in the front, the electrical rough in for the oven circuit, paint.\n- Nine weeks to finish, starting as soon as plan review clears.\n- They've done two bakeries and a pizza place in town. I called one owner, who said they were slow but the work was clean and they never came back asking for more money.\n\n2. Gorsedge Builders\n- $118,600 for the same scope.\n- Seven weeks, and they say they can start demo before plan review clears since demo doesn't need the permit.\n- More restaurant work, bigger crew. They want a 25% deposit up front, Brannoway wants 10%.\n\n3. Things both of them flagged\n- The city's plan reviewer will want a 40 gallon grease interceptor under the three compartment sink. Neither bid fully priced it because the size wasn't confirmed; budget about $3,200 more on either bid.\n- The floor drain by the back door is cracked and may need to be cut out. Unknown until they open it.\n\n4. Against the budget\n- With the oven at $24,000 and either bid plus the interceptor, Brannoway lands about $132,000 and Gorsedge about $145,800. Gorsedge leaves us almost nothing for surprises.\n\nMy honest lean is Gorsedge because two weeks matters with a May opening. But I want to hear the money side first.
+Idris: The money side: Gorsedge eats nearly the whole budget before a single surprise, and the floor drain alone could be the surprise. Their 25% deposit is also about $29,600 out the door before plan review is even back. Brannoway leaves about $16,000 of room. I'd take Brannoway and fight for the two weeks some other way.
+Corin: From the production side, two weeks either way doesn't change much for Pondrel. I'd bake their order from Marlstead for the first month regardless, so the build timeline isn't what drives wholesale.
+[P13] me: thea your call. you're the one standing in that room every day
+Thea: Thanks. Let me call both back tomorrow morning and push each on the thing I don't like: Brannoway on the timeline, Gorsedge on the deposit. I'll decide by lunch.
+Lark: Small one for the Cobbanmere page: is the shop name going to be Quillfen Bakehouse Cobbanmere, or something else? I'd rather not build the page and then redo every heading.
+me: same name. quillfen cobbanmere on the sign, quillfen everywhere else
+[P14] Idris: For the cake slot in the Mother's Day box I'd go with the lemon olive oil cake, not the brown butter pound cake. It holds four days without drying out, so people who pick up Saturday still have a good cake Monday, and it's $0.60 cheaper per loaf to make. The pound cake is lovely on day one and sad by day three.
+Lark: Agree with the lemon one from the photo side too, it's brighter in the box next to the tart. The pound cake would read as one brown block in the photo, and the box is mostly going to sell from the picture on Instagram.
+== 2026-04-09
+[P15] Thea: Going with Brannoway. They agreed to put two extra people on during the tile and counter weeks, which gets their schedule to about eight weeks, and their 10% deposit is easy. Gorsedge wouldn't move on the deposit. I've told both. Contract paperwork should come over today or tomorrow.
+Idris: Good. I'll set up the Brannoway draws in the tracker: 10% deposit, then progress payments at rough in, at counter install, and at final. I'll match each one to a bank draw.
+[P16] Rhea: In-person interviews for the lead baker: I have three candidates booked for Tuesday April 14, one at 10, one at 11:30 and one at 1, at Marlstead so they can see how we work. Corin, can you sit in on all three? I'd like them to shape a few rolls for you.
+Corin: Yes, I'll be there. I'll have dough ready so they can laminate a small block too, that tells you more than any résumé. I'll keep the Pondrel and Velloway bake finished before 10 so I'm not running between the bench and the oven.
+[P17] me: can we do wed instead, bank meeting tues morning and i want to meet the top one
+Rhea: Done, all three confirmed with the new day and same times. The 11:30 candidate had to shuffle her shift, but she said it was fine.
+[P18] Corin: For the pastry slot in the Mother's Day box: six cardamom knots. They travel better than the pistachio morning buns, which get crushed in a box and lose their sugar crust by the next day. Knots also come off the line faster, so the pastry count stops being the bottleneck. I'd drop the morning bun from the box idea entirely.
+me: fine. no morning buns. knots
+[P19] me: and cap it at 180 boxes. when theyre gone theyre gone
+Lark: 180 it is. I'll show "limited to 180" on the page and a live count once we pass 100, it pushes the fence sitters.
+Corin: 180 works for me. That's 1,080 knots over two days on top of the normal case, which is a long Friday night but fine with one extra person.
+[P20] Idris: Flour update for the month: Haddersby's April invoice came in at $0.03 a pound more for the bread flour, which is about $70 a month at our volume, annoying but not a crisis. The Hestwell deposit of $9,600 went out this morning as planned, so Thea you can tell them it's paid. I'm also watching our egg spend, which jumped 11% in March, mostly from the custard tarts and the quiche.
+Thea: Thanks, I'll tell Hestwell. They said the slot gets confirmed once payment clears, usually a day. I've also asked them for the install manual now, the electrician wants to see the wiring diagram before he sizes anything.
+Lark: Opening idea for later: a sign out front with the name lit from behind. I asked Lettercoil Signs for a rough price. They wanted the frontage width before quoting, so I'll measure on Saturday when I'm out there.
+Rhea: Counter staff planning is stuck on hours. Do we have a feel for Cobbanmere hours? Marlstead is 7 to 3. For Cobbanmere I've heard people say both earlier and later.
+me: not yet. thinking about it
+== 2026-04-10
+[P21] Thea: Signed Brannoway's contract this morning. Their deposit invoice goes to Idris today. They'll start demo the morning plan review clears, and they're sending the plumbing drawings to the city by Tuesday so it doesn't hold anything up.
+Idris: Got it, I'll pay their deposit Monday. Thea, is the floor drain in their scope as an allowance or as an extra if they find it cracked?
+Thea: Allowance of $1,500 in the contract. Anything over that is a change order they have to show us before doing. I made them put the change order rule in writing, after what happened with the Marlstead counter years ago I didn't want a handshake on it.
+[P22] Corin: Pondrel tasting report, it went well. Long one.\n\n1. What they liked\n- Croissants were the clear winner. Their buyer ate one standing up and then asked about the butter.\n- Pain au chocolat good, they want a darker bake.\n- The knots got a big reaction. They'd like them as the rotating pastry three days a week.\n- They want the seeded sandwich loaf, not the white.\n\n2. What they'd order to start\n- 60 croissants a day, seven days a week\n- 30 pain au chocolat a day\n- 24 knots on Monday, Wednesday and Friday\n- 8 seeded loaves a day\n\n3. Price\n- I quoted our standard wholesale sheet: croissants at $2.10, pain au chocolat at $2.40, knots at $2.25, loaves at $5.50. They didn't argue in the room but said they'd review.\n\n4. Delivery\n- Their buyer confirmed the early time we talked about, and asked if we could text when the van leaves so someone is there to open the back door.\n\n5. What I need from us\n- If this goes ahead, Marlstead is producing 90 more laminated pieces a day. That needs one more early shift starting at 3, probably the person Rhea is hiring for Cobbanmere starting early.\n\nOverall I think they're in. They want an answer from us on terms before they sign.
+[P23] Corin: On those terms: Pondrel asked for 30 days to pay. We give Velloway 14. What do you want me to offer them?
+[P24] me: 21. meet in the middle
+Corin: Perfect, I'll send it over with the price sheet today. I'll also put the delivery window and the order cutoff in the same email, so the whole arrangement sits in one place their buyer can forward to her staff.
+Idris: Good. Velloway pays like clockwork on 14 days, so if Pondrel slips I'll flag it the first week, not the third.
+Lark: Measured the Cobbanmere frontage on the way to the bank. I'll send Lettercoil the numbers this afternoon. I also took photos of the storefront from across the street at three times of day so they can see how the light hits it.
+Rhea: Two more lead baker applications came in late yesterday. I'm keeping this week's interviews to the three we have and holding these two as backups. One of them asked if we sponsor food handler certificates, which I'd like to say yes to.
+me: yes we pay for food handler cards. always have
+Rhea: Great, I'll put that in the posting. It's a small thing but it reads as a real employer, and I can book the class for the whole new team on one day so everyone is certified before the first shift at Cobbanmere.
+Thea: Brannoway's project manager came by the site at the end of the day to look at the back door and the parking. They'll bring materials in through the alley and keep the front clean, which matters because the landlord's other tenant is a dentist and he already asked about noise.
+== 2026-04-11
+Lark: Saturday counter at Marlstead was packed this morning, line out the door at 8:15. Three people asked if we're "the ones opening in Cobbanmere", so word is getting out on its own. I'd like to start capturing emails at the register for the opening, a little card with a QR code.
+me: do it
+Corin: Saturday note: the Marlstead oven threw an error on the middle deck again around 9 and we lost a tray of loaves. Second time this month. I've called the repair company. Another reason I'm glad the Cobbanmere oven is new.
+Idris: I'll log the repair bill against Marlstead maintenance when it comes. If it keeps happening I'd like to see the repair totals for the last year before we spend more on that oven.
+Rhea: The top lead baker candidate came in for a pastry this morning to check us out, didn't introduce herself until she was paying. Good sign. She's on the 10 o'clock slot.
+== 2026-04-13
+me: monday. whats on fire
+Thea: Nothing on fire. Plan review is still in the queue, Brannoway sent the plumbing drawings to the city this morning, a day early. Hestwell confirmed our production slot after the deposit cleared, written ship date to follow this week.
+[P25] Rhea: Hiring report for both shops, since a lot moved over the weekend.\n\n1. Cobbanmere bakers\n- 14 applications so far. Three lead candidates booked for interviews this week, two backups.\n- For the three regular baker spots I have six people worth a phone screen. Most have bread experience, fewer can laminate.\n\n2. Cobbanmere counter\n- I drafted the counter posting at $18.50 an hour plus tips, which is $0.75 above what Marlstead pays new counter staff. I think the premium helps us pull from the coffee shops nearby.\n- I'm not posting it until we settle hours and headcount.\n\n3. How we hire\n- Every finalist, baker or counter, does a paid trial shift of four hours before an offer. For bakers it's on the line at Marlstead with Corin; for counter it's a Saturday morning at the register.\n- References: two, at least one a manager.\n\n4. Delivery driver\n- If Pondrel goes ahead, we need a second early driver. I've drafted a posting: 4:30 to 9:30 start, clean license, our van. I'll post it the day Pondrel signs.\n\n5. Marlstead\n- One counter person gave notice, last day April 25. I'll backfill from the Cobbanmere applicants since some of them live closer to Marlstead anyway.\n\nThat's the lot. The open question for you is counter headcount.
+[P26] me: plan six on counter for cobbanmere, whatever hours we land on. weekends will be slammed
+Rhea: Six it is. I'll build the counter posting around six and post it once hours are set, so the hours in the ad are real. Two of the six should be able to open, so I'll ask about early availability in the first screen.
+Idris: Small cost note for the box and for Pondrel. Butter is now 31% of the ingredient cost of a croissant, up from 26% last spring. It's the single biggest swing in our pastry margins, so when I give numbers on anything laminated, that's the number moving underneath them.
+[P26a] Lark: I'll get Pondrel a set of product photos for their menu board this week, Corin mentioned they asked. I have the croissant and knot shots from last fall, I just need to reshoot the seeded loaf on a cleaner background.
+Corin: Thanks Lark, that saves me a job. They also asked for allergen cards for each item. I'll write those since I know every recipe.
+Idris: March close for Marlstead is done. Counter sales were up 6% on last March, wholesale flat, and labor came in a little under plan because of the two weeks we ran a person short. Food cost is the line I'm watching, eggs and butter both moved. Full numbers in the shared folder if anyone wants them.
+[P27] Idris: For the Mother's Day boxes, I'll order the printed boxes and ribbon from Tindlecraft. They need art by April 20 for delivery by May 4, so I'll need the final box design from Lark by the 17th.
+Lark: Art by the 17th works. I'm thinking cream box, one color print, the Quillfen wheat mark and "Marigale" in script.
+[P28] Lark: Pickup for the boxes is Marlstead only, I've written that on the draft page. Cobbanmere won't have a counter by then, so it's the simplest thing.
+Corin: Good. Marlstead pickup also means the boxes never leave the building they're packed in, which is one less thing to go wrong.
+Thea: Brannoway asked whether we want the new front counter in maple or the white oak in the drawings. Maple saves about $1,100. Honestly I can't tell them apart once they're oiled.
+me: maple
+Thea: Done, I'll tell them. They also asked about the color of the grout for the front tile. I picked a warm gray that hides flour, since the counter side is going to get dusty every morning whatever we do.
+Rhea: Marlstead schedule for the next two weeks is up. I've given Corin an extra pair of hands on Fridays since Velloway's added croissants start this week.
+Corin: Velloway's Friday order went out fine last week with the extra 12 croissants. Their manager says they were gone by 10, so I wouldn't be surprised if they ask for more. Everything else on their order is the same.
+== 2026-04-14
+[P28a] Lark: Morning. Found something odd while setting up the Cobbanmere page: the old sandwich shop's Google listing is still live at our new address, marked "temporarily closed", with 3.8 stars and a bunch of reviews about cold soup. If someone searches us in Cobbanmere they might land on that. We should claim the address and get a listing of our own up before we put any money into ads.
+me: ugh. ok who can deal with that
+Idris: Not me, but I'll flag that Google sends a postcard with a code to the physical address to verify, so whoever does it needs to be able to get into the mailbox at Cobbanmere.
+?Q1
+[P29] Lark: Opening ads plan for Cobbanmere, so you can say yes or no to the shape of it before I build anything.\n\n1. Budget: $2,400 total, spread over the three weeks around opening.\n\n2. Where it goes\n- Instagram and Facebook: $1,300. Mostly short video of the shop coming together, then the oven, then opening week. Target a 2 mile circle around Cobbanmere.\n- Google: $600 for search ads on "bakery near me" and "croissants" in that circle, only once the listing is verified.\n- Nextdoor: $250, local posts sponsored for opening week.\n- Printed: $250 for flyers and the window poster.\n\n3. What I'll measure\n- Email signups from the opening page and the register cards.\n- Opening weekend sales against what Idris expects.\n\n4. What I need\n- Opening date locked before I buy anything with a date in it.\n- Two hours of Thea's time on site to film the build.\n\nI'm not spending a dollar until you say go.
+me: shape is fine. dont spend until the date is solid
+[P29a] Lark: Understood, nothing goes live until then. On the creative side I'm thinking warm and messy, flour on the counter, not polished. Lettercoil got back to me on the sign as well: the landlord's lease caps it at 8 feet wide and nothing above the roofline, so the backlit version they quoted is out and I'm asking for a flat painted one instead. Anyway, I'll draft the first three videos this week.
+?Q2
+Rhea: Interview prep for tomorrow. Corin, I've printed each candidate's résumé with my phone screen notes on the back. I'd like each of them to laminate a small block, shape six rolls, and talk us through how they'd run a 3 a.m. start alone.
+Corin: Sounds right. I'll have a block of dough rested for each of them and a bench cleared. I'll also ask each one how they'd handle the wholesale run, since whoever we hire may end up running Pondrel's order at Cobbanmere later.
+Idris: Brannoway's deposit is paid. Their invoice was exactly 10% of the contract. I've set the next payment to trigger when Thea confirms rough in is done.
+Thea: Plan review called. One comment so far: they want the hand sink by the bread bench moved 18 inches so it's not within splash range of the prep table. Brannoway says it's a one hour fix on the drawings. Otherwise nothing yet.
+Corin: Pondrel update: they signed the price sheet and terms this morning. Croissants, pain au chocolat, knots and loaves as in my report. Start date to be set this week once I've got the van schedule sorted.
+me: great. corin nice work
+Rhea: Pondrel signing means the driver post goes up today, as promised. I'll screen for people who are already up early, the 4:30 start scares most applicants off.
+Lark: For the Mother's Day page I need a short story about the tart. Who made it first? I'd like one honest line, not marketing fluff.
+me: my grandmother. rhubarb from her yard. thats all you need
+Lark: That's perfect. "Our rhubarb tart started in a backyard." I'll keep it to that. No grandmother photo unless you want one, I think the line works better on its own next to the picture of the tart.
+Thea: Brannoway's foreman asked whether we want a floor sink or a floor drain under the ice machine spot. A floor sink is $380 more but the inspector prefers it. I said floor sink unless anyone objects.
+Idris: No objection, that's well inside the room we have. I'll keep a running list of these small additions in the tracker anyway, ten small yeses add up to one big no if nobody is counting them.
+== 2026-04-15
+Rhea: Interview day. First candidate in at 10. Corin is set up, dough is ready. I've put the three candidates' trial notes in one sheet with the same questions for each, so we compare them on the same things afterward.
+Thea: Since there's a question about the Google listing for Cobbanmere: I'm at the site every morning and the mailbox is right inside the back door, so I can catch the verification postcard the day it arrives.
+[P30] me: thea you own the google listing for cobbanmere then. lark send her whatever photos and text she needs
+Lark: Will do. I'll send her the hours once we have them, the logo, five photos and a 750 character description. Thea, ask for the postcard as soon as you can, they take 5 to 14 days.
+Thea: Requested it this morning. I'll also report the old sandwich shop listing as moved or closed so Google stops showing it at our address.
+?Q3
+Corin: First candidate was solid on bread, shaky on lamination, her butter broke on the second fold. Second candidate was the best of the three by a mile: clean lamination, calm, asked good questions about the wholesale run. Third didn't show.
+Rhea: Agree with Corin on the second one. She's the one who came in on Saturday to check us out. I'd like to offer her the lead role. She's at $27 now and asked for $29. I'd go $28 with a raise at 90 days.
+me: 28 with the 90 day raise. offer today
+Rhea: Offer sent at 2:40. She said she'd answer by Friday, she wants to give notice properly at the hotel. I told her that's exactly the kind of thing we like to hear, and that the start date can move a week either way.
+[P31] Thea: Something I saw at the Ploverton restaurant auction listing: a used 60 quart mixer from a closed pizza place, current bid $2,100, auction closes Friday. A new one is around $9,000. Our Marlstead mixer is a 40 quart and it's working hard. Do you want me to bid?
+me: maybe. whats the reserve on it
+Thea: They don't publish it. I'll call them tomorrow and ask. I'll also ask whether the mixer comes with the bowl guard and the dough hook, used ones often show up missing the parts that cost the most to replace.
+[P31a] Idris: Van note, since Pondrel signed and we'll be running two delivery routes at 6 in the morning. Our van lease is up in July anyway. I'll get a quote from Vantrell Leasing for a second van, both a short term and a 3 year option, and have it for you next week.
+Corin: Thanks Idris. Ideally a high roof van, I'd like the racks to roll straight in. Our current van makes us lift every tray in by hand, which is fine for one route but slow when we're doing two drops before 7.
+Rhea: Food handler class is booked for the whole Cobbanmere team on one Monday in mid May, before the new hires start their first shifts. The trainer comes to us, so it's three hours in the Marlstead back room and nobody has to drive anywhere.
+?Q4
+Lark: Draft Mother's Day page is ready for eyes. Price, the cap, the story line, the contents, pickup info, and a waiting list button for when we sell out. I haven't put up any photos yet, I'm shooting the box on Friday.
+[P32] me: actually lets do pickup at both shops. good excuse to get people into cobbanmere for a look
+Lark: Okay, I'll change it to both. Thea, will Cobbanmere be in a state where people can walk in by May 9? Even a table by the door would do.
+Thea: The floor will be torn up but the front room might be okay. Let me ask Brannoway what the schedule looks like that week before we promise anything.
+Rhea: If we do Cobbanmere pickup I'd need two people there both days. I can borrow from Marlstead's Saturday crew, it's tight but doable.
+== 2026-04-16
+[P33] Corin: Van schedule is sorted with Pondrel. First delivery is this coming Monday. The van will do Pondrel first and then Velloway, so the driver leaves Marlstead at 5:50. Pondrel's buyer will text me the door code on Sunday night.
+Rhea: That means the new driver won't be ready in time for Monday. Corin, can you cover the first week or do you want me to ask the Saturday driver if she wants extra mornings?
+Corin: Ask her first. If she can't, I'll do it the first week myself, I'd like to see how their back door works anyway.
+[P34] Idris: April and May cash picture, as promised. Numbers rounded.\n\n1. Coming in\n- Marlstead counter: about $58,000 a month, steady.\n- Wholesale: Velloway about $3,900 a month, Pondrel about $8,000 a month at the signed volume, starting late April.\n- Mother's Day boxes: up to about $9,700 if we sell out at the current price.\n- Bank construction draws: second draw expected at rough in, third at final.\n\n2. Going out\n- Brannoway: deposit paid, next payment at rough in, roughly $31,000.\n- Hestwell: the $14,400 balance is due on delivery, which is the big one in May.\n- Payroll goes up as Cobbanmere staff start training at Marlstead, about $9,000 extra over the two weeks before opening.\n- Butter, flour, eggs all up, about $1,400 a month more than last spring at current volume.\n\n3. The tight spot\n- The week the oven lands is the tightest week: Hestwell, payroll, Brannoway all land within about ten days of each other.\n- If Pondrel pays on time, their first payment arrives in the middle of May, after most of that.\n\n4. What I'd do\n- Nothing drastic. Hold off on any new spending that isn't on the build list until the oven is paid. That includes ads, Lark, sorry.\n\nI'll update this weekly.
+[P35] Thea: Small correction on the Hestwell number: it's $12,700 on delivery, not $14,400. They knocked $1,700 off because the unit we're getting was their trade show floor model, there's a scuff on the side panel. The revised invoice is in the shared folder.
+Idris: You're right, I was working from the original. Updated in the tracker. That helps the tight week a little. Thea, if anything else on the Hestwell side gets revised, can you drop the new invoice in the folder the same day?
+Lark: No apology needed Idris, I wasn't going to spend before the date anyway. I'll keep building the creative so it's ready the day we get the go, filming the build costs nothing but my time.
+?Q5
+[P36] Lark: Last piece for the Mother's Day page: on the Sunday itself, what time should pickup end? We're open until 2 that day.
+[P37] me: 1pm
+Lark: Got it, I'll put that on the page and in the confirmation email. I'll also add a line saying orders not picked up by then go to the staff room, which is harsh but people do read it and show up.
+[P38] Corin: Butter heads up. Corvane Dairy called this morning: they're putting butter up $0.40 a pound from May 1 for all their wholesale accounts. At our volume that's about $310 a month more, and it lands right when the boxes and Pondrel both ramp up. I asked if a 3 month price lock is possible, they're checking.
+Idris: Ouch. That pushes butter past a third of the croissant cost. I'll rerun the box and the Pondrel margins with the new butter price before anyone commits to anything else.
+Lark: Opening idea: what if we do a preview evening before opening for a dozen local food accounts on Instagram? Free pastries, they post, we get the first wave of attention before the doors open.
+[P39] Rhea: I'd like a soft open before the real opening, but for a different reason: two days where only friends, family and neighbors come in, so the new counter team can practice on real customers and real cash before the line shows up. Every new hire works at least one shift. It's how we caught all the register problems at Marlstead.
+me: like both ideas. lets see where the date lands first
+?Q6
+Thea: Called Ploverton about the mixer. They wouldn't tell me the reserve, only that it's "reasonable". The bid is at $2,400 now. It does come with the bowl guard and the dough hook, the paddle is missing.
+Corin: Pondrel's buyer just asked whether we can add a savory item on weekends, maybe the ham and gruyère croissant. I said I'd check with you. It's more labor than a plain croissant, I'd want a higher price.
+me: price it and send it. dont need me for that
+Corin: Will do. I'll price it off the plain croissant plus the ham and cheese and the extra shaping time, then round it up. I'll send it to their buyer tonight so they can put it on their weekend board.
+Idris: Lark, before you print anything for the Marigale Box, I'll have the butter-adjusted cost tomorrow. The box may need to move a little.
+Lark: Noted, I'll hold the price on the page as a placeholder. The page isn't public yet anyway, only the people with the preview link can see it, so nothing is promised to customers until we flip it on.
+== 2026-04-17
+[P40] Thea: Hestwell sent the written ship date, and it isn't good. Details:\n\n1. The oven\n- Ships May 6, arrives about May 11. They blamed a back order on the steam generators.\n- Install and commissioning take two days, and the Hestwell tech is only available May 13 and 14.\n\n2. The build\n- Brannoway can't finish the counter and tile until the oven's in place, because the oven goes in through the front and the counter blocks the path.\n- Plan review still hasn't sent the final approval. I'm told next week.\n\n3. What that means for opening\n- Oven running May 14 at the earliest. Corin wants a week of test bakes on it before we sell anything from it, which I agree with.\n- Final health inspection can only be booked once all the equipment is installed. They're booking about 7 to 10 days out right now.\n- Realistically, May 16 is gone. The first Saturday I'd feel good about is two weeks later.\n\n4. Options\n- Open May 23 and accept that the first week runs on very little testing.\n- Open the Saturday after that and do it properly.\n\nMy recommendation is the later one. A bad first week in a new neighborhood costs more than two weeks of rent.
+Corin: Agree with Thea. I want a full week of bakes on that oven before a single croissant goes in the case. Every deck runs differently and I'd like to learn this one before customers do.
+[P41] me: ok. opening is saturday may 30. tell everyone who needs to know
+Rhea: Okay, I'll push training start back two weeks and tell the lead candidate, it actually helps her with her notice. I'll redo the training calendar so the bakers overlap with Corin for at least five shifts each.
+Lark: Updating the Cobbanmere page and the register cards that say May. Ads plan stays on hold as agreed. The register cards just say "opening this spring" from now on, so they never go out of date again.
+[P42] Corin: Once the Hestwell is in, I'll run the test bakes myself before anyone else touches it. Croissants, loaves, the knots, a tray of every rack position on every deck, and I'll write down where it runs hot so the new team has a map from day one.
+Thea: Brannoway is fine with the new date, they'd rather have the slack. They asked if we still want them to keep the front room usable for May 9.
+me: hmm. lets talk about that monday
+?Q7
+Rhea: The lead candidate said yes. She starts training at Marlstead on May 18, as agreed with the hotel. She asked to spend her first week on bread with Corin before touching pastry, which I think is a good sign.
+me: great news. welcome her properly
+Rhea: Will do, I'll set her up with an apron, a key and a schedule before her first day. I'll also put together a one page sheet on how Cobbanmere will run, so she can see the plan before she's asked to lead it.
+[P43] me: lark take over ordering the mothers day boxes from idris. youre doing the art anyway, easier if the same person talks to tindlecraft
+Lark: Sure. Idris, can you forward me the Tindlecraft quote and anything they've said about timing? I'll also ask them for a printed sample before the full run, a box that looks wrong in person is worse than no box.
+Idris: Forwarded. Their quote is for 200 printed boxes at $3.90 each with inserts, ribbon is separate. Their art deadline is still April 20. All yours.
+Lark: Got it, I'll send them art Monday morning. The design is basically done, I'm only waiting on the final photo crop for the insert card. I'll send the art and the insert in one go so they can quote both.
+Idris: Payroll note: new hires go into the payroll system as soon as they sign, even if they're training at Marlstead, so their hours land on the right shop from the first day. I'll set up Cobbanmere as its own location in the system this weekend so the costs don't blur together.
+?Q8
+Idris: Butter-adjusted box cost: with Corvane's May price the box costs about $33.40 to make, up $1.20. At the current price we keep about 38%. It's okay. I'd leave the price alone unless something else moves.
+[P43a] Lark: Someone asked on Instagram whether we'll deliver Mother's Day boxes. A few people have. Is that something we'd do?
+Corin: Production would hate it. Saturday is already the heaviest day and I'd need the van for regular wholesale on Saturday morning.
+Rhea: I could find a driver for Sunday morning only, a few hours. It's not impossible. It would mean a different person in our van on our busiest weekend, though, which makes me a bit nervous.
+me: park it. not deciding that today
+?Q9
+Corin: Pondrel is happy with the ham and gruyère croissant at $3.40 on weekends, starting the second weekend. Writing it into their standing order.
+[P43b] Thea: Ploverton auction closes today at 4. The mixer is at $2,750. Do you want me to bid or not?
+me: in a meeting, cant think about it right now
+Thea: No problem. I won't bid without a yes from you. If it goes, there will be others, auctions like Ploverton run every few weeks and restaurant mixers turn up at most of them.
+== 2026-04-18
+Corin: Saturday at Marlstead: the middle deck threw the same error at 7:40. The repair company says it's the control board and it needs a part, three to five days. We're running on two decks this weekend, so I've cut the white sandwich loaf for today.
+Idris: Logging it. That's the third repair call since February on that oven. When the bill comes I'll put the year's total in front of you.
+Lark: Shot the Marigale Box today with a sample Corin packed: tart, the lemon cake, six knots, the jam. It looks great in natural light. Photos edited by Monday.
+Rhea: Saturday driver said yes to the extra mornings next week, so Pondrel's first week is covered. Corin, you're off the hook for Monday.
+Corin: Good, I'll ride along on the first one anyway to meet their opener. Better to learn their back door, their parking and where they want the trays stacked with me there, before the driver does it alone.
+== 2026-04-20
+me: monday. brannoway thing from friday: can the front room at cobbanmere work for pickup on may 9 or not
+Thea: Asking their foreman this morning when he's on site. I'll have a real answer by tomorrow, I don't want to guess. I'll also ask the city directly what we're allowed to do in the space before final inspection.
+Corin: Van's back, Pondrel and Velloway both done, no complaints. Their opener was waiting at the back door with the lights on. The Saturday driver knows the route now.
+Rhea: Driver applications so far: five, two worth calling. One drives for a produce company and is used to 4 a.m. starts. I'm calling both today.
+[P44] me: corin take the driver hire from here. theyll report to you and you know what the route needs better than anyone
+Corin: Okay, I've got it. Rhea, can you send me the two you liked and your notes? I'll do the calls this afternoon.
+Rhea: Sent, with my notes on both. The produce driver is the stronger one. All yours. I'll keep the posting up for another week in case neither works out, and forward anyone new who applies to you directly.
+?Q10
+Lark: Marigale Box page is live as of 7 this morning, photos and all. 11 orders in the first two hours with no promotion at all, just the post on our Instagram.
+Idris: That's a good start. I'll reconcile the box orders daily against Square so the count on the page never drifts from what we've actually been paid for.
+[P45] Lark: For the page's fine print: preorders close Wednesday May 6 at 8pm, or when we hit the cap, whichever comes first. That gives people a full weekend after payday.
+Corin: That cutoff is later than I'd like, I'll come back to it once I've done the ordering math for the weekend. Butter, cream and eggs all need lead time from different suppliers, so it's a real constraint, not me being fussy.
+?Q11
+[P45a] Corin: Something on the wholesale side. I dropped a sample box at Tuftmoor Coffee Bar on my way back this morning, the place by the train station that keeps running out of pastries by noon. Their manager took it to the back without saying much. I'll follow up later in the week.
+Thea: Plan review came back approved with two comments, both already handled in Brannoway's drawings. Demo starts tomorrow at 7. They'll have a dumpster out front for about a week.
+me: finally
+Lark: I'll film demo day tomorrow for the opening videos. A wall coming down at 7 a.m. is exactly the kind of mess people like watching.
+Idris: Once demo is underway I'll ask the bank about the timing of the second draw, so it lines up with the rough in payment.
+Rhea: Marlstead counter backfill: I've offered the April 25 vacancy to one of the Cobbanmere applicants who lives two blocks from Marlstead. She can start May 1 after a trial shift.
+?Q12
+== 2026-04-21
+[P46] Corin: Pondrel's buyer emailed this morning. Now that they've seen the volume, they'd like croissants at $1.85 instead of what's on the sheet, and they said a cafe they know pays that elsewhere. Everything else they're happy with. What do you want me to say?
+[P47] me: no. 2.10 stands, thats our wholesale price for everyone. tell them nicely
+Corin: Will do. I'll tell them our price includes 6 a.m. delivery and the dark bake they asked for, which most bakeries won't do.
+Thea: Demo started. They opened the floor by the back door: the drain is cracked as feared, but only the top section. Brannoway says it fits inside the $1,500 allowance. Good news for once.
+Idris: Good, no change order then. I'll leave the allowance line as is until they invoice it. If the final bill on the drain comes in under, the rest stays in the build budget as room for whatever turns up next.
+[P48] Lark: Price feedback on the Marigale Box after a day live. 23 orders so far, but I've had 9 messages saying $54 feels high, and the box from the deli on the corner is $45. I'd like to try $49. People who already paid $54 would get the difference back.
+[P48a] Idris: $49 is below where I'm comfortable. With the May butter price the box costs $33.40 to make. At $49 we keep 32%, and that's before the boxes we give away for mistakes. If it has to come down, $52 is my floor, that's 36%.
+[P49] me: $52, final. refund the difference to everyone who paid 54
+Lark: Changing the page now and refunding the 23 who paid more. That's $46 back in total, I'll do it through Square so it shows on their card by Friday.
+Idris: I'll note the refunds against the box line so the reconciliation stays clean. Lark, please send me the list of the refunded order numbers once you're done so I can tick them off against Square.
+?Q13
+[P50] Rhea: Counter hiring problem. I made offers to the two best Cobbanmere counter candidates last week and both turned it down for jobs paying more. The coffee shops around Cobbanmere are paying $19 or more now. I'd like to move counter pay at Cobbanmere to $19.25 so the posting stands out, and tell the rest of the candidates the new rate.
+me: yes do it
+Rhea: Updated. I'll go back to both who declined, one said she'd reconsider at that rate. I've also told the Marlstead counter team, so nobody hears about it secondhand and wonders why the new shop pays more.
+[P50a] Lark: Lettercoil sent two sign designs. Option A is the wheat mark on the left and the name in a straight line, cream on dark green. Option B is the name in an arc over the door, gold on black, more old fashioned. Both are flat painted and inside the size limit. Proofs in the shared folder.
+me: both good. let me sit with them
+Thea: Rough in starts Thursday if demo finishes on time. The electrician wants the oven's spec sheet to size the new circuit, so I've sent him Hestwell's.
+Corin: Tuftmoor follow up: still nothing back. I'll give it until Friday and try once more.
+Thea: The property manager for the building asked for the sign proofs before anything gets ordered. She also reminded me that any work on the facade has to happen outside the dentist's hours, so the sign install will be a Saturday whatever the design turns out to be.
+== 2026-04-22
+[P51] Thea: Answer on the front room. Brannoway's foreman says the floor will be torn up May 9 and the counter won't be in. The bigger problem is the city: we can't hand food to the public from the space until we have the certificate of occupancy, and that's tied to the final inspection. So pickup at Cobbanmere on May 9 is a no from me.
+[P52] me: fine. marlstead only for pickup, like it was. lark fix the page
+Lark: Fixed, and I've emailed the 6 people who chose Cobbanmere at checkout so far to tell them it's Marlstead now. Apologies to Rhea for the borrowed staff idea.
+Rhea: No harm done, I hadn't moved anyone yet. That actually makes the Saturday schedule simpler, everyone stays in one building and the box pickup team can share the back room with packing.
+?Q14
+[P53] Corin: Pondrel update, three mornings in.\n\n1. How it's going\n- All three deliveries on time. The van leaves Marlstead at 5:50, Pondrel signs at about 6:20, Velloway right after.\n- Their opener sent a photo of the full case on the first morning. They're happy with the darker bake.\n\n2. The price question\n- I told their buyer our croissant price stays. She took it fine. I think she had to ask.\n\n3. Volume change\n- Croissants are selling out by 10 at Pondrel. Their buyer wants to go to 80 croissants a day from Monday April 27, everything else stays the same.\n- That's 20 more laminated pieces every morning. Marlstead can do it, but it means our early shift starts 30 minutes earlier until Cobbanmere's oven is running.\n\n4. Production\n- Our lamination room is now the bottleneck, not the oven. I'd like one more sheeter day a week, which means one more early baker shift at Marlstead. Rhea, can we talk about that?\n\n5. Weekend croissant\n- The ham and gruyère starts this Saturday at Pondrel. 18 to start.\n\nOverall it's the best wholesale account we've had.
+Rhea: Yes, let's talk. I think one of the Cobbanmere bakers could start a few weeks early at Marlstead and cover that extra shift. That would also give them more time to learn our recipes.
+?Q15
+Idris: For the extra croissants, at the agreed price and today's butter cost we still keep a little over 50% on each one. Good account.
+[P54] Lark: Preorder report, two days after the price change.\n\n1. Orders\n- 71 Marigale Boxes sold so far.\n- 8 were from people who'd never ordered from us before, judging by email.\n- Saturday pickup is running about two to one over Sunday.\n\n2. Where they come from\n- Instagram post: about 40%.\n- Our email list: about 35%.\n- Word of mouth and walk ins asking at the counter: the rest.\n\n3. What people ask\n- Whether they can add a second tart. I've said no, one box per order, it keeps things simple.\n- Whether there's a gluten free version. No, and I've said so politely.\n- Delivery. Still getting asked. I'm answering that pickup is the only option for now.\n\n4. Next\n- I'll send one email to the list on Monday and one more the week of Mother's Day if we're under the cap.\n- If we sell out early, I'll put up the waiting list so we know how many we turned away for next year.\n\nI'll keep the count on the page live as planned.
+me: good stuff lark
+?Q16
+Thea: Rough in is on for Thursday. Plumber and electrician both confirmed. I'll be there at 7 to let them in and stay for the inspector, who usually comes in the afternoon on rough in days.
+Rhea: Small one: the lead baker asked whether she can bring her own knives and a scale she trusts. I said yes to the knives and that we'd talk about the scale, since Corin likes every station on the same model.
+[P54a] Corin: Tuftmoor called back finally, at least to say they got the box. The manager said the owner tastes everything and he's away till the end of the month. So, waiting.
+== 2026-04-23
+[P55] Corin: Ordering math for the Mother's Day weekend is done. Corvane needs butter orders 4 days before delivery, and I want delivery on Friday so the knots can be laminated Friday night. That means I need the final count by Tuesday night at the latest, not Wednesday. Can we move the preorder close?
+[P56] me: ok tues the 5th then. lark change it
+Lark: Changed on the page and in the order confirmation email. Nobody has complained yet, but I'll add a line to the next newsletter. Everyone who already ordered gets a short note so the change doesn't surprise anyone.
+?Q17
+[P57] Idris: Weekly cash update, a bit early because something moved.\n\n1. Good\n- Pondrel's volume increase adds about $1,300 a month.\n- Marigale Box sales are at about $3,700 after refunds.\n- The floor drain came in under the allowance.\n\n2. Not good\n- The Marlstead oven repair bill came in at $1,180, the third this year. The year's total on that oven is now $2,960.\n- Corvane's butter increase starts May 1, about $310 a month as Corin said.\n- Payroll for Cobbanmere training starts earlier because one baker is coming in early to cover Pondrel's extra croissants.\n\n3. The squeeze\n- The tight week is still the week the oven arrives. Hestwell's balance, Brannoway's rough in payment and the extra payroll land within about ten days.\n- The bank says the second draw takes 5 to 7 business days after the inspector's rough in visit.\n\n4. What I'd change\n- Lark's opening ads are the one big discretionary line before the opening. I'd like to cut that plan to about two thirds of its size. The first weeks in a new neighborhood are mostly walk-ins and word of mouth anyway.\n\nNothing else needs to change.
+Lark: I'd rather not lose a third of it, but I understand the timing. If it has to shrink, the printed flyers and Nextdoor are what I'd cut first and keep most of the Instagram money.
+[P58] me: cut lark's opening ads to $1,600. oven gets paid first. lark keep the instagram part
+Lark: Okay. I'll redo the split and post it once I've rebuilt the plan. I'll keep the videos, they cost nothing but my time, and move the paid part closer to opening day where it works hardest.
+?Q18
+Thea: Rough in happened. The inspector signed the plumbing, the electrical inspection is Monday. The new circuit for the oven is in. Brannoway's foreman says the walls can close up as soon as the electrical passes.
+Idris: Good, that triggers Brannoway's next payment. I'll ask the bank to start the second draw today. If the bank is slow I can cover the payment for a week from operating cash, but I'd rather not.
+Rhea: Counter update: one of the two who declined came back and accepted at the new rate. Posting is up for the rest of the counter team now with the new pay, still no hours in it.
+?Q19
+Corin: Driver hire: I called both of Rhea's picks. The produce driver did a ride along with me this morning and he's great. I'd like to offer him the job starting Monday.
+me: do it
+Corin: Offer sent. He starts Monday, which takes the Saturday driver off the early Pondrel run.
+== 2026-04-24
+[P59] Rhea: Hiring status for Cobbanmere, so you have the whole picture.\n\n1. Lead baker\n- Hired, starts training at Marlstead on May 18.\n\n2. Bakers\n- Two offers out to laminating bakers, one accepted, one deciding by Monday.\n- One of them will start early at Marlstead to cover the extra sheeter day Corin asked for.\n- One spot still open. I have two more people for trial shifts next week.\n\n3. Counter\n- One hire at the new rate.\n- Posting up since yesterday, 19 applications overnight. The higher rate made a big difference.\n- Trial shifts on the next two Saturdays at Marlstead.\n\n4. Schedules\n- I can't finish the Cobbanmere schedule until we pick the opening hours. I have two versions drafted, one for 6 to 2 and one for 7 to 3.\n\n5. Soft open\n- If we do the friends and family days, I'd put them on the Thursday and Friday before opening, with every new hire on at least one shift.\n\nThe one thing I need from you is hours.
+[P59a] Corin: For hours, my vote is 6 to 2. Cobbanmere is next to the bus line into downtown and people want coffee and a croissant before 7. We'd catch commuters Marlstead never sees.
+[P59b] Lark: I'd go 7 to 3, same as Marlstead. One set of hours on the website, the Google listings and every flyer is simpler for customers.
+me: both good points. still thinking
+?Q20
+?Q21
+Thea: The Google postcard arrived at Cobbanmere this morning. Listing verified, Lark's photos and description are up. I've set it to "opening soon" with no date for now.
+Lark: That was quick, thanks Thea. I'll point the Cobbanmere page at the listing now, and once the old sandwich shop entry is gone our photos should show up first when someone searches the street name.
+Idris: Insurance for Cobbanmere: our current insurer will add the new shop to the same policy for about $190 a month, with the walk-in covered for spoilage. I'll have it active from the day the oven arrives, since that's the first thing in there worth stealing.
+?Q22
+Idris: Vantrell's quote for a second van came in. I'll put the two options side by side for you next week once I've compared them with our current lease.
+me: ok
+Corin: Pondrel signed off on the bigger croissant order in writing, so it's official from Monday. I've updated the production sheet and told the early shift, they'll start shaping 30 minutes sooner from next week.
+== 2026-04-25
+Lark: Saturday counter rush again. 14 Marigale Boxes sold in person today on top of online, people want to see the box before paying. Count is at 112.
+Corin: Weekend ham and gruyère went out to Pondrel this morning. They say all 18 sold before 9. Their buyer wants to talk about more of them, but I'd like two more weekends of numbers before we change the count.
+Rhea: Counter trial shifts this morning: two out of three were good, one stood frozen at the register for most of the rush. Making offers to the two.
+Thea: Brannoway's crew worked Saturday to catch up on demo. The front room is cleared. It looks twice as big empty.
+== 2026-04-27
+me: new week. two weeks to mothers day. go
+[P60] Thea: Cobbanmere progress, end of week two of construction.\n\n1. Done\n- Demo finished Saturday. The front room is open down to the slab, back room down to the old tile.\n- Plumbing rough in passed last Thursday. The floor drain fix came in under the allowance.\n- New oven circuit is in. Electrical inspection is today at 1.\n\n2. This week\n- Brannoway templates the counter on Wednesday. The maple top takes about ten days from template.\n- Tile delivery Thursday. They'll lay the back room first, the front room waits until the oven is through the door.\n- Hand sinks and the three compartment sink get set Friday.\n\n3. The oven\n- Hestwell reconfirmed the ship date in writing this morning, no change. They'll call the day before delivery.\n- We need four people to walk it in on rollers. Brannoway will lend two, I'll need two of ours.\n\n4. Things I'm watching\n- The landlord still hasn't signed off on the sign. I sent Lettercoil's dimensions to the property manager twice. If I don't hear by Friday I'll go to the office in person.\n- The walk-in compressor started making a ticking noise on Saturday. A refrigeration tech is coming Wednesday.\n\n5. Money\n- Everything is on budget so far. Idris has the details.\n\nHappy to walk anyone through the space this week. It finally looks like something.
+Idris: Confirming Thea's money line: spent so far on the build, deposits included, is about 41% of the budget, with the oven balance and Brannoway's two big payments still to come. Nothing over any line yet.
+Corin: Pondrel's bigger order went out this morning with the new driver on his first day. He was early, which I'll take. Velloway got their usual.
+Rhea: First Cobbanmere baker started at Marlstead this morning on the extra sheeter shift. Corin says she's quick. Training notes are going into a shared doc so the lead has them on May 18.
+?Q23
+Lark: Rebuilt opening ads plan after Thursday's cut. Instagram and Facebook get $1,150, Google search gets $450 once the listing has a date on it. Nextdoor and the printed flyers are gone, we'll do a free window poster instead. Still nothing goes live before the opening is two weeks out.
+Idris: Thanks Lark. That's the line I'm least worried about now. If the opening weekend beats my forecast, I'd be happy to look at adding a little back for the second month.
+Thea: Electrical inspection passed. One note on the panel label, fixed on the spot. Brannoway is closing up the walls tomorrow, and the drywall crew comes in on Wednesday.
+Lark: First draft of the wholesale page is up on the preview link. Line sheet with photos, a form that goes to Corin's inbox, and a short note on how delivery works. No prices on the public page, those go out by email once Corin has talked to the cafe.
+[P60a] Corin: Tuftmoor update: their owner is back. He liked the croissants, didn't love the loaves, and wants to talk in June "once the summer menu is set." So no order yet, no terms discussed. I'll put a reminder in for June 1.
+me: fine. dont chase them, pondrel is the priority
+Lark: Mother's Day count is at 139. One email to the list goes out this afternoon. At this rate we'll hit the cap before the close date.
+Rhea: If we sell out early, can I get the final count the morning after? I need it to set the Friday night and Saturday crews, every extra 20 boxes is roughly one more pair of hands.
+Lark: Yes, I'll post it here the moment the page flips to sold out. I'll also check the order list for doubles, a few people always order twice by accident and then email in a panic.
+?Q24
+Idris: Van options from Vantrell, side by side:\n- Short term, 6 months: higher monthly cost, no commitment, we can hand it back if Cobbanmere wholesale doesn't grow.\n- 3 year lease: about 30% cheaper a month, but we're locked in.\nGiven our current lease is up in July anyway, I'd take the short term now and decide on both vans together in July.
+me: short term. agree
+Idris: I'll sign it today. Corin, it can be at Marlstead by next Monday. I'll add it to the insurance policy before it arrives, and I'll put the lease end date in the calendar so July doesn't sneak up on us.
+Corin: Perfect. Two vans from next Monday means Pondrel and Velloway can run separately if we ever need to.
+== 2026-04-28
+Thea: Refrigeration tech came early. The ticking was a loose fan blade on the walk-in condenser. Fixed for $140. Compressor itself is healthy.
+Idris: Logged against Cobbanmere repairs. Cheap one for once. The landlord's lease says repairs to the walk-in under $500 are ours, so this one isn't worth arguing about with them.
+Thea: Drywall is up in the back room, taping tomorrow. Brannoway's foreman says the paint goes on next Tuesday. I picked the same off white as Marlstead so the two shops feel like one family when people walk in.
+?Q25
+Rhea: Marlstead schedule for Mother's Day weekend is drafted. Friday night: Corin plus three on lamination and tarts. Saturday: full counter crew plus two people just for box pickup. Sunday: lighter, pickups in the morning. I'll adjust once the final count is in.
+Corin: Looks right. I'd add one more person Saturday from 5 to 9 to help pack while the counter opens. Packing and the counter can't share hands that morning, the first slots start the moment we open.
+Rhea: Added. That's the new Marlstead counter hire, she starts May 1 so it'll be her second shift. Good way to learn. I'll pair her with someone who's done holiday packing before.
+?Q26
+Lark: Count at 151. Saturday pickup now three to one over Sunday. If that keeps up, Saturday's line will be long, so I'll add pickup time slots on the page: half hour windows with up to 25 boxes in each.
+me: good idea. do it
+Lark: Live. Everyone who already ordered gets an email asking them to choose a slot, default is the first one on their day.
+Corin: Pain au chocolat at Pondrel: their buyer wants to drop to 24 a day on weekdays, chocolate ones are slower than croissants for them. Weekends stay at 30.
+me: fine
+?Q27
+Idris: Marlstead oven decision, as promised now that the repair bills are in. Three repairs this year for $2,960. A replacement is about $26,000 installed. My suggestion is we nurse it through until Cobbanmere is running, then move some production there and replace this one in the fall when cash is easier.
+me: agree. keep it alive till the fall
+Corin: Okay. I'll stop loading the middle deck on Saturdays, it's the one that keeps failing. We'll bake around it. That means the white sandwich loaf moves to Friday afternoon and gets sold as day two on Saturday.
+?Q28
+Thea: Landlord update: the property manager called. The sign is approved in principle, she just needs the final design from us.
+Lark: I'll send both versions so she can see either is fine. The actual choice is still open.
+?Q29
+Rhea: Counter trial shifts are filling up for Saturday. 6 people booked. With the new pay, the quality of applicants is a lot better than two weeks ago.
+Corin: One wholesale note: Velloway asked whether they could switch their Friday plain croissants to almond on the last Friday of each month. Easy for me. Same price as plain, it's a small favor for a good account.
+me: yes
+== 2026-04-29
+[P61] Idris: Mother's Day numbers so far, so we know what the weekend is worth.\n\n1. Sales\n- 166 boxes sold as of this morning.\n- After refunds that's about $8,600 in.\n- Square fees about 2.9%, so roughly $250 in fees.\n\n2. Cost\n- At the May butter price each box costs about $33.40 to make, packaging included.\n- At 166 boxes that's about $5,500 in costs.\n\n3. Margin\n- About $2,850 left over before labor overtime, which Rhea thinks is around $700 for the weekend.\n- So we keep about $2,150, around a quarter of sales once everything is in.\n\n4. Things to watch\n- Corvane's butter delivery Friday is the only thing that could stop us. Corin has a backup order with the grocery wholesaler.\n- Boxes from Tindlecraft arrive Monday May 4, it's in the calendar.\n\n5. Next year\n- If we sell out we should raise the cap. The waiting list will tell us by how much.\n\nI'll do a final reconciliation the Monday after.
+Corin: The backup butter is confirmed with the grocery wholesaler, more expensive but it's there. I'd only use it if Corvane's truck is late.
+Lark: Tindlecraft confirmed the boxes ship Thursday and arrive Monday. They sent a photo of a printed sample: cream box, green wheat mark, looks exactly like the proof.
+?Q30
+Thea: Counter template happened today. Brannoway says ten days for the maple top. I told them the oven comes through the front first, so they'll set the counter after.
+Rhea: Two bakers confirmed for Cobbanmere, one counter trial on Saturday is someone who ran a cafe counter for five years. If she's good, she'd be a natural shift lead.
+?Q31
+Lark: Count at 172. I'll post a "last few boxes" story tonight and we'll probably hit the cap tomorrow.
+me: amazing
+?Q32
+Corin: Pondrel's buyer sent a thank you note to the team for the weekend croissants, they're doing great with the ham and gruyère. She'd like to try a sweet weekend special in June. I said we'd talk after Mother's Day.
+Idris: Pondrel's first invoice went out today. I'll watch the date it's paid.
+?Q33
+Thea: Hestwell called to confirm delivery logistics. They'll send a liftgate truck, we need the front door frame removed for the day. Brannoway will do it the morning of delivery.
+Rhea: I'll find two people from the Marlstead crew for the oven walk-in. Who wants to carry an oven? I'll schedule it as a paid hour for whoever volunteers, and I'll make sure nobody carrying it is on the early shift that day.
+Corin: Me, obviously. I'll bring the strongest of the early bakers. We'll need gloves and the furniture dollies from the Marlstead basement, I'll pack them in the van the night before.
+?Q34
+Lark: Window poster for Cobbanmere is drafted: "Something good is coming. Quillfen Bakehouse, Cobbanmere." No date on it, so it can stay up as long as we like.
+me: put it up
+?Q35
+== 2026-04-30
+Lark: Sold out. 180 Marigale Boxes, page flipped to the waiting list at 10:14 this morning. 23 people on the waiting list already.
+Rhea: Final count noted. Schedule is locked. Every crew has one person more than the minimum, in case someone gets sick. I'll text everyone their shifts tonight so nobody finds out from the printed sheet on Friday.
+Corin: Thanks Rhea. I'll print the slot list on Friday afternoon so the packing team can stage boxes in order on the racks before they go home. First slot at the front, last slot at the back, nobody digs.
+?Q36
+[P62] Corin: Production plan for the Mother's Day weekend, so everyone knows who's where.\n\n1. Thursday\n- Tarts: crusts blind baked Thursday afternoon and stored in the walk-in.\n- Cakes: all baked Thursday, they're better on day two anyway.\n\n2. Friday\n- Butter delivery at 7. Backup at the grocery wholesaler if it's late.\n- Lamination for the knots starts at 2 p.m. Three people plus me.\n- Custard made Friday evening, tarts filled and baked overnight.\n- Jam jars labeled and packed into the boxes Friday afternoon, so Saturday is only food going in.\n\n3. Saturday\n- Knots baked from 3 a.m.\n- Boxes packed from 5 a.m. in slot order, first slots first.\n- Regular counter runs as normal. Pondrel and Velloway get their normal orders, the new driver does both routes.\n\n4. Sunday\n- Leftover pickups only, nothing new baked for the boxes.\n- Normal Sunday counter.\n\n5. If something goes wrong\n- If a tart cracks, it doesn't go in a box. We have 12 spare tarts planned.\n- If we fall behind Saturday, the 5 to 9 packing person stays on and the counter's second register closes for an hour.\n\nI'm confident. It'll be a long Friday night but nothing we haven't done before.
+Idris: Thanks Corin. I'll post the waiting list number in next year's planning notes so we start with it. A sold out weekend with a waiting list is the best argument for a bigger run next year.
+?Q37
+Thea: Tile is in the back room. It looks great. Hand sinks set this afternoon. The front room tile waits for the oven, which is still on schedule, so the next big day is delivery.
+?Q38
+Lark: Counter staff asked what to say to people walking in asking for a Marigale Box. I've given them a line: we're sold out, and they can join the waiting list on the site for next year.
+Corin: Pondrel's weekend order is in for this Saturday. Same as last week plus 6 more ham and gruyère.
+?Q39
+Idris: One thing for the record: the Marlstead oven held up fine on two decks all week. Corin's workaround is working. No new repair bills since the control board, which is the longest gap since February.
+Thea: Brannoway asked whether they can work Sunday next week to catch up the time lost waiting for plan review. It's no extra cost.
+me: yes
+?Q40
+== 2026-05-01
+me: last day of april... wait its may. long week everyone, thank you
+Corin: First butter delivery at Corvane's new price came in this morning. Same butter, bigger invoice. I asked again about the price lock and they said maybe in the summer.
+Rhea: The new Marlstead counter hire started today. She'll be on the 5 to 9 packing shift next Saturday. She already knows half the regulars by name from shopping here, which helps more than any training.
+?Q41
+Lark: Cobbanmere window poster is up. Three people stopped to take pictures while I was taping it. One of them asked if we'd be hiring, so I gave her Rhea's posting link.
+Thea: Sink install done. The plumber says the grease interceptor fits exactly in the space under the three compartment sink, which was a relief.
+?Q42
+Idris: Pondrel paid their first invoice on day 9. Faster than expected. That moves about $2,700 into the tight week, which helps. Velloway's last invoice also cleared on time.
+Rhea: April hours for both shops are in. Overtime came in at 21 hours across the month, almost all of it Corin's early shift covering the extra wholesale. That should drop once the second Cobbanmere baker starts at Marlstead.
+Corin: That's a good sign. I'll tell their buyer thanks. They're the kind of account I'd like more of: clear about what they want, pay early, and they send pictures of our pastries in their case.
+?Q43
+[P63] Lark: Planning note for May, since Mother's Day is out of my hands now.\n\n1. Opening\n- The Cobbanmere page gets the opening date and a countdown once Thea's inspection is booked, so we never announce a date the city could still move.\n- Instagram: three short videos of the build so far, then the oven arriving, then the first bake.\n- Google search ads switch on two weeks before opening, once the listing has a date.\n\n2. Website\n- Wholesale page with a real line sheet, so the next coffee shop that finds us can see prices without emailing.\n- Fix the hours on the about page, which are still wrong.\n\n3. Email\n- A thank you email to everyone who bought a box, with a code for 10% off at Cobbanmere's opening week.\n- A separate email to the waiting list in September asking if they'd like early access to next year's boxes.\n\n4. Reviews\n- Marlstead has 212 Google reviews and Cobbanmere will start at zero. I'll put a small card in every Marigale Box asking for a review, and do the same at the Cobbanmere register in opening week.\n\nNothing urgent in any of this, it's the order I'll work in.
+me: sounds right
+?Q44
+Rhea: Saturday counter trials tomorrow. I'll report Monday. Four people booked, all at Marlstead, two at the register and two packing so I can see them under a bit of pressure.
+Thea: Brannoway's crew is staying late tonight to finish the back room tile. I'm locking up after them. The place smells like grout and paint but it finally looks like a bakery from the back door.
+?Q45
+Corin: Quiet afternoon, so I tested the new knot shape we talked about. Slightly bigger, slightly flatter, bakes 2 minutes faster. Photos in the shared folder if anyone wants to see.
+?Q46
+Lark: Weekend posts are scheduled: Saturday is a short video of the Cobbanmere build, Sunday is a reminder that boxes are sold out and the waiting list is open.
+?Q47
+== 2026-05-02
+Corin: Saturday at Marlstead: we ran a dry run of box packing with empty boxes and the slot list. About 40 seconds a box with two people, so the 5 a.m. start is plenty.
+Rhea: Counter trials done. Two good ones, offers going out Monday. One of them has opened a coffee shop at 6 a.m. for three years, so early shifts won't scare her.
+?Q48
+Lark: Counter was busy but calm this morning. Four people asked about the waiting list in person, so I printed a small sign with the QR code for the register.
+?Q49

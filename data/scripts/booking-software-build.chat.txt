@@ -1,0 +1,464 @@
+# group: Harrowfen booking system build
+# agents: Kian=backend, Lior=frontend, Maren=testing, Soren=project notes and client messages, Vesna=billing and invoices
+== 2026-07-06
+me: morning all. harrowfen is a go, contract came back signed friday and the deposit cleared. five weeks to get four gyms off ropelog and onto our booking system. soren post the kickoff notes
+[P1] Soren: Kickoff notes from Friday's call with Imelda, cleaned up from the transcript.\n\n1. People. Imelda is ops director and our main contact, she signs off on anything members see. Halvard in accounts handles invoices and will own the Stripe account. Dario is their IT contractor, he runs Ropelog and will produce the exports. Bex is head coach at Sallow Lane and wants a say in how classes are set up.\n2. Milestones. M1: Weirgate goes onto the new system as a beta on Monday Jul 20, bookings only, no card payments yet. M2: card payments live on Jul 29. M3: all four gyms live and Ropelog switched off, Aug 10.\n3. Booking rules. Members can book up to 10 days ahead. Free cancellation closes 6 hours before the class starts, after that it counts as a late cancel. Front desk staff can override both.\n4. Classes. Each gym sets its own class sizes. Imelda will send the caps per gym this week. Intro classes matter most for the beta, then lead and youth classes.\n5. Data. Dario exports members, passes and bookings per gym, one set of files per gym, Weirgate first.\n6. Name. Internally we keep calling the build Chalkline. Imelda has not picked a member-facing name yet.\n\nOpen on their side: class caps per gym, the fee amounts, and who at each gym does the staff testing. I'll chase those and keep this note current.
+me: thx. so everyone knows: kian api and the import, lior the booking screens, maren tests everything before it ships, vesna money, soren notes and anything that goes to harrowfen
+[P2] Kian: Backend status. Staging is up with the core tables: gyms, classes, sessions, members, bookings. 38 endpoints so far, sign-in is by email link with an optional password. One behaviour to know about now: when a member starts checkout I hold their seat for 10 minutes so two people can't both take the last place. If they don't finish, the seat goes back in the pool. Import work starts the moment Dario's first export lands.
+Lior: Frontend status. Gym picker, class list and class detail are working against Kian's staging API, built phone first since Imelda says most members book on their phones. The confirm screen and My Bookings are next. I'm showing the seat hold as a countdown on the confirm screen so people can see the clock running.
+Kian: Lior, the API reference is at /docs on staging and regenerates on every deploy. Session times come back in UTC with the gym's time zone as a separate field, so please convert on your side rather than trusting the phone's clock.
+Lior: Seen. I'll convert in one place so every screen agrees.
+[P3] Lior: Soren, one thing in point 3 of the notes. In the transcript Imelda says members can book 14 days ahead, not 10. The 10 was her number for how many people a waitlist should take. I'm building the calendar range from this so I want it right.
+Soren: You're right, I crossed the two numbers. Notes corrected. Thanks for catching it before it went into the calendar.
+me: good catch. maren whats your plan
+Maren: Plan for week one.\n1. A smoke suite against staging every morning: the booking happy path plus the edge cases I can think of (full class, double tap on Confirm, expired hold, class cancelled by the gym).\n2. A device list: iPhone Safari, Android Chrome, desktop Chrome, desktop Safari, the last two major versions of each.\n3. A bug log with ticket numbers in a HF series so we can talk about bugs by number.\nFirst tickets will show up tomorrow. Tell me if the device list is too wide or too narrow.
+me: list is fine. add a small cheap android, lots of their members have old phones
+Maren: Added a Galaxy A13 class phone at 360 by 800. That will be the one that breaks things.
+[P4] Vesna: Billing is set up. The fixed fee is $31,000 in four parts: a 20% deposit (INV-0412, $6,200, paid Jun 26), 30% when M1 is accepted, 30% at M2 and 20% at M3. Contract terms are net 14 from the invoice date, with 1.5% a month on anything overdue. Work outside the fixed scope goes through a written change request and is billed by the hour. I'll raise each invoice the day Imelda confirms a milestone in writing.
+Vesna: Soren, when you next write to Halvard please ask for their purchase order number. Their accounts system bounced the deposit invoice once in June because it was missing, and I'd like it on every invoice from the start.
+Soren: Will ask him today.
+[P5] me: one rule. kian dont email dario direct. anything for dario goes through soren, i want one voice to the client
+Kian: Understood. Soren, first ask for Dario then: the Weirgate export as CSV in UTF-8, with members, passes and bookings as separate files, plus the exact Ropelog version so I can match it to the schema docs.
+[P6] Soren: Sent to Dario with those points, and I asked for the Weirgate files by Thursday. Imelda can't do calls on Fridays by the way, she is on site at Northgate that day, so I proposed Thursday afternoons for our regular check-in and she took the 3pm slot.
+me: thursday 3 works
+== 2026-07-07
+[P7] Soren: Imelda sent the fee amounts last night. The no-show fee is $8, charged to the card on file the morning after the missed class. A late cancel is $4. Both are waived the first time it happens to a member, and front desk staff can waive either one whenever they like.
+Vesna: A note on charges that small. On a $4 fee the card processor's fixed 30 cents plus its percentage takes roughly a tenth of the money. Lots of tiny charges means the card fees add up quickly. Halvard may prefer to collect them once a month per member. Not our decision, but it should be raised with him before payments go live.
+me: soren raise it with halvard
+Soren: Will do. It goes on Thursday's agenda and I'll send Halvard a short note today so he has time to think about it.
+Soren: Dario replied. They are on Ropelog 4.2 and he can get the Weirgate files to us Thursday morning. The other three gyms follow next week, because each gym is a separate database on his side. He also asked that file requests reach him in one message a day and not one by one.
+Vesna: Halvard sent the purchase order number, GP-2291. It goes on every invoice from now on, change requests included.
+[P8] Kian: Import plan for the Ropelog data, based on the 4.2 schema docs. Flag anything you disagree with.\n\n1. Order. Members first, then passes, then future bookings. Past bookings come over as read-only history, the last 24 months only.\n2. Matching. Ropelog has no stable member id across gyms, so I match on email, then on name plus date of birth. Anything that matches neither becomes a new member.\n3. Batching. The import runs in batches of 2,000 rows, each batch in its own transaction, so a bad row fails one batch and not the whole run.\n4. Passwords. Ropelog stores them as unsalted MD5. I am not bringing those across. Every member gets a set-password email the first time they sign in.\n5. Dry runs. Every gym gets at least two dry runs into a scratch database before the real thing, and Maren checks the output each time.\n6. Rollback. Each run writes an import id on every row, so I can remove one gym's data without touching the others.\n\nUnknowns until I see real files: how clean the emails are, what date formats Dario's export tool produces, and how punch passes with a remaining balance are stored. I'll own the punch pass balance reconciliation myself, since it touches the pass tables I'm already mapping.
+me: all good. and yes force the password reset, dont even try to bring those over
+Maren: First tickets from this morning's smoke run, 41 cases, 38 pass.\nGS-101: double tap on Confirm creates two bookings for the same member (API side, Kian).\nGS-102: class list shows session times in UTC instead of the gym's local time (Lior).\nGS-103: going back from the confirm screen leaves the seat held until the timer runs out.
+Kian: HF-101: adding an idempotency key to the booking call, fixed by tomorrow. HF-103 is how it works today, the hold simply runs out, but I can release it early if Lior sends a cancel-hold call when the member backs out.
+Lior: I'll send cancel-hold on back and on tab close where the browser lets me. HF-102 is fixed locally, pushing after lunch.
+[P9] me: maren you own the release checklist for all three milestones. soren link it from the notes but dont edit it
+Maren: Got it. I'll start it today from the M1 scope and share the link. Anything not ticked doesn't ship, that's the deal.
+Soren: Fine by me. I'll link it at the top of the project notes once it exists.
+Maren: Kian, I need about 20 test members on staging in different states: no pass, a punch pass with 1 punch left, an expired membership, a frozen account, a child under 12. A couple of them with a full waitlist behind them would help too.
+Kian: The seed script will create them tonight. Their names all start with ZZ so they sort to the bottom of any list.
+Lior: Question for the gym picker: which gym shows first when we can't tell where the member is? Alphabetical puts Weirgate on top.
+me: fulling row first, its the biggest. then the rest by distance if we have location
+Lior: Done that way. If location is blocked the order is Fulling Row, then alphabetical.
+== 2026-07-08
+Soren: Imelda sent the intro class caps: Weirgate 12, Fulling Row 10, Sallow Lane 14, Northgate 8. Lead and youth class caps will come from each gym's head coach, she is collecting them. She says the caps come from wall space and not from coach numbers.
+[P10] Soren: She also wants a limit so nobody hoards places: a member can hold at most 3 active bookings at a time, counted across all four gyms. Classes already attended don't count and neither do waitlist places.
+Kian: Both are in. The cap lives on the class template so each gym can change its own without us. The hoarding limit is a single setting for the whole chain, and the API returns a clear error code when a member hits it so Lior can show a proper message.
+[P11] Lior: Booking flow as it stands on staging, step by step, so everyone is looking at the same thing.\n\n1. Pick a gym. Shows the member's home gym first if we know it.\n2. Class list. A strip of days across the top, sessions for the chosen day underneath, each with time, coach, level and places left.\n3. Class detail. Description, what to bring, the cancellation rule in plain words, and one big Book button.\n4. Confirm. Seat hold countdown at the top, the member's pass or the price underneath, then Confirm. For the beta there is no card step, a booking just uses a pass or is marked pay at desk.\n5. Done. A confirmation with an add-to-calendar link, and the booking shows up under My Bookings where it can be cancelled.\n\nKnown issue: on screens narrower than 360px the strip of days wraps onto two lines and looks broken. I'm fixing that this week.\nNot built yet: waitlist, family members, anything to do with cards.\nOne promise from me: I'll record a short walkthrough video of this flow for the Weirgate front desk before the beta, so the staff know exactly what a member sees when they ask for help.
+me: looks right. what happens when a class is full
+[P12] Soren: Imelda covered that on the call. When a class is full a member can join a waitlist, which takes 10 people per class. When a place opens, the first person in line is offered it and has 30 minutes to claim it before the offer moves to the next person. Nobody gets promoted inside the last 90 minutes before the class starts.
+[P13] Lior: Email alone will be too slow for that claim window, half of them won't see it in time. What if we text people when a place opens? A text with a claim link, one tap and they're in. Most people look at a text within a couple of minutes.
+Kian: Doable. It needs an SMS provider and a mobile number on file, which Ropelog may not have for everyone. I'll look at Pingbird, their API is simple and they bill per message. I'll have their pricing and a test account by tomorrow.
+me: i like it. soren ask imelda if shes ok with us texting members
+Soren: Asking her today. I'll also ask whether members opted in to texts in Ropelog or whether we need a fresh opt-in.
+Kian: I've put a rate limit on the booking endpoint, 40 calls a minute per member, so nobody can run a script that sweeps up places the second a new timetable opens. A normal member never gets near that, the app makes about six calls per booking.
+Maren: Adding a case for that. Smoke run today: 46 cases, 44 pass. HF-101 is fixed and verified. New: HF-104, a member can book a class that started 5 minutes ago because the cutoff compares against server time in the wrong zone. HF-105, the class detail screen shows 'undefined places left' when the cap was never set on a template.
+Kian: HF-104 fixed, booking now closes at the class start time in the gym's own zone. HF-105 is a data problem really, but I've made the cap a required field so it can't be saved empty. Both fixes are on staging now for a retest.
+Lior: Ran the booking screens through a screen reader this afternoon. The strip of days needed proper labels, done. The 'places left' badge failed the contrast check in its amber state, so it is darker now.
+Vesna: For your own tracking: 19.5 hours logged against Harrowfen since Monday, all inside the fixed scope. I'm keeping a separate column for anything that smells like a change request so it doesn't quietly get absorbed.
+me: good. keep doing that
+== 2026-07-09
+Kian: The Weirgate export arrived this morning through Soren. Three files as asked: 6,204 member rows, 9,871 passes, 3,310 future bookings. Encoding is fine. First look at the emails: 143 rows have none at all, and a fair number of families share one address.
+Kian: Also confirmed how punch passes are stored: one row per pass with a punches_left column and an expiry_date that is empty on about two thirds of rows. So balances are easy to carry over, expiry is the unclear part.
+[P14] Soren: I'll ask Imelda what expiry rule she wants for punches that come across from Ropelog. Adding it to today's agenda.
+[P15] Maren: HF-109: on the small Android the Confirm button ends up behind the on-screen keyboard once the notes field has focus. A member would think the page is stuck. Screenshot is in the ticket. It happens on Chrome and on the Samsung browser.
+Lior: Seen. I'll pin the button above the keyboard. The same fix should help the iPhone SE.
+Lior: Draft text for a waitlist offer: 'A spot opened in {class} at {time}. Claim it here: {link}'. That is 52 characters before the class name and link go in, so it fits a single SMS for all but the longest class names.
+[P16] Soren: Notes from today's 3pm call with Imelda and Halvard.\n- Texting: Imelda is fine with texts for waitlist offers as long as members opt in on the new system. Ropelog opt-ins don't carry over.\n- Small fees: Halvard will think about collecting late cancel and no-show fees once a month. No answer yet.\n- Staff testing: the Weirgate front desk lead will bring two colleagues to a test session before the beta.\n- Punch expiry: Imelda wants to check with Halvard what was promised to members. No answer yet.
+Soren: One scheduling problem from the call. Monday the 20th is the day after Weirgate's summer comp, and the front desk will be buried in gear returns and new sign-ups. Imelda asked if the beta start can move a little, but she doesn't want to lose the week.
+[P17] me: make it the 22nd then, wednesday. everything else holds
+Soren: I'll tell her now and update the notes.
+me: soren set up the staff test sessions at weirgate and run them yourself, you know imelda and the front desk lead
+Soren: Will do. I'll propose two sessions of 45 minutes each and write a short script so the staff try the same things every time.
+[P18] Kian: Pingbird pricing is $0.011 per text in the US. If every waitlist offer and every class reminder goes out by text we could reach 8,000 texts a month across four gyms, roughly $90, and it grows with every notification we add. I'd keep texts for waitlist offers only and leave reminders on email.
+me: waitlist offers only. good call
+Vesna: Noted on the texting bill. It goes to Harrowfen directly, the same as hosting, so I'll list it under running costs in the handover pack and keep it off our invoices. Harrowfen will need its own Pingbird account for that, Kian.
+Maren: HF-110: the reminder email for tomorrow's class goes out at midnight UTC, which is early evening the day before in the gyms' zones. Possibly fine, but nobody chose it. A member who books late at night gets the reminder almost at once.
+Kian: Nobody chose it, it's a default. I'll move reminders to 9am local time the day before unless someone objects.
+== 2026-07-10
+Kian: Thinking ahead to M2. When a card is declined at the pay step, do we let the member have another go on the spot, and if so how often before we stop them? Stripe itself doesn't limit it, so the rule has to be ours.
+[P19] me: 3 tries then lock checkout for 15 min
+Kian: Fine. The lock is per member and per class, so they can still book something else meanwhile.
+Soren: Imelda asks whether members could also buy chalk and rental shoes in the same checkout as a class.
+[P20] me: no. gear shop checkout is out for v1, phase 2 maybe
+Soren: I'll tell her it is on the phase 2 list.
+Kian: Deeper look at the Weirgate passes file: Ropelog has 23 pass types at Weirgate alone and 9 of them are retired promos that members still hold. I'm building a mapping table and need Imelda to say what each retired one becomes on the new system.
+Soren: Send me the list of 9 and I'll put it in today's note to her.
+Maren: End of week one test report.\n\nRuns: 4 smoke runs, 46 cases in the suite now, last run 46 of 46 passing.\nTickets opened: 10 (HF-101 to HF-110). Closed: 8. Open: HF-106 and HF-108.\n\n1. HF-106: cancelling a booking from My Bookings works, but the places left number on the class list only updates after a refresh. Lior has it.\n2. HF-108: if staging is slow, the seat hold countdown on the confirm screen starts before the hold is actually created, so the clock and the server disagree by a few seconds. Kian and Lior need to agree who owns the clock. My vote is the server.\n3. Devices: everything on the list has had at least one full pass. The small Android is where most layout bugs show up.\n4. Not tested yet, because it doesn't exist yet: waitlist, cards, imported members.\n\nA risk I want on the record: all testing so far is with made-up members. Real Ropelog data will behave differently, and I'd like a full day with the first dry run before anyone at Weirgate touches the beta.\n\nNext week: dry run checks, waitlist cases, and the release checklist for M1, which has 24 items so far.
+Lior: HF-109 and the narrow screen strip are both fixed on staging. Maren, they're ready for a retest on the small Android.
+Maren: Retested both on the A13 and an iPhone SE. Pass.
+[P21] Kian: Hosting note, since Vesna mentioned it: production runs in Harrowfen's own cloud account, which Dario created, and the bill goes straight to them. I only have deploy rights there. Staging is on our side and costs next to nothing.
+Vesna: For the M1 invoice: the contract bills services without sales tax, but Halvard wants a tax line showing zero so their system accepts the PDF. I've added it to the template along with the purchase order number.
+Vesna: Week one total is 37 hours inside the fixed scope and nothing yet in the change request column. No invoices are due until M1 is accepted. The split is roughly two thirds build and one third calls and notes with Harrowfen.
+Soren: Friday note to Imelda is drafted: what was built this week, the beta date change, the list of retired pass types for her to decide on, and the answers we still need from her (lead and youth caps, punch expiry, which staff attend the test session). Sending at 4 unless you want changes.
+me: send it
+== 2026-07-13
+[P22] Kian: Dario's other three exports came in over the weekend, so I now have all four gyms. Member rows: Weirgate 6,204, Fulling Row 4,871, Sallow Lane 5,119, Northgate 2,218. That is 18,412 in total, plus about 29,000 passes and 9,600 future bookings.
+[P23] Kian: Email quality across all four: 386 rows share an email address with at least one other row, mostly parents who signed their kids up under their own address, though some are plainly the same person entered twice. Another 512 rows have no email at all.
+[P24] Kian: My proposal for the shared emails. Where name and date of birth also match, merge automatically into whichever record was active most recently and archive the others. Where only the email matches, keep them as separate members hanging off one login.
+[P25] Maren: I'd rather not auto-merge anything. I'd export the shared-email rows as a list per gym and have front desk staff confirm each one. I've seen a wrong merge wipe a pass balance, and nobody notices until the member is standing at the desk.
+[P26] me: kians way. nobody has time to hand check that many rows. maren get me a csv of everything that got merged so staff can spot check after
+Maren: Fine. I'll produce the merge list per gym after each dry run and sample 50 rows from it myself.
+Kian: Imelda answered on the retired promo passes through Soren's note: all 9 become a plain 10-punch pass with whatever balance the member has left. That removes the biggest unknown in the pass mapping. The mapping table is updated.
+Soren: Imelda also approved texting for waitlist offers. Members opt in with a tick box the first time they join a waitlist, and she wants to see the wording before it goes live. The tick box has to be off by default.
+[P27] Lior: Waitlist screens are started. A full class shows Join waitlist instead of Book, then the member sees their position in line, 1 to 10, and a note explaining how an offer works. The opt-in tick box for texts sits on that same screen.
+Lior: Opt-in wording for Soren to pass on: 'Text me when a place opens up for me. You can switch this off any time under Profile.'
+Soren: Sent to Imelda together with the offer text.
+Soren: Staff test sessions at Weirgate are booked: Thursday Jul 16 and Tuesday Jul 21, both at 2pm, the front desk lead plus two colleagues. I'll run them over video with the staff on their own phones. Each one is 45 minutes.
+[P28] Vesna: Halvard emailed this morning. Their accounts run pays suppliers on net 30 and he asks whether we can move to that for the remaining invoices. He says it is their standard for every supplier and nothing personal.
+[P29] me: no. terms stay as signed. tell him nicely
+Vesna: I'll reply that the contract terms stand, and offer to tell him each invoice date a few days ahead so his payment run can plan for it. INV-0417 will be the first invoice where that matters, so I'll give him the likely date this week.
+Kian: Stripe sandbox is connected on staging. Test mode keys only, nothing touches real money. First goal is a single class payment end to end: create the payment, confirm it, receive the webhook, mark the booking paid.
+Maren: Smoke run 46 of 46. HF-106 and HF-108 are both closed, the server owns the hold clock now. I'm writing the waitlist cases today, 22 so far. The cases cover joining, the offer, claiming, an offer running out and leaving the list.
+== 2026-07-14
+[P30] Kian: Dry run 1 of the full import finished overnight, all four gyms into the scratch database.\n\nIn: 18,412 member rows. Loaded: 17,275. Rejected: 1,137.\n\nWhy rows were rejected:\n1. 512 have no email and no usable phone number, so there is nothing to sign in with.\n2. 301 have a date of birth that doesn't parse.\n3. 188 point at a pass type that isn't in my mapping table yet (old promo passes, mostly from Fulling Row).\n4. 136 other: broken quoting in the address field, stray line breaks, two rows that are just test entries.\n\nMerges: 97 pairs merged automatically under the rule agreed yesterday. The list is in the shared folder for Maren.\nPasses: 28,960 loaded, 211 rejected because their member was rejected.\n\nOne operational problem. 3 of the 10 batches hit the 60 second transaction timeout at the current batch size and had to be retried, so the run took three attempts and close to two hours. The bookings table is the slow part because of the overlap check.\n\nNext: finish the pass type mapping, look at the dates, rerun.
+[P31] me: drop it to 500 and rerun tonight
+Kian: Changed. One thing though: the pass type mapping isn't finished, and a rerun tonight would only reject the same 188 rows again. I'd rather rerun tomorrow night with the mapping in, and Maren gets the scratch database the morning after.
+me: fine, tomorrow night
+Soren: Halvard is filling in the Stripe account form and asks what text members should see next to the charge on their card statement. Stripe allows 22 characters. He suggests something short that members will recognise.
+[P32] me: HARROWFEN CLASSES
+Soren: Passed on to Halvard.
+Lior: Watching the recordings from Maren's runs, the hold on a seat feels long. On a full class the last place can sit locked the whole time while someone has wandered off to find their card. I'd go shorter.
+Maren: Agree from the testing side, my expired-hold cases take forever to run.
+[P33] me: ok make the hold 5 minutes
+Kian: Set on staging. The countdown reads its length from the API, so Lior has nothing to change.
+Soren: Another one from Halvard's form: how often should Stripe pay out to Harrowfen's bank account?
+Kian: It's a setting on their account, anything from every day to once a month, and it can be changed later without us.
+[P34] me: weekly, on tuesdays. keeps his reconciliation simple
+Soren: I'll tell him.
+Soren: Imelda has a new ask that is not in the contract: family booking. A parent should be able to book classes for their children from one login, up to 4 children per account, each child with their own waiver and their own pass.
+me: thats a change request. vesna quote it, kian and lior give her your numbers
+[P35] Vesna: Starting CR-01 for it. For reference, the contract's figure for change request work is $95 an hour, billed in half-hour steps, half on approval and the rest on delivery. I'll collect the estimates and have a draft quote for you tomorrow.
+Maren: Waitlist cases are at 22 and the first 14 run against the API directly, since Lior's screens aren't finished. All 14 pass, including two members racing for the same freed place. The API hands it to whoever is first in line, every time.
+== 2026-07-15
+[P36] Maren: Found something in the scratch database. Northgate's file has day and month the other way round from the other three gyms: 03/07/2025 means 3 July there. Most of the 301 date failures are Northgate rows where the 'month' came out above 12, and the ones that didn't fail are silently wrong, which is worse.
+Kian: Good find. I assumed one date format for all four because the Weirgate file came first. I'll parse dates per gym and add a check that flags any member who comes out younger than 3 or older than 100. Both go into tonight's rerun together with the finished pass type mapping.
+[P37] Vesna: Draft quote for CR-01, family booking.\n- Kian 16: household model, child profiles, per-child waivers and passes\n- Lior 12: add a child, pick who a booking is for, My Bookings per child\n- Maren 6: new cases and a retest of the booking flow\nTotal 34 hours, which is $3,230. Delivery would sit after M2 so it doesn't put the milestones at risk. Shall I send it to Imelda?
+me: send it
+Soren: Feedback from Imelda after talking to the head coaches: they think the waitlist is too long. People far down the line never get in and then complain at the desk. She wants it shorter but doesn't have a number in mind.
+Kian: Any number works for me, it's one field. 5 keeps the maths simple.
+Maren: 8 would let me keep most of the cases I've already written.
+[P38] me: lior you pick, its your screen
+[P39] Lior: 6 then. Six positions fit on one phone screen without scrolling, and with one or two dropouts per class everyone on the list has a real chance of getting in.
+Kian: Changed in the class template defaults. Each gym can still lower it per class.
+Soren: The manager at Fulling Row asks if the group events they run for kids at weekends could be booked through the system too.
+[P40] me: birthday parties stay on the phone for v1. out of scope
+Soren: Understood, I'll let her know.
+Maren: Waitlist cases are at 31. First run against Lior's screens: 27 pass. The failures are all around an offer expiring while the member has the claim page open, HF-112 to HF-115. Everything else about joining and leaving behaves.
+Lior: Looking at those four now. They share a cause, the claim page doesn't re-check the offer before it submits.
+Vesna: The CR-01 quote went to Imelda at 3pm with the breakdown. I've asked her to answer in writing either way, since a yes on a call isn't enough for me to invoice against. The quote is valid for three weeks from today.
+== 2026-07-16
+[P41] Maren: Checks on dry run 2, which ran last night with the smaller batches, the per-gym date parsing and the finished pass type mapping.\n\nHeadline: 18,412 rows in, 214 rejected, down from 1,137. No batch timed out and the whole run took 34 minutes.\n\nWhat I checked:\n1. Counts per gym match the export files line for line.\n2. 200 members sampled by hand, 50 per gym, against the Ropelog screens Dario shared. Names, dates of birth and pass balances all match.\n3. Northgate dates now come out right. I checked every member born on a day above 12, since those are the ones that used to fail.\n4. The merge list has 97 pairs. I sampled 50 and found no wrong merges.\n\nWhat is left in the rejects: 196 rows with no email and no phone, 9 Northgate rows with impossible join dates, 9 others with broken quoting.\n\nQuestions for Kian: the rows with no email used to be 512, so 316 were rescued through the phone number. Are we sure a mobile number is enough to sign in with? And the 9 Northgate rows look fixable by hand.\n\nMy view: this is good enough for the Weirgate beta. I'd want one more dry run on fresh exports before M3.
+Kian: Agree with all of that. A mobile number is enough, sign-in by text link works the same as by email link. The 9 Northgate rows are members whose join date is before the gym opened, which is Ropelog's own bad data. I'll load them with the join date blanked and list them for Dario.
+?Q1
+[P42] Kian: Stripe progress: a class payment works end to end in the sandbox. On webhooks, if our handler fails I queue the event and retry it 5 times with a growing delay, and after that it lands in a dead letter table that alerts me. Stripe also resends from its side, so between the two we shouldn't lose a payment event.
+[P43] Maren: Once Kian pins the Stripe API version I'll rerun the whole payment suite, all 164 cases, not just the ones that touch the calls that changed. A version pin is exactly where quiet differences creep in.
+Kian: The pin goes in tomorrow morning.
+Lior: I'll retest the pay step screens by hand after the pin as well, mainly the error messages for declined cards.
+?Q2
+Soren: Notes from today's call and the first staff session.\n- Session 1 at Weirgate: three front desk staff booked, cancelled and rebooked on their own phones. All three got through without help. Two asked where a member sees their pass balance.\n- Imelda accepts the CR-01 quote in principle but wants Halvard to see it before she signs.\n- Lead and youth caps: still collecting from the coaches.\n- She floated bringing one more gym onto the beta early, maybe Fulling Row, if Weirgate goes smoothly.
+me: lets see how weirgate goes first
+Vesna: At Imelda's request I've sent Halvard a copy of the CR-01 quote today. The M1 invoice is drafted as INV-0417 and waits for her written acceptance once the beta has started. Nothing else is waiting on their side for billing.
+?Q3
+Lior: HF-112 to HF-115 are fixed: the claim page now re-checks the offer before submitting and shows a clear message if it has passed to the next person. I also added the pass balance to the top of My Bookings, since the staff asked where it lives.
+Maren: Verified all four. The waitlist suite is 31 of 31.
+?Q4
+me: maren where is the m1 checklist at
+Maren: M1 checklist: 31 items, 22 ticked. The unticked ones are mostly things that can only be done on the day, like the production smoke run and creating the staff accounts. Nothing on it is blocked by an open ticket.
+Soren: The checklist is linked at the top of the project notes.
+?Q5
+== 2026-07-17
+Kian: Stripe API version is pinned on staging as of 8am. Maren, it's yours.
+Maren: Running the full payment suite now. Results after lunch.
+Lior: Waitlist is feature complete on staging. Here is what a member sees and what is still rough.\n\n1. Joining. A full class shows Join waitlist. The member sees their position and a one-line explanation of how an offer works.\n2. The offer. When a place opens, the first person in line gets a text (if they opted in) and an email, both with a claim link. The claim page shows the class, a countdown for the offer and a single Claim button.\n3. Claiming. One tap books the place with the member's pass. If the pass has run out, they go to the normal confirm screen.\n4. Passing on. If the offer runs out, it moves to the next person and the first member is told they missed it, with a link to rejoin at the back.\n5. Leaving. A member can leave a waitlist from My Bookings at any time.\n\nRough edges: the position number doesn't update live, only on refresh. The text message fits in one SMS as long as the class name is short, so long class names get cut at 30 characters.\n\nFor Bex and the other coaches there is a small staff view that shows the waitlist for each session, in order, with who was offered what and when.
+me: nice. the text wording, has imelda seen it
+Soren: She has, and she changed one word: 'spot' became 'place' because that is what their coaches say. Approved otherwise.
+Maren: Payment suite after the version pin: 164 cases, 161 pass. The 3 failures are all the same thing, the receipt email shows the amount without the currency sign. HF-118, Lior. Everything that touches money matched to the cent.
+Lior: HF-118 is a template slip, fixed.
+?Q6
+[P44] Kian: Pingbird is wired up on staging. A waitlist offer sends a text with a claim link, and Pingbird calls us back with a delivery status. A failed text is only logged for now. Whether we resend, and how many times, is something we should decide at some point.
+me: later. not this week
+[P45] Vesna: Halvard replied on the CR-01 quote. No objection to the amount, but he asks whether it could be folded into the fixed fee since 'it is all one project'. He put it as a question and not as a condition for signing.
+me: no. its extra work, its a change request. be polite
+Vesna: I'll answer that the fixed fee covers the scope in the contract and CR-01 sits outside it, and attach the breakdown again.
+?Q7
+Kian: Added a database constraint so one member can never hold two bookings for the same session, whatever the API does. Belt and braces after HF-101. It costs nothing at their volumes and it would have caught the bug on day one.
+Soren: Friday note to Imelda is drafted: beta start confirmed, session 1 feedback, dry run 2 numbers, and the open items on her side (lead and youth caps, punch expiry). Sending at 4. I've kept it to half a page this time.
+me: send
+== 2026-07-20
+Soren: Imelda sent the lead class caps from the coaches. Weirgate 14, Fulling Row 12, Northgate 10. Sallow Lane is still missing because Bex is away until Wednesday. Youth caps she expects by the end of the week.
+[P46] Soren: Related: Bex volunteered her Tuesday evening lead class at Sallow Lane as the first class anywhere to run with the waitlist switched on, once Sallow Lane is on the system. She wants to see it work with real members before the other coaches rely on it.
+me: good, take her up on it
+[P47] Kian: Deploy plan for the beta: I cut the release from main tomorrow at 5pm and it goes to production tomorrow night. Staging is still on Postgres 15.6 by the way while production is on 16.2, which I want to line up before M2 so we test on what we run. No effect on the beta.
+me: ok. line it up after the beta not before
+?Q8
+Maren: M1 checklist is at 31 items, 27 ticked. The open four: production smoke run, staff accounts created, the Weirgate import loaded, rollback rehearsed. All four happen tomorrow or on the night. No surprises expected.
+Kian: The Weirgate import into production is planned for tomorrow night from a fresh export. Soren, could you ask Dario for a new Weirgate file set dated tomorrow afternoon? The earlier files are a week old and Weirgate has taken sign-ups since.
+Soren: Asked. He says 4pm.
+[P48] Lior: The walkthrough video for the front desk is recorded, 5 minutes long, covering booking, cancelling and where the pass balance shows. The link is in the notes and I've sent it to Soren for the staff. No real member data appears in it.
+Soren: Forwarded to the Weirgate front desk lead with the session 2 invite.
+?Q9
+Vesna: Imelda signed CR-01 in principle on Friday evening but added a line by hand: each child needs a separate waiver per gym, not one for the whole chain, 'because the insurers differ'. That changes the work. Kian, Lior, I need new numbers from you.
+Kian: Per-gym waivers means a waiver table keyed by child and gym, plus checks at booking time. Add 5 on my side.
+Lior: 2 more for me, the add-a-child flow needs a waiver step for each gym the child will climb at.
+Maren: No change on my side. The cases multiply but the retest is the same size.
+Vesna: Thank you. I'll rework the quote tonight and mark the first version as replaced so nobody signs the wrong one.
+== 2026-07-21
+[P49] Vesna: Revised CR-01 with per-gym waivers: Kian 21, Lior 14, Maren 6, so 41 hours and $3,895. I've sent the revision to Imelda and Halvard and marked the first version as replaced. Delivery would still sit after M2.
+Soren: Run sheet for tomorrow's beta start at Weirgate, plus notes from staff session 2 this afternoon.\n\nRun sheet\n1. 7:00 Kian confirms production is healthy and the import numbers match.\n2. 7:30 Maren runs the production smoke run with a test member, then deletes the test bookings.\n3. 8:00 I message Imelda and the front desk lead that booking is open.\n4. 9:00 Weirgate opens. Staff keep Ropelog open at the desk for looking up history, but take no new class bookings in it.\n5. 12:00 and 17:00 short check-ins with the front desk lead by message.\n6. Any bug a member can see goes to Maren first, who gives it a GS number and decides if it needs a fix the same day.\n\nSession 2 notes\n- Five staff this time. Everyone completed booking and cancelling. Two got stuck finding the staff override for a full class, so Lior is making that button more obvious.\n- The front desk lead asked for a printable one-page guide. I'll write it tonight from Lior's video.\n- Staff asked what to tell members whose email is missing. Answer agreed with Kian: staff can add an email at the desk and the member gets a set-password link.\n\nThe release checklist is the authority on whether we go. This sheet is only the order of events for the day.
+?Q10
+Lior: Northgate's manager asked in the session chat about a second language for the booking screens. A lot of their members would prefer it. About a third of the staff there use it at the desk already, she says.
+[P50] me: spanish is out for v1 too. english only, we can talk after m3
+Lior: Understood. I've kept all the screen text in one file so a translation later is cheap.
+Kian: Release cut. The beta build is tagged v0.8.4 and passes the full suite on staging.
+Maren: Confirmed: 46 smoke cases, 31 waitlist cases (the feature is switched off for the beta but tested) and 164 payment cases against the sandbox (also off for the beta). All green on v0.8.4. No open tickets against this build.
+?Q11
+Soren: The printable guide is done, one page, and sent to the front desk lead.
+Kian: Rollback rehearsed on staging: removing the Weirgate import by its import id takes 40 seconds and leaves the other gyms' data alone. I ran it twice to be sure, the second time from a cold start, and the member counts for the other gyms were identical before and after.
+?Q12
+Kian: Weirgate production import finished at 9:40pm from Dario's 4pm files: 6,231 member rows in, 58 rejected, every one of them the no-contact kind. The merge list is 31 pairs. The whole run took 11 minutes with no retries.
+Maren: Spot checked 50 imported Weirgate members in production against Ropelog. All match. Staff accounts exist. The checklist is 31 of 31. I also signed in as three real staff accounts with the front desk lead watching on video.
+?Q13
+me: ship it
+== 2026-07-22
+Kian: Production is healthy. Weirgate numbers match last night's import. Over to Maren.
+Maren: Production smoke run done with the test member, 12 of 12, test bookings deleted. We're good to open.
+Soren: Imelda and the front desk lead have been told. Booking is open for Weirgate members.
+me: here we go
+Kian: First hour: 212 sign-ins, 96 bookings, 141 set-password emails sent. Nothing in the logs above warning level.
+Lior: Watching the session recordings (anonymised). People find their class without trouble. The slow part is the confirm screen, where a lot of members stop to read the cancellation rule and some run the hold right down.
+?Q14
+Maren: Two tickets so far. HF-141: a member with two passes can't choose which one a booking uses. HF-142: the add-to-calendar link has the wrong end time for 90 minute classes. Neither one stops a member from booking.
+Lior: HF-142 is fixed and deployed as v0.8.5 with Kian's ok. HF-141 needs a small picker, tomorrow.
+Soren: Midday check-in with the front desk lead: quiet at the desk, three members needed an email added, nobody asked for Ropelog. Her words: 'so far boring, which is what I wanted'. I'll check in with her again at 5.
+me: boring is good
+?Q15
+Vesna: Imelda has confirmed M1 acceptance in writing as of this morning's start. I've raised INV-0417 for $9,300 and sent it to Halvard with her confirmation attached and the purchase order number on it. The tax line shows zero as he asked.
+Kian: End of day one: 1,104 sign-ins, 412 bookings, 44 cancellations, 46 expired holds. Busiest minute was 12:03 with 19 bookings. Response times stayed under 300 milliseconds at the 95th percentile for the whole day.
+?Q16
+me: great first day all
+== 2026-07-23
+[P51] Maren: Beta report after day one at Weirgate, covering everything opened since the start.\n\nNumbers: 9 tickets opened (HF-141 to HF-149), 4 closed, 5 open. Nothing lost a booking and nothing touched a pass balance wrongly.\n\nOpen, in the order I'd fix them:\n1. HF-141: members with two passes can't pick which one pays for a booking. Lior has a picker in review.\n2. HF-145: a class cancelled by the gym still shows in My Bookings until the next refresh.\n3. HF-147: on iPhones still on iOS 16, Safari shows late evening classes under the previous day in the day strip, because the date is built from UTC. Four members turned up to ask at the desk. It only affects sessions that start after 8pm.\n4. HF-148: the staff override button for a full class is visible to coaches as well as front desk. It should be front desk only.\n5. HF-149: set-password emails land in spam for one large mail provider. Kian is checking the sending domain records.\n\nClosed: HF-142 (calendar end time), HF-143 (pass balance rounding on the profile), HF-144 (a duplicate confirmation email), HF-146 (the Northgate logo shown on a Weirgate page).\n\nA pattern worth noting: 6 of the 9 came from real member data or real phones, not from anything the suites cover. I'm adding cases for each one so they stay fixed.
+Lior: On the hold: 5 minutes turns out to be too tight for real members. In the recordings 1 in 9 ran out of time on the confirm screen, mostly people reading the cancellation rule or working out which pass to use. It was fine in testing because we all know the screen.
+Kian: Server side agrees, 46 holds expired yesterday against 412 bookings.
+[P52] me: ok 8 minutes. and thats the last time we touch it
+Kian: Set in production, no deploy needed.
+?Q17
+[P53] Lior: While we're on that screen: several members told the front desk the free cancellation window closes too early for evening classes, they don't know by lunchtime if they can make it. I'd suggest closing it 2 hours before class instead.
+[P54] me: no. imelda set that one and the coaches plan around it. it stays
+Lior: Fair. I'll make the rule easier to read on the confirm screen instead, that might be half the problem.
+[P55] me: maren take the staff test sessions over from soren from today. he needs to be on the CR paperwork and the m2 comms
+Maren: Will do. Soren, send me your script and the contact for the front desk lead and I'll set up session 3 for next week with the pay step in it. I'll keep your 2pm slot since the staff are used to it.
+Soren: Sent both. The script is in the notes folder under staff sessions.
+?Q18
+[P56] Soren: Notes from today's call.\n- Imelda is happy with day one. She asked for a count of bookings by message each morning for the first week, and Kian will send it.\n- Sallow Lane lead class cap: Bex is back, answer tomorrow.\n- CR-01: Halvard is fine with the revised amount. Imelda wants one more look at the per-gym waiver point with their insurer before she signs.\n- Punch expiry: still no answer. She says Halvard is checking old membership terms.
+[P57] Kian: A problem for M2. Stripe's verification of Harrowfen's live account is stuck on a document about who owns the company. Halvard resubmitted it this morning and Stripe says it can take up to 5 business days. We can't take a real card until that clears, so Jul 29 is at risk through no fault of the code.
+[P58] me: then payments go live aug 3, the monday. not risking a half verified account. soren tell imelda today
+Soren: Telling her now, with the reason, so it doesn't read like a slip on our side.
+Vesna: Moving the card payments date moves the M2 invoice with it, since that invoice is tied to payments being live and not to a calendar date. No effect on INV-0417. I'll let Halvard know so his payment run doesn't expect it early.
+== 2026-07-24
+[P59] Maren: Load test on staging last night, booking API only, ramping up virtual members who browse, book and cancel. It held cleanly up to 300 concurrent users, which is far beyond what Imelda expects even on the morning a new timetable opens.
+[P60] Kian: Small correction on that. It was clean up to 250 concurrent. At 300 the p95 response time went over 2 seconds and we saw 14 timeouts on the booking call. So 250 is the number I'd quote, and it's still about four times their busiest hour in Ropelog.
+Maren: Correct, I read the wrong row of the table. Report updated.
+me: fine either way but good to know
+Soren: Halvard has changed his mind on payouts. He would rather have the money land every day, so cash from weekend classes isn't sitting with Stripe for a week. He says their outside accountant suggested it after seeing the sandbox reports.
+[P61] me: fine, daily
+Kian: That's a switch on their Stripe account, Halvard can flip it himself. I'll send Soren the two clicks.
+[P62] Soren: Imelda raised gift cards after yesterday's call: members keep asking at the desk, and the gyms sell paper ones today. She wants to know what it would take. It came up twice in the Weirgate beta feedback as well.
+[P63] Kian: Two ways to do it. Either we use Stripe's hosted side and keep only a code on our end, or we build our own balance ledger so a gift card behaves like a pass. The first is quicker, the second fits the booking flow better.
+[P64] Vesna: Rough size only, not a quote: somewhere between 20 and 45 hours depending on which of those two it is. It would be CR-02.
+[P65] me: not deciding this now. park it till after m3
+Soren: I'll tell Imelda it's parked until all four gyms are live.
+?Q19
+Lior: The HF-141 pass picker is live as v0.8.6, and the cancellation rule on the confirm screen is now one short sentence with the time worked out for that class, instead of a paragraph. Both changes went out in the same deploy.
+Maren: Verified both on production. The other open beta tickets are with Kian and Lior and none of them blocks anything.
+Kian: Count for Imelda, day two at Weirgate: 367 bookings, 52 cancellations, 29 expired holds. I'll send her the same three numbers every morning next week. Sign-ins are flattening out now that most active members have set a password.
+Soren: Friday note to Imelda is drafted: beta numbers, the new date for card payments and why, CR-01 status. Sending at 4.
+me: go
+== 2026-07-27
+Kian: The weekend at Weirgate was quiet. 1,340 bookings since the start and no incidents. Set-password emails are out of the spam folder since Friday's fix to the sending domain records. Saturday was the busiest day so far with 402.
+Soren: Bex sent the Sallow Lane lead class cap, and the youth caps came in from all four gyms. Everything is in the class templates sheet for Kian. Youth classes are small everywhere, between 6 and 10 children depending on the wall.
+Kian: Loaded. Every class template now has a cap from the gym itself, none are left on defaults.
+Lior: M2 work on my side: the pay step is built against the sandbox. Card form, Apple Pay and Google Pay buttons where the phone supports them, a message per decline reason in plain words (not enough funds, card expired, bank said no), and the lockout screen after too many failed attempts.
+?Q20
+Maren: Staff session 3 is set for Thursday at 2pm at Weirgate with the pay step on a sandbox build. I've rewritten the script around paying, declined cards and refunds at the desk. Same three staff as before plus one new starter.
+Kian: Postgres on staging is now on the same version as production, done on Saturday. The full suite passes on it.
+me: good
+Vesna: CR-01 is still unsigned. Imelda says their insurer needs until midweek on the waiver question. Nothing for us to do but wait, and no CR-01 time should be logged until it's signed. The revised quote stands until then.
+me: agreed. nobody start on family booking yet
+?Q21
+[P66] Lior: A design question for the waitlist before it goes to more gyms. Harrowfen has premium members who pay more. Should they jump ahead of standard members on a waitlist, or is it strictly first come first served?
+[P67] Soren: I put that to Imelda this morning. She can see both sides and wants to ask the four gym managers before answering.
+Maren: Whichever it is, tell me early. Priority ordering roughly doubles the waitlist cases.
+me: wait for imelda
+?Q22
+Kian: Third dry run: Soren, please ask Dario for fresh exports of all four gyms dated tonight. I'll run tomorrow morning, and this one includes the punch pass balances properly. Same time for all four so the numbers line up.
+Soren: Asked. He'll drop them by 9pm.
+Maren: Payment suite is up to 171 cases after adding refunds at the desk and a pass topped up by card. All pass against the sandbox on today's staging build. The refund cases were written with the Weirgate front desk lead so they match what staff will really do.
+Vesna: A small one from Halvard: he would like invoices as a PDF plus a one-line CSV, because their accounts system imports the CSV. Both formats will go out from INV-0419 onwards. No change to the amounts or the numbering.
+== 2026-07-28
+[P68] Vesna: INV-0417 was paid yesterday, the full $9,300 with no deductions. That closes the M1 part. Next is the M2 invoice, which I'll raise the day card payments are confirmed live. The purchase order number did its job, nothing bounced this time.
+[P69] Kian: Dry run 3, all four gyms from last night's exports, including pass balances.\n\nMembers: 18,566 rows in (the gyms kept signing people up), 37 rejected. All 37 have no email and no phone, and the list per gym is in the shared folder for the front desks to chase.\nMerges: 104 pairs, list updated for Maren.\nRun time: 31 minutes, no retries.\n\nPasses, which is the new part:\n1. Time-based memberships: 11,820 active, start and end dates carried over as they are.\n2. Punch passes: 4,415 passes still have punches left. Across the four gyms that comes to 9,340 unused punches. Northgate has the fewest passes but the highest average balance, because they sold 20-punch cards until last year.\n3. Expired or empty passes: about 13,000, loaded as history only.\n4. 62 punch passes have a balance higher than the pass type allows (for example 12 left on a 10-punch card). I've loaded them as they are and flagged them, since someone at a desk probably topped them up by hand.\n\nBookings: 9,912 future bookings loaded, 18 dropped because the class no longer exists in the timetable.\n\nI think the import itself is ready for the real cutover. What isn't settled is the money side of the punches: someone should reconcile that balance against what Harrowfen has on its books before we switch Ropelog off.
+[P70] me: vesna take the punch balance check from kian. its money so its yours. kian you stay on cutover
+Vesna: Taking it. Kian, send me the query behind those totals and the per-gym breakdown. I'll reconcile against the liability figure Halvard has in his books and report any gap. I'll have a first comparison by Thursday.
+Kian: Sent. The query and a per-gym CSV are in the shared folder under import/punches.
+?Q23
+Maren: My checks on dry run 3 follow tomorrow morning. I want to sample the punch balances by hand as well as the members.
+Lior: The pay step passed my own run on six phones. One thing for Kian: Apple Pay in the sandbox returns the member's billing name in capitals, so the receipt greets people in capitals. Everything else on the receipt is right.
+Kian: I'll normalise the name before it reaches the receipt.
+?Q24
+Soren: Stripe update from Halvard: the ownership document was accepted this morning and the account shows as fully verified. So there is no further risk to the new card payments date from that side. He sounded relieved.
+me: finally
+?Q25
+[P71] Kian: On texts: Pingbird reports 3 failed deliveries out of 240 test offers on staging, all to numbers that turned out to be landlines. Failures are still only logged. Those members still got the email.
+Soren: The front desk guide for the pay step is drafted from Maren's new script: taking a card at the desk, what a declined card looks like, how to refund. One page, with screenshots from Lior. It goes to Imelda for a read first.
+Lior: Screenshots are in the comms folder, taken on the sandbox build with a made-up member so no real names show.
+?Q26
+== 2026-07-29
+Maren: Checks on dry run 3: counts match the files, 200 members sampled, 100 punch passes sampled against the Ropelog screens. All match. The 62 over-balance passes are real, Ropelog shows the same numbers. No objection to using this import for the cutover.
+[P72] Soren: Cutover planning with Dario. He confirmed Ropelog goes read-only for all four gyms a week from Friday at 6pm, right after the last classes are entered. From then on nothing new goes into the old system, and Kian takes the final exports that evening.
+Kian: Good. Final exports that evening, import overnight, then Saturday and Sunday to check it before M3.
+?Q27
+[P73] Vesna: CR-01 and invoice status, since several things moved this week.\n\nCR-01 family booking\n1. The insurer told Imelda that one waiver per child for the whole chain is acceptable after all, so the per-gym waiver work drops out again.\n2. Kian and Lior re-estimated on that basis, keeping the extra checks Maren asked for after the beta. New split: Kian 18, Lior 13, Maren 7.\n3. That makes the final quote 38 hours, $3,610. Imelda and Halvard both signed this version yesterday evening. The two earlier versions are marked replaced.\n4. Terms as in the contract: half on approval, half on delivery. I've raised INV-0421 for $1,805 today.\n\nInvoices\n- INV-0412, deposit, $6,200: paid.\n- INV-0417, M1, $9,300: paid.\n- INV-0421, CR-01 first half, $1,805: sent today.\n- M2 invoice: not raised yet, waits for card payments to be confirmed live.\n- M3 invoice: not raised yet.\n\nTime\nInside the fixed scope we're at 148 hours over three and a half weeks. Nothing has been logged to CR-01 yet, which is right.\n\nOne thing I need from Soren: Imelda's written confirmation on the day payments are live, the same way as for M1, so the M2 invoice can go out that day.
+me: good. start cr-01 after m2, not before
+Soren: The signed copy of CR-01 is filed in the contract folder, and I've added it to the project notes with the delivery window. I'll get the written confirmation for M2 the same morning. Work is noted as starting after M2.
+?Q28
+Kian: M2 build: card payments, receipts, refunds from the staff view, and the nightly reconciliation report for Halvard. Feature complete on staging. I'll tag the M2 release candidate tomorrow. Nothing in it changes the booking flow for members who pay with a pass.
+[P74] Lior: Set up Bex's Tuesday evening lead class on staging as a copy of the real one so we can rehearse with it: 18 spots, 75 minutes, Sallow Lane main wall. The waitlist is switched on for that template only.
+Maren: I'll run the waitlist suite against that template tonight.
+?Q29
+[P75] Soren: Imelda came back on premium members and the waitlist: the four managers are split two against two, so she'll raise it at their next managers' meeting. No date for that yet. She asked us not to build anything for it yet.
+Lior: Noted. I'll keep the ordering logic in one place so either answer is a small change.
+Vesna: First step on the punch balance check: I have Kian's query output and Halvard has sent the liability line from his books. They are in different units, his is dollars and ours is punches, so tomorrow I'll convert using the price each pass was sold at.
+?Q30
+== 2026-07-30
+Kian: The M2 release candidate is tagged on staging. The full suite is running now.
+Maren: 46 smoke, 31 waitlist and 171 payment cases all pass on the release candidate. The waitlist suite also passes against the copy of Bex's class. Run time for the whole lot was 19 minutes, so I'll run it again on Sunday night after the production deploy.
+Soren: Halvard again on payouts. A week of sandbox reports arriving every day convinced him his bank feed would be unreadable, five or six small lines where he wants one. He'd like to go back to how it was first set.
+[P76] me: ok back to weekly on tuesdays. and tell him thats the last change
+Soren: I'll tell him, in friendlier words.
+?Q31
+Vesna: Punch balance check, first result. Kian's total matches Ropelog's own report to the punch. Halvard's books carry the liability in dollars, and his figure is about 4% higher than punches times the price paid. He thinks the gap is the hand-topped passes. I'm going through those 62 with him tomorrow.
+me: good, keep going
+Maren: Staff session 3 at Weirgate is done. Four staff paid for a class with test cards, hit a declined card on purpose, and refunded a booking from the staff view. All four managed. One request from them: show the refund reason on the member's receipt.
+Lior: Easy enough, I'm adding a reason line to the refund receipt today.
+?Q32
+Kian: Refund rule as built, for the record: staff can refund any booking from the staff view, and the system refunds by itself when the gym cancels a class. Members can't trigger a card refund on their own, they get a pass credit when they cancel in time.
+[P77] Soren: Notes from today's call.\n- Imelda confirmed the plan for Monday: card payments open at Weirgate first thing, the other three gyms follow at M3.\n- She wants the front desk to have the one-page refund guide before then. It went to the front desk lead this afternoon.\n- Premium members on the waitlist: still with the managers.\n- Punch expiry: Halvard found two different promises in old membership terms and wants legal advice before he answers. So that stays open on their side.
+?Q33
+Kian: Small M2 addition while the suite ran: the nightly report for Halvard now has one line per payout with the bookings behind it, so he can match the bank line to classes without opening Stripe. It runs at 2am gym time.
+Vesna: That report is exactly what he asked me for last week, thank you. I'll point him at it instead of building a spreadsheet. It also means the payout lines and our reconciliation use the same booking ids, which will save him questions later.
+?Q34
+== 2026-07-31
+Soren: Draft of this week's note to Imelda. Tell me if anything should come out.\n\nHi Imelda, here is where things stand at the end of week four.\n\n1. Weirgate beta. Nine days in, a little over 2,900 bookings made through the new system, none lost. All member-facing bugs from the first days are fixed.\n2. Card payments. The Stripe account is fully verified. Payments open at Weirgate on Monday morning as agreed, and the other gyms follow with the full launch.\n3. Staff. Three sessions held at Weirgate. The refund guide for the front desk is attached.\n4. Data. The third practice import of all four gyms is clean. The rows we could not load are members with no email and no phone, and each front desk has its list.\n5. Cutover. Dario has agreed the timing for locking Ropelog, and we take the final exports that evening.\n6. Family booking. CR-01 is signed and work starts once card payments are live.\n\nStill open on your side: the expiry rule for punches carried over, premium members on the waitlist, and whether you want the waitlist switched on at every gym from day one or only for Bex's class first.\n\nHave a good weekend, Soren
+me: good. send
+?Q35
+Kian: Deploy plan for M2: production deploy Sunday 9pm, payments switched on by a feature flag at 7am Monday for Weirgate only, after Maren's production run with a real card and an immediate refund. The other three gyms keep the flag off until M3.
+me: use my card
+Maren: M2 checklist: 38 items, 33 ticked. The open five all happen Sunday night or Monday morning.
+?Q36
+Lior: The refund reason line is on the receipt. I also fixed the last open beta ticket on my side, the override button is front desk only now. That closes everything from the beta list apart from Kian's two cosmetic ones, which can wait until after M2.
+Vesna: Went through the 62 hand-topped punch passes with Halvard. 55 are explained by desk top-ups he can see in the till records. 7 he can't explain and will honour anyway. With those accounted for, his books and our import agree to within $40.
+me: close enough?
+Vesna: For a liability of that size, yes. I'll write it up as a one-page reconciliation for the handover pack and treat the check as done unless the final export changes the numbers. Halvard agreed to that wording.
+?Q37
+Kian: I'll rerun the same query on the final exports so Vesna can compare like with like.
+Maren: One note for Monday: the first real card payment should be watched live by Kian in the logs and by me on the Stripe dashboard at the same moment, so if the two disagree we know within a minute. It worked well on the beta morning.
+Kian: Agreed. I'll be in the logs from 6:45.
+Lior: I'll be on the session recordings for the pay step from 7, mainly to see whether anyone gets lost between the pass choice and the card form. If the drop-off there is above one in ten I'll raise it the same morning.
+?Q38
+== 2026-08-03
+Kian: Production deploy went out last night as v0.9.0. Card payments are in the build behind a flag, still off.
+Maren: Production run with the owner's own card: paid for one intro class at Weirgate, receipt arrived, booking marked paid, refund issued from the staff view and visible on the Stripe dashboard. The M2 checklist is 38 of 38.
+Kian: The flag is on for Weirgate as of 7:02am. First real member payment came at 7:19, a drop-in for this evening's intro class.
+me: were taking real money. nice work all
+Soren: Imelda has confirmed in writing that card payments are live at Weirgate. Forwarded to Vesna.
+[P78] Vesna: INV-0419 for M2 is raised, $9,300, and sent to Halvard as a PDF and a CSV line, with Imelda's confirmation attached and the purchase order number on it. The invoice date is today, and I told Halvard on Thursday that it was coming.
+?Q39
+Kian: First half day: 64 card payments, 2 declines, no webhook failures. One member ran into the lockout after repeated failed attempts, which behaved as designed, and paid at the desk instead. Nothing needed a manual fix.
+Lior: Watching the pay step recordings. On iPhones about 7 in 10 payments use Apple Pay, the card form is mostly Android. Nobody has got stuck so far and the median time on the pay step is 21 seconds. That is quicker than I expected.
+?Q40
+Kian: With M2 out I'm starting CR-01 today, the household model and child profiles first. The endpoints should be on staging by tomorrow evening. Per-child waivers and booking on behalf of a child follow on Wednesday and Thursday.
+Lior: Then I start the add-a-child flow on Wednesday against those endpoints. Until then I'm on the gym picker changes for M3.
+Maren: CR-01 cases are drafted, 26 of them. I'll run them as the pieces land instead of waiting for the whole thing.
+?Q41
+Soren: M3 comms: I've drafted the member announcement for Fulling Row, Sallow Lane and Northgate. Imelda wants it to go out from the gyms' own email accounts on Thursday, so members get a few days' notice before their sign-in changes.
+me: let me see the draft before it goes
+Soren: It's in the notes folder under comms: two short paragraphs and the set-password steps.
+?Q42
+Vesna: Time check after M2: 171 hours inside the fixed scope so far. CR-01 time starts counting today and I've opened a separate log for it so the two never mix. That is within what I had planned for at this stage of the project.
+Kian: End of day at Weirgate: 173 card payments, 5 declines, 4 refunds from the staff view, no events in the dead letter table. Takings for the day reconcile to the cent between our nightly report and Stripe's own balance.
+Maren: I checked those against the Stripe dashboard line by line. They agree. Full write-up tomorrow morning.
+?Q43
+== 2026-08-04
+Maren: M2 report, first full day of card payments at Weirgate.\n\nNumbers from Kian's reconciliation report, checked by me against the Stripe dashboard:\n- 173 payments taken, 171 of them went through first time.\n- 5 declines, all either recovered or abandoned by the member, none stuck.\n- 4 refunds from the staff view, all arrived.\n- No webhook events lost. 2 were retried once and went through.\n\nTickets opened since payments went on: 3.\n1. HF-161: the receipt for a refund showed the original amount in the subject line, which reads like a second charge. Fixed by Lior, verified.\n2. HF-162: a member paying with a pass and topping up the difference by card saw the pass balance update a few seconds late. Cosmetic, open.\n3. HF-163: the nightly report for Halvard listed times in UTC. Fixed by Kian, verified.\n\nWhat I did not expect: no member has asked the desk about the text on their card statement or about the hold timer. Both were on my list of likely complaints.\n\nStill to test before M3: payments at the other three gyms (same code, different Stripe locations), the cutover import on the final exports, and the waitlist with real members in Bex's class.\n\nThe M3 checklist is drafted with 44 items, 9 ticked.
+me: good report
+?Q44
+Kian: CR-01 day one: households exist in the data model, a parent can own up to 4 child profiles, and each child carries their own pass. The waiver per child is next. Nothing is visible to members yet, it all sits behind a flag.
+Lior: The gym picker for M3 is ready behind its flag: all four gyms, and each gym's page shows its own class types and its own coaches.
+?Q45
+Soren: Imelda read the member announcement and changed the subject line. Approved otherwise, and it goes Thursday morning from each gym's own account. The new subject line is 'Booking at your gym is changing on Monday'.
+Maren: Staff sessions for the three new gyms are booked: Fulling Row Thursday 10am, Sallow Lane Thursday 2pm, Northgate Friday 10am. Same script as Weirgate session 3 plus a section on looking up an imported member.
+?Q46
+Vesna: A question from Halvard on INV-0419: he asks if the Stripe account id can go on the invoice as a reference for his auditors. No objection from me, so it's on a revised PDF. The amount and the invoice date are unchanged.
+Kian: Payments at the other three gyms: each gym is a separate location under the same Stripe account, so the code is identical and only the location id differs. I've run a sandbox payment against each of the three.
+Maren: I'll repeat those three by hand on Friday after the staff sessions, with a refund each.
+?Q47
+Lior: HF-162 is fixed, the pass balance now updates in the same moment as the card top-up instead of a few seconds later.
+Maren: Verified. No open tickets from M2.
+?Q48
+Soren: Bex asked when her class gets the waitlist. I told her the first Tuesday after Sallow Lane is live, assuming the cutover holds. She is already telling her regulars to expect a text if a place opens up for them.
+Kian: Reminder emails moved onto the mail provider's higher limit without trouble, 3,100 sent this morning in under ten minutes. So the set-password emails on launch morning should clear well inside an hour.
+Vesna: For the handover pack I need one line from each of you on any account Harrowfen will pay for directly after we leave: who holds the login and where the bill goes. Kian for hosting and Pingbird, Lior for the session recording tool.
+Lior: The session recording tool is on a free tier and the login belongs to Imelda. I'll write that up for you today.
+== 2026-08-05
+[P79] Vesna: INV-0421 was paid this morning, $1,805, so the first half of CR-01 is settled. The second half goes out on delivery.
+Kian: CR-01 day two: per-child waivers are done, and bookings can now be made on behalf of a child and count against the child's own limits. Staging has it behind the flag for Lior. Maren can start on those cases.
+Lior: Add-a-child flow started. A parent sees a 'Who is this booking for?' step only if the household has children, so nothing changes for everyone else. The step shows the child's name and which pass will be used.
+?Q49
+Maren: First 11 CR-01 cases run against Kian's endpoints, 10 pass. HF-166: a child's booking counted against the parent's booking limit as well as the child's. The other 15 cases need Lior's screens before they can run at all.
+Kian: HF-166 is fixed, the limit is per person as intended.
+Soren: Dario sent a test of the final export procedure so there are no surprises on the night: same file names, same layout, and he will message me the moment the old system is locked. He did it on a copy, not the live system.
+Kian: Good. Soren, please also ask him for Northgate's file first on the night, since it's the one that has surprised us before.
+Soren: Passed on. He's fine with that order.
+?Q50
+Vesna: The money section of the handover pack is drafted: invoices to date, what is still to be invoiced, and the running costs Harrowfen pays directly (hosting, Stripe fees, Pingbird, the mail provider) with who holds each account. Where we never see the bill I've left the amount blank instead of guessing.
+me: good. keep it to two pages
+Lior: M3 detail: members of the three new gyms who try to sign in before Monday see a friendly 'your gym joins on Monday' page instead of an error. The page links to the announcement so nobody thinks their account has gone.
+Maren: M3 checklist: 44 items, 17 ticked. The big unticked block is everything that depends on the final import.
+Kian: Hosting and Pingbird notes for Vesna are in the handover folder. Both accounts are in Dario's name with Halvard as the billing contact, and I've listed how to remove my deploy access once we hand over.
+Soren: For tomorrow's call Imelda wants to walk through Monday morning hour by hour. I'll bring the cutover plan once Kian posts it.
+Lior: Add-a-child flow is on staging for Maren: name, date of birth, waiver, then pick or buy a pass for the child. It takes about a minute on a phone. The waiver text is the same one the gyms use on paper today.
+Maren: I'll take it through the small Android first. That phone has found something in every flow so far.
+== 2026-08-06
+Kian: Cutover plan for the weekend, so everyone knows their part.\n\nFriday\n1. Ropelog is locked once the last classes are entered. Dario confirms by message.\n2. Dario produces the final exports for all four gyms, Northgate first. Soren relays them to me as before.\n3. I start the import into production at about 8pm. Expected run time is half an hour for members and passes, a bit more for bookings.\n\nSaturday\n4. Maren runs her checks: counts per gym, 200 sampled members, 100 sampled punch passes.\n5. Vesna reruns the punch balance comparison on the final numbers.\n6. Lior switches the gym picker from Weirgate only to all four, behind a flag.\n\nSunday\n7. Staff at Fulling Row, Sallow Lane and Northgate get their sign-in links and the one-page guides from Soren.\n8. Dress rehearsal: each of us books, pays and cancels at each new gym with a test member.\n\nMonday\n9. Flags on at 7am for the three new gyms. Ropelog stays available to staff for a month so they can look things up.\n\nRollback: until Monday 7am I can remove any gym's import by its import id without touching Weirgate. After members start booking, rollback means fixing forward.\n\nRisks: Northgate's file format, which has surprised us before, and the volume of set-password emails on Monday, about 12,000. The mail provider has already raised our hourly limit.
+me: good plan. one addition: i want a go or no-go from maren sunday 6pm, in writing here
+Maren: You'll have it. Go or no-go at 6pm Sunday, with the checklist count and anything still open.
+Soren: Notes from today's call.\n- Imelda walked through Monday with the cutover plan and had no changes.\n- The member announcement went out this morning from all three gyms' accounts. 41 replies so far, mostly people asking whether their pass carries over. It does, and I've given the front desks a standard answer.\n- Halvard asked for the reconciliation page on the punch balances before Monday. Vesna has it.\n- Premium members on the waitlist: the managers' meeting is not until later in the month, so for the launch nothing is settled.
+Maren: Staff sessions today: Fulling Row and Sallow Lane both done, nine staff in total. Everyone booked, paid with a test card, refunded and looked up an imported member. Two people at Fulling Row asked for the override button to be bigger, which Lior already did after Weirgate, they were on an old build.
+Lior: I've pushed the current build to the staff test phones at all three gyms so that doesn't happen again tomorrow at Northgate.
+?Q51
+Vesna: The reconciliation page on the punch balances has gone to Halvard. Same result as last week: his books and our import agree to within $40 after the hand-topped passes. I'll redo the numbers on Saturday from the final export.
+Kian: CR-01 day three: a parent can now cancel a child's booking, and the child's late cancel or no-show fees land on the parent's card. Backend for CR-01 is about two thirds done. Same waiver rules as for adults.
+Lior: My side of CR-01 is about half done. The 'Who is this booking for?' step and the child profile screen work, My Bookings per child is next week. Nothing in it is visible to members until the flag goes on after M3.
+Maren: CR-01 cases: 19 of 26 runnable now, 18 pass. HF-168: a child's waiver date shows in UTC on the profile. Lior.
+Lior: HF-168 fixed, same one-place conversion as everywhere else, I had missed the new screen.
+Soren: One-page guides for the three new gyms are ready, each with that gym's own name, class types and front desk contact. They go out Sunday with the sign-in links, as in Kian's plan. Imelda has approved all three.
+Vesna: CR-01 log so far: 21.5 of the quoted time used across Kian, Lior and Maren, which is on track for delivery the week after M3. I'll send Imelda a short progress line with tomorrow's note so the second invoice doesn't come as a surprise.
+== 2026-08-07
+Maren: Northgate staff session done this morning, four staff, same script. All four got through. One found that a member with a 20-punch card shows as '20 of 10' on staging, which is the over-balance flag doing its job, but the wording is confusing.
+Lior: I'll change it to show the balance alone when it is above the pass size. Small fix, on staging within the hour.
+Kian: Sandbox payments repeated by Maren at Fulling Row, Sallow Lane and Northgate, each with a refund. All three reconcile in the nightly report under their own location. Refund reason lines show correctly for each gym.
+Maren: Confirmed from my side, and ticked. M3 checklist: 44 items, 26 ticked. Everything left depends on tonight's import or happens on Sunday. Nothing on it is blocked by an open ticket, the same as before the first two milestones.
+Soren: Dario says the last classes of the day are entered at all four gyms by late afternoon and he is on standby to lock Ropelog on schedule. He'll message me and I'll post here the moment it is done. Kian, he knows Northgate goes first.
+me: ok. everyone knows their part for tonight
+Vesna: For Saturday: I'll rerun the punch comparison as soon as Kian's totals from the final import are in, and send Halvard the updated page before Sunday evening so he has it ahead of the launch.
+Kian: Production is ready for the import: backup taken at 3pm, scratch database cleared, import scripts on the same version that ran dry run 3. The restore from that backup was tested this afternoon and took 6 minutes.
+Lior: The 'your gym joins on Monday' page is live for the three new gyms, and the picker flag is ready to flip on Saturday once Maren is happy with the data. The picker order is unchanged, with the member's home gym on top when we know it.
+Soren: Imelda sent a short thank-you to the whole team after her walk-through with the front desk leads. She says the staff at Weirgate have stopped opening Ropelog at all. I'll pin her message in the notes for the handover.
+Maren: That matches what I saw in session 3, nobody reached for it once.
+Kian: Dario has confirmed through Soren that the lock is done and the Northgate files are on their way first. Import starts as soon as all four sets are in. Backup is done and the scratch database is empty, so nothing is in the way.
+Soren: All four file sets received and passed to Kian at 7:10pm.
+Kian: Import running. Members are loading at about 10 rows a second, no rejects so far beyond the no-contact kind. I'll post the totals when it finishes. That matches dry run 3, so expect totals in about half an hour.
+?Q52

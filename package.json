@@ -1,0 +1,11 @@
+{
+  "name": "agentteam-memory-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A memory benchmark for work group chats where one person works with several AI agents.",
+  "license": "MIT",
+  "scripts": { "bench": "node bench/run.mjs", "score": "node bench/score.mjs" },
+  "dependencies": { "js-tiktoken": "^1.0.12" },
+  "engines": { "node": ">=20" }
+}

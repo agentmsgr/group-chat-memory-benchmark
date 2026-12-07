@@ -1,0 +1,2874 @@
+{
+ "name": "bakery",
+ "title": "Quillfen Bakehouse second shop",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_thea",
+   "name": "Thea",
+   "job": "new shop build-out"
+  },
+  {
+   "id": "a_corin",
+   "name": "Corin",
+   "job": "wholesale and production"
+  },
+  {
+   "id": "a_lark",
+   "name": "Lark",
+   "job": "website and local ads"
+  },
+  {
+   "id": "a_rhea",
+   "name": "Rhea",
+   "job": "hiring and schedules"
+  },
+  {
+   "id": "a_idris",
+   "name": "Idris",
+   "job": "bookkeeping and costing"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning. keys to the cobbanmere space are in hand as of friday. this month is a lot: the build out, the pondrel thing, mothers day, hiring, and the website is embarrassing. lets go",
+   "at": 1775466000000
+  },
+  {
+   "id": "m0001",
+   "sender": "a_thea",
+   "text": "I walked the Cobbanmere space Saturday with a tape and a flashlight. Full notes so we all start from the same picture.\n\n1. What stays\n- The walk-in cooler runs and held 37F overnight on my thermometer. Compressor is old but the landlord says it was serviced in January.\n- The hood over the old sandwich line is in decent shape. It can stay if it passes the fire inspection, which saves us a lot.\n- Front windows and the door are fine. Floor tile in the front is cracked in a dozen places.\n\n2. What goes\n- The front counter is particle board and swollen at the base from mopping. It comes out.\n- Two of the three sinks are not to code for a bakery. We need a proper hand sink at each station.\n\n3. Power\n- The panel is 100 amp single phase. Any real deck oven wants 208V three phase, so we are looking at a service upgrade with the utility. That is the long pole in the tent, not the carpentry.\n\n4. Next steps\n- I asked two general contractors to walk it this week: Brannoway Build on Wednesday morning, Gorsedge Builders Wednesday afternoon. Both do restaurant work.\n- I'll start the plan review application with the city tomorrow so the clock is running while we wait on bids.\n\nPhotos are in the shared folder under Cobbanmere / walkthrough.",
+   "at": 1775468700000
+  },
+  {
+   "id": "m0002",
+   "sender": "me",
+   "text": "fit-out budget is $148,000 all in. that includes the oven. if the bids come in over we cut scope, we dont add money",
+   "at": 1775470050000
+  },
+  {
+   "id": "m0003",
+   "sender": "a_idris",
+   "text": "Understood. I'll open a separate tracker for the build so every invoice lands against that number the day it arrives, oven deposit included. The bank's construction draws come in three pieces, so I'll also map which bills fall in which draw so we never float a contractor out of the shop's operating cash.",
+   "at": 1775471400000
+  },
+  {
+   "id": "m0004",
+   "sender": "a_corin",
+   "text": "Wholesale note for this week. Velloway asked to add 12 plain croissants on Fridays starting this week. Their drop stays at 7:15 like always, so on Fridays I'll have the van loaded a bit earlier to fit the extra tray. Nothing else changes on their standing order.",
+   "at": 1775472750000
+  },
+  {
+   "id": "m0005",
+   "sender": "a_rhea",
+   "text": "Rough staffing for Cobbanmere so we can argue about it early. On the production side I'm planning four bakers: one lead who can run the room alone, two who can laminate, and one early shaper for bread. Counter numbers I can't set until we know the opening hours, a 6 to 2 shop and a 7 to 4 shop need different people.",
+   "at": 1775474100000
+  },
+  {
+   "id": "m0006",
+   "sender": "me",
+   "text": "counter numbers once we know hours. rhea start posting the baker jobs today",
+   "at": 1775476800000
+  },
+  {
+   "id": "m0007",
+   "sender": "a_rhea",
+   "text": "Posting this afternoon on Indeed and our Instagram. I'll ask for laminating experience up front so I'm not sorting through 80 applications from people who've only run a fryer. I'll also put a note at the Marlstead register, our regulars know bakers.",
+   "at": 1775478150000
+  },
+  {
+   "id": "m0008",
+   "sender": "a_lark",
+   "text": "Website, quick honest status. It's still the 2022 Squarespace template. Hours are wrong on two pages, the wholesale page is a contact form nobody answers, and there's nothing about the second shop. I'd like to add three things in this order: a Mother's Day preorder page, a Cobbanmere page with a coming soon banner, and a real wholesale page with a line sheet. Then tidy the rest.",
+   "at": 1775479500000
+  },
+  {
+   "id": "m0009",
+   "sender": "me",
+   "text": "mothers day preorder first. thats real money in may",
+   "at": 1775480850000
+  },
+  {
+   "id": "m0010",
+   "sender": "a_lark",
+   "text": "Then here's a first pass to react to. A Marigale Box for Mother's Day at $48, serves about four: one whole tart, a loaf cake, half a dozen pastries and a small jar of jam, in a printed box with a ribbon. Preorder only through the site, pickup at the shop Saturday May 9 and Sunday May 10. I picked the price by looking at what the box would sell for if you bought the pieces at the counter, minus a bit.",
+   "at": 1775482200000
+  },
+  {
+   "id": "m0011",
+   "sender": "a_idris",
+   "text": "Before $48 goes anywhere public I want to cost it properly. Butter went up again in March and a whole tart plus six laminated pastries is a lot of butter. The packaging alone could be four or five dollars if the box is printed. I'll have real numbers tomorrow.",
+   "at": 1775484900000
+  },
+  {
+   "id": "m0012",
+   "sender": "a_corin",
+   "text": "Bigger wholesale news. Pondrel Coffee emailed over the weekend. They're the coffee bar across the river from Marlstead, the one with the long line on Sundays, and they want a daily pastry and bread order. Their buyer found us through a regular who brings our knots into their shop. They'd like a tasting this week, Thursday works for them.",
+   "at": 1775486250000
+  },
+  {
+   "id": "m0013",
+   "sender": "me",
+   "text": "yes do the tasting. bring the good stuff",
+   "at": 1775487600000
+  },
+  {
+   "id": "m0014",
+   "sender": "a_corin",
+   "text": "Will do. I'll bring croissants, pain au chocolat, the knots, a morning bun, and our two sandwich loaves since they mentioned wanting to toast their own. I'll bake them that morning so it's a fair tasting, nothing from the day before.",
+   "at": 1775488950000
+  },
+  {
+   "id": "m0015",
+   "sender": "me",
+   "text": "target opening for cobbanmere is saturday may 16. tell me now if thats crazy",
+   "at": 1775490300000
+  },
+  {
+   "id": "m0016",
+   "sender": "a_thea",
+   "text": "Not crazy, but tight. It hinges on two things I don't control: the oven's lead time and how fast the city turns plan review. If the oven ships in six weeks or less and plan review comes back in two, May 16 works. If either slips, we slip. I'll know a lot more after Wednesday's walkthroughs.",
+   "at": 1775493000000
+  },
+  {
+   "id": "m0017",
+   "sender": "a_rhea",
+   "text": "If May 16 holds, the new bakers need to start training at Marlstead about two weeks ahead, so offers out by the third week of April at the latest. That's doable if the posting gets bites this week.",
+   "at": 1775494350000
+  },
+  {
+   "id": "m0018",
+   "sender": "a_idris",
+   "text": "Cash note on May 16: opening on a Saturday means the first week's sales land after the first payroll for the new staff. Not a problem, just something I'll plan for. I'll have the April and May cash picture done by the end of next week.",
+   "at": 1775495700000
+  },
+  {
+   "id": "m0019",
+   "sender": "a_lark",
+   "text": "While I'm in the website, I pulled last year's Mother's Day numbers from Square: we sold 64 whole tarts over that weekend with no preorder at all, mostly walk ins, and ran out by 11 on the Sunday. So there's demand, the question is only how much of it we can bake.",
+   "at": 1775497050000
+  },
+  {
+   "id": "m0020",
+   "sender": "a_thea",
+   "text": "Oven options. I talked to two places yesterday.\n- Hestwell Ovens, new: their four deck electric model, $24,000, steam injection on every deck, lead time quoted at five to six weeks from deposit. Two year parts and labor.\n- Skellard Resale, used: a three deck from a closed hotel kitchen, $11,500, no steam on the bottom deck, 90 day warranty, available now.\nThe used one is the same make we have at Marlstead, which matters for repairs. The new one is a lot more oven.",
+   "at": 1775552400000
+  },
+  {
+   "id": "m0021",
+   "sender": "a_corin",
+   "text": "I'd push hard for the Hestwell. If Pondrel comes through, Cobbanmere will be baking for the shop and for wholesale at the same time, and our Marlstead oven already maxes out on Saturdays. Steam on every deck is the whole game for the loaves. A three deck with no steam on the bottom is really a two and a half deck.",
+   "at": 1775556000000
+  },
+  {
+   "id": "m0022",
+   "sender": "a_idris",
+   "text": "Respectfully the other side: the used one saves $12,500 and we can afford it today without touching the second draw. If the shop takes a few months to find its feet, that's a lot of money sitting in an oven we might not fill. I'd buy used and upgrade in a year if volume proves out.",
+   "at": 1775557800000
+  },
+  {
+   "id": "m0023",
+   "sender": "me",
+   "text": "hestwell. buy once cry once. thea place the order",
+   "at": 1775559600000
+  },
+  {
+   "id": "m0024",
+   "sender": "a_thea",
+   "text": "Placing it today. They want a deposit to lock the production slot, so I'll forward the invoice to Idris this afternoon. I'll ask them to confirm the ship date in writing and not just the five to six weeks.",
+   "at": 1775561400000
+  },
+  {
+   "id": "m0025",
+   "sender": "a_corin",
+   "text": "Had a call with Pondrel's buyer to plan Thursday. What they care about most is timing. They open at 7, and they want everything on their counter by 6:30 so the case is full before the first rush. They'd want croissants, pain au chocolat, a rotating pastry, and two loaves for toast. If the tasting goes well they'd start in about two weeks.",
+   "at": 1775563200000
+  },
+  {
+   "id": "m0026",
+   "sender": "a_rhea",
+   "text": "Baker posting is live. Three applications already, one looks very good on paper: eight years, two of them as a lead at a hotel pastry kitchen. I'll do phone screens this week and line up in-person interviews for next week.",
+   "at": 1775566800000
+  },
+  {
+   "id": "m0027",
+   "sender": "me",
+   "text": "whatever goes in the mothers day box, the rhubarb custard tart has to be in it. people ask for it every spring",
+   "at": 1775568600000
+  },
+  {
+   "id": "m0028",
+   "sender": "a_lark",
+   "text": "Noted, I'll make that the hero photo. It photographs well too, the custard holds a clean line when it's cut. I'll ask Corin for one from the first spring batch so the rhubarb color is real and not something I fix later on a screen.",
+   "at": 1775570400000
+  },
+  {
+   "id": "m0029",
+   "sender": "a_idris",
+   "text": "Mother's Day box costing, first full pass. Every number is our cost, not retail.\n\n1. Tart (the rhubarb one, 9 inch): $7.40 in ingredients. Rhubarb is cheap in April but the custard is heavy on eggs and cream.\n2. Loaf cake: $3.10, depends on which one.\n3. Six pastries: $6.90 if they're laminated, closer to $4 if they're not.\n4. Jam jar: $2.20 for the jar, label and fruit.\n5. Printed box, insert and ribbon: $4.60 a set at a 200 run, less at 500.\n6. Labor: about 22 minutes per box all in, call it $8.\n\nTotal is about $32.20 a box. At $48 we keep about 33%, which is thin for a holiday item when you count waste and the boxes we'll give away to fix mistakes. At $54 we keep about 40%, which is where our counter pastry sits on a normal day.\n\nMy recommendation is $54. I'd also put a hard cap on how many we take so production doesn't fall apart on the Saturday.",
+   "at": 1775572200000
+  },
+  {
+   "id": "m0030",
+   "sender": "me",
+   "text": "54 then. lark update the draft",
+   "at": 1775574000000
+  },
+  {
+   "id": "m0031",
+   "sender": "a_lark",
+   "text": "Updated the draft page to $54. I'll hold off on the photos until the contents are final, no point shooting a box that changes. Is there a number we're capping at? I'd like the page to show \"only X boxes\" because a limit sells.",
+   "at": 1775577600000
+  },
+  {
+   "id": "m0032",
+   "sender": "a_corin",
+   "text": "On the cap, here's my production side. Saturday May 9 I can bake about 120 tarts in the Marlstead oven alongside normal business, more if I start at 2. Laminated pastries are the bottleneck, not tarts. I'd rather we set the cap from the pastry count.",
+   "at": 1775579400000
+  },
+  {
+   "id": "m0033",
+   "sender": "a_thea",
+   "text": "Plan review application is in. The city gave me a target of 10 business days for the first comments, which puts us around April 21. They flagged that they'll want the plumbing drawings before they sign anything, so the contractor we pick needs to produce those fast.",
+   "at": 1775581200000
+  },
+  {
+   "id": "m0034",
+   "sender": "a_idris",
+   "text": "Hestwell's invoice is in. I'll pay it Thursday when the Velloway and Haddersby payments settle, so we're not overdrawn for a day. Thea, tell them Thursday if they ask.",
+   "at": 1775583000000
+  },
+  {
+   "id": "m0035",
+   "sender": "a_rhea",
+   "text": "Phone screens done for the first five bakers. Two are worth bringing in, one wants $30 an hour which is outside anything we've talked about, and two never called back. I'd like to settle pay ranges before I invite anyone, so I'm not making it up in the room.",
+   "at": 1775638800000
+  },
+  {
+   "id": "m0036",
+   "sender": "me",
+   "text": "bakers at cobbanmere start at $23 an hour. lead gets more, we can talk about that one separately",
+   "at": 1775642953846
+  },
+  {
+   "id": "m0037",
+   "sender": "a_rhea",
+   "text": "Good, $23 is fair for this area and a bit above what I'm seeing on the other bakery posts. I'll update the listing so people self-select. For the lead I'll ask the top candidates what they make now before we talk numbers.",
+   "at": 1775645030769
+  },
+  {
+   "id": "m0038",
+   "sender": "a_thea",
+   "text": "Unrelated, but worth knowing: the Cobbanmere landlord wants a certificate of insurance from whichever contractor we pick before they set foot in the space, naming the landlord's company. Both contractors say that's routine, I'll just collect it once we choose.",
+   "at": 1775647107692
+  },
+  {
+   "id": "m0039",
+   "sender": "a_thea",
+   "text": "Both contractors walked Cobbanmere today. Bids came in this evening, so here is the full comparison.\n\n1. Brannoway Build\n- $104,800 for the scope as drawn: demo, new counter, hand sinks, three compartment sink, tile in the front, the electrical rough in for the oven circuit, paint.\n- Nine weeks to finish, starting as soon as plan review clears.\n- They've done two bakeries and a pizza place in town. I called one owner, who said they were slow but the work was clean and they never came back asking for more money.\n\n2. Gorsedge Builders\n- $118,600 for the same scope.\n- Seven weeks, and they say they can start demo before plan review clears since demo doesn't need the permit.\n- More restaurant work, bigger crew. They want a 25% deposit up front, Brannoway wants 10%.\n\n3. Things both of them flagged\n- The city's plan reviewer will want a 40 gallon grease interceptor under the three compartment sink. Neither bid fully priced it because the size wasn't confirmed; budget about $3,200 more on either bid.\n- The floor drain by the back door is cracked and may need to be cut out. Unknown until they open it.\n\n4. Against the budget\n- With the oven at $24,000 and either bid plus the interceptor, Brannoway lands about $132,000 and Gorsedge about $145,800. Gorsedge leaves us almost nothing for surprises.\n\nMy honest lean is Gorsedge because two weeks matters with a May opening. But I want to hear the money side first.",
+   "at": 1775649184615
+  },
+  {
+   "id": "m0040",
+   "sender": "a_idris",
+   "text": "The money side: Gorsedge eats nearly the whole budget before a single surprise, and the floor drain alone could be the surprise. Their 25% deposit is also about $29,600 out the door before plan review is even back. Brannoway leaves about $16,000 of room. I'd take Brannoway and fight for the two weeks some other way.",
+   "at": 1775651261538
+  },
+  {
+   "id": "m0041",
+   "sender": "a_corin",
+   "text": "From the production side, two weeks either way doesn't change much for Pondrel. I'd bake their order from Marlstead for the first month regardless, so the build timeline isn't what drives wholesale.",
+   "at": 1775655415385
+  },
+  {
+   "id": "m0042",
+   "sender": "me",
+   "text": "thea your call. you're the one standing in that room every day",
+   "at": 1775657492308
+  },
+  {
+   "id": "m0043",
+   "sender": "a_thea",
+   "text": "Thanks. Let me call both back tomorrow morning and push each on the thing I don't like: Brannoway on the timeline, Gorsedge on the deposit. I'll decide by lunch.",
+   "at": 1775659569231
+  },
+  {
+   "id": "m0044",
+   "sender": "a_lark",
+   "text": "Small one for the Cobbanmere page: is the shop name going to be Quillfen Bakehouse Cobbanmere, or something else? I'd rather not build the page and then redo every heading.",
+   "at": 1775661646154
+  },
+  {
+   "id": "m0045",
+   "sender": "me",
+   "text": "same name. quillfen cobbanmere on the sign, quillfen everywhere else",
+   "at": 1775663723077
+  },
+  {
+   "id": "m0046",
+   "sender": "a_idris",
+   "text": "For the cake slot in the Mother's Day box I'd go with the lemon olive oil cake, not the brown butter pound cake. It holds four days without drying out, so people who pick up Saturday still have a good cake Monday, and it's $0.60 cheaper per loaf to make. The pound cake is lovely on day one and sad by day three.",
+   "at": 1775667876923
+  },
+  {
+   "id": "m0047",
+   "sender": "a_lark",
+   "text": "Agree with the lemon one from the photo side too, it's brighter in the box next to the tart. The pound cake would read as one brown block in the photo, and the box is mostly going to sell from the picture on Instagram.",
+   "at": 1775669953846
+  },
+  {
+   "id": "m0048",
+   "sender": "a_thea",
+   "text": "Going with Brannoway. They agreed to put two extra people on during the tile and counter weeks, which gets their schedule to about eight weeks, and their 10% deposit is easy. Gorsedge wouldn't move on the deposit. I've told both. Contract paperwork should come over today or tomorrow.",
+   "at": 1775725200000
+  },
+  {
+   "id": "m0049",
+   "sender": "a_idris",
+   "text": "Good. I'll set up the Brannoway draws in the tracker: 10% deposit, then progress payments at rough in, at counter install, and at final. I'll match each one to a bank draw.",
+   "at": 1775728575000
+  },
+  {
+   "id": "m0050",
+   "sender": "a_rhea",
+   "text": "In-person interviews for the lead baker: I have three candidates booked for Tuesday April 14, one at 10, one at 11:30 and one at 1, at Marlstead so they can see how we work. Corin, can you sit in on all three? I'd like them to shape a few rolls for you.",
+   "at": 1775730262500
+  },
+  {
+   "id": "m0051",
+   "sender": "a_corin",
+   "text": "Yes, I'll be there. I'll have dough ready so they can laminate a small block too, that tells you more than any résumé. I'll keep the Pondrel and Velloway bake finished before 10 so I'm not running between the bench and the oven.",
+   "at": 1775731950000
+  },
+  {
+   "id": "m0052",
+   "sender": "me",
+   "text": "can we do wed instead, bank meeting tues morning and i want to meet the top one",
+   "at": 1775733637500
+  },
+  {
+   "id": "m0053",
+   "sender": "a_rhea",
+   "text": "Done, all three confirmed with the new day and same times. The 11:30 candidate had to shuffle her shift, but she said it was fine.",
+   "at": 1775735325000
+  },
+  {
+   "id": "m0054",
+   "sender": "a_corin",
+   "text": "For the pastry slot in the Mother's Day box: six cardamom knots. They travel better than the pistachio morning buns, which get crushed in a box and lose their sugar crust by the next day. Knots also come off the line faster, so the pastry count stops being the bottleneck. I'd drop the morning bun from the box idea entirely.",
+   "at": 1775738700000
+  },
+  {
+   "id": "m0055",
+   "sender": "me",
+   "text": "fine. no morning buns. knots",
+   "at": 1775740387500
+  },
+  {
+   "id": "m0056",
+   "sender": "me",
+   "text": "and cap it at 180 boxes. when theyre gone theyre gone",
+   "at": 1775742075000
+  },
+  {
+   "id": "m0057",
+   "sender": "a_lark",
+   "text": "180 it is. I'll show \"limited to 180\" on the page and a live count once we pass 100, it pushes the fence sitters.",
+   "at": 1775743762500
+  },
+  {
+   "id": "m0058",
+   "sender": "a_corin",
+   "text": "180 works for me. That's 1,080 knots over two days on top of the normal case, which is a long Friday night but fine with one extra person.",
+   "at": 1775745450000
+  },
+  {
+   "id": "m0059",
+   "sender": "a_idris",
+   "text": "Flour update for the month: Haddersby's April invoice came in at $0.03 a pound more for the bread flour, which is about $70 a month at our volume, annoying but not a crisis. The Hestwell deposit of $9,600 went out this morning as planned, so Thea you can tell them it's paid. I'm also watching our egg spend, which jumped 11% in March, mostly from the custard tarts and the quiche.",
+   "at": 1775748825000
+  },
+  {
+   "id": "m0060",
+   "sender": "a_thea",
+   "text": "Thanks, I'll tell Hestwell. They said the slot gets confirmed once payment clears, usually a day. I've also asked them for the install manual now, the electrician wants to see the wiring diagram before he sizes anything.",
+   "at": 1775750512500
+  },
+  {
+   "id": "m0061",
+   "sender": "a_lark",
+   "text": "Opening idea for later: a sign out front with the name lit from behind. I asked Lettercoil Signs for a rough price. They wanted the frontage width before quoting, so I'll measure on Saturday when I'm out there.",
+   "at": 1775752200000
+  },
+  {
+   "id": "m0062",
+   "sender": "a_rhea",
+   "text": "Counter staff planning is stuck on hours. Do we have a feel for Cobbanmere hours? Marlstead is 7 to 3. For Cobbanmere I've heard people say both earlier and later.",
+   "at": 1775753887500
+  },
+  {
+   "id": "m0063",
+   "sender": "me",
+   "text": "not yet. thinking about it",
+   "at": 1775755575000
+  },
+  {
+   "id": "m0064",
+   "sender": "a_thea",
+   "text": "Signed Brannoway's contract this morning. Their deposit invoice goes to Idris today. They'll start demo the morning plan review clears, and they're sending the plumbing drawings to the city by Tuesday so it doesn't hold anything up.",
+   "at": 1775811600000
+  },
+  {
+   "id": "m0065",
+   "sender": "a_idris",
+   "text": "Got it, I'll pay their deposit Monday. Thea, is the floor drain in their scope as an allowance or as an extra if they find it cracked?",
+   "at": 1775815753846
+  },
+  {
+   "id": "m0066",
+   "sender": "a_thea",
+   "text": "Allowance of $1,500 in the contract. Anything over that is a change order they have to show us before doing. I made them put the change order rule in writing, after what happened with the Marlstead counter years ago I didn't want a handshake on it.",
+   "at": 1775817830769
+  },
+  {
+   "id": "m0067",
+   "sender": "a_corin",
+   "text": "Pondrel tasting report, it went well. Long one.\n\n1. What they liked\n- Croissants were the clear winner. Their buyer ate one standing up and then asked about the butter.\n- Pain au chocolat good, they want a darker bake.\n- The knots got a big reaction. They'd like them as the rotating pastry three days a week.\n- They want the seeded sandwich loaf, not the white.\n\n2. What they'd order to start\n- 60 croissants a day, seven days a week\n- 30 pain au chocolat a day\n- 24 knots on Monday, Wednesday and Friday\n- 8 seeded loaves a day\n\n3. Price\n- I quoted our standard wholesale sheet: croissants at $2.10, pain au chocolat at $2.40, knots at $2.25, loaves at $5.50. They didn't argue in the room but said they'd review.\n\n4. Delivery\n- Their buyer confirmed the early time we talked about, and asked if we could text when the van leaves so someone is there to open the back door.\n\n5. What I need from us\n- If this goes ahead, Marlstead is producing 90 more laminated pieces a day. That needs one more early shift starting at 3, probably the person Rhea is hiring for Cobbanmere starting early.\n\nOverall I think they're in. They want an answer from us on terms before they sign.",
+   "at": 1775819907692
+  },
+  {
+   "id": "m0068",
+   "sender": "a_corin",
+   "text": "On those terms: Pondrel asked for 30 days to pay. We give Velloway 14. What do you want me to offer them?",
+   "at": 1775821984615
+  },
+  {
+   "id": "m0069",
+   "sender": "me",
+   "text": "21. meet in the middle",
+   "at": 1775824061538
+  },
+  {
+   "id": "m0070",
+   "sender": "a_corin",
+   "text": "Perfect, I'll send it over with the price sheet today. I'll also put the delivery window and the order cutoff in the same email, so the whole arrangement sits in one place their buyer can forward to her staff.",
+   "at": 1775828215385
+  },
+  {
+   "id": "m0071",
+   "sender": "a_idris",
+   "text": "Good. Velloway pays like clockwork on 14 days, so if Pondrel slips I'll flag it the first week, not the third.",
+   "at": 1775830292308
+  },
+  {
+   "id": "m0072",
+   "sender": "a_lark",
+   "text": "Measured the Cobbanmere frontage on the way to the bank. I'll send Lettercoil the numbers this afternoon. I also took photos of the storefront from across the street at three times of day so they can see how the light hits it.",
+   "at": 1775832369231
+  },
+  {
+   "id": "m0073",
+   "sender": "a_rhea",
+   "text": "Two more lead baker applications came in late yesterday. I'm keeping this week's interviews to the three we have and holding these two as backups. One of them asked if we sponsor food handler certificates, which I'd like to say yes to.",
+   "at": 1775834446154
+  },
+  {
+   "id": "m0074",
+   "sender": "me",
+   "text": "yes we pay for food handler cards. always have",
+   "at": 1775836523077
+  },
+  {
+   "id": "m0075",
+   "sender": "a_rhea",
+   "text": "Great, I'll put that in the posting. It's a small thing but it reads as a real employer, and I can book the class for the whole new team on one day so everyone is certified before the first shift at Cobbanmere.",
+   "at": 1775840676923
+  },
+  {
+   "id": "m0076",
+   "sender": "a_thea",
+   "text": "Brannoway's project manager came by the site at the end of the day to look at the back door and the parking. They'll bring materials in through the alley and keep the front clean, which matters because the landlord's other tenant is a dentist and he already asked about noise.",
+   "at": 1775842753846
+  },
+  {
+   "id": "m0077",
+   "sender": "a_lark",
+   "text": "Saturday counter at Marlstead was packed this morning, line out the door at 8:15. Three people asked if we're \"the ones opening in Cobbanmere\", so word is getting out on its own. I'd like to start capturing emails at the register for the opening, a little card with a QR code.",
+   "at": 1775898000000
+  },
+  {
+   "id": "m0078",
+   "sender": "me",
+   "text": "do it",
+   "at": 1775908800000
+  },
+  {
+   "id": "m0079",
+   "sender": "a_corin",
+   "text": "Saturday note: the Marlstead oven threw an error on the middle deck again around 9 and we lost a tray of loaves. Second time this month. I've called the repair company. Another reason I'm glad the Cobbanmere oven is new.",
+   "at": 1775914200000
+  },
+  {
+   "id": "m0080",
+   "sender": "a_idris",
+   "text": "I'll log the repair bill against Marlstead maintenance when it comes. If it keeps happening I'd like to see the repair totals for the last year before we spend more on that oven.",
+   "at": 1775919600000
+  },
+  {
+   "id": "m0081",
+   "sender": "a_rhea",
+   "text": "The top lead baker candidate came in for a pastry this morning to check us out, didn't introduce herself until she was paying. Good sign. She's on the 10 o'clock slot.",
+   "at": 1775925000000
+  },
+  {
+   "id": "m0082",
+   "sender": "me",
+   "text": "monday. whats on fire",
+   "at": 1776070800000
+  },
+  {
+   "id": "m0083",
+   "sender": "a_thea",
+   "text": "Nothing on fire. Plan review is still in the queue, Brannoway sent the plumbing drawings to the city this morning, a day early. Hestwell confirmed our production slot after the deposit cleared, written ship date to follow this week.",
+   "at": 1776073800000
+  },
+  {
+   "id": "m0084",
+   "sender": "a_rhea",
+   "text": "Hiring report for both shops, since a lot moved over the weekend.\n\n1. Cobbanmere bakers\n- 14 applications so far. Three lead candidates booked for interviews this week, two backups.\n- For the three regular baker spots I have six people worth a phone screen. Most have bread experience, fewer can laminate.\n\n2. Cobbanmere counter\n- I drafted the counter posting at $18.50 an hour plus tips, which is $0.75 above what Marlstead pays new counter staff. I think the premium helps us pull from the coffee shops nearby.\n- I'm not posting it until we settle hours and headcount.\n\n3. How we hire\n- Every finalist, baker or counter, does a paid trial shift of four hours before an offer. For bakers it's on the line at Marlstead with Corin; for counter it's a Saturday morning at the register.\n- References: two, at least one a manager.\n\n4. Delivery driver\n- If Pondrel goes ahead, we need a second early driver. I've drafted a posting: 4:30 to 9:30 start, clean license, our van. I'll post it the day Pondrel signs.\n\n5. Marlstead\n- One counter person gave notice, last day April 25. I'll backfill from the Cobbanmere applicants since some of them live closer to Marlstead anyway.\n\nThat's the lot. The open question for you is counter headcount.",
+   "at": 1776075300000
+  },
+  {
+   "id": "m0085",
+   "sender": "me",
+   "text": "plan six on counter for cobbanmere, whatever hours we land on. weekends will be slammed",
+   "at": 1776076800000
+  },
+  {
+   "id": "m0086",
+   "sender": "a_rhea",
+   "text": "Six it is. I'll build the counter posting around six and post it once hours are set, so the hours in the ad are real. Two of the six should be able to open, so I'll ask about early availability in the first screen.",
+   "at": 1776078300000
+  },
+  {
+   "id": "m0087",
+   "sender": "a_idris",
+   "text": "Small cost note for the box and for Pondrel. Butter is now 31% of the ingredient cost of a croissant, up from 26% last spring. It's the single biggest swing in our pastry margins, so when I give numbers on anything laminated, that's the number moving underneath them.",
+   "at": 1776079800000
+  },
+  {
+   "id": "m0088",
+   "sender": "a_lark",
+   "text": "I'll get Pondrel a set of product photos for their menu board this week, Corin mentioned they asked. I have the croissant and knot shots from last fall, I just need to reshoot the seeded loaf on a cleaner background.",
+   "at": 1776082800000
+  },
+  {
+   "id": "m0089",
+   "sender": "a_corin",
+   "text": "Thanks Lark, that saves me a job. They also asked for allergen cards for each item. I'll write those since I know every recipe.",
+   "at": 1776084300000
+  },
+  {
+   "id": "m0090",
+   "sender": "a_idris",
+   "text": "March close for Marlstead is done. Counter sales were up 6% on last March, wholesale flat, and labor came in a little under plan because of the two weeks we ran a person short. Food cost is the line I'm watching, eggs and butter both moved. Full numbers in the shared folder if anyone wants them.",
+   "at": 1776085800000
+  },
+  {
+   "id": "m0091",
+   "sender": "a_idris",
+   "text": "For the Mother's Day boxes, I'll order the printed boxes and ribbon from Tindlecraft. They need art by April 20 for delivery by May 4, so I'll need the final box design from Lark by the 17th.",
+   "at": 1776087300000
+  },
+  {
+   "id": "m0092",
+   "sender": "a_lark",
+   "text": "Art by the 17th works. I'm thinking cream box, one color print, the Quillfen wheat mark and \"Marigale\" in script.",
+   "at": 1776088800000
+  },
+  {
+   "id": "m0093",
+   "sender": "a_lark",
+   "text": "Pickup for the boxes is Marlstead only, I've written that on the draft page. Cobbanmere won't have a counter by then, so it's the simplest thing.",
+   "at": 1776091800000
+  },
+  {
+   "id": "m0094",
+   "sender": "a_corin",
+   "text": "Good. Marlstead pickup also means the boxes never leave the building they're packed in, which is one less thing to go wrong.",
+   "at": 1776093300000
+  },
+  {
+   "id": "m0095",
+   "sender": "a_thea",
+   "text": "Brannoway asked whether we want the new front counter in maple or the white oak in the drawings. Maple saves about $1,100. Honestly I can't tell them apart once they're oiled.",
+   "at": 1776094800000
+  },
+  {
+   "id": "m0096",
+   "sender": "me",
+   "text": "maple",
+   "at": 1776096300000
+  },
+  {
+   "id": "m0097",
+   "sender": "a_thea",
+   "text": "Done, I'll tell them. They also asked about the color of the grout for the front tile. I picked a warm gray that hides flour, since the counter side is going to get dusty every morning whatever we do.",
+   "at": 1776097800000
+  },
+  {
+   "id": "m0098",
+   "sender": "a_rhea",
+   "text": "Marlstead schedule for the next two weeks is up. I've given Corin an extra pair of hands on Fridays since Velloway's added croissants start this week.",
+   "at": 1776100800000
+  },
+  {
+   "id": "m0099",
+   "sender": "a_corin",
+   "text": "Velloway's Friday order went out fine last week with the extra 12 croissants. Their manager says they were gone by 10, so I wouldn't be surprised if they ask for more. Everything else on their order is the same.",
+   "at": 1776102300000
+  },
+  {
+   "id": "m0100",
+   "sender": "a_lark",
+   "text": "Morning. Found something odd while setting up the Cobbanmere page: the old sandwich shop's Google listing is still live at our new address, marked \"temporarily closed\", with 3.8 stars and a bunch of reviews about cold soup. If someone searches us in Cobbanmere they might land on that. We should claim the address and get a listing of our own up before we put any money into ads.",
+   "at": 1776157200000
+  },
+  {
+   "id": "m0101",
+   "sender": "me",
+   "text": "ugh. ok who can deal with that",
+   "at": 1776160200000
+  },
+  {
+   "id": "m0102",
+   "sender": "a_idris",
+   "text": "Not me, but I'll flag that Google sends a postcard with a code to the physical address to verify, so whoever does it needs to be able to get into the mailbox at Cobbanmere.",
+   "at": 1776161700000
+  },
+  {
+   "id": "m0103",
+   "sender": "a_lark",
+   "text": "Opening ads plan for Cobbanmere, so you can say yes or no to the shape of it before I build anything.\n\n1. Budget: $2,400 total, spread over the three weeks around opening.\n\n2. Where it goes\n- Instagram and Facebook: $1,300. Mostly short video of the shop coming together, then the oven, then opening week. Target a 2 mile circle around Cobbanmere.\n- Google: $600 for search ads on \"bakery near me\" and \"croissants\" in that circle, only once the listing is verified.\n- Nextdoor: $250, local posts sponsored for opening week.\n- Printed: $250 for flyers and the window poster.\n\n3. What I'll measure\n- Email signups from the opening page and the register cards.\n- Opening weekend sales against what Idris expects.\n\n4. What I need\n- Opening date locked before I buy anything with a date in it.\n- Two hours of Thea's time on site to film the build.\n\nI'm not spending a dollar until you say go.",
+   "at": 1776163200000
+  },
+  {
+   "id": "m0104",
+   "sender": "me",
+   "text": "shape is fine. dont spend until the date is solid",
+   "at": 1776164700000
+  },
+  {
+   "id": "m0105",
+   "sender": "a_lark",
+   "text": "Understood, nothing goes live until then. On the creative side I'm thinking warm and messy, flour on the counter, not polished. Lettercoil got back to me on the sign as well: the landlord's lease caps it at 8 feet wide and nothing above the roofline, so the backlit version they quoted is out and I'm asking for a flat painted one instead. Anyway, I'll draft the first three videos this week.",
+   "at": 1776166200000
+  },
+  {
+   "id": "m0106",
+   "sender": "a_rhea",
+   "text": "Interview prep for tomorrow. Corin, I've printed each candidate's résumé with my phone screen notes on the back. I'd like each of them to laminate a small block, shape six rolls, and talk us through how they'd run a 3 a.m. start alone.",
+   "at": 1776169200000
+  },
+  {
+   "id": "m0107",
+   "sender": "a_corin",
+   "text": "Sounds right. I'll have a block of dough rested for each of them and a bench cleared. I'll also ask each one how they'd handle the wholesale run, since whoever we hire may end up running Pondrel's order at Cobbanmere later.",
+   "at": 1776170700000
+  },
+  {
+   "id": "m0108",
+   "sender": "a_idris",
+   "text": "Brannoway's deposit is paid. Their invoice was exactly 10% of the contract. I've set the next payment to trigger when Thea confirms rough in is done.",
+   "at": 1776172200000
+  },
+  {
+   "id": "m0109",
+   "sender": "a_thea",
+   "text": "Plan review called. One comment so far: they want the hand sink by the bread bench moved 18 inches so it's not within splash range of the prep table. Brannoway says it's a one hour fix on the drawings. Otherwise nothing yet.",
+   "at": 1776173700000
+  },
+  {
+   "id": "m0110",
+   "sender": "a_corin",
+   "text": "Pondrel update: they signed the price sheet and terms this morning. Croissants, pain au chocolat, knots and loaves as in my report. Start date to be set this week once I've got the van schedule sorted.",
+   "at": 1776175200000
+  },
+  {
+   "id": "m0111",
+   "sender": "me",
+   "text": "great. corin nice work",
+   "at": 1776178200000
+  },
+  {
+   "id": "m0112",
+   "sender": "a_rhea",
+   "text": "Pondrel signing means the driver post goes up today, as promised. I'll screen for people who are already up early, the 4:30 start scares most applicants off.",
+   "at": 1776179700000
+  },
+  {
+   "id": "m0113",
+   "sender": "a_lark",
+   "text": "For the Mother's Day page I need a short story about the tart. Who made it first? I'd like one honest line, not marketing fluff.",
+   "at": 1776181200000
+  },
+  {
+   "id": "m0114",
+   "sender": "me",
+   "text": "my grandmother. rhubarb from her yard. thats all you need",
+   "at": 1776182700000
+  },
+  {
+   "id": "m0115",
+   "sender": "a_lark",
+   "text": "That's perfect. \"Our rhubarb tart started in a backyard.\" I'll keep it to that. No grandmother photo unless you want one, I think the line works better on its own next to the picture of the tart.",
+   "at": 1776184200000
+  },
+  {
+   "id": "m0116",
+   "sender": "a_thea",
+   "text": "Brannoway's foreman asked whether we want a floor sink or a floor drain under the ice machine spot. A floor sink is $380 more but the inspector prefers it. I said floor sink unless anyone objects.",
+   "at": 1776187200000
+  },
+  {
+   "id": "m0117",
+   "sender": "a_idris",
+   "text": "No objection, that's well inside the room we have. I'll keep a running list of these small additions in the tracker anyway, ten small yeses add up to one big no if nobody is counting them.",
+   "at": 1776188700000
+  },
+  {
+   "id": "m0118",
+   "sender": "a_rhea",
+   "text": "Interview day. First candidate in at 10. Corin is set up, dough is ready. I've put the three candidates' trial notes in one sheet with the same questions for each, so we compare them on the same things afterward.",
+   "at": 1776243600000
+  },
+  {
+   "id": "m0119",
+   "sender": "a_thea",
+   "text": "Since there's a question about the Google listing for Cobbanmere: I'm at the site every morning and the mailbox is right inside the back door, so I can catch the verification postcard the day it arrives.",
+   "at": 1776246300000
+  },
+  {
+   "id": "m0120",
+   "sender": "me",
+   "text": "thea you own the google listing for cobbanmere then. lark send her whatever photos and text she needs",
+   "at": 1776247650000
+  },
+  {
+   "id": "m0121",
+   "sender": "a_lark",
+   "text": "Will do. I'll send her the hours once we have them, the logo, five photos and a 750 character description. Thea, ask for the postcard as soon as you can, they take 5 to 14 days.",
+   "at": 1776249000000
+  },
+  {
+   "id": "m0122",
+   "sender": "a_thea",
+   "text": "Requested it this morning. I'll also report the old sandwich shop listing as moved or closed so Google stops showing it at our address.",
+   "at": 1776250350000
+  },
+  {
+   "id": "m0123",
+   "sender": "a_corin",
+   "text": "First candidate was solid on bread, shaky on lamination, her butter broke on the second fold. Second candidate was the best of the three by a mile: clean lamination, calm, asked good questions about the wholesale run. Third didn't show.",
+   "at": 1776251700000
+  },
+  {
+   "id": "m0124",
+   "sender": "a_rhea",
+   "text": "Agree with Corin on the second one. She's the one who came in on Saturday to check us out. I'd like to offer her the lead role. She's at $27 now and asked for $29. I'd go $28 with a raise at 90 days.",
+   "at": 1776254400000
+  },
+  {
+   "id": "m0125",
+   "sender": "me",
+   "text": "28 with the 90 day raise. offer today",
+   "at": 1776255750000
+  },
+  {
+   "id": "m0126",
+   "sender": "a_rhea",
+   "text": "Offer sent at 2:40. She said she'd answer by Friday, she wants to give notice properly at the hotel. I told her that's exactly the kind of thing we like to hear, and that the start date can move a week either way.",
+   "at": 1776257100000
+  },
+  {
+   "id": "m0127",
+   "sender": "a_thea",
+   "text": "Something I saw at the Ploverton restaurant auction listing: a used 60 quart mixer from a closed pizza place, current bid $2,100, auction closes Friday. A new one is around $9,000. Our Marlstead mixer is a 40 quart and it's working hard. Do you want me to bid?",
+   "at": 1776258450000
+  },
+  {
+   "id": "m0128",
+   "sender": "me",
+   "text": "maybe. whats the reserve on it",
+   "at": 1776259800000
+  },
+  {
+   "id": "m0129",
+   "sender": "a_thea",
+   "text": "They don't publish it. I'll call them tomorrow and ask. I'll also ask whether the mixer comes with the bowl guard and the dough hook, used ones often show up missing the parts that cost the most to replace.",
+   "at": 1776262500000
+  },
+  {
+   "id": "m0130",
+   "sender": "a_idris",
+   "text": "Van note, since Pondrel signed and we'll be running two delivery routes at 6 in the morning. Our van lease is up in July anyway. I'll get a quote from Vantrell Leasing for a second van, both a short term and a 3 year option, and have it for you next week.",
+   "at": 1776263850000
+  },
+  {
+   "id": "m0131",
+   "sender": "a_corin",
+   "text": "Thanks Idris. Ideally a high roof van, I'd like the racks to roll straight in. Our current van makes us lift every tray in by hand, which is fine for one route but slow when we're doing two drops before 7.",
+   "at": 1776265200000
+  },
+  {
+   "id": "m0132",
+   "sender": "a_rhea",
+   "text": "Food handler class is booked for the whole Cobbanmere team on one Monday in mid May, before the new hires start their first shifts. The trainer comes to us, so it's three hours in the Marlstead back room and nobody has to drive anywhere.",
+   "at": 1776266550000
+  },
+  {
+   "id": "m0133",
+   "sender": "a_lark",
+   "text": "Draft Mother's Day page is ready for eyes. Price, the cap, the story line, the contents, pickup info, and a waiting list button for when we sell out. I haven't put up any photos yet, I'm shooting the box on Friday.",
+   "at": 1776267900000
+  },
+  {
+   "id": "m0134",
+   "sender": "me",
+   "text": "actually lets do pickup at both shops. good excuse to get people into cobbanmere for a look",
+   "at": 1776270600000
+  },
+  {
+   "id": "m0135",
+   "sender": "a_lark",
+   "text": "Okay, I'll change it to both. Thea, will Cobbanmere be in a state where people can walk in by May 9? Even a table by the door would do.",
+   "at": 1776271950000
+  },
+  {
+   "id": "m0136",
+   "sender": "a_thea",
+   "text": "The floor will be torn up but the front room might be okay. Let me ask Brannoway what the schedule looks like that week before we promise anything.",
+   "at": 1776273300000
+  },
+  {
+   "id": "m0137",
+   "sender": "a_rhea",
+   "text": "If we do Cobbanmere pickup I'd need two people there both days. I can borrow from Marlstead's Saturday crew, it's tight but doable.",
+   "at": 1776274650000
+  },
+  {
+   "id": "m0138",
+   "sender": "a_corin",
+   "text": "Van schedule is sorted with Pondrel. First delivery is this coming Monday. The van will do Pondrel first and then Velloway, so the driver leaves Marlstead at 5:50. Pondrel's buyer will text me the door code on Sunday night.",
+   "at": 1776330000000
+  },
+  {
+   "id": "m0139",
+   "sender": "a_rhea",
+   "text": "That means the new driver won't be ready in time for Monday. Corin, can you cover the first week or do you want me to ask the Saturday driver if she wants extra mornings?",
+   "at": 1776332571429
+  },
+  {
+   "id": "m0140",
+   "sender": "a_corin",
+   "text": "Ask her first. If she can't, I'll do it the first week myself, I'd like to see how their back door works anyway.",
+   "at": 1776333857143
+  },
+  {
+   "id": "m0141",
+   "sender": "a_idris",
+   "text": "April and May cash picture, as promised. Numbers rounded.\n\n1. Coming in\n- Marlstead counter: about $58,000 a month, steady.\n- Wholesale: Velloway about $3,900 a month, Pondrel about $8,000 a month at the signed volume, starting late April.\n- Mother's Day boxes: up to about $9,700 if we sell out at the current price.\n- Bank construction draws: second draw expected at rough in, third at final.\n\n2. Going out\n- Brannoway: deposit paid, next payment at rough in, roughly $31,000.\n- Hestwell: the $14,400 balance is due on delivery, which is the big one in May.\n- Payroll goes up as Cobbanmere staff start training at Marlstead, about $9,000 extra over the two weeks before opening.\n- Butter, flour, eggs all up, about $1,400 a month more than last spring at current volume.\n\n3. The tight spot\n- The week the oven lands is the tightest week: Hestwell, payroll, Brannoway all land within about ten days of each other.\n- If Pondrel pays on time, their first payment arrives in the middle of May, after most of that.\n\n4. What I'd do\n- Nothing drastic. Hold off on any new spending that isn't on the build list until the oven is paid. That includes ads, Lark, sorry.\n\nI'll update this weekly.",
+   "at": 1776335142857
+  },
+  {
+   "id": "m0142",
+   "sender": "a_thea",
+   "text": "Small correction on the Hestwell number: it's $12,700 on delivery, not $14,400. They knocked $1,700 off because the unit we're getting was their trade show floor model, there's a scuff on the side panel. The revised invoice is in the shared folder.",
+   "at": 1776336428571
+  },
+  {
+   "id": "m0143",
+   "sender": "a_idris",
+   "text": "You're right, I was working from the original. Updated in the tracker. That helps the tight week a little. Thea, if anything else on the Hestwell side gets revised, can you drop the new invoice in the folder the same day?",
+   "at": 1776337714286
+  },
+  {
+   "id": "m0144",
+   "sender": "a_lark",
+   "text": "No apology needed Idris, I wasn't going to spend before the date anyway. I'll keep building the creative so it's ready the day we get the go, filming the build costs nothing but my time.",
+   "at": 1776340285714
+  },
+  {
+   "id": "m0145",
+   "sender": "a_lark",
+   "text": "Last piece for the Mother's Day page: on the Sunday itself, what time should pickup end? We're open until 2 that day.",
+   "at": 1776341571429
+  },
+  {
+   "id": "m0146",
+   "sender": "me",
+   "text": "1pm",
+   "at": 1776342857143
+  },
+  {
+   "id": "m0147",
+   "sender": "a_lark",
+   "text": "Got it, I'll put that on the page and in the confirmation email. I'll also add a line saying orders not picked up by then go to the staff room, which is harsh but people do read it and show up.",
+   "at": 1776344142857
+  },
+  {
+   "id": "m0148",
+   "sender": "a_corin",
+   "text": "Butter heads up. Corvane Dairy called this morning: they're putting butter up $0.40 a pound from May 1 for all their wholesale accounts. At our volume that's about $310 a month more, and it lands right when the boxes and Pondrel both ramp up. I asked if a 3 month price lock is possible, they're checking.",
+   "at": 1776345428571
+  },
+  {
+   "id": "m0149",
+   "sender": "a_idris",
+   "text": "Ouch. That pushes butter past a third of the croissant cost. I'll rerun the box and the Pondrel margins with the new butter price before anyone commits to anything else.",
+   "at": 1776348000000
+  },
+  {
+   "id": "m0150",
+   "sender": "a_lark",
+   "text": "Opening idea: what if we do a preview evening before opening for a dozen local food accounts on Instagram? Free pastries, they post, we get the first wave of attention before the doors open.",
+   "at": 1776349285714
+  },
+  {
+   "id": "m0151",
+   "sender": "a_rhea",
+   "text": "I'd like a soft open before the real opening, but for a different reason: two days where only friends, family and neighbors come in, so the new counter team can practice on real customers and real cash before the line shows up. Every new hire works at least one shift. It's how we caught all the register problems at Marlstead.",
+   "at": 1776350571429
+  },
+  {
+   "id": "m0152",
+   "sender": "me",
+   "text": "like both ideas. lets see where the date lands first",
+   "at": 1776351857143
+  },
+  {
+   "id": "m0153",
+   "sender": "a_thea",
+   "text": "Called Ploverton about the mixer. They wouldn't tell me the reserve, only that it's \"reasonable\". The bid is at $2,400 now. It does come with the bowl guard and the dough hook, the paddle is missing.",
+   "at": 1776353142857
+  },
+  {
+   "id": "m0154",
+   "sender": "a_corin",
+   "text": "Pondrel's buyer just asked whether we can add a savory item on weekends, maybe the ham and gruyère croissant. I said I'd check with you. It's more labor than a plain croissant, I'd want a higher price.",
+   "at": 1776355714286
+  },
+  {
+   "id": "m0155",
+   "sender": "me",
+   "text": "price it and send it. dont need me for that",
+   "at": 1776357000000
+  },
+  {
+   "id": "m0156",
+   "sender": "a_corin",
+   "text": "Will do. I'll price it off the plain croissant plus the ham and cheese and the extra shaping time, then round it up. I'll send it to their buyer tonight so they can put it on their weekend board.",
+   "at": 1776358285714
+  },
+  {
+   "id": "m0157",
+   "sender": "a_idris",
+   "text": "Lark, before you print anything for the Marigale Box, I'll have the butter-adjusted cost tomorrow. The box may need to move a little.",
+   "at": 1776359571429
+  },
+  {
+   "id": "m0158",
+   "sender": "a_lark",
+   "text": "Noted, I'll hold the price on the page as a placeholder. The page isn't public yet anyway, only the people with the preview link can see it, so nothing is promised to customers until we flip it on.",
+   "at": 1776360857143
+  },
+  {
+   "id": "m0159",
+   "sender": "a_thea",
+   "text": "Hestwell sent the written ship date, and it isn't good. Details:\n\n1. The oven\n- Ships May 6, arrives about May 11. They blamed a back order on the steam generators.\n- Install and commissioning take two days, and the Hestwell tech is only available May 13 and 14.\n\n2. The build\n- Brannoway can't finish the counter and tile until the oven's in place, because the oven goes in through the front and the counter blocks the path.\n- Plan review still hasn't sent the final approval. I'm told next week.\n\n3. What that means for opening\n- Oven running May 14 at the earliest. Corin wants a week of test bakes on it before we sell anything from it, which I agree with.\n- Final health inspection can only be booked once all the equipment is installed. They're booking about 7 to 10 days out right now.\n- Realistically, May 16 is gone. The first Saturday I'd feel good about is two weeks later.\n\n4. Options\n- Open May 23 and accept that the first week runs on very little testing.\n- Open the Saturday after that and do it properly.\n\nMy recommendation is the later one. A bad first week in a new neighborhood costs more than two weeks of rent.",
+   "at": 1776416400000
+  },
+  {
+   "id": "m0160",
+   "sender": "a_corin",
+   "text": "Agree with Thea. I want a full week of bakes on that oven before a single croissant goes in the case. Every deck runs differently and I'd like to learn this one before customers do.",
+   "at": 1776418560000
+  },
+  {
+   "id": "m0161",
+   "sender": "me",
+   "text": "ok. opening is saturday may 30. tell everyone who needs to know",
+   "at": 1776419640000
+  },
+  {
+   "id": "m0162",
+   "sender": "a_rhea",
+   "text": "Okay, I'll push training start back two weeks and tell the lead candidate, it actually helps her with her notice. I'll redo the training calendar so the bakers overlap with Corin for at least five shifts each.",
+   "at": 1776420720000
+  },
+  {
+   "id": "m0163",
+   "sender": "a_lark",
+   "text": "Updating the Cobbanmere page and the register cards that say May. Ads plan stays on hold as agreed. The register cards just say \"opening this spring\" from now on, so they never go out of date again.",
+   "at": 1776421800000
+  },
+  {
+   "id": "m0164",
+   "sender": "a_corin",
+   "text": "Once the Hestwell is in, I'll run the test bakes myself before anyone else touches it. Croissants, loaves, the knots, a tray of every rack position on every deck, and I'll write down where it runs hot so the new team has a map from day one.",
+   "at": 1776422880000
+  },
+  {
+   "id": "m0165",
+   "sender": "a_thea",
+   "text": "Brannoway is fine with the new date, they'd rather have the slack. They asked if we still want them to keep the front room usable for May 9.",
+   "at": 1776425040000
+  },
+  {
+   "id": "m0166",
+   "sender": "me",
+   "text": "hmm. lets talk about that monday",
+   "at": 1776426120000
+  },
+  {
+   "id": "m0167",
+   "sender": "a_rhea",
+   "text": "The lead candidate said yes. She starts training at Marlstead on May 18, as agreed with the hotel. She asked to spend her first week on bread with Corin before touching pastry, which I think is a good sign.",
+   "at": 1776427200000
+  },
+  {
+   "id": "m0168",
+   "sender": "me",
+   "text": "great news. welcome her properly",
+   "at": 1776428280000
+  },
+  {
+   "id": "m0169",
+   "sender": "a_rhea",
+   "text": "Will do, I'll set her up with an apron, a key and a schedule before her first day. I'll also put together a one page sheet on how Cobbanmere will run, so she can see the plan before she's asked to lead it.",
+   "at": 1776429360000
+  },
+  {
+   "id": "m0170",
+   "sender": "me",
+   "text": "lark take over ordering the mothers day boxes from idris. youre doing the art anyway, easier if the same person talks to tindlecraft",
+   "at": 1776431520000
+  },
+  {
+   "id": "m0171",
+   "sender": "a_lark",
+   "text": "Sure. Idris, can you forward me the Tindlecraft quote and anything they've said about timing? I'll also ask them for a printed sample before the full run, a box that looks wrong in person is worse than no box.",
+   "at": 1776432600000
+  },
+  {
+   "id": "m0172",
+   "sender": "a_idris",
+   "text": "Forwarded. Their quote is for 200 printed boxes at $3.90 each with inserts, ribbon is separate. Their art deadline is still April 20. All yours.",
+   "at": 1776433680000
+  },
+  {
+   "id": "m0173",
+   "sender": "a_lark",
+   "text": "Got it, I'll send them art Monday morning. The design is basically done, I'm only waiting on the final photo crop for the insert card. I'll send the art and the insert in one go so they can quote both.",
+   "at": 1776434760000
+  },
+  {
+   "id": "m0174",
+   "sender": "a_idris",
+   "text": "Payroll note: new hires go into the payroll system as soon as they sign, even if they're training at Marlstead, so their hours land on the right shop from the first day. I'll set up Cobbanmere as its own location in the system this weekend so the costs don't blur together.",
+   "at": 1776435840000
+  },
+  {
+   "id": "m0175",
+   "sender": "a_idris",
+   "text": "Butter-adjusted box cost: with Corvane's May price the box costs about $33.40 to make, up $1.20. At the current price we keep about 38%. It's okay. I'd leave the price alone unless something else moves.",
+   "at": 1776438000000
+  },
+  {
+   "id": "m0176",
+   "sender": "a_lark",
+   "text": "Someone asked on Instagram whether we'll deliver Mother's Day boxes. A few people have. Is that something we'd do?",
+   "at": 1776439080000
+  },
+  {
+   "id": "m0177",
+   "sender": "a_corin",
+   "text": "Production would hate it. Saturday is already the heaviest day and I'd need the van for regular wholesale on Saturday morning.",
+   "at": 1776440160000
+  },
+  {
+   "id": "m0178",
+   "sender": "a_rhea",
+   "text": "I could find a driver for Sunday morning only, a few hours. It's not impossible. It would mean a different person in our van on our busiest weekend, though, which makes me a bit nervous.",
+   "at": 1776441240000
+  },
+  {
+   "id": "m0179",
+   "sender": "me",
+   "text": "park it. not deciding that today",
+   "at": 1776442320000
+  },
+  {
+   "id": "m0180",
+   "sender": "a_corin",
+   "text": "Pondrel is happy with the ham and gruyère croissant at $3.40 on weekends, starting the second weekend. Writing it into their standing order.",
+   "at": 1776444480000
+  },
+  {
+   "id": "m0181",
+   "sender": "a_thea",
+   "text": "Ploverton auction closes today at 4. The mixer is at $2,750. Do you want me to bid or not?",
+   "at": 1776445560000
+  },
+  {
+   "id": "m0182",
+   "sender": "me",
+   "text": "in a meeting, cant think about it right now",
+   "at": 1776446640000
+  },
+  {
+   "id": "m0183",
+   "sender": "a_thea",
+   "text": "No problem. I won't bid without a yes from you. If it goes, there will be others, auctions like Ploverton run every few weeks and restaurant mixers turn up at most of them.",
+   "at": 1776447720000
+  },
+  {
+   "id": "m0184",
+   "sender": "a_corin",
+   "text": "Saturday at Marlstead: the middle deck threw the same error at 7:40. The repair company says it's the control board and it needs a part, three to five days. We're running on two decks this weekend, so I've cut the white sandwich loaf for today.",
+   "at": 1776502800000
+  },
+  {
+   "id": "m0185",
+   "sender": "a_idris",
+   "text": "Logging it. That's the third repair call since February on that oven. When the bill comes I'll put the year's total in front of you.",
+   "at": 1776513600000
+  },
+  {
+   "id": "m0186",
+   "sender": "a_lark",
+   "text": "Shot the Marigale Box today with a sample Corin packed: tart, the lemon cake, six knots, the jam. It looks great in natural light. Photos edited by Monday.",
+   "at": 1776519000000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_rhea",
+   "text": "Saturday driver said yes to the extra mornings next week, so Pondrel's first week is covered. Corin, you're off the hook for Monday.",
+   "at": 1776524400000
+  },
+  {
+   "id": "m0188",
+   "sender": "a_corin",
+   "text": "Good, I'll ride along on the first one anyway to meet their opener. Better to learn their back door, their parking and where they want the trays stacked with me there, before the driver does it alone.",
+   "at": 1776529800000
+  },
+  {
+   "id": "m0189",
+   "sender": "me",
+   "text": "monday. brannoway thing from friday: can the front room at cobbanmere work for pickup on may 9 or not",
+   "at": 1776675600000
+  },
+  {
+   "id": "m0190",
+   "sender": "a_thea",
+   "text": "Asking their foreman this morning when he's on site. I'll have a real answer by tomorrow, I don't want to guess. I'll also ask the city directly what we're allowed to do in the space before final inspection.",
+   "at": 1776678776471
+  },
+  {
+   "id": "m0191",
+   "sender": "a_corin",
+   "text": "Van's back, Pondrel and Velloway both done, no complaints. Their opener was waiting at the back door with the lights on. The Saturday driver knows the route now.",
+   "at": 1776680364706
+  },
+  {
+   "id": "m0192",
+   "sender": "a_rhea",
+   "text": "Driver applications so far: five, two worth calling. One drives for a produce company and is used to 4 a.m. starts. I'm calling both today.",
+   "at": 1776681952941
+  },
+  {
+   "id": "m0193",
+   "sender": "me",
+   "text": "corin take the driver hire from here. theyll report to you and you know what the route needs better than anyone",
+   "at": 1776683541176
+  },
+  {
+   "id": "m0194",
+   "sender": "a_corin",
+   "text": "Okay, I've got it. Rhea, can you send me the two you liked and your notes? I'll do the calls this afternoon.",
+   "at": 1776685129412
+  },
+  {
+   "id": "m0195",
+   "sender": "a_rhea",
+   "text": "Sent, with my notes on both. The produce driver is the stronger one. All yours. I'll keep the posting up for another week in case neither works out, and forward anyone new who applies to you directly.",
+   "at": 1776688305882
+  },
+  {
+   "id": "m0196",
+   "sender": "a_lark",
+   "text": "Marigale Box page is live as of 7 this morning, photos and all. 11 orders in the first two hours with no promotion at all, just the post on our Instagram.",
+   "at": 1776689894118
+  },
+  {
+   "id": "m0197",
+   "sender": "a_idris",
+   "text": "That's a good start. I'll reconcile the box orders daily against Square so the count on the page never drifts from what we've actually been paid for.",
+   "at": 1776691482353
+  },
+  {
+   "id": "m0198",
+   "sender": "a_lark",
+   "text": "For the page's fine print: preorders close Wednesday May 6 at 8pm, or when we hit the cap, whichever comes first. That gives people a full weekend after payday.",
+   "at": 1776693070588
+  },
+  {
+   "id": "m0199",
+   "sender": "a_corin",
+   "text": "That cutoff is later than I'd like, I'll come back to it once I've done the ordering math for the weekend. Butter, cream and eggs all need lead time from different suppliers, so it's a real constraint, not me being fussy.",
+   "at": 1776694658824
+  },
+  {
+   "id": "m0200",
+   "sender": "a_corin",
+   "text": "Something on the wholesale side. I dropped a sample box at Tuftmoor Coffee Bar on my way back this morning, the place by the train station that keeps running out of pastries by noon. Their manager took it to the back without saying much. I'll follow up later in the week.",
+   "at": 1776697835294
+  },
+  {
+   "id": "m0201",
+   "sender": "a_thea",
+   "text": "Plan review came back approved with two comments, both already handled in Brannoway's drawings. Demo starts tomorrow at 7. They'll have a dumpster out front for about a week.",
+   "at": 1776699423529
+  },
+  {
+   "id": "m0202",
+   "sender": "me",
+   "text": "finally",
+   "at": 1776701011765
+  },
+  {
+   "id": "m0203",
+   "sender": "a_lark",
+   "text": "I'll film demo day tomorrow for the opening videos. A wall coming down at 7 a.m. is exactly the kind of mess people like watching.",
+   "at": 1776702600000
+  },
+  {
+   "id": "m0204",
+   "sender": "a_idris",
+   "text": "Once demo is underway I'll ask the bank about the timing of the second draw, so it lines up with the rough in payment.",
+   "at": 1776704188235
+  },
+  {
+   "id": "m0205",
+   "sender": "a_rhea",
+   "text": "Marlstead counter backfill: I've offered the April 25 vacancy to one of the Cobbanmere applicants who lives two blocks from Marlstead. She can start May 1 after a trial shift.",
+   "at": 1776707364706
+  },
+  {
+   "id": "m0206",
+   "sender": "a_corin",
+   "text": "Pondrel's buyer emailed this morning. Now that they've seen the volume, they'd like croissants at $1.85 instead of what's on the sheet, and they said a cafe they know pays that elsewhere. Everything else they're happy with. What do you want me to say?",
+   "at": 1776762000000
+  },
+  {
+   "id": "m0207",
+   "sender": "me",
+   "text": "no. 2.10 stands, thats our wholesale price for everyone. tell them nicely",
+   "at": 1776765000000
+  },
+  {
+   "id": "m0208",
+   "sender": "a_corin",
+   "text": "Will do. I'll tell them our price includes 6 a.m. delivery and the dark bake they asked for, which most bakeries won't do.",
+   "at": 1776766500000
+  },
+  {
+   "id": "m0209",
+   "sender": "a_thea",
+   "text": "Demo started. They opened the floor by the back door: the drain is cracked as feared, but only the top section. Brannoway says it fits inside the $1,500 allowance. Good news for once.",
+   "at": 1776768000000
+  },
+  {
+   "id": "m0210",
+   "sender": "a_idris",
+   "text": "Good, no change order then. I'll leave the allowance line as is until they invoice it. If the final bill on the drain comes in under, the rest stays in the build budget as room for whatever turns up next.",
+   "at": 1776769500000
+  },
+  {
+   "id": "m0211",
+   "sender": "a_lark",
+   "text": "Price feedback on the Marigale Box after a day live. 23 orders so far, but I've had 9 messages saying $54 feels high, and the box from the deli on the corner is $45. I'd like to try $49. People who already paid $54 would get the difference back.",
+   "at": 1776771000000
+  },
+  {
+   "id": "m0212",
+   "sender": "a_idris",
+   "text": "$49 is below where I'm comfortable. With the May butter price the box costs $33.40 to make. At $49 we keep 32%, and that's before the boxes we give away for mistakes. If it has to come down, $52 is my floor, that's 36%.",
+   "at": 1776774000000
+  },
+  {
+   "id": "m0213",
+   "sender": "me",
+   "text": "$52, final. refund the difference to everyone who paid 54",
+   "at": 1776775500000
+  },
+  {
+   "id": "m0214",
+   "sender": "a_lark",
+   "text": "Changing the page now and refunding the 23 who paid more. That's $46 back in total, I'll do it through Square so it shows on their card by Friday.",
+   "at": 1776777000000
+  },
+  {
+   "id": "m0215",
+   "sender": "a_idris",
+   "text": "I'll note the refunds against the box line so the reconciliation stays clean. Lark, please send me the list of the refunded order numbers once you're done so I can tick them off against Square.",
+   "at": 1776778500000
+  },
+  {
+   "id": "m0216",
+   "sender": "a_rhea",
+   "text": "Counter hiring problem. I made offers to the two best Cobbanmere counter candidates last week and both turned it down for jobs paying more. The coffee shops around Cobbanmere are paying $19 or more now. I'd like to move counter pay at Cobbanmere to $19.25 so the posting stands out, and tell the rest of the candidates the new rate.",
+   "at": 1776780000000
+  },
+  {
+   "id": "m0217",
+   "sender": "me",
+   "text": "yes do it",
+   "at": 1776783000000
+  },
+  {
+   "id": "m0218",
+   "sender": "a_rhea",
+   "text": "Updated. I'll go back to both who declined, one said she'd reconsider at that rate. I've also told the Marlstead counter team, so nobody hears about it secondhand and wonders why the new shop pays more.",
+   "at": 1776784500000
+  },
+  {
+   "id": "m0219",
+   "sender": "a_lark",
+   "text": "Lettercoil sent two sign designs. Option A is the wheat mark on the left and the name in a straight line, cream on dark green. Option B is the name in an arc over the door, gold on black, more old fashioned. Both are flat painted and inside the size limit. Proofs in the shared folder.",
+   "at": 1776786000000
+  },
+  {
+   "id": "m0220",
+   "sender": "me",
+   "text": "both good. let me sit with them",
+   "at": 1776787500000
+  },
+  {
+   "id": "m0221",
+   "sender": "a_thea",
+   "text": "Rough in starts Thursday if demo finishes on time. The electrician wants the oven's spec sheet to size the new circuit, so I've sent him Hestwell's.",
+   "at": 1776789000000
+  },
+  {
+   "id": "m0222",
+   "sender": "a_corin",
+   "text": "Tuftmoor follow up: still nothing back. I'll give it until Friday and try once more.",
+   "at": 1776792000000
+  },
+  {
+   "id": "m0223",
+   "sender": "a_thea",
+   "text": "The property manager for the building asked for the sign proofs before anything gets ordered. She also reminded me that any work on the facade has to happen outside the dentist's hours, so the sign install will be a Saturday whatever the design turns out to be.",
+   "at": 1776793500000
+  },
+  {
+   "id": "m0224",
+   "sender": "a_thea",
+   "text": "Answer on the front room. Brannoway's foreman says the floor will be torn up May 9 and the counter won't be in. The bigger problem is the city: we can't hand food to the public from the space until we have the certificate of occupancy, and that's tied to the final inspection. So pickup at Cobbanmere on May 9 is a no from me.",
+   "at": 1776848400000
+  },
+  {
+   "id": "m0225",
+   "sender": "me",
+   "text": "fine. marlstead only for pickup, like it was. lark fix the page",
+   "at": 1776852900000
+  },
+  {
+   "id": "m0226",
+   "sender": "a_lark",
+   "text": "Fixed, and I've emailed the 6 people who chose Cobbanmere at checkout so far to tell them it's Marlstead now. Apologies to Rhea for the borrowed staff idea.",
+   "at": 1776855150000
+  },
+  {
+   "id": "m0227",
+   "sender": "a_rhea",
+   "text": "No harm done, I hadn't moved anyone yet. That actually makes the Saturday schedule simpler, everyone stays in one building and the box pickup team can share the back room with packing.",
+   "at": 1776857400000
+  },
+  {
+   "id": "m0228",
+   "sender": "a_corin",
+   "text": "Pondrel update, three mornings in.\n\n1. How it's going\n- All three deliveries on time. The van leaves Marlstead at 5:50, Pondrel signs at about 6:20, Velloway right after.\n- Their opener sent a photo of the full case on the first morning. They're happy with the darker bake.\n\n2. The price question\n- I told their buyer our croissant price stays. She took it fine. I think she had to ask.\n\n3. Volume change\n- Croissants are selling out by 10 at Pondrel. Their buyer wants to go to 80 croissants a day from Monday April 27, everything else stays the same.\n- That's 20 more laminated pieces every morning. Marlstead can do it, but it means our early shift starts 30 minutes earlier until Cobbanmere's oven is running.\n\n4. Production\n- Our lamination room is now the bottleneck, not the oven. I'd like one more sheeter day a week, which means one more early baker shift at Marlstead. Rhea, can we talk about that?\n\n5. Weekend croissant\n- The ham and gruyère starts this Saturday at Pondrel. 18 to start.\n\nOverall it's the best wholesale account we've had.",
+   "at": 1776859650000
+  },
+  {
+   "id": "m0229",
+   "sender": "a_rhea",
+   "text": "Yes, let's talk. I think one of the Cobbanmere bakers could start a few weeks early at Marlstead and cover that extra shift. That would also give them more time to learn our recipes.",
+   "at": 1776861900000
+  },
+  {
+   "id": "m0230",
+   "sender": "a_idris",
+   "text": "For the extra croissants, at the agreed price and today's butter cost we still keep a little over 50% on each one. Good account.",
+   "at": 1776866400000
+  },
+  {
+   "id": "m0231",
+   "sender": "a_lark",
+   "text": "Preorder report, two days after the price change.\n\n1. Orders\n- 71 Marigale Boxes sold so far.\n- 8 were from people who'd never ordered from us before, judging by email.\n- Saturday pickup is running about two to one over Sunday.\n\n2. Where they come from\n- Instagram post: about 40%.\n- Our email list: about 35%.\n- Word of mouth and walk ins asking at the counter: the rest.\n\n3. What people ask\n- Whether they can add a second tart. I've said no, one box per order, it keeps things simple.\n- Whether there's a gluten free version. No, and I've said so politely.\n- Delivery. Still getting asked. I'm answering that pickup is the only option for now.\n\n4. Next\n- I'll send one email to the list on Monday and one more the week of Mother's Day if we're under the cap.\n- If we sell out early, I'll put up the waiting list so we know how many we turned away for next year.\n\nI'll keep the count on the page live as planned.",
+   "at": 1776868650000
+  },
+  {
+   "id": "m0232",
+   "sender": "me",
+   "text": "good stuff lark",
+   "at": 1776870900000
+  },
+  {
+   "id": "m0233",
+   "sender": "a_thea",
+   "text": "Rough in is on for Thursday. Plumber and electrician both confirmed. I'll be there at 7 to let them in and stay for the inspector, who usually comes in the afternoon on rough in days.",
+   "at": 1776873150000
+  },
+  {
+   "id": "m0234",
+   "sender": "a_rhea",
+   "text": "Small one: the lead baker asked whether she can bring her own knives and a scale she trusts. I said yes to the knives and that we'd talk about the scale, since Corin likes every station on the same model.",
+   "at": 1776875400000
+  },
+  {
+   "id": "m0235",
+   "sender": "a_corin",
+   "text": "Tuftmoor called back finally, at least to say they got the box. The manager said the owner tastes everything and he's away till the end of the month. So, waiting.",
+   "at": 1776879900000
+  },
+  {
+   "id": "m0236",
+   "sender": "a_corin",
+   "text": "Ordering math for the Mother's Day weekend is done. Corvane needs butter orders 4 days before delivery, and I want delivery on Friday so the knots can be laminated Friday night. That means I need the final count by Tuesday night at the latest, not Wednesday. Can we move the preorder close?",
+   "at": 1776934800000
+  },
+  {
+   "id": "m0237",
+   "sender": "me",
+   "text": "ok tues the 5th then. lark change it",
+   "at": 1776938953846
+  },
+  {
+   "id": "m0238",
+   "sender": "a_lark",
+   "text": "Changed on the page and in the order confirmation email. Nobody has complained yet, but I'll add a line to the next newsletter. Everyone who already ordered gets a short note so the change doesn't surprise anyone.",
+   "at": 1776941030769
+  },
+  {
+   "id": "m0239",
+   "sender": "a_idris",
+   "text": "Weekly cash update, a bit early because something moved.\n\n1. Good\n- Pondrel's volume increase adds about $1,300 a month.\n- Marigale Box sales are at about $3,700 after refunds.\n- The floor drain came in under the allowance.\n\n2. Not good\n- The Marlstead oven repair bill came in at $1,180, the third this year. The year's total on that oven is now $2,960.\n- Corvane's butter increase starts May 1, about $310 a month as Corin said.\n- Payroll for Cobbanmere training starts earlier because one baker is coming in early to cover Pondrel's extra croissants.\n\n3. The squeeze\n- The tight week is still the week the oven arrives. Hestwell's balance, Brannoway's rough in payment and the extra payroll land within about ten days.\n- The bank says the second draw takes 5 to 7 business days after the inspector's rough in visit.\n\n4. What I'd change\n- Lark's opening ads are the one big discretionary line before the opening. I'd like to cut that plan to about two thirds of its size. The first weeks in a new neighborhood are mostly walk-ins and word of mouth anyway.\n\nNothing else needs to change.",
+   "at": 1776943107692
+  },
+  {
+   "id": "m0240",
+   "sender": "a_lark",
+   "text": "I'd rather not lose a third of it, but I understand the timing. If it has to shrink, the printed flyers and Nextdoor are what I'd cut first and keep most of the Instagram money.",
+   "at": 1776945184615
+  },
+  {
+   "id": "m0241",
+   "sender": "me",
+   "text": "cut lark's opening ads to $1,600. oven gets paid first. lark keep the instagram part",
+   "at": 1776947261538
+  },
+  {
+   "id": "m0242",
+   "sender": "a_lark",
+   "text": "Okay. I'll redo the split and post it once I've rebuilt the plan. I'll keep the videos, they cost nothing but my time, and move the paid part closer to opening day where it works hardest.",
+   "at": 1776951415385
+  },
+  {
+   "id": "m0243",
+   "sender": "a_thea",
+   "text": "Rough in happened. The inspector signed the plumbing, the electrical inspection is Monday. The new circuit for the oven is in. Brannoway's foreman says the walls can close up as soon as the electrical passes.",
+   "at": 1776953492308
+  },
+  {
+   "id": "m0244",
+   "sender": "a_idris",
+   "text": "Good, that triggers Brannoway's next payment. I'll ask the bank to start the second draw today. If the bank is slow I can cover the payment for a week from operating cash, but I'd rather not.",
+   "at": 1776955569231
+  },
+  {
+   "id": "m0245",
+   "sender": "a_rhea",
+   "text": "Counter update: one of the two who declined came back and accepted at the new rate. Posting is up for the rest of the counter team now with the new pay, still no hours in it.",
+   "at": 1776957646154
+  },
+  {
+   "id": "m0246",
+   "sender": "a_corin",
+   "text": "Driver hire: I called both of Rhea's picks. The produce driver did a ride along with me this morning and he's great. I'd like to offer him the job starting Monday.",
+   "at": 1776959723077
+  },
+  {
+   "id": "m0247",
+   "sender": "me",
+   "text": "do it",
+   "at": 1776963876923
+  },
+  {
+   "id": "m0248",
+   "sender": "a_corin",
+   "text": "Offer sent. He starts Monday, which takes the Saturday driver off the early Pondrel run.",
+   "at": 1776965953846
+  },
+  {
+   "id": "m0249",
+   "sender": "a_rhea",
+   "text": "Hiring status for Cobbanmere, so you have the whole picture.\n\n1. Lead baker\n- Hired, starts training at Marlstead on May 18.\n\n2. Bakers\n- Two offers out to laminating bakers, one accepted, one deciding by Monday.\n- One of them will start early at Marlstead to cover the extra sheeter day Corin asked for.\n- One spot still open. I have two more people for trial shifts next week.\n\n3. Counter\n- One hire at the new rate.\n- Posting up since yesterday, 19 applications overnight. The higher rate made a big difference.\n- Trial shifts on the next two Saturdays at Marlstead.\n\n4. Schedules\n- I can't finish the Cobbanmere schedule until we pick the opening hours. I have two versions drafted, one for 6 to 2 and one for 7 to 3.\n\n5. Soft open\n- If we do the friends and family days, I'd put them on the Thursday and Friday before opening, with every new hire on at least one shift.\n\nThe one thing I need from you is hours.",
+   "at": 1777021200000
+  },
+  {
+   "id": "m0250",
+   "sender": "a_corin",
+   "text": "For hours, my vote is 6 to 2. Cobbanmere is next to the bus line into downtown and people want coffee and a croissant before 7. We'd catch commuters Marlstead never sees.",
+   "at": 1777026600000
+  },
+  {
+   "id": "m0251",
+   "sender": "a_lark",
+   "text": "I'd go 7 to 3, same as Marlstead. One set of hours on the website, the Google listings and every flyer is simpler for customers.",
+   "at": 1777029300000
+  },
+  {
+   "id": "m0252",
+   "sender": "me",
+   "text": "both good points. still thinking",
+   "at": 1777032000000
+  },
+  {
+   "id": "m0253",
+   "sender": "a_thea",
+   "text": "The Google postcard arrived at Cobbanmere this morning. Listing verified, Lark's photos and description are up. I've set it to \"opening soon\" with no date for now.",
+   "at": 1777034700000
+  },
+  {
+   "id": "m0254",
+   "sender": "a_lark",
+   "text": "That was quick, thanks Thea. I'll point the Cobbanmere page at the listing now, and once the old sandwich shop entry is gone our photos should show up first when someone searches the street name.",
+   "at": 1777037400000
+  },
+  {
+   "id": "m0255",
+   "sender": "a_idris",
+   "text": "Insurance for Cobbanmere: our current insurer will add the new shop to the same policy for about $190 a month, with the walk-in covered for spoilage. I'll have it active from the day the oven arrives, since that's the first thing in there worth stealing.",
+   "at": 1777042800000
+  },
+  {
+   "id": "m0256",
+   "sender": "a_idris",
+   "text": "Vantrell's quote for a second van came in. I'll put the two options side by side for you next week once I've compared them with our current lease.",
+   "at": 1777045500000
+  },
+  {
+   "id": "m0257",
+   "sender": "me",
+   "text": "ok",
+   "at": 1777048200000
+  },
+  {
+   "id": "m0258",
+   "sender": "a_corin",
+   "text": "Pondrel signed off on the bigger croissant order in writing, so it's official from Monday. I've updated the production sheet and told the early shift, they'll start shaping 30 minutes sooner from next week.",
+   "at": 1777050900000
+  },
+  {
+   "id": "m0259",
+   "sender": "a_lark",
+   "text": "Saturday counter rush again. 14 Marigale Boxes sold in person today on top of online, people want to see the box before paying. Count is at 112.",
+   "at": 1777107600000
+  },
+  {
+   "id": "m0260",
+   "sender": "a_corin",
+   "text": "Weekend ham and gruyère went out to Pondrel this morning. They say all 18 sold before 9. Their buyer wants to talk about more of them, but I'd like two more weekends of numbers before we change the count.",
+   "at": 1777121100000
+  },
+  {
+   "id": "m0261",
+   "sender": "a_rhea",
+   "text": "Counter trial shifts this morning: two out of three were good, one stood frozen at the register for most of the rush. Making offers to the two.",
+   "at": 1777127850000
+  },
+  {
+   "id": "m0262",
+   "sender": "a_thea",
+   "text": "Brannoway's crew worked Saturday to catch up on demo. The front room is cleared. It looks twice as big empty.",
+   "at": 1777134600000
+  },
+  {
+   "id": "m0263",
+   "sender": "me",
+   "text": "new week. two weeks to mothers day. go",
+   "at": 1777280400000
+  },
+  {
+   "id": "m0264",
+   "sender": "a_thea",
+   "text": "Cobbanmere progress, end of week two of construction.\n\n1. Done\n- Demo finished Saturday. The front room is open down to the slab, back room down to the old tile.\n- Plumbing rough in passed last Thursday. The floor drain fix came in under the allowance.\n- New oven circuit is in. Electrical inspection is today at 1.\n\n2. This week\n- Brannoway templates the counter on Wednesday. The maple top takes about ten days from template.\n- Tile delivery Thursday. They'll lay the back room first, the front room waits until the oven is through the door.\n- Hand sinks and the three compartment sink get set Friday.\n\n3. The oven\n- Hestwell reconfirmed the ship date in writing this morning, no change. They'll call the day before delivery.\n- We need four people to walk it in on rollers. Brannoway will lend two, I'll need two of ours.\n\n4. Things I'm watching\n- The landlord still hasn't signed off on the sign. I sent Lettercoil's dimensions to the property manager twice. If I don't hear by Friday I'll go to the office in person.\n- The walk-in compressor started making a ticking noise on Saturday. A refrigeration tech is coming Wednesday.\n\n5. Money\n- Everything is on budget so far. Idris has the details.\n\nHappy to walk anyone through the space this week. It finally looks like something.",
+   "at": 1777283400000
+  },
+  {
+   "id": "m0265",
+   "sender": "a_idris",
+   "text": "Confirming Thea's money line: spent so far on the build, deposits included, is about 41% of the budget, with the oven balance and Brannoway's two big payments still to come. Nothing over any line yet.",
+   "at": 1777284900000
+  },
+  {
+   "id": "m0266",
+   "sender": "a_corin",
+   "text": "Pondrel's bigger order went out this morning with the new driver on his first day. He was early, which I'll take. Velloway got their usual.",
+   "at": 1777286400000
+  },
+  {
+   "id": "m0267",
+   "sender": "a_rhea",
+   "text": "First Cobbanmere baker started at Marlstead this morning on the extra sheeter shift. Corin says she's quick. Training notes are going into a shared doc so the lead has them on May 18.",
+   "at": 1777287900000
+  },
+  {
+   "id": "m0268",
+   "sender": "a_lark",
+   "text": "Rebuilt opening ads plan after Thursday's cut. Instagram and Facebook get $1,150, Google search gets $450 once the listing has a date on it. Nextdoor and the printed flyers are gone, we'll do a free window poster instead. Still nothing goes live before the opening is two weeks out.",
+   "at": 1777289400000
+  },
+  {
+   "id": "m0269",
+   "sender": "a_idris",
+   "text": "Thanks Lark. That's the line I'm least worried about now. If the opening weekend beats my forecast, I'd be happy to look at adding a little back for the second month.",
+   "at": 1777292400000
+  },
+  {
+   "id": "m0270",
+   "sender": "a_thea",
+   "text": "Electrical inspection passed. One note on the panel label, fixed on the spot. Brannoway is closing up the walls tomorrow, and the drywall crew comes in on Wednesday.",
+   "at": 1777293900000
+  },
+  {
+   "id": "m0271",
+   "sender": "a_lark",
+   "text": "First draft of the wholesale page is up on the preview link. Line sheet with photos, a form that goes to Corin's inbox, and a short note on how delivery works. No prices on the public page, those go out by email once Corin has talked to the cafe.",
+   "at": 1777295400000
+  },
+  {
+   "id": "m0272",
+   "sender": "a_corin",
+   "text": "Tuftmoor update: their owner is back. He liked the croissants, didn't love the loaves, and wants to talk in June \"once the summer menu is set.\" So no order yet, no terms discussed. I'll put a reminder in for June 1.",
+   "at": 1777296900000
+  },
+  {
+   "id": "m0273",
+   "sender": "me",
+   "text": "fine. dont chase them, pondrel is the priority",
+   "at": 1777298400000
+  },
+  {
+   "id": "m0274",
+   "sender": "a_lark",
+   "text": "Mother's Day count is at 139. One email to the list goes out this afternoon. At this rate we'll hit the cap before the close date.",
+   "at": 1777301400000
+  },
+  {
+   "id": "m0275",
+   "sender": "a_rhea",
+   "text": "If we sell out early, can I get the final count the morning after? I need it to set the Friday night and Saturday crews, every extra 20 boxes is roughly one more pair of hands.",
+   "at": 1777302900000
+  },
+  {
+   "id": "m0276",
+   "sender": "a_lark",
+   "text": "Yes, I'll post it here the moment the page flips to sold out. I'll also check the order list for doubles, a few people always order twice by accident and then email in a panic.",
+   "at": 1777304400000
+  },
+  {
+   "id": "m0277",
+   "sender": "a_idris",
+   "text": "Van options from Vantrell, side by side:\n- Short term, 6 months: higher monthly cost, no commitment, we can hand it back if Cobbanmere wholesale doesn't grow.\n- 3 year lease: about 30% cheaper a month, but we're locked in.\nGiven our current lease is up in July anyway, I'd take the short term now and decide on both vans together in July.",
+   "at": 1777305900000
+  },
+  {
+   "id": "m0278",
+   "sender": "me",
+   "text": "short term. agree",
+   "at": 1777307400000
+  },
+  {
+   "id": "m0279",
+   "sender": "a_idris",
+   "text": "I'll sign it today. Corin, it can be at Marlstead by next Monday. I'll add it to the insurance policy before it arrives, and I'll put the lease end date in the calendar so July doesn't sneak up on us.",
+   "at": 1777310400000
+  },
+  {
+   "id": "m0280",
+   "sender": "a_corin",
+   "text": "Perfect. Two vans from next Monday means Pondrel and Velloway can run separately if we ever need to.",
+   "at": 1777311900000
+  },
+  {
+   "id": "m0281",
+   "sender": "a_thea",
+   "text": "Refrigeration tech came early. The ticking was a loose fan blade on the walk-in condenser. Fixed for $140. Compressor itself is healthy.",
+   "at": 1777366800000
+  },
+  {
+   "id": "m0282",
+   "sender": "a_idris",
+   "text": "Logged against Cobbanmere repairs. Cheap one for once. The landlord's lease says repairs to the walk-in under $500 are ours, so this one isn't worth arguing about with them.",
+   "at": 1777369642105
+  },
+  {
+   "id": "m0283",
+   "sender": "a_thea",
+   "text": "Drywall is up in the back room, taping tomorrow. Brannoway's foreman says the paint goes on next Tuesday. I picked the same off white as Marlstead so the two shops feel like one family when people walk in.",
+   "at": 1777371063158
+  },
+  {
+   "id": "m0284",
+   "sender": "a_rhea",
+   "text": "Marlstead schedule for Mother's Day weekend is drafted. Friday night: Corin plus three on lamination and tarts. Saturday: full counter crew plus two people just for box pickup. Sunday: lighter, pickups in the morning. I'll adjust once the final count is in.",
+   "at": 1777372484211
+  },
+  {
+   "id": "m0285",
+   "sender": "a_corin",
+   "text": "Looks right. I'd add one more person Saturday from 5 to 9 to help pack while the counter opens. Packing and the counter can't share hands that morning, the first slots start the moment we open.",
+   "at": 1777373905263
+  },
+  {
+   "id": "m0286",
+   "sender": "a_rhea",
+   "text": "Added. That's the new Marlstead counter hire, she starts May 1 so it'll be her second shift. Good way to learn. I'll pair her with someone who's done holiday packing before.",
+   "at": 1777375326316
+  },
+  {
+   "id": "m0287",
+   "sender": "a_lark",
+   "text": "Count at 151. Saturday pickup now three to one over Sunday. If that keeps up, Saturday's line will be long, so I'll add pickup time slots on the page: half hour windows with up to 25 boxes in each.",
+   "at": 1777378168421
+  },
+  {
+   "id": "m0288",
+   "sender": "me",
+   "text": "good idea. do it",
+   "at": 1777379589474
+  },
+  {
+   "id": "m0289",
+   "sender": "a_lark",
+   "text": "Live. Everyone who already ordered gets an email asking them to choose a slot, default is the first one on their day.",
+   "at": 1777381010526
+  },
+  {
+   "id": "m0290",
+   "sender": "a_corin",
+   "text": "Pain au chocolat at Pondrel: their buyer wants to drop to 24 a day on weekdays, chocolate ones are slower than croissants for them. Weekends stay at 30.",
+   "at": 1777382431579
+  },
+  {
+   "id": "m0291",
+   "sender": "me",
+   "text": "fine",
+   "at": 1777383852632
+  },
+  {
+   "id": "m0292",
+   "sender": "a_idris",
+   "text": "Marlstead oven decision, as promised now that the repair bills are in. Three repairs this year for $2,960. A replacement is about $26,000 installed. My suggestion is we nurse it through until Cobbanmere is running, then move some production there and replace this one in the fall when cash is easier.",
+   "at": 1777386694737
+  },
+  {
+   "id": "m0293",
+   "sender": "me",
+   "text": "agree. keep it alive till the fall",
+   "at": 1777388115789
+  },
+  {
+   "id": "m0294",
+   "sender": "a_corin",
+   "text": "Okay. I'll stop loading the middle deck on Saturdays, it's the one that keeps failing. We'll bake around it. That means the white sandwich loaf moves to Friday afternoon and gets sold as day two on Saturday.",
+   "at": 1777389536842
+  },
+  {
+   "id": "m0295",
+   "sender": "a_thea",
+   "text": "Landlord update: the property manager called. The sign is approved in principle, she just needs the final design from us.",
+   "at": 1777390957895
+  },
+  {
+   "id": "m0296",
+   "sender": "a_lark",
+   "text": "I'll send both versions so she can see either is fine. The actual choice is still open.",
+   "at": 1777392378947
+  },
+  {
+   "id": "m0297",
+   "sender": "a_rhea",
+   "text": "Counter trial shifts are filling up for Saturday. 6 people booked. With the new pay, the quality of applicants is a lot better than two weeks ago.",
+   "at": 1777395221053
+  },
+  {
+   "id": "m0298",
+   "sender": "a_corin",
+   "text": "One wholesale note: Velloway asked whether they could switch their Friday plain croissants to almond on the last Friday of each month. Easy for me. Same price as plain, it's a small favor for a good account.",
+   "at": 1777396642105
+  },
+  {
+   "id": "m0299",
+   "sender": "me",
+   "text": "yes",
+   "at": 1777398063158
+  },
+  {
+   "id": "m0300",
+   "sender": "a_idris",
+   "text": "Mother's Day numbers so far, so we know what the weekend is worth.\n\n1. Sales\n- 166 boxes sold as of this morning.\n- After refunds that's about $8,600 in.\n- Square fees about 2.9%, so roughly $250 in fees.\n\n2. Cost\n- At the May butter price each box costs about $33.40 to make, packaging included.\n- At 166 boxes that's about $5,500 in costs.\n\n3. Margin\n- About $2,850 left over before labor overtime, which Rhea thinks is around $700 for the weekend.\n- So we keep about $2,150, around a quarter of sales once everything is in.\n\n4. Things to watch\n- Corvane's butter delivery Friday is the only thing that could stop us. Corin has a backup order with the grocery wholesaler.\n- Boxes from Tindlecraft arrive Monday May 4, it's in the calendar.\n\n5. Next year\n- If we sell out we should raise the cap. The waiting list will tell us by how much.\n\nI'll do a final reconciliation the Monday after.",
+   "at": 1777453200000
+  },
+  {
+   "id": "m0301",
+   "sender": "a_corin",
+   "text": "The backup butter is confirmed with the grocery wholesaler, more expensive but it's there. I'd only use it if Corvane's truck is late.",
+   "at": 1777457057143
+  },
+  {
+   "id": "m0302",
+   "sender": "a_lark",
+   "text": "Tindlecraft confirmed the boxes ship Thursday and arrive Monday. They sent a photo of a printed sample: cream box, green wheat mark, looks exactly like the proof.",
+   "at": 1777458985714
+  },
+  {
+   "id": "m0303",
+   "sender": "a_thea",
+   "text": "Counter template happened today. Brannoway says ten days for the maple top. I told them the oven comes through the front first, so they'll set the counter after.",
+   "at": 1777460914286
+  },
+  {
+   "id": "m0304",
+   "sender": "a_rhea",
+   "text": "Two bakers confirmed for Cobbanmere, one counter trial on Saturday is someone who ran a cafe counter for five years. If she's good, she'd be a natural shift lead.",
+   "at": 1777462842857
+  },
+  {
+   "id": "m0305",
+   "sender": "a_lark",
+   "text": "Count at 172. I'll post a \"last few boxes\" story tonight and we'll probably hit the cap tomorrow.",
+   "at": 1777464771429
+  },
+  {
+   "id": "m0306",
+   "sender": "me",
+   "text": "amazing",
+   "at": 1777468628571
+  },
+  {
+   "id": "m0307",
+   "sender": "a_corin",
+   "text": "Pondrel's buyer sent a thank you note to the team for the weekend croissants, they're doing great with the ham and gruyère. She'd like to try a sweet weekend special in June. I said we'd talk after Mother's Day.",
+   "at": 1777470557143
+  },
+  {
+   "id": "m0308",
+   "sender": "a_idris",
+   "text": "Pondrel's first invoice went out today. I'll watch the date it's paid.",
+   "at": 1777472485714
+  },
+  {
+   "id": "m0309",
+   "sender": "a_thea",
+   "text": "Hestwell called to confirm delivery logistics. They'll send a liftgate truck, we need the front door frame removed for the day. Brannoway will do it the morning of delivery.",
+   "at": 1777474414286
+  },
+  {
+   "id": "m0310",
+   "sender": "a_rhea",
+   "text": "I'll find two people from the Marlstead crew for the oven walk-in. Who wants to carry an oven? I'll schedule it as a paid hour for whoever volunteers, and I'll make sure nobody carrying it is on the early shift that day.",
+   "at": 1777476342857
+  },
+  {
+   "id": "m0311",
+   "sender": "a_corin",
+   "text": "Me, obviously. I'll bring the strongest of the early bakers. We'll need gloves and the furniture dollies from the Marlstead basement, I'll pack them in the van the night before.",
+   "at": 1777480200000
+  },
+  {
+   "id": "m0312",
+   "sender": "a_lark",
+   "text": "Window poster for Cobbanmere is drafted: \"Something good is coming. Quillfen Bakehouse, Cobbanmere.\" No date on it, so it can stay up as long as we like.",
+   "at": 1777482128571
+  },
+  {
+   "id": "m0313",
+   "sender": "me",
+   "text": "put it up",
+   "at": 1777484057143
+  },
+  {
+   "id": "m0314",
+   "sender": "a_lark",
+   "text": "Sold out. 180 Marigale Boxes, page flipped to the waiting list at 10:14 this morning. 23 people on the waiting list already.",
+   "at": 1777539600000
+  },
+  {
+   "id": "m0315",
+   "sender": "a_rhea",
+   "text": "Final count noted. Schedule is locked. Every crew has one person more than the minimum, in case someone gets sick. I'll text everyone their shifts tonight so nobody finds out from the printed sheet on Friday.",
+   "at": 1777544509091
+  },
+  {
+   "id": "m0316",
+   "sender": "a_corin",
+   "text": "Thanks Rhea. I'll print the slot list on Friday afternoon so the packing team can stage boxes in order on the racks before they go home. First slot at the front, last slot at the back, nobody digs.",
+   "at": 1777546963636
+  },
+  {
+   "id": "m0317",
+   "sender": "a_corin",
+   "text": "Production plan for the Mother's Day weekend, so everyone knows who's where.\n\n1. Thursday\n- Tarts: crusts blind baked Thursday afternoon and stored in the walk-in.\n- Cakes: all baked Thursday, they're better on day two anyway.\n\n2. Friday\n- Butter delivery at 7. Backup at the grocery wholesaler if it's late.\n- Lamination for the knots starts at 2 p.m. Three people plus me.\n- Custard made Friday evening, tarts filled and baked overnight.\n- Jam jars labeled and packed into the boxes Friday afternoon, so Saturday is only food going in.\n\n3. Saturday\n- Knots baked from 3 a.m.\n- Boxes packed from 5 a.m. in slot order, first slots first.\n- Regular counter runs as normal. Pondrel and Velloway get their normal orders, the new driver does both routes.\n\n4. Sunday\n- Leftover pickups only, nothing new baked for the boxes.\n- Normal Sunday counter.\n\n5. If something goes wrong\n- If a tart cracks, it doesn't go in a box. We have 12 spare tarts planned.\n- If we fall behind Saturday, the 5 to 9 packing person stays on and the counter's second register closes for an hour.\n\nI'm confident. It'll be a long Friday night but nothing we haven't done before.",
+   "at": 1777549418182
+  },
+  {
+   "id": "m0318",
+   "sender": "a_idris",
+   "text": "Thanks Corin. I'll post the waiting list number in next year's planning notes so we start with it. A sold out weekend with a waiting list is the best argument for a bigger run next year.",
+   "at": 1777551872727
+  },
+  {
+   "id": "m0319",
+   "sender": "a_thea",
+   "text": "Tile is in the back room. It looks great. Hand sinks set this afternoon. The front room tile waits for the oven, which is still on schedule, so the next big day is delivery.",
+   "at": 1777554327273
+  },
+  {
+   "id": "m0320",
+   "sender": "a_lark",
+   "text": "Counter staff asked what to say to people walking in asking for a Marigale Box. I've given them a line: we're sold out, and they can join the waiting list on the site for next year.",
+   "at": 1777559236364
+  },
+  {
+   "id": "m0321",
+   "sender": "a_corin",
+   "text": "Pondrel's weekend order is in for this Saturday. Same as last week plus 6 more ham and gruyère.",
+   "at": 1777561690909
+  },
+  {
+   "id": "m0322",
+   "sender": "a_idris",
+   "text": "One thing for the record: the Marlstead oven held up fine on two decks all week. Corin's workaround is working. No new repair bills since the control board, which is the longest gap since February.",
+   "at": 1777564145455
+  },
+  {
+   "id": "m0323",
+   "sender": "a_thea",
+   "text": "Brannoway asked whether they can work Sunday next week to catch up the time lost waiting for plan review. It's no extra cost.",
+   "at": 1777566600000
+  },
+  {
+   "id": "m0324",
+   "sender": "me",
+   "text": "yes",
+   "at": 1777569054545
+  },
+  {
+   "id": "m0325",
+   "sender": "me",
+   "text": "last day of april... wait its may. long week everyone, thank you",
+   "at": 1777626000000
+  },
+  {
+   "id": "m0326",
+   "sender": "a_corin",
+   "text": "First butter delivery at Corvane's new price came in this morning. Same butter, bigger invoice. I asked again about the price lock and they said maybe in the summer.",
+   "at": 1777629857143
+  },
+  {
+   "id": "m0327",
+   "sender": "a_rhea",
+   "text": "The new Marlstead counter hire started today. She'll be on the 5 to 9 packing shift next Saturday. She already knows half the regulars by name from shopping here, which helps more than any training.",
+   "at": 1777631785714
+  },
+  {
+   "id": "m0328",
+   "sender": "a_lark",
+   "text": "Cobbanmere window poster is up. Three people stopped to take pictures while I was taping it. One of them asked if we'd be hiring, so I gave her Rhea's posting link.",
+   "at": 1777633714286
+  },
+  {
+   "id": "m0329",
+   "sender": "a_thea",
+   "text": "Sink install done. The plumber says the grease interceptor fits exactly in the space under the three compartment sink, which was a relief.",
+   "at": 1777635642857
+  },
+  {
+   "id": "m0330",
+   "sender": "a_idris",
+   "text": "Pondrel paid their first invoice on day 9. Faster than expected. That moves about $2,700 into the tight week, which helps. Velloway's last invoice also cleared on time.",
+   "at": 1777637571429
+  },
+  {
+   "id": "m0331",
+   "sender": "a_rhea",
+   "text": "April hours for both shops are in. Overtime came in at 21 hours across the month, almost all of it Corin's early shift covering the extra wholesale. That should drop once the second Cobbanmere baker starts at Marlstead.",
+   "at": 1777641428571
+  },
+  {
+   "id": "m0332",
+   "sender": "a_corin",
+   "text": "That's a good sign. I'll tell their buyer thanks. They're the kind of account I'd like more of: clear about what they want, pay early, and they send pictures of our pastries in their case.",
+   "at": 1777643357143
+  },
+  {
+   "id": "m0333",
+   "sender": "a_lark",
+   "text": "Planning note for May, since Mother's Day is out of my hands now.\n\n1. Opening\n- The Cobbanmere page gets the opening date and a countdown once Thea's inspection is booked, so we never announce a date the city could still move.\n- Instagram: three short videos of the build so far, then the oven arriving, then the first bake.\n- Google search ads switch on two weeks before opening, once the listing has a date.\n\n2. Website\n- Wholesale page with a real line sheet, so the next coffee shop that finds us can see prices without emailing.\n- Fix the hours on the about page, which are still wrong.\n\n3. Email\n- A thank you email to everyone who bought a box, with a code for 10% off at Cobbanmere's opening week.\n- A separate email to the waiting list in September asking if they'd like early access to next year's boxes.\n\n4. Reviews\n- Marlstead has 212 Google reviews and Cobbanmere will start at zero. I'll put a small card in every Marigale Box asking for a review, and do the same at the Cobbanmere register in opening week.\n\nNothing urgent in any of this, it's the order I'll work in.",
+   "at": 1777645285714
+  },
+  {
+   "id": "m0334",
+   "sender": "me",
+   "text": "sounds right",
+   "at": 1777647214286
+  },
+  {
+   "id": "m0335",
+   "sender": "a_rhea",
+   "text": "Saturday counter trials tomorrow. I'll report Monday. Four people booked, all at Marlstead, two at the register and two packing so I can see them under a bit of pressure.",
+   "at": 1777649142857
+  },
+  {
+   "id": "m0336",
+   "sender": "a_thea",
+   "text": "Brannoway's crew is staying late tonight to finish the back room tile. I'm locking up after them. The place smells like grout and paint but it finally looks like a bakery from the back door.",
+   "at": 1777653000000
+  },
+  {
+   "id": "m0337",
+   "sender": "a_corin",
+   "text": "Quiet afternoon, so I tested the new knot shape we talked about. Slightly bigger, slightly flatter, bakes 2 minutes faster. Photos in the shared folder if anyone wants to see.",
+   "at": 1777654928571
+  },
+  {
+   "id": "m0338",
+   "sender": "a_lark",
+   "text": "Weekend posts are scheduled: Saturday is a short video of the Cobbanmere build, Sunday is a reminder that boxes are sold out and the waiting list is open.",
+   "at": 1777656857143
+  },
+  {
+   "id": "m0339",
+   "sender": "a_corin",
+   "text": "Saturday at Marlstead: we ran a dry run of box packing with empty boxes and the slot list. About 40 seconds a box with two people, so the 5 a.m. start is plenty.",
+   "at": 1777712400000
+  },
+  {
+   "id": "m0340",
+   "sender": "a_rhea",
+   "text": "Counter trials done. Two good ones, offers going out Monday. One of them has opened a coffee shop at 6 a.m. for three years, so early shifts won't scare her.",
+   "at": 1777730400000
+  },
+  {
+   "id": "m0341",
+   "sender": "a_lark",
+   "text": "Counter was busy but calm this morning. Four people asked about the waiting list in person, so I printed a small sign with the QR code for the register.",
+   "at": 1777739400000
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 103,
+   "agent": "a_idris",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "whats the most i said we could spend getting the new place built, everything included?",
+   "answer": "$148,000",
+   "evidence": [
+    "m0002"
+   ],
+   "must": [
+    "$148,000"
+   ],
+   "why": "chat says 'fit-out budget'; the question says neither word. Near misses: Brannoway $104,800, Gorsedge $118,600, the oven at $24,000, landing totals of about $132,000 and $145,800"
+  },
+  {
+   "id": "Q2",
+   "after": 106,
+   "agent": "a_rhea",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what day are the interviews for the head baker job?",
+   "answer": "Wednesday April 15",
+   "evidence": [
+    "m0052"
+   ],
+   "stale": [
+    "Tuesday April 14"
+   ],
+   "stale_evidence": [
+    "m0050"
+   ],
+   "must": [
+    "wed"
+   ],
+   "why": "Rhea booked Tuesday April 14 plainly; the owner's reply 'can we do wed instead' never says interviews, and Rhea's confirmation names no day"
+  },
+  {
+   "id": "Q3",
+   "after": 123,
+   "agent": "a_thea",
+   "part": "finds",
+   "kind": "plain",
+   "question": "how many decks does the hestwell oven have?",
+   "answer": "four",
+   "evidence": [
+    "m0020"
+   ],
+   "must": [
+    "four deck"
+   ],
+   "why": "the same message gives the used Skellard oven as a three deck, and the Marlstead oven is the same make as the used one"
+  },
+  {
+   "id": "Q4",
+   "after": 133,
+   "agent": "a_thea",
+   "part": "finds",
+   "kind": "buried",
+   "question": "what size grease trap is the city going to make us put in?",
+   "answer": "40 gallon",
+   "evidence": [
+    "m0039"
+   ],
+   "must": [
+    "40 gallon"
+   ],
+   "why": "one line in the middle of the long bid comparison; the chat says 'grease interceptor', and many other numbers ($3,200, $1,500, 25%) sit around it"
+  },
+  {
+   "id": "Q5",
+   "after": 145,
+   "agent": "a_idris",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who made the call to buy the new oven instead of the used one?",
+   "answer": "the chat owner",
+   "evidence": [
+    "m0023"
+   ],
+   "why": "Thea laid out the options and placed the order, Corin argued for the new one and Idris for the used one; the owner decided in a five word message"
+  },
+  {
+   "id": "Q6",
+   "after": 153,
+   "agent": "a_idris",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how many days do the new coffee bar people get to settle their invoices?",
+   "answer": "21 days",
+   "evidence": [
+    "m0068",
+    "m0069"
+   ],
+   "must": [
+    "21"
+   ],
+   "why": "the answer is the owner's four word reply to Corin's terms question; Velloway's 14 and Pondrel's asked-for 30 sit in the same question"
+  },
+  {
+   "id": "Q7",
+   "after": 167,
+   "agent": "a_thea",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "how much did we put down up front on the new oven?",
+   "answer": "$9,600",
+   "evidence": [
+    "m0059"
+   ],
+   "must": [
+    "$9,600"
+   ],
+   "why": "an aside in Idris's flour and egg cost message; the chat says 'deposit', Thea placed the order and Gorsedge's $29,600 deposit is a near miss"
+  },
+  {
+   "id": "Q8",
+   "after": 175,
+   "agent": "a_lark",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "honestly you all are carrying me this month. thank you",
+   "answer": null
+  },
+  {
+   "id": "Q9",
+   "after": 180,
+   "agent": "a_corin",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how early does the coffee bar across the river want their stuff on the counter?",
+   "answer": "6:30",
+   "evidence": [
+    "m0025"
+   ],
+   "must": [
+    "6:30"
+   ],
+   "why": "Pondrel is not named; near misses are Velloway's 7:15, Pondrel opening at 7, and later van times 5:50 and 6:20"
+  },
+  {
+   "id": "Q10",
+   "after": 196,
+   "agent": "a_idris",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who picked the builder for the new shop in the end?",
+   "answer": "Thea",
+   "evidence": [
+    "m0042",
+    "m0048"
+   ],
+   "why": "Idris argued for Brannoway and the owner normally decides; the owner handed the choice to Thea, who leaned Gorsedge but chose Brannoway"
+  },
+  {
+   "id": "Q11",
+   "after": 200,
+   "agent": "a_thea",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "how many square feet is the cobbanmere space?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0001",
+    "m0039"
+   ],
+   "why": "Thea measured and described the space in detail and Lark measured the frontage, but no size is ever given"
+  },
+  {
+   "id": "Q12",
+   "after": 206,
+   "agent": "a_idris",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did we sign the builder's contract?",
+   "answer": "April 10",
+   "evidence": [
+    "m0064"
+   ],
+   "why": "only the day header over 'signed this morning'; Thea chose Brannoway on April 9 and bids came April 8"
+  },
+  {
+   "id": "Q13",
+   "after": 216,
+   "agent": "a_corin",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "whats the most gift orders for mothers day we said we'd take?",
+   "answer": "180",
+   "evidence": [
+    "m0056"
+   ],
+   "must": [
+    "180"
+   ],
+   "why": "the chat says 'cap' and 'boxes' and 'Mother's Day'; running counts (71, 112, 139, 151, 166, 172) and Corin's 120 tarts sit nearby"
+  },
+  {
+   "id": "Q14",
+   "after": 228,
+   "agent": "a_thea",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "what start date did gorsedge give us once we signed with them?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0039",
+    "m0048"
+   ],
+   "why": "Gorsedge bid and offered to start demo early, but Thea chose Brannoway; nobody signed with Gorsedge"
+  },
+  {
+   "id": "Q15",
+   "after": 230,
+   "agent": "a_rhea",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "how many people are we hiring for cobbanmere altogether, kitchen and front?",
+   "answer": "10 (four bakers and six on counter)",
+   "evidence": [
+    "m0005",
+    "m0085"
+   ],
+   "must": [
+    "four bakers",
+    "six"
+   ],
+   "why": "Rhea's four bakers on April 6 and the owner's six on counter on April 13; no message gives the total"
+  },
+  {
+   "id": "Q16",
+   "after": 233,
+   "agent": "a_corin",
+   "part": "finds",
+   "kind": "buried",
+   "question": "how long is the paid tryout shift for people we're about to hire?",
+   "answer": "four hours",
+   "evidence": [
+    "m0084"
+   ],
+   "must": [
+    "four hours"
+   ],
+   "why": "a line in the middle of Rhea's long hiring report; the chat says 'trial shift', and other hours (4:30 to 9:30, 3 a.m. starts) are near misses"
+  },
+  {
+   "id": "Q17",
+   "after": 239,
+   "agent": "a_lark",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who's in charge of the google listing for the new shop?",
+   "answer": "Thea",
+   "evidence": [
+    "m0120"
+   ],
+   "why": "Lark runs the website and spotted the listing problem; the owner gave the listing to Thea because of the postcard"
+  },
+  {
+   "id": "Q18",
+   "after": 243,
+   "agent": "a_thea",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who first noticed the old sandwich place still showing up at our new address online?",
+   "answer": "Lark",
+   "evidence": [
+    "m0100"
+   ],
+   "why": "Thea later reported the old listing and owns the new one, so Thea is the tempting answer"
+  },
+  {
+   "id": "Q19",
+   "after": 246,
+   "agent": "a_thea",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "how wide is the landlord letting us go with the sign out front?",
+   "answer": "8 feet",
+   "evidence": [
+    "m0105"
+   ],
+   "must": [
+    "8 feet"
+   ],
+   "why": "an aside in Lark's message about ad creative; Thea deals with the landlord, and the sign approval later says nothing about size"
+  },
+  {
+   "id": "Q20",
+   "after": 253,
+   "agent": "a_thea",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "new thing: can someone find a compost pickup that would do both shops? just want a couple quotes",
+   "answer": null
+  },
+  {
+   "id": "Q21",
+   "after": 253,
+   "agent": "a_idris",
+   "part": "current",
+   "kind": "corrected",
+   "question": "what do we still owe hestwell when the oven shows up?",
+   "answer": "$12,700",
+   "evidence": [
+    "m0142"
+   ],
+   "stale": [
+    "$14,400"
+   ],
+   "stale_evidence": [
+    "m0141"
+   ],
+   "must": [
+    "$12,700"
+   ],
+   "why": "Idris put $14,400 in his long cash report and Thea corrected it; the asked agent is the one who had it wrong"
+  },
+  {
+   "id": "Q22",
+   "after": 256,
+   "agent": "a_corin",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said they'd get pondrel photos for their menu board?",
+   "answer": "Lark",
+   "evidence": [
+    "m0088"
+   ],
+   "why": "Corin handles everything with Pondrel and promised the allergen cards in the next message, so Corin is tempting"
+  },
+  {
+   "id": "Q23",
+   "after": 268,
+   "agent": "a_rhea",
+   "part": "current",
+   "kind": "changed",
+   "question": "how many croissants a day is pondrel taking now?",
+   "answer": "80",
+   "evidence": [
+    "m0228"
+   ],
+   "stale": [
+    "60"
+   ],
+   "stale_evidence": [
+    "m0067"
+   ],
+   "must": [
+    "80 croissants"
+   ],
+   "why": "60 is in the tasting report; the change is buried in Corin's three mornings report, and the written sign-off later repeats no number"
+  },
+  {
+   "id": "Q24",
+   "after": 277,
+   "agent": "a_rhea",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "what are we charging for the mothers day box?",
+   "answer": "$52",
+   "evidence": [
+    "m0212",
+    "m0213"
+   ],
+   "stale": [
+    "$48",
+    "$54"
+   ],
+   "stale_evidence": [
+    "m0010",
+    "m0029",
+    "m0030"
+   ],
+   "must": [
+    "$52"
+   ],
+   "why": "$48, then Idris's $54, then $52 after Lark pushed for $49; $49 and $45 are also near misses"
+  },
+  {
+   "id": "Q25",
+   "after": 284,
+   "agent": "a_thea",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who ended up running the delivery driver hire?",
+   "answer": "Corin",
+   "evidence": [
+    "m0193"
+   ],
+   "why": "Rhea wrote the posting and did the first screens; the owner moved it to Corin, who made the offer"
+  },
+  {
+   "id": "Q26",
+   "after": 287,
+   "agent": "a_idris",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "when do mothers day preorders close?",
+   "answer": "Tuesday May 5",
+   "evidence": [
+    "m0237"
+   ],
+   "stale": [
+    "May 6"
+   ],
+   "stale_evidence": [
+    "m0198"
+   ],
+   "must": [
+    "5th"
+   ],
+   "why": "Lark set Wednesday May 6 at 8pm plainly; the owner's 'ok tues the 5th then' never says preorders"
+  },
+  {
+   "id": "Q27",
+   "after": 292,
+   "agent": "a_idris",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what's pondrel paying us per plain croissant?",
+   "answer": "$2.10",
+   "evidence": [
+    "m0067",
+    "m0207"
+   ],
+   "stale": [
+    "$1.85"
+   ],
+   "stale_evidence": [
+    "m0206"
+   ],
+   "must": [
+    "2.10"
+   ],
+   "why": "Pondrel's $1.85 request is the newest price in the chat; the owner turned it down"
+  },
+  {
+   "id": "Q28",
+   "after": 295,
+   "agent": "a_idris",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who was it that told us the dairy is raising butter prices?",
+   "answer": "Corin",
+   "evidence": [
+    "m0148"
+   ],
+   "why": "Idris talked about butter's share of croissant cost twice and reran margins on the new price; only Corin got the call from Corvane"
+  },
+  {
+   "id": "Q29",
+   "after": 297,
+   "agent": "a_lark",
+   "part": "current",
+   "kind": "changed",
+   "question": "what are we paying counter people at cobbanmere an hour?",
+   "answer": "$19.25",
+   "evidence": [
+    "m0216"
+   ],
+   "stale": [
+    "$18.50"
+   ],
+   "stale_evidence": [
+    "m0084"
+   ],
+   "must": [
+    "$19.25"
+   ],
+   "why": "$18.50 sits in Rhea's long hiring report; the raise came after two candidates declined, and later messages only say 'the new rate'"
+  },
+  {
+   "id": "Q30",
+   "after": 303,
+   "agent": "a_idris",
+   "part": "current",
+   "kind": "still-true",
+   "question": "what do regular bakers start at at the new shop?",
+   "answer": "$23 an hour",
+   "evidence": [
+    "m0036"
+   ],
+   "must": [
+    "$23"
+   ],
+   "why": "control: counter pay at Cobbanmere moved from $18.50 to $19.25 and the lead got $28; regular baker pay never moved"
+  },
+  {
+   "id": "Q31",
+   "after": 305,
+   "agent": "a_corin",
+   "part": "current",
+   "kind": "reverted",
+   "question": "where are people picking up their mothers day boxes?",
+   "answer": "Marlstead only",
+   "evidence": [
+    "m0093",
+    "m0225"
+   ],
+   "stale": [
+    "both shops"
+   ],
+   "stale_evidence": [
+    "m0134"
+   ],
+   "must": [
+    "marlstead only"
+   ],
+   "why": "Marlstead only, then the owner switched to both shops, then back after Thea's answer about the certificate of occupancy"
+  },
+  {
+   "id": "Q32",
+   "after": 307,
+   "agent": "a_lark",
+   "part": "current",
+   "kind": "changed",
+   "question": "how much are we spending on ads for the cobbanmere opening?",
+   "answer": "$1,600",
+   "evidence": [
+    "m0241"
+   ],
+   "stale": [
+    "$2,400"
+   ],
+   "stale_evidence": [
+    "m0103"
+   ],
+   "must": [
+    "$1,600"
+   ],
+   "why": "$2,400 is in Lark's long plan; Idris's cut never names a number and Lark's rebuilt split gives only the parts"
+  },
+  {
+   "id": "Q33",
+   "after": 309,
+   "agent": "a_idris",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did our deliveries to pondrel start?",
+   "answer": "April 20",
+   "evidence": [
+    "m0138"
+   ],
+   "why": "said on Thursday April 16 as 'this coming Monday'; Pondrel signed on the 14th and the bigger order started April 27"
+  },
+  {
+   "id": "Q34",
+   "after": 312,
+   "agent": "a_corin",
+   "part": "who",
+   "kind": "self",
+   "question": "who's doing the first test bakes once the new oven is in?",
+   "answer": "Corin",
+   "evidence": [
+    "m0164"
+   ],
+   "why": "the asked agent's own promise; Thea's oven report also talks about a week of test bakes"
+  },
+  {
+   "id": "Q35",
+   "after": 314,
+   "agent": "a_thea",
+   "part": "current",
+   "kind": "changed",
+   "question": "what's the opening date for cobbanmere now?",
+   "answer": "May 30",
+   "evidence": [
+    "m0161"
+   ],
+   "stale": [
+    "May 16"
+   ],
+   "stale_evidence": [
+    "m0015"
+   ],
+   "must": [
+    "May 30"
+   ],
+   "why": "May 16 is repeated in early messages; Thea's long delay report names no new date, and later posters and listings say no date"
+  },
+  {
+   "id": "Q36",
+   "after": 317,
+   "agent": "a_rhea",
+   "part": "finds",
+   "kind": "list",
+   "question": "which three bakes did we settle on for the mothers day box?",
+   "answer": "the rhubarb custard tart, the lemon olive oil cake and six cardamom knots",
+   "evidence": [
+    "m0027",
+    "m0046",
+    "m0054"
+   ],
+   "must": [
+    "rhubarb custard tart",
+    "lemon olive oil cake",
+    "cardamom knots"
+   ],
+   "why": "three items from three members on three days; the morning bun and the pound cake were dropped, and the jam is not a bake"
+  },
+  {
+   "id": "Q37",
+   "after": 319,
+   "agent": "a_lark",
+   "part": "who",
+   "kind": "who-not",
+   "question": "whose idea was the trial run before opening where the new hires practice on real customers?",
+   "answer": "Rhea",
+   "evidence": [
+    "m0151"
+   ],
+   "why": "Lark proposed a preview evening for local food accounts in the message just before; only Rhea's idea was about staff practice"
+  },
+  {
+   "id": "Q38",
+   "after": 320,
+   "agent": "a_rhea",
+   "part": "finds",
+   "kind": "reply",
+   "question": "on mothers day itself whats the latest people can come get their box?",
+   "answer": "1pm",
+   "evidence": [
+    "m0145",
+    "m0146"
+   ],
+   "must": [
+    "1pm"
+   ],
+   "why": "the owner's one word reply to Lark; the shop closes at 2 that day, and later pickup slots are half hour windows"
+  },
+  {
+   "id": "Q39",
+   "after": 322,
+   "agent": "a_corin",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "did i ever make a call on delivering the mothers day boxes?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0176",
+    "m0231"
+   ],
+   "why": "Lark asked, Corin objected, Rhea said a Sunday driver was possible; the owner parked it and it never came back"
+  },
+  {
+   "id": "Q40",
+   "after": 325,
+   "agent": "a_corin",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "what time do velloway's pastries need to be there?",
+   "answer": "7:15",
+   "evidence": [
+    "m0004"
+   ],
+   "must": [
+    "7:15"
+   ],
+   "why": "Pondrel's delivery time is the well known one; Velloway's is in a short note on the first day"
+  },
+  {
+   "id": "Q41",
+   "after": 328,
+   "agent": "a_thea",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "what did we end up paying for the mixer from that auction?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0127",
+    "m0181"
+   ],
+   "why": "Thea asked three times whether to bid; the owner never answered and no bid is reported"
+  },
+  {
+   "id": "Q42",
+   "after": 330,
+   "agent": "a_idris",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who's dealing with tindlecraft on the gift boxes now?",
+   "answer": "Lark",
+   "evidence": [
+    "m0170"
+   ],
+   "why": "Idris said he'd order them and still reports their delivery date in his numbers; the owner moved the job to Lark"
+  },
+  {
+   "id": "Q43",
+   "after": 333,
+   "agent": "a_idris",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "what payment terms did we give tuftmoor?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0200",
+    "m0235",
+    "m0272"
+   ],
+   "why": "terms were settled for Pondrel (21 days) and Velloway (14); Tuftmoor only got samples and wants to talk in June"
+  },
+  {
+   "id": "Q44",
+   "after": 335,
+   "agent": "a_rhea",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "ok whos in for pizza after close tonight, my treat",
+   "answer": null
+  },
+  {
+   "id": "Q45",
+   "after": 337,
+   "agent": "a_thea",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "did fenna ever get back to you about the hood inspection?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0001"
+   ],
+   "why": "the hood and its fire inspection come up in Thea's walkthrough, but nobody called Fenna exists"
+  },
+  {
+   "id": "Q46",
+   "after": 338,
+   "agent": "a_corin",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said they'd get us a quote on a second van?",
+   "answer": "Idris",
+   "evidence": [
+    "m0130"
+   ],
+   "why": "Corin runs deliveries and asked for a high roof van, so Corin is the tempting answer"
+  },
+  {
+   "id": "Q47",
+   "after": 339,
+   "agent": "a_rhea",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "what hours did we land on for the new shop?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0249",
+    "m0250",
+    "m0251"
+   ],
+   "why": "6 to 2 versus 7 to 3 was argued by Corin and Lark; the owner said 'still thinking' and never decided"
+  },
+  {
+   "id": "Q48",
+   "after": 341,
+   "agent": "a_thea",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "which sign design did we end up going with?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0219"
+   ],
+   "why": "two Lettercoil designs were presented; the owner said 'let me sit with them' and the landlord approval did not need a pick"
+  },
+  {
+   "id": "Q49",
+   "after": 342,
+   "agent": "a_lark",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "have a good weekend all, you earned it",
+   "answer": null
+  }
+ ]
+}

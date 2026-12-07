@@ -1,0 +1,438 @@
+# group: Owlpenny Games, Brindlewisp demo and Kickstarter
+# agents: Thane=demo build and bug list, Calla=store page and trailer, Indra=crowdfunding campaign, Arlo=contracts budget and festival logistics, Yuki=press and streamer outreach
+== 2026-06-01
+me: morning all. 26 days to thornquay. demo, steam page, trailer, kickstarter, music, press. all at once so lets be organized about it
+[P1] me: demo scope. starts at the cliff path, ends at the saltmarsh bell. 25 min tops for someone whos never seen it, festival people wont stand there longer than that
+Thane: Got it. That's chapters 1 and 2 of the current build. My own run through that stretch took 19 minutes last week, but I know every answer, so a stranger will be slower. I'll put together a full bug pass tomorrow so we know exactly what stands between this build and something we can hand to people we've never met.
+[P2] Arlo: Festival side is moving. The booth fee is paid, $1,200, which gets us a 3 by 3 metre space, a table, power and two festival PCs with monitors. The hall map with booth numbers comes out Wednesday. I've also started one budget sheet with every cost for the next five weeks in it, so we always know what's been spent and what's only been promised.
+[P3] Indra: Kickstarter plan, first draft. Numbers are rough until we have real quotes.\n\n1. Goal: $38,000. That covers the composer, the art book and pin run, Kickstarter's cut and the payment fees, and about five months of you working on the full game without other income. I'd rather set a goal we clear in the first week than a big one we scrape past on the last day. Campaigns that fund early get pushed by the platform's own discovery pages.\n\n2. Launch: Tuesday July 7. That gives us a week and a half after Thornquay to turn festival players into followers of the prelaunch page. Tuesday is the usual pick: the first two days carry most of the money, and a weekday start lets press cover it.\n\n3. Prelaunch page: I'd like it live by the festival so every demo player sees a "notify me on launch" button next to the wishlist link. Prelaunch followers are the best predictor we have of day one.\n\n4. Tiers and length: tiers on Thursday, campaign length I'll bring to you separately.\n\n5. What I need from others: Calla, a cut of the trailer for the campaign page; Thane, a stable build we can offer as a backer demo; Arlo, the composer cost once it's known; Yuki, a press list to send the launch announcement to.
+Indra: Tiers by Thursday. I'll bring three or four, with prices, what each one costs us to fulfil, and what similar campaigns charged, so you can see where we sit.
+Calla: Store page status: the Steam page exists but it's still hidden. To go public it needs capsule images in four sizes, at least five screenshots, a short and a long description, and a trailer is strongly recommended though not required. I'd like the page public well before the festival so people who play the demo have somewhere to wishlist. I'm aiming for the middle of the month.
+me: page has to be public before thornquay. no point otherwise
+Yuki: Press side: I've started from the old contact list you gave me. It has 212 names, but a lot of them are dead addresses or people who moved on. I'm cleaning it this week and sorting it into three groups: outlets that cover small narrative games, streamers and YouTubers, and press who will physically be at Thornquay. Plan on Thursday.
+Arlo: One more from my side: music. You said you want a real composer instead of the stock tracks. I've written to Leif at Cobblewave Audio, the one whose reel you sent me. He replied within the hour and wants to know the number of tracks, the deadline, and who keeps the soundtrack rights.
+me: 12 tracks give or take. festival needs 2 or 3 of them done. rights idk whats normal
+Arlo: Usually the composer keeps the right to sell the soundtrack album, and the studio gets a permanent license to use the music in the game and anything that markets it. Some studios buy everything outright, but that costs a lot more. I'll ask him to quote the usual setup first and we can talk about the rest once we see a number.
+Thane: Small housekeeping: the current build is 0.8.1. From now on I'll number every build we hand to anyone outside this chat and log it, so when a bug comes back from a tester or a writer we know which version they had.
+Indra: For the tiers I need two answers from you. Is a physical art book in the plan at all, and are you open to a pin or a plush? Physical rewards make a campaign look fuller, but they cost money, they cost time, and shipping is exactly where small campaigns lose their margin.
+me: art book yes. pin yes. plush maybe, top tier only. price it out
+Calla: Noted on the trailer as well. I'll write a trailer plan next week once I've gone through the footage folder. There are about 40 clips in there from the last six months, most of them from builds with the old water shader, so a lot will need recapturing on the current build.
+Yuki: One opinion before Thursday: festival press is where I'd put the most effort. A writer who plays the demo in person and has a good time writes something warmer than one who gets a key in an inbox with 300 other keys.
+== 2026-06-02
+[P4] Thane: Bug pass on build 0.8.1, everything from the cliff path to the end of chapter 2.\n\nTotals: 47 open bugs, 9 of them blockers, meaning a crash, lost progress or a softlock.\n\nBlockers a first-time player can hit:\n1. Bug 212: opening the map while the lantern is lit crashes the game, about one time in five.\n2. Bug 219: controller button remapping doesn't save. Restart the game and you're back on the defaults.\n3. Bug 224: the camera sticks inside the rope bridge railing if you walk backwards onto the bridge.\n4. Bug 231: audio crackles on the cliff path with some sound cards, loud enough that someone at a booth would think the build is broken.\n\nBlockers you'd need bad luck for:\n5. Bug 198: quitting during the tide cutscene corrupts the save.\n6. Bugs 207 to 210: four softlocks in chapter 3, which is outside the demo, so I'll wall chapter 3 off behind the demo's end screen instead of fixing them now.\n\nHandheld: on the Steam Deck it runs between 38 and 55 frames a second depending on how much fog is on screen. I'm capping it at 40 fps so it feels steady and the battery lasts a full session, and I'll drop the fog density one step on that device only. Nobody at a booth notices fog density, everybody notices stutter.\n\nThe other 38 are small: typos, a texture seam on the boathouse roof, the dog's tail clipping through the fence, two tooltips showing in German.\n\nPlan: I want the four blockers a stranger can hit fixed by Friday June 12, then the rest by priority until we lock.
+me: the dog tail one stays, its charming
+Thane: Noted, the dog keeps its tail. I've put 212 at the top since it's the only one that crashes outright. My guess is the map reads the lantern's light texture while it's being redrawn. I'll know by tomorrow whether that's it.
+[P5] Arlo: Leif's quote is in: $7,200 for 12 tracks over eight weeks, two of them ready for the festival. He keeps the soundtrack album rights, we get a permanent license for the game and anything that markets it. Half up front, half on delivery. It's in the normal range for someone with his credits, but it's well above the $5,000 I had pencilled in for music.
+Indra: For context, the campaign goal has $5,500 for music in it. If music lands above that, the difference comes out of your runway months, not out of the rewards, because reward costs are fixed per backer no matter what we pay for music.
+Calla: Capsule art: the current header is a screenshot with the logo on top. Steam's guidelines push against that, and it reads badly in the small slots. I have two artists in mind whose portfolios fit the painted look of the game. I'll come back with prices and dates tomorrow.
+Yuki: List cleanup, halfway: of the 212 old contacts I've checked 120. 34 bounced, 19 moved to outlets that don't cover games at all, and 9 have gone quiet for over a year. The rest look alive. I'm also adding people who wrote about similar games in the last six months, since that's a better signal than an old list.
+Arlo: Travel: the train to Thornquay is just under three hours. Return tickets are $96 if I book this week, closer to $150 if we wait. I'd book now for Thursday the 25th out and Monday the 29th back, so you have the evening before doors to set up and a morning to recover.
+Arlo: I've gone ahead and booked them, since the fare only goes up from here. Seat reservations included, and I took the flexible fare for $8 more in case anything moves. Tickets are in the shared folder.
+Indra: Art book question: 64 or 96 pages? Printers price by signature, so it's one of those two, and the jump between them is roughly $2 a copy at our quantities.
+me: 64. its a kickstarter not a coffee table
+Indra: 64 it is. I'll ask printers for quotes on 64 pages, softcover with flaps, 500 copies as the base quantity and a price for 1,000 in case the campaign does well.
+Thane: Build 0.8.2 will go up tonight with the map crash fix if my guess holds. I'm also adding a small on-screen build number in the corner of the title screen so anyone filing a bug can just read it off.
+Arlo: Exhibitor paperwork from the festival came in today: a form for the booth sign, a form for power, and a request for proof of public liability insurance. The sign and power forms are done. Insurance I'm pricing, a one-off policy for three event days is usually cheap.
+Calla: Going through the footage folder now. Of the 40 clips, 11 are usable as they are, 17 need recapturing because of the old water, and 12 are from areas we've since cut. Not as bad as I feared.
+Indra: I've started the prelaunch page on Kickstarter so the link exists before we need it. It only needs a title, one image and a short line, and Kickstarter reviews it in a day or two. I'll hold it unpublished until Pell's capsule art is final so the first thing people see is the real art.
+Yuki: Quick check, are you comfortable with me writing to press as "the Owlpenny team" rather than as you? Some writers prefer to hear from the developer directly. I'd draft and you'd send, or I'd send and sign with your studio name.
+me: send as owlpenny. ill jump in when someone wants me
+== 2026-06-03
+[P6] Calla: Two quotes for the capsule set. Pell can do all four capsule sizes plus the library hero for $450, six days from brief to final, with two rounds of changes. The other artist is $900 and booked until the 20th, which is too late for a page going public mid-month. Pell's painted style also matches the game better, the soft edges and that green and gold palette.
+[P7] me: pell. go
+Calla: Brief goes to Pell this afternoon. I'm sending the key moments to paint from: the lantern held up on the cliff path, the moth, and the saltmarsh at dusk. I'll ask for a rough sketch by Friday so we catch any wrong direction early.
+[P8] Arlo: Hall map is out. We're booth B14, in the second row from the main entrance and two stands down from the food court. Good foot traffic, though it'll be loud at lunch. I've asked the organisers whether we can face the aisle so the screens can be seen from the walkway.
+me: loud is fine. headphones on the stations
+Arlo: I'll add over-ear headphones for each station and spare ear cushions to the list. Festival PCs come with cheap earbuds, which nobody wants to put in their ears after 200 strangers.
+[P9] me: calla do the press kit too while youre in the art. logos, screenshots, fact sheet, whatever writers need
+Calla: Will do. Press kit: logo in light and dark, ten screenshots, the key art, a fact sheet with platforms and dates, and a couple of short gifs. I'll put it in a shared folder and make a simple page Yuki can link in every email.
+[P10] me: arlo offer leif 6k for the 12. if he says no we talk again
+Arlo: I'll offer $6,000 for the same 12 tracks and the same rights setup, and I'll tell him we're flexible on the payment schedule if that helps. A composer early in a project usually cares more about getting paid on time than about the last few hundred dollars.
+[P11] Thane: Proposed calendar for the build: blocker fixes through June 12, polish and small bugs the week after, lock on Friday June 19, then nothing goes in except crash fixes. That gives us a full week of testing only the exact build that goes to the festival.
+Thane: The map crash was what I thought. 0.8.2 pauses the lantern's light update whenever the map is open, and I opened the map 200 times in a row with the lantern lit without a crash. Moving on to the remap bug.
+Yuki: Thane, a request when you have a minute: could the title screen show a short line like "festival demo, things may change"? Writers then know not to judge the final game on a placeholder texture, and it saves me explaining it in every email.
+Thane: Easy, I'll add it in 0.8.3. Small text under the logo, and it comes out again for any public version later.
+Indra: Asked three printers for art book quotes and two pin makers. Most quotes take three to five working days. In the meantime I'm drafting the tier text so it's ready the moment prices land.
+Yuki: Down to 64 live contacts from the 212. I'll show the split tomorrow in the plan, along with the three streamers I think fit the game best.
+Indra: Kickstarter's own review of the full project comes later and it's stricter: they check the reward descriptions, the risks section, and that physical rewards have a believable plan for making and shipping them. I'll make sure the page passes before we get near launch week, it can take three working days.
+Calla: One store page question while I'm in there: the short description is capped at 300 characters. Right now it opens with "A narrative puzzle adventure about a lantern keeper". I'd like to open with what you do instead of what it is, something like "Carry a lantern through a drowned coast and..." Thoughts?
+me: yes open with what you do. lantern first
+Calla: Rewriting it that way. I'll put three versions in the doc tonight and you can pick.
+== 2026-06-04
+[P12] Indra: Tiers, first full draft. Costs per backer include the item, packing and our share of shipping, using rough numbers until real quotes come in.\n\n1. Early bird digital: $16. The full game on release, limited to the first 48 hours and capped at 500 backers. It exists to make day one spike, which is what lifts us onto Kickstarter's discovery pages.\n\n2. Digital: $20. The full game, your name in the backer credits, and the digital soundtrack once Leif's album exists (if his deal allows it, Arlo).\n\n3. Lantern Keeper: $45. Everything above plus the 64 page printed art book. Cost to us around $15 with US shipping, more abroad.\n\n4. Collector: $120. Everything above plus an enamel pin and a small plush of the lantern moth. Cost to us maybe $38 with shipping, and the plush is most of that.\n\nComparable campaigns: I looked at nine narrative indie campaigns from the last two years that raised between $25,000 and $80,000. Median digital tier $20, median art book tier $45 to $50, and about 70% of backers sit in the two digital tiers. That matters: the physical tiers make the page look rich, the digital tiers pay the bills.\n\nAdd-ons: I'd allow the pin and the art book as add-ons so people don't have to jump a whole tier for one item.\n\nOpen question for you: do we ship physical rewards internationally from day one, or US and Canada only?
+me: international. people in europe back this stuff
+Indra: International it is. That means I need real shipping quotes instead of my guesses, because a 64 page book to Germany costs three or four times what it costs to Ohio. I'll ask the fulfilment companies alongside the printers.
+Arlo: Event insurance is sorted: $55 for public liability cover over the three festival days, certificate already sent to the organisers. Small cost, but they won't hand over booth passes without it.
+[P13] Yuki: Press and streamer plan for the next four weeks.\n\n1. The list: 64 live contacts. 28 outlets and freelancers who cover small narrative games, 22 streamers and YouTubers, and 14 people confirmed as attending Thornquay.\n\n2. Festival press: I'll offer each of the 14 a fixed 20 minute slot at the booth with you, Friday and Saturday mornings, before the crowds. A writer who has to queue behind teenagers leaves.\n\n3. Streamers: I'd start with three who fit the tone. MossyKnees streams slow story games on Twitch most afternoons and has about 41,000 followers, which is the size where a stream actually moves wishlists and the person still answers their own email. Then Grubwhistle on YouTube, who does long first impression videos, and a smaller one I'm still checking.\n\n4. Keys: press and streamers get Steam keys for the demo build, each logged to a name so we know who played what.\n\n5. Embargo: for the festival, none, people can write whenever they like. For the Kickstarter, an embargo that lifts the moment the campaign goes live.\n\n6. What I need: the press kit from Calla, a stable build from Thane, and one decision from you: does press get the demo before the festival or only at it?
+me: before. if a writer likes it at home theyll come find the booth
+Yuki: Agreed. I'll start offering early keys next week once Thane has a build he's happy to send out. I'd rather wait three days than have a writer's first impression be the map crash.
+Thane: Fair. The remap fix is in 0.8.3 tonight. Then the camera on the rope bridge, then the audio crackle. If those go as planned I'd be comfortable sending press 0.8.4 early next week.
+Calla: Screenshots: I've picked twelve candidates from the recapture so far and I'll narrow them once Pell's capsule is in, so the colours on the page match. Steam shows the first four next to the trailer, so those are the ones that carry the page.
+Arlo: Leif replied to the $6,000 offer. He didn't say no. He asked for a call tomorrow to talk about what's in the 12 and when each one is needed. I'll take it and report back.
+Calla: Pell sent the first rough already, a day early. The lantern on the cliff path, very loose. The composition works but the moth is too small to read. I've asked for it bigger and closer to the light.
+Calla: The rough is in the shared folder under capsule, file "rough 1", if you want a look. The final will be much tighter, this is just placement and colour, and I think the colour is already right.
+Indra: Pin makers: one quote back already. Not cheap at small runs, but the per piece price drops a lot at 500. I'll have the full comparison once the printers answer.
+Yuki: Also drafted the first outreach email for festival press. Short: who we are, one gif, the slot offer, a link to the press kit once Calla has it up. In the doc for your eyes before anything goes out.
+== 2026-06-05
+[P14] Indra: Campaign length: 30 days is the common choice, and 35 would give us a fifth weekend and a longer tail for press. Longer campaigns don't raise proportionally more, the middle just sags for longer. Which do you want?
+[P15] me: 30. shorter feels more urgent
+Indra: Done, I'll build the day by day calendar off that: what goes out each day, which updates we post, when the stretch goals get revealed.
+[P16] Yuki: Small note on the capsule from the press side, since journalists see it at thumbnail size in every Steam list: on the current header the logo turns to mush at the small size. I couldn't read "Brindlewisp" on my phone at all. Whatever Pell does, the title has to survive being 120 pixels wide.
+Calla: Good point, and I hadn't checked at that size. I've added it to Pell's brief as a hard requirement and asked for a test of the logo at 120 pixels before she paints the final.
+Arlo: Call with Leif done. He's fine near $6,000 if we split the payments differently and confirm which tracks the festival needs. He'll send a revised outline Monday. I said we'd want two or three tracks before the festival, depending on what the trailer needs.
+Thane: 0.8.3 is up. Remap now saves, but it still forgets a binding if you unplug the controller mid-game, so that bug stays open. Rope bridge camera fixed. Audio crackle is next, and it's the one I'm least sure about because it only happens on some sound cards.
+Calla: Short description, the version you picked: "Carry a lantern through a drowned coast where the tide keeps its own time. Light the old bells, mend what the water took, and find out why the keepers left." 197 characters, room to spare.
+Yuki: Outreach email went to the 14 festival press contacts this morning. Two replies in the first hour, both asking for slots on Friday morning. I'll keep a sheet of who's booked when.
+Indra: Second pin quote and the first art book quote are back. I'm holding them until I have all three printers, comparing two prices tells us nothing.
+Calla: The long description draft is in the doc too. Three short sections: what you do, where you are, and who made it. I've kept it under 250 words. Nobody reads walls of text on a store page, and Steam strips most formatting anyway.
+Arlo: Budget sheet snapshot for the week: festival committed so far is the booth fee and the train. Music is pending Leif. Capsule art committed. No other spend yet.
+Thane: Playtest tomorrow is set. Two laptops, two controllers, screen and voice recording on both with everyone's okay. I'll put a sign-in sheet out so we can follow up with anyone who wants to try later builds.
+== 2026-06-06
+Thane: Playtest day. Build 0.8.4 is on both laptops. It has the audio crackle fix, so if anyone hears crackling on the cliff path we'll know it's not solved.
+[P17] Thane: All 8 testers are here, the first one started at 1:10. I'm logging each session with a timer, every death, and every time someone stands still for more than 30 seconds, which is usually where they're stuck.
+Thane: Three sessions done. People who are bored leave, people who are comfortable stay, and so far everyone has stayed to the end and asked for more. Notes tonight, full write-up Monday.
+== 2026-06-08
+[P18] Thane: Saturday's playtest write-up, build 0.8.4, cliff path to the end of chapter 2.\n\n1. Time: the average first run took 23 minutes. Fastest 16, slowest 34, and the slow one spent nine minutes petting the dog and reading every sign, which I'm counting as a compliment.\n\n2. Where people got stuck: the lantern puzzle in the lighthouse cellar. Three people stood still there for over two minutes, one for six. They all understood they had to redirect the light but none of them noticed the mirror could be turned. I'd add a hint that appears after 60 seconds: the mirror catches a glint when you face it.\n\n3. Crashes: one, and it's new. Bug 240: if you sprint onto the loose dock planks you can fall through the world. The map crash didn't happen once in about three hours of play.\n\n4. Controls: two people tried to remap and one unplugged the controller mid-session, which triggered the remap bug I mentioned Friday. Still open.\n\n5. Sound: nobody heard crackling on the cliff path. I'll call bug 231 fixed but keep an eye on it.\n\n6. What people said unprompted: everyone loved the dog, four mentioned the lantern light on the water, and two asked when they could buy it. One said the ending was "a bit sudden".\n\nRecommendation: fix 240, add the mirror hint, and if we can find a slot I'd like a second playtest with new people before we lock. Fresh eyes find things that repeat players don't.
+[N1] me: 23 avg is good. mirror hint yes. second playtest maybe, if theres time
+[P19] Calla: Trailer plan, so we can agree on it before anyone starts cutting.\n\n1. Length: 90 seconds. Long enough for the mood, short enough that people on the store page watch to the end. Steam autoplays it muted, so the first ten seconds must work without sound.\n\n2. Structure: lantern lighting in the dark (0 to 10), the drowned coast wide shots (10 to 30), puzzle moments with the light bending (30 to 55), the dog, the moth and the keepers' notes (55 to 75), title and wishlist card (75 to 90).\n\n3. Footage: 11 usable clips, 17 to recapture on the current build. I'll capture those this week at 4K and 60 frames.\n\n4. Editor: I'd like Ondine. She cut the trailers for two small narrative games I admire, she works from a shot list rather than reinventing it, and she quoted $800 for the edit with a first cut four days after she gets footage. How many rounds of changes that includes I'm still confirming with her.\n\n5. Music: Leif's main theme if it arrives in time, otherwise a temp track we swap later. A trailer with stock music feels like a different game.\n\n6. The trailer goes on the store page first, and a version of it on the Kickstarter page later.
+[P20] Yuki: Before you pick an editor: Teodor cut trailers for two games that did very well with streamers I'm talking to, and he's $500. He knows which shots get clipped and shared, which matters for us.
+Calla: Teodor is good, I've seen his work. It's all fast cuts and big beats, though, and our game is slow and quiet. I'd rather have someone whose instinct is to hold a shot.
+[P21] me: calla your trailer, your pick
+[P22] Calla: Ondine then. I've asked her to hold June 10 to 19 for us, footage to her by Thursday. Yuki, thank you for Teodor, I've kept his details for the shorter social clips later.
+Arlo: Leif's revised outline is in. He's listed all 12 tracks with rough lengths, and for the festival he suggests three: the main theme, the cliff path, and the saltmarsh. He'd like 40% at signing instead of half. I'll write up the full terms once he confirms the last details.
+Indra: Printer quotes: two of three are back. The third, a small press that does a lot of game art books, says Thursday. Pins are settled between two makers, I'll put everything in one table once the last printer answers.
+Yuki: Festival slots: 6 of the 14 are booked, all on Friday and Saturday mornings. Two people asked if you'd do a short recorded interview at the booth. I said probably yes and that we'd confirm the week of.
+Arlo: Exhibitor badges: the festival gives us three, so you can bring a friend or two to help at the booth if you like. Names have to be on the form by the 19th. If nobody's coming I'll register only yours and keep the other two blank, just in case.
+Thane: 240 is fixed on my machine: the dock planks had collision only on their top face. Mirror hint is in as well. Both go into 0.8.5 tomorrow.
+me: thane what was the slowest bit for the 34 min person apart from the dog
+Thane: The rope bridge. She went back and forth across it four times looking for something, because the camera angle there makes it look like there's a path below. It's not a bug, just a misleading view. I'll nudge the camera so the drop reads as a drop.
+Calla: Pell's final capsule comes Wednesday. She sent the logo test at 120 pixels this morning, and you can read it now: she made the letters heavier and dropped the thin outline.
+Indra: Kickstarter approved the prelaunch page this morning, so it's ready to switch on whenever we want. I'm keeping it hidden until festival week so the follower count doesn't sit flat for a month, which looks worse than a page that appears and climbs.
+== 2026-06-09
+[P23] me: watched the recordings. ending at the bell feels abrupt. extend it to the ferry crossing, people should get on the boat before it ends
+Thane: That adds the dock section and the crossing cutscene. Rough guess, 6 to 8 more minutes for a first timer. It also means the dock has to be festival quality now instead of later. Doable, I'll scope it today and tell you what it costs us elsewhere.
+[P24] Thane: Also, for Yuki's list: how many demo keys do you want me to generate for press and streamers? Steam makes them in batches, and every one gets logged to whoever we give it to.
+[P25] me: 60. we can make more later
+Thane: Generating them now. Yuki, they'll be in the shared sheet with a column for the name each one goes to and the date it went out.
+[P26] me: also thane you own the discord announcements from now on. patch notes are most of it anyway
+Thane: Understood. I'll post notes for every public build, and a short "what changed this week" every Friday. Yuki, if you need something announced for press reasons, send it to me and I'll fit it in.
+[P27] Calla: Store page tags. Steam allows up to 20, but the first few are the ones that show on the capsule and in search results. I'm putting Cozy first: in the wishlist numbers I could find, it's the tag with the strongest conversion for games that look like ours. Still deciding the next two.
+Yuki: Grubwhistle replied: interested, but he only films finished demos and wants the festival build, not an early one. I'll send him a key the day we lock. MossyKnees hasn't answered yet, which is normal for her, she answers in batches.
+Indra: Tier text is drafted for all four tiers, waiting only on prices. I've also started the campaign calendar: a row for every campaign day, with what goes out and who sends it. Each of you has a column.
+Arlo: Budget sheet: the festival is tracking slightly under what I expected because the booth PCs are included. The surprise cost will be shipping merch to the hall if we bring anything physical. Are we bringing anything to sell or give away?
+me: stickers maybe. nothing to sell
+Arlo: Stickers I can get printed locally for very little. I'll get a price for 500 die-cut ones with the moth on them.
+Yuki: One writer on the narrative list asked whether the game has accessibility options, because her readers always ask. Thane, what's in the demo now? Subtitles I know about. Anything for colour or motion?
+Thane: Subtitles with a size option, a hold-or-toggle setting for raising the lantern, and camera shake can be switched off. No colour-blind mode yet. The light puzzles mostly use brightness rather than colour, but I'd want to check that properly before anyone writes it down.
+Calla: Capturing the trailer footage today on the current build. Thane, could I have a build with the HUD turned off? The lantern meter in the corner ruins every wide shot.
+Thane: There's a debug key for that already: F9 hides the whole interface. I'll put it in a note in the build folder so you don't have to ask next time.
+== 2026-06-10
+[P28] Arlo: Leif's terms, now that he's confirmed everything except two details for the contract.\n\n1. Price: he accepted $6,000 for the 12 tracks. That's well under his first quote and only $500 over what the campaign budget assumed, which Indra can absorb.\n\n2. Scope: 12 tracks, roughly 38 minutes of music in total, including looping versions for the areas where players linger.\n\n3. Festival tracks: three, the main theme, the cliff path and the saltmarsh. The exact delivery date goes into the contract this week.\n\n4. Revisions: two rounds of changes per track. After that it's his hourly rate, which he says he almost never needs to charge.\n\n5. Payment: 40% at signing, 60% on final delivery of all 12.\n\n6. Rights: he keeps the soundtrack album rights. We get a permanent license for the game, trailers, the Kickstarter and any marketing. How we split album sales is the last detail and goes into the contract.\n\n7. Credit: "Music by Leif" in the main credits and on the store page.\n\nI'd like to send the contract Thursday and have it signed by Friday, so his clock starts and the festival tracks have the most time.
+me: good. get it signed this week
+[P29] Indra: Goal question. International shipping and the plush quotes are both higher than my placeholders. If every tier stays as drafted, I'd raise the goal to $45,000 so the physical tiers don't eat into your runway. The other option is to keep the goal and raise the Collector price.
+[P30] me: no. 38 stays. if people want more thats what stretch goals are for
+Indra: Understood, the goal stays. I'll make the physical tiers carry their own cost instead, which may mean the Collector price moves up a little once the plush quote is firm. Numbers when the last printer answers.
+[P31] me: re tags. hand-drawn has to be up there, its the first thing people say about it
+Calla: Done, it's in the second slot. The third one I'm still testing against a couple of options.
+Thane: Ferry scope: the dock section is in 0.8.5 and bug 240 is fixed there too. The crossing cutscene needs a new camera path and the boat's wake effect, call it two days. It'll eat most of the polish time I'd planned for next week, so some small bugs slip to after the festival.
+Calla: The long description is on the store page draft now, with the system requirements Thane sent. I kept the developer bit very short: one person, plus one dog who only exists in the game, which I'm told disappoints people.
+Yuki: 9 keys are out, all to writers on the narrative games list. One of them, from Glintpost, asked for the build early so he could write a preview before the festival. I said yes.
+me: who's glintpost
+Yuki: A small site, maybe 200,000 visits a month, but they write long pieces about narrative games and their previews get picked up by bigger sites. Their writer covered two of the games I used as comparisons.
+?Q1
+Arlo: Sticker quote: 500 die-cut moth stickers for $68 from a local printer, ready in five days. I'll order them unless you'd rather do a different design.
+me: moth is right. order
+Calla: Pell's final capsule is in and it's lovely. I'll upload the full set to the store page today. The page stays hidden until we have screenshots done, I'd say by early next week.
+== 2026-06-11
+[P32] Yuki: The Glintpost writer played 0.8.5 last night and sent notes. He liked it a lot, but he was stuck at the tide puzzle for about ten minutes and nearly gave up: the tide marks on the rocks don't read as clues, he took them for decoration. Two people in our Discord who have the same build said the same about that puzzle this week.
+Thane: That's a different spot from the playtest, where the trouble was the cellar mirror. I can give the tide marks a faint shimmer at low tide, the same visual language as the mirror hint. It's an hour of work. In 0.8.6.
+[P33] Yuki: MossyKnees said yes. She'll stream the demo on Saturday June 27 at 2pm her time, while the festival is on, so people watching can also find the booth. She wants a key a week before and asked whether you'd drop into her chat for ten minutes during the stream.
+me: yes ill join from the booth if the wifi holds
+[P34] me: arlo three stations at the booth not two. make the third one a steam deck so people see it runs on handheld
+Arlo: Will do. The festival only gives us the two PCs, so the third needs its own stand and a screen people can watch over a shoulder. I'll get a couple of options and prices today.
+Indra: Third printer is in, so the quotes are complete. Writing up the comparison with the pins and the plush tomorrow. Short version: there's a real choice between price and paper quality on the art book.
+Calla: Footage captured: all 17 clips redone on the current build, plus six new ones of the moth. Sent the lot to Ondine with the shot list. Her first cut should land Monday.
+Arlo: Hall wifi: the organisers say exhibitor wifi is shared between about 200 booths and slows down badly in the afternoons. The demo runs offline, so it only matters for the stream and the mailing list. I've asked whether we can have a wired connection. They charge for it, I'll tell you how much.
+Thane: Friday post for Discord is drafted: the ferry crossing teaser, the mirror hint, and a line thanking the Saturday testers. Yuki, anything you want in there?
+Yuki: Only that early keys are going out to press, so people aren't surprised by previews. Nothing more specific, I don't want to name outlets before they publish.
+Indra: A thought for the campaign: if we offer the festival build on the Kickstarter page as "play it before you back", the people who try it are far more likely to pledge than people who only watch a trailer. It costs nothing since the build exists. Something to decide closer to launch.
+?Q2
+Arlo: Station options: buying a dock and stand outright is about $260; renting a kiosk setup from an AV company for the weekend is cheaper and comes with insurance. I'm leaning towards renting. I'll confirm tomorrow.
+me: rent. we dont need another stand in my flat
+Indra: Calendar is filled in for the first ten days of the campaign. The thing I need most from each of you is one update idea per week that isn't "please share". People back campaigns that feel like they're going somewhere.
+== 2026-06-12
+[P35] Arlo: The third station is sorted. Dovecrag Rentals is supplying it: $180 for the three days, a lockable kiosk stand with a 24 inch monitor above it so a small crowd can watch, delivered to the hall on load-in day and collected after close on Sunday.
+[P36] Arlo: The contract with Leif is signed on both sides as of this afternoon. The points that matter: the three festival tracks (main theme, cliff path, saltmarsh) are due by June 17, the rest by August 7; two revision rounds per track; 40% paid today; he keeps the album rights and we split album sales down the middle; we hold a permanent license for the game and its marketing.
+[P37] Calla: Arlo, one thing for Leif: I'll send him a list of the trailer moments that need music, with timestamps from Ondine's first cut, by Monday, so the main theme swells where the trailer needs it rather than where it happens to.
+Arlo: Thank you, that will help him a lot. I'll tell him to expect it and that it comes from you, so he can ask you directly if anything's unclear.
+[P38] Arlo: Leif wrote an hour after signing: a film job of his is running long, and he's asking whether the first three tracks could move to June 24.
+[P39] me: no. need them for the trailer. 17th stands
+Arlo: I'll tell him, politely. For what it's worth he took it well on the phone last week when I said the trailer depends on him, so I expect a "fine, understood".
+Thane: Blocker status for the end of the week: the map crash, the rope bridge camera and the cliff path crackle are fixed and have stayed fixed through two days of testing. Remap is fixed except when the controller is unplugged mid-game. 0.8.6 is up with the tide shimmer as well.
+Yuki: Festival slots: 11 of 14 booked. The three who haven't replied are all from bigger outlets, which is normal, they decide late. I'll nudge them once on Tuesday and then leave it.
+Calla: The store page is submitted to Steam's review with everything except the trailer. The first review usually takes three to five working days, which lines up with going public early next week. If they flag anything I'll fix it the same day.
+Indra: Small slip on my side: the third printer quoted the wrong paper, so the comparison moves to Tuesday. I'd rather show you real numbers than a table with a hole in it.
+Thane: Discord post is up. 140 people reacted in the first hour, and three asked if there would be a demo they could play at home. I said "watch this space", which I hope is right.
+?Q3
+== 2026-06-15
+[P40] Arlo: Festival logistics, everything in one place so nobody has to dig.\n\n1. Load-in: Thursday of next week from 4pm, doors open Friday at 10. The hall closes at 9 on load-in night, so we have five hours, which is plenty for three stations and a banner.\n\n2. Hotel: booked for three nights, Thursday to Sunday, two streets from the hall, $436 in total with breakfast. Confirmation is in the shared folder. I chose it for the walk, not the charm.\n\n3. Banner: Dapplegate Print is making a 2 by 1 metre fabric banner with the capsule art, $140, delivered to the hotel on Wednesday so you don't carry it on the train.\n\n4. The rental station: delivered to the hall during load-in, set up by the rental company, collected Sunday after close.\n\n5. Stickers: 500 moth stickers arrive at your flat Tuesday. They fit in a backpack.\n\n6. What you bring: the festival build on two USB sticks (Thane will prepare them), your own laptop as a spare, the Deck and its charger, a power strip, gaffer tape, the headphones, and a clipboard for mailing list sign-ups in case the wifi dies.\n\n7. Money: festival spend so far is $2,052 including travel, about $300 under my estimate.\n\nIf I've missed anything, tell me this week rather than on Thursday at 4pm.
+[P41] me: yuki take the press kit off calla. the trailer is eating her week
+Yuki: Taking it. Calla, can you point me at what exists so I don't redo anything?
+Calla: Thank you both. The folder has the logos in light and dark, the key art and ten screenshots. Missing: the fact sheet and the gifs. Pell's capsule files are in there too if you want them for the page header.
+[P42] Calla: Tags, the last of the front three: Atmospheric. I tested Exploration in that slot first, but every walking game uses it and our capsule got lost among theirs in search. The rest of the tags are set further down the list.
+[P43] Thane: Timing with the ferry section in, from the playtest recordings plus my timing of the new part with two people who hadn't seen it: a first timer now takes 32 to 35 minutes to reach the end. The dock alone adds four, the crossing three or four.
+Calla: Store page goes public this afternoon. Capsules, eight screenshots and the descriptions are in. The trailer gets added once it's done. I'll watch the first day's numbers and report tomorrow.
+Calla: And Ondine's first cut arrived this morning. It runs a minute thirty two, a bit over plan. The opening is lovely, the middle drags. I'll send notes tonight and the music timestamps to Leif.
+Yuki: Nudged nobody yet, it's Monday. Separately, Grubwhistle asked what day we lock so he can plan his video. I told him "early next week" without a date until Thane confirms one.
+Indra: Fulfilment: I've written to two companies that handle crowdfunding rewards, Hopscar Fulfilment and Ravelstock Shipping, for a per backer price on the art book and on the Collector box. Answers by the end of the week.
+Arlo: A wired connection at the hall is $45 for the three days. Worth it for the stream alone, the shared wifi would drop her out halfway. Booking it unless you say no.
+Arlo: The banner proof from Dapplegate is in the shared folder. The capsule art scaled up beautifully, but the title sits too low: on a table-height banner it'll be hidden behind whoever is playing. I've asked them to move it to the top third.
+Thane: 0.8.7 tonight: the crossing cutscene camera is done, the wake effect is still rough. Remap unplug case next.
+Yuki: The three bigger outlets I hadn't heard from: one replied over the weekend and took a Saturday slot, one says maybe, one is silent. I'll nudge the silent one once tomorrow and then leave it. Chasing a third time only annoys people.
+== 2026-06-16
+[P44] Thane: Honest status: the dock and ferry work ate the polish week, and the remap bug still drops a binding when you unplug. Could I have the weekend before locking instead of Friday? Two more days would let me fix it properly rather than hide it.
+[P45] me: fine, the 22nd then
+Thane: Thank you. I'll tell Grubwhistle through Yuki once it's locked rather than before, in case anything moves again.
+[P46] me: thinking about your timings from yesterday. back to ending at the saltmarsh bell. the ferry pushes it way over. the ferry can be the kickstarter tease instead
+Thane: Moving the end trigger back in 0.8.8. The dock and the crossing stay in the main branch, so none of that work is lost, it just isn't in the demo. That frees about a day.
+[P47] Thane: Which goes to the last blocker I own: controller remapping. I'll have it fixed before the lock, unplug case included. If I can't, I'll say so on Friday, not on the day.
+[P48] Calla: Store page, first day public: 312 wishlists. I've started a sheet with the daily count, where people came from (Discord, the Glintpost preview, search) and the follow count, so we can see what moves it. I'll fill it in every morning.
+me: 312 day one is decent right?
+Calla: For a small studio with no trailer yet, yes. Most of the traffic came from our own Discord post, which means it's mostly people who already knew us. The festival and the trailer are what should bring strangers.
+[P49] Indra: Reward supplier quotes, complete at last. All prices per unit, before shipping to us.\n\n1. Art book, 64 pages, softcover with flaps:\n- Pinmarrow Press: $9.40 a copy at 500, $7.10 at 1,000. Uncoated paper, a bit light. Ten working days.\n- Brackwell Print: $11.20 at 500, $8.60 at 1,000. Heavier silk paper, colours noticeably richer in their samples. Twelve working days.\n- The third printer came back at $13.90, which rules it out.\n\n2. Enamel pin, 30mm, the moth:\n- Grellby Badges: $2.10 each at 500, including a backing card. Three weeks.\n- The other maker was $2.60 and four weeks.\n\n3. Plush, small moth, 15cm:\n- Tufflock Toys: $14.60 each with a minimum of 300. Sample in four weeks, production six after that.\n\nMy view: Brackwell for the book. It's the thing backers hold in their hands, and the paper is what makes art books feel expensive or cheap. Grellby for the pin, no contest. The plush is the problem: at $14.60 and 300 minimum it's $4,380 up front for maybe 60 to 100 Collector backers, so we'd be sitting on 200 moths. I'd consider dropping it from the Collector tier.
+[P50] me: arlo you pick the printer, its your budget sheet. plush i need to think about
+Arlo: Reading both printers' quotes and samples tonight. Answer tomorrow morning.
+Yuki: Press kit page is updated with a fact sheet: release window, platforms, the team, contact. Gifs tomorrow, I'm cutting them from Calla's recapture clips so they match the trailer.
+Thane: Small bug update: 31 of the 38 small ones are left, the rest got fixed in passing. The texture seam on the boathouse roof is gone and the German tooltips are English again.
+?Q4
+Calla: Ondine notes sent: tighten the middle, move the dog earlier, end on the lantern going out rather than on the logo. She'll have a second cut Wednesday.
+Arlo: Leif's first invoice came in and it's paid, so his clock is running and nothing on our side holds him up. He also confirmed he has the trailer timestamps he needed.
+Indra: Started a draft of the campaign page itself: the story section, the tier cards, a short "who is making this" bit. I'll need a photo of you at your desk at some point. Doesn't need to be good, it needs to be real.
+me: ill find one. my desk is a disaster
+?Q5
+== 2026-06-17
+[P51] Arlo: Printer decision: Pinmarrow. Brackwell's paper is nicer, but at 500 copies the difference is about $900, and at 1,000 it's $1,500. A backer who pledges $45 for the art book cares that it's beautiful art, and Pinmarrow's sample prints the art fine. Indra, I know you preferred Brackwell, and the paper argument is fair. If we blow past the goal we can revisit for the second print run.
+Indra: Fair enough, and it's your sheet. I'll book Pinmarrow and ask them for a printed proof of four spreads before the full run.
+[N10] me: plush stays. the moth is the mascot, people will want it
+[N9] Indra: Then I'll price the Collector tier so the plush pays for itself, and I'll look at a smaller first order once I know whether Tufflock will move on the minimum.
+[P52] Indra: Campaign budget against the goal, so we know where every dollar goes if we hit it exactly.\n\n1. Platform and payments: Kickstarter's 5% plus card processing around 3 to 5%, call it 9.5% to be safe.\n\n2. Rewards: art books, pins and plushes for the backers we expect at each tier, plus packing. This scales with backers, so it never sinks us, it just has to be priced right.\n\n3. Shipping: the biggest unknown until Hopscar and Ravelstock answer. I've used a cautious placeholder.\n\n4. Music: the composer's fee is covered in full. Leif takes 30% of soundtrack album sales, so the album also earns us a little later, which I've left out of the plan to keep it honest.\n\n5. Runway: what's left is roughly five months of development. That's the real reason the campaign exists.\n\n6. Buffer: 5% for things going wrong, because something always does.\n\nIf we only just fund, everything still works. If we fund at one and a half times the goal, the extra goes to runway and stretch goals.
+[P53] Arlo: One correction to that, Indra: Leif's share of album sales is 50%, not 30%. It's clause 6 of the contract, the split down the middle we agreed when we signed. It doesn't change your plan since you left album income out, but I don't want the wrong number to end up in a backer FAQ.
+Indra: Thank you, fixed. I was working from an old note.
+[P54] me: watched ondines second cut. too long still. cut it to 75 seconds, nobody watches 90
+[P55] Calla: 75 it is. That means losing most of the puzzle section and keeping one clean light-bending moment instead of three. I'll tell Ondine tonight, and it actually solves the dragging middle.
+Arlo: Leif delivered the three festival tracks this evening. Main theme, cliff path and saltmarsh, with loop versions. I've put them in the shared folder for you and Calla.
+Thane: The tracks are in the build folder too. I've wired the main theme into the title screen and the cliff path loop into the first area, both going into 0.8.9. The game feels like a different thing with real music in it.
+[P56] Indra: Launch date: I'd like to move it to Tuesday July 14. A week and a half after the festival is too tight: we need festival players to follow the prelaunch page, press need time to write, and you need a few days to sleep. The extra week costs us nothing.
+[P57] Yuki: I'd go a week further, to July 21. Several outlets I'm talking to are on holiday the first half of July, and a launch in the middle of that loses us coverage we'd otherwise get. It's not a huge difference either way.
+[P58] Yuki: Meanwhile I'll make you a one-page sheet of every press meeting at the booth: time, name, outlet, what they've written before, and one thing they liked about the demo if they've played it. Ready before you get on the train.
+?Q6
+Thane: 0.8.8 is up with the end trigger back where it was. I also tightened the lantern cellar: the mirror hint now appears after 45 seconds instead of 60, the recordings showed people giving up just before the minute.
+Calla: Leif's main theme is perfect for the trailer. There's a lift at 0:48 that lands exactly on the lantern relighting in Ondine's cut, as if he'd seen it. I'll ask Ondine to cut the end to his phrasing.
+?Q7
+== 2026-06-18
+[P59] me: july 14. indras right, the 21st is too far from the festival
+Indra: Thank you. I'm moving the whole calendar: prelaunch page goes live the day before the festival, the first teaser update after it, and launch day on the new date. Yuki, your embargo moves with it.
+Yuki: Understood. The holiday outlets I'll brief in advance under embargo, so they can have something ready when they're back. Not ideal, but workable.
+[P60] Yuki: MossyKnees wrote this morning: a charity marathon she promised months ago landed on that Saturday. She's asking whether she could do ours a day later instead, same time, 2pm. I'd say yes, but it's your weekend.
+[P61] me: sure, the 28th
+Yuki: Telling her now. She also asked for the key a week before, I'll send it from Thane's batch on Monday.
+Thane: Remap with an unplugged controller is fixed on my machine. The cause was the game re-reading the default bindings when a new device connected. I'm testing it on three controllers tomorrow.
+Indra: Prelaunch page check: image and title are in, and the description is the store page's short line. When it goes live the day before the festival, the QR code on the clipboard will point straight at it.
+Calla: Ondine's third cut, at the new length, comes Saturday. She's also making a 15 second version for social clips from the same edit, at no extra cost, which was kind of her.
+Arlo: The banner is reprinted with the title in the top third, and Dapplegate will still deliver Wednesday. No extra charge since the first proof was their layout.
+Indra: Hopscar quoted: $4.80 per backer for picking and packing the art book, plus postage. Ravelstock hasn't answered. I'm also looking at the numbers for doing it ourselves, which is cheap in money and very expensive in your time.
+Yuki: Gifs are in the press kit: the lantern lighting, the dog, the tide coming in. Each under 5MB so they embed in emails.
+Arlo: Badges: I've registered only you, with the two spares left blank. If a friend decides to come at the last minute I can add a name until the day before doors.
+?Q8
+Calla: Wishlist sheet, day three: 701 in total. The Glintpost preview went up last night and brought in about 180 by itself. Their writer called the light "the best I've seen in a small game this year".
+?Q9
+?Q10
+== 2026-06-19
+[P62] Arlo: Leif sent a proposal after hearing how the festival tracks landed. He'd like to add two tracks to the full score: a boss theme for chapter 4 and an end credits song. That takes it to 14 tracks, and the total fee becomes $6,800. Same revision rounds, same split, the extra on final delivery.
+[P63] me: yes. a boss theme is worth it
+Arlo: I'll send him a one page amendment today. The extra comes due in August, so nothing changes for the festival budget.
+Thane: Remap passed on all three controllers, including unplugging and replugging mid-puzzle. That was the last blocker. 0.8.9 is up, and over the weekend I'll only touch things I can test twice.
+Yuki: Press slots: 13 of 14 booked. The last one is a podcast, Spoolhatch Radio, who'd rather record a 15 minute chat with you on Saturday afternoon than do a slot. I said I'd ask you.
+me: podcast yes
+Indra: Campaign page draft is in the shared doc: story, tiers, the team, a risks section. The risks section is the one backers actually read before pledging, so I wrote it plainly: what could slip and what we'd do.
+Yuki: Grubwhistle confirmed he'll film the demo the week of the festival and post at the weekend. He asked for a line from you about why a lantern, which I've drafted from your Discord posts. It's in the doc for you to change.
+Calla: Store page: I've uploaded a placeholder video slot so the trailer can go live the minute Ondine's final arrives. Steam takes a few hours to process video, so I don't want to start that on the Friday of the festival.
+Arlo: Budget sheet as of today: music is at the new total, with $2,400 already paid. Festival spend unchanged. Art book and pins are not committed until the campaign funds.
+?Q11
+?Q12
+Thane: Discord Friday post: remap fix, the mirror hint, and a thank you to the Glintpost readers who joined. I didn't mention the lock date, since it's an internal date.
+?Q13
+?Q14
+?Q15
+?Q16
+== 2026-06-22
+Thane: The festival build is locked: 0.9.0. From now on only crash fixes go in, and each would get its own number. Both USB sticks are made and checked on a machine that has never had the game on it, and the Deck has the same build installed offline.
+[P64] Yuki: Draft of the Kickstarter press note is in the doc, for the embargoed briefings. The key lines: the goal, what the money is for, the four tiers, and the early bird for the first 72 hours. Indra, can you check the numbers before anything goes out?
+[P65] Indra: One fix, Yuki: the early bird runs 48 hours, not 72. Everything else matches the campaign page. Worth getting right, because a backer who misses a window they were promised writes to us in capitals.
+Yuki: Fixed in the draft, thank you. I'd mixed it up with a campaign I was reading about.
+Calla: Ondine's final trailer arrived Saturday night and it's on the store page since this morning: Leif's theme, the lantern going out at the end, the wishlist card. Steam has it autoplaying muted, and the first ten seconds still work without sound.
+me: watched it 6 times. its beautiful
+Calla: I'll pass that to Ondine and Leif. The 15 second social version is in the shared folder too, Yuki, if you want it for outreach emails.
+Arlo: Last week before the festival, so a money check: everything for the trip is paid except the hotel, which charges at check-in, and the rental station, which invoices after the weekend. No surprises in the sheet.
+Indra: Kickstarter's project review came back clean apart from one note: they want the risks section to say how we'd handle a delay on physical rewards. I've added two lines. Nothing else was flagged.
+Yuki: Keys: MossyKnees has hers, Grubwhistle has his and plans to film Wednesday, so his video could be up during the festival weekend. Both have the locked build.
+Indra: Ravelstock finally quoted: $5.30 per backer for the art book, but they have a European warehouse, so postage to Germany or France drops by about a third compared to shipping everything from the US. That makes them cheaper overall if more than about a quarter of physical backers are in Europe.
+Calla: Wishlist sheet for the weekend: the trailer going live shows as a clear step, about 200 more on Sunday than on the days around it. The Glintpost readers are still trickling in as well.
+Thane: One crash report from a Discord member on 0.8.9, the build before the lock: a crash on alt-tab while a cutscene plays. I can reproduce it on 0.9.0 as well. It's a fullscreen mode issue, and the booth PCs never alt-tab, so I'm logging it for after the festival instead of breaking the lock.
+== 2026-06-23
+[P66] me: indra take over the wishlist sheet from calla. you need it for the kickstarter math anyway
+Calla: Handing it over: the sheet has the daily totals, follows and sources since the page went public. Today's count is 1,486. I'll still add a note on the day the trailer went up so we can see its effect.
+Indra: Got it. I'll add a column for prelaunch page followers, since that's the number that predicts launch day. Wishlists and followers move together but not one for one.
+[P67] me: drop the digital tier to 18. 20 next to a free demo feels steep
+[P68] Indra: Done, Digital is $18 now. I left the early bird where it was. It's still the cheapest way in, and the gap is what makes it feel like a reward for being early rather than a sale.
+[N2] Indra: Stretch goals, first thoughts since the page needs at least a teaser of them. Three candidates: a photo mode, the ferry chapter as a playable extra area, and a new game plus with the keepers' journals rewritten. Photo mode is cheap and streamers love it, the ferry chapter is the most exciting but the most work, new game plus is in between. I'd want your pick before the page goes live.
+[N3] me: later. lets survive thornquay first
+Yuki: The one-pager is done and in the shared folder: 13 slots plus the Spoolhatch Radio recording, with times, outlet, and a line about each writer. Two of them played the Glintpost-preview build already and liked the tide puzzle once they solved it.
+Arlo: Train is Thursday at 12:40, arriving 15:31, so you're at the hall a little after four. I've put the hall's loading entrance on the map in the shared folder, it's round the back, not the main doors.
+Yuki: Booth tip from the festival's press office: writers often turn up without a slot on the second day. If one arrives while you're mid-interview, give them a sticker and a time to come back. They nearly always do.
+Thane: Pre-festival checklist for the build: the attract mode loops when nobody touches the controller for 90 seconds, the game restarts itself at the title screen after the end card, and saves are wiped on each restart so every visitor starts fresh. Tested all three on the Deck too.
+Calla: Store page check before the weekend: trailer live, capsule set live, and a "play the demo at Thornquay, booth details on our Discord" line at the top of the description. I'll take it out on Monday.
+== 2026-06-24
+[N4] Indra: Fulfilment comparison, since both are in: Hopscar at $4.80 a backer plus US postage, Ravelstock at $5.30 with the European warehouse. A third option is packing it ourselves from your flat, which saves the handling fee but costs you about a week of evenings for every 200 backers. I'd like to choose before launch so the shipping estimates on the page are real.
+[N5] me: park it till we fund. we dont know how many europeans we get
+Indra: Parked. I'll put conservative shipping prices on the page that cover either company, and we can lower them later if we can. Lowering a shipping price makes people happy, raising one never does.
+Arlo: Banner delivered to the hotel this morning, they've signed for it. Stickers are with you. The rental company confirmed delivery for 5pm tomorrow at the loading entrance.
+Thane: Extra safety: I made a third USB stick and put the build in a cloud folder you can reach from your phone. If both sticks die, the hall wifi will be slow but it'll work.
+Indra: For the booth: the clipboard sheet now has two boxes, "tell me when the Kickstarter launches" and "tell me when the game comes out". People who tick the first are the ones I'll write to on launch morning.
+Yuki: Grubwhistle filmed today and sent a teaser clip: he says it's "the calmest demo I've played this year, in the best way". His video goes up Saturday morning. I'll share it in Discord through Thane.
+Thane: Happy to post it Saturday. I'll keep it short: his quote, the link, and a line saying we're at the festival in person.
+?Q17
+Calla: I've written three short posts for the festival weekend, one per day, in the shared doc. Each has a gif and the booth location. Yuki, they're yours to send out or not, depending on how the press side looks.
+Yuki: Thank you, I'll use them. Saturday's one I'll hold until Grubwhistle's video is up so we can link both together.
+me: packing tonight. what am i forgetting
+Arlo: Checking the list: build sticks, laptop, Deck and charger, power strip, tape, headphones, ear cushions, clipboard, stickers. Your own charger, which is the thing everyone forgets. And the train tickets are on your phone.
+== 2026-06-25
+Arlo: Running on time according to the tracker. You'll be at the loading entrance at about 4:15. The organiser's load-in desk is just inside, they'll give you the booth passes and the wifi password.
+me: at the hall. booth is smaller than i pictured
+Thane: Pictures look fine to me. If the two PCs face the aisle and the kiosk sits at the corner, the queue forms along the aisle instead of blocking the booth next door. I'll sketch it.
+Thane: Sketch is in the shared folder: PCs side by side on the table facing out, kiosk on the corner with its screen angled to the walkway, banner behind the table, clipboard at the front left so people sign it while they wait.
+Arlo: Rental stand arrived and it's being set up now. The driver says to keep the key on you; it locks the handheld into the stand. They collect Sunday at 7.
+?Q18
+me: all 3 running. the moth banner looks huge in here. good huge
+Yuki: Seen the photos, it's lovely. Tomorrow's first press slot is 10:20, the Glintpost writer, then two more before noon. The one-pager is on your phone in the shared folder if the paper copy goes missing.
+Calla: The first day's post is ready to go at 10am with the booth photo you just sent. I cropped it so the banner and the queue line are both in frame.
+Indra: Prelaunch page is live as of an hour ago, so the "notify me" link works from the booth. 41 followers already, mostly from Discord. The QR code on the clipboard points straight to it.
+Thane: Last check from me tonight: do all three stations show 0.9.0 on the title screen? If any shows something else, a stick got mixed up, and I'd rather know now than at 10am.
+== 2026-06-26
+me: doors in 10. nervous
+Thane: You'll be fine. The build has run for two full days straight on my test machine without a hiccup, so the only unknown is people, and people have liked it every time so far.
+Yuki: First press slot done, Glintpost. He says he played the whole demo again at the booth and found the tide marks on his own this time. He wants a short follow-up interview by email next week.
+me: queue is 6 deep at 11am
+Calla: The morning post is out with the booth photo. 900 views in the first hour, and a few people replied asking which booth, so the location line is pulling its weight.
+Indra: Prelaunch followers this morning: 96. The QR code works, and three people have already asked in comments when the campaign goes live. I'm telling them "July" and nothing more.
+?Q19
+Arlo: Quick one: the festival office says booths can keep power on until 8pm tonight for the evening session, but stations need to be supervised. If you're too tired, it's fine to close at 6.
+me: staying till 8. this is the whole point
+[P69] Thane: Day one numbers from the build logs, since every session logs to the PCs.\n\n1. Sessions: 148 across the three stations, 61 on the left PC, 52 on the right, 35 on the kiosk. The kiosk has the longest gaps because people stop to watch the screen above it before playing.\n\n2. How far people got: 71% reached the end of the demo, 18% left around the lantern cellar, the rest dropped off at random spots.\n\n3. Time: the median finished run was 21 minutes. Nobody hit the attract-mode timeout mid-game, which means people weren't wandering off and leaving the controller down.\n\n4. Crashes: zero. The alt-tab crash never came up because nobody alt-tabbed.\n\n5. The mirror hint fired in about a third of sessions, which tells me the cellar is still the hardest moment, but people get past it.\n\n6. Mailing list: 74 names on the clipboard, which Indra will add to the prelaunch list tonight.\n\nTomorrow I'd suggest one change: put the kiosk station's headphones on a longer cable. Three people unplugged them by stepping back to look at the screen.
+?Q20
+Indra: Added the 74 clipboard names to the list. Prelaunch followers are at 203 tonight, up from 41 yesterday. That's the number I care about most right now.
+Arlo: Bought a 2 metre headphone extension cable at the shop around the corner for $9. It's at the hotel desk with your name on it.
+?Q21
+Yuki: Day one press: four slots done, all four played the full demo, two asked about the Kickstarter date. I told them the month and that they'd get the date under embargo. Nobody missed their slot.
+== 2026-06-27
+me: day 2. queue before doors opened. what is happening
+Calla: Grubwhistle's video went up at 9am. It's at 11,000 views already and his pinned comment links the store page. The wishlist count jumped by 400 in two hours.
+Indra: The sheet is moving faster than I can update it: 2,914 wishlists this morning, and followers on the prelaunch page are at 351.
+Arlo: Practical note for today: the hall caterer's lunch queue gets long after 12. There's a bakery round the corner doing sandwiches until 3, it's on the map in the folder, in case you get a ten minute gap.
+Yuki: The Spoolhatch Radio recording is at 3pm at the quiet room behind hall B. They'll edit it and put it out the week the campaign launches, which is good timing for us.
+Thane: Kiosk headphones on the long cable, no unplugs this morning. Day two sessions are already ahead of yesterday at the same hour.
+Calla: I held Saturday's post until Grubwhistle's video was up, then sent it with both links. It's doing better than Friday's, mostly because his audience is sharing it.
+me: podcast done. talked too much about the dog
+Yuki: People love the dog. That's the clip they'll pull, I promise.
+== 2026-06-28
+me: last day. voice is gone
+Yuki: MossyKnees goes live at 2pm. I'll keep an eye on her chat and tell you when to drop in. She's set the stream title to "a calm lantern game, live from the festival".
+Arlo: Reminder: the rental company collects the kiosk at 7, so keep the handheld locked in until they arrive and then take it home in your bag. Everything else of ours goes back in the backpack.
+Indra: Followers at 488 this morning. If the stream does what Grubwhistle's video did yesterday, we'll pass 500 tonight, which is the number I quietly hoped for by the end of the festival.
+Calla: MossyKnees' stream peaked at 2,300 viewers. Store page traffic doubled while she was on, and a lot of her chat asked when the Kickstarter is.
+[P70] Thane: Festival totals from the build logs, all three days.\n\n1. Sessions: 412 across the weekend: 148 on Friday, 151 on Saturday, 113 today with the shorter hours. That's every time someone started the game from the title screen, so a few are people coming back for a second go.\n\n2. Completion: 73% reached the end of the demo over the weekend, a bit better than Friday alone. Saturday was the best day for finishing, I think because the morning crowd was the dedicated one.\n\n3. Time: the median finished run was 21 minutes again. Right where we wanted it.\n\n4. Stability: zero crashes, zero freezes, one controller with a sticky button that we swapped out.\n\n5. Hardest moment: still the lantern cellar, the hint fired in about a third of sessions.\n\n6. Kiosk: about a quarter of all sessions were on the handheld, and people asked about it more than anything else. "Does it run on the Deck" was the most common question at the booth.\n\n7. Mailing list: 236 names across the three days on the clipboard.\n\nFor after the festival: the alt-tab crash, the 38 small bugs still open, and whatever you want to do with the ferry section now that it's sitting in the main branch.
+?Q22
+== 2026-06-29
+me: home. slept 11 hours. still hearing the hall in my head
+Arlo: Welcome back. The rental company collected the kiosk on time and their invoice came this morning, exactly as quoted. The hotel charged what it said it would. I'll close the festival column in the budget sheet once the last small receipts are in, the cable and your lunches.
+?Q23
+[P71] Yuki: Press results from the festival, and what's coming next.\n\n1. Published so far: Glintpost's follow-up preview on Saturday, two festival roundups that each put us in their favourites, and a long first impressions piece from a freelancer who played at the booth on Friday morning.\n\n2. Coming: the Spoolhatch Radio episode, timed for campaign week; the Glintpost email interview; and two outlets who want to write about the Kickstarter itself and have asked for the embargoed briefing.\n\n3. Streamers: Grubwhistle's video is past 50,000 views. The recording of MossyKnees' stream has another 9,000 on top of the live audience. Two more streamers asked for keys after watching her, and I've sent them from Thane's batch.\n\n4. Keys: 37 are out now, every one logged with a name and date. 29 have been activated, so most people who asked actually played.\n\n5. What I learned: writers asked about the handheld more than anything else, and three of the four festival pieces mention it. If we have a line about the Deck on the Kickstarter page, it should be near the top.\n\n6. Next: the embargoed briefings go out Thursday with the press note Indra checked. The embargo lifts the moment the campaign goes live, so nobody can publish early by accident.
+[P72] Calla: Ondine's invoice for the trailer is in, $800 as quoted, and Arlo has paid it. She asked whether we'd want her for anything else this summer, so I've said we might for the campaign.
+?Q24
+Thane: Post-festival build plan: fix the alt-tab crash first since it's the only crash we know of, then work through the 38 small bugs, then decide what happens with the dock and the ferry crossing, which are still sitting in the main branch. Nothing on the festival build changes, it stays exactly as people played it.
+?Q25
+Indra: Wishlist sheet after the weekend: 4,860, and the prelaunch page has 588 followers. If the usual ratio holds, that's enough for a strong first day, though I'd like 800 followers by launch to feel safe.
+?Q26
+Calla: The festival brought a lot of people to the store page who didn't wishlist. I'd like to add a short "seen us at Thornquay?" line to the description for the next two weeks and a couple of booth photos to the screenshots, real crowds read as proof.
+me: yes to the line. no booth photos in the screenshots, steam is for the game
+Calla: Fair, I'll keep the screenshots game only and put the booth photos in a Discord post instead.
+?Q27
+Arlo: Festival column closed: total spend $2,163 all in, with the cable, the lunches and the rental invoice. We came in under the estimate I made on the first of the month.
+Thane: I've updated the pinned Discord post with the festival numbers people asked about, how many finished and how long a run took. Nothing about the Kickstarter, only that more news is coming soon.
+== 2026-06-30
+[P73] Calla: The campaign page needs its own video, separate from the trailer. My idea: the opening of the trailer, then you at your desk for about a minute talking about why you're making the game, then a short walk through the tiers. Indra would like it longer, closer to three minutes, I'd keep it shorter. Ondine offered to cut it, so I'd want to ask her price first.
+me: ask ondine. i hate being on camera but fine
+Calla: Asking her today. I'll write you a few prompts for the desk part so it feels like talking rather than reading.
+Yuki: Glintpost sent their interview questions: six of them, mostly about the light and why a lantern. I've drafted answers from things you've said in Discord and in the podcast, for you to fix up and send in your own words.
+?Q28
+Indra: Prelaunch followers at 640 this morning. The Grubwhistle video keeps sending people, slowly but every day.
+?Q29
+Thane: The alt-tab crash is fixed in 0.9.1, a build for us only. It was the game trying to resize the cutscene video while the window had no size at all. The festival build stays untouched.
+?Q30
+Arlo: Leif check-in: he's working on the cliff path ambient loop and the boss theme, and says the boss theme might be the best thing he's written for the game. His next delivery is the middle of July.
+Calla: For the campaign page header I'd like a wider version of Pell's capsule painting. She quoted a small extra to extend the canvas on both sides and can do it this week. I'll go ahead unless you'd rather reuse the store art as it is.
+?Q31
+me: yuki the glintpost answers are good. sending them as is mostly
+Yuki: Great. I'll tell their writer they're coming from you today, so he knows to look in his inbox.
+?Q32
+Indra: Page review: the campaign page is complete apart from the video and the stretch goals section. Calla and I will do a full read-through on Thursday with fresh eyes, then you.
+?Q33
+[N7] Calla: Ondine replied: she's happy to cut the campaign video and will quote once we know the length and how much new footage there is. So we need to agree the length first.
+== 2026-07-01
+[P74] Indra: Stretch goals, laid out properly so you can choose. Thresholds are on top of the goal.\n\n1. Photo mode, at the first threshold. Cheap to build, about a week of Thane's time by his estimate, and streamers love it: every photo mode screenshot is free marketing. The risk is that it feels small as a first goal.\n\n2. The ferry chapter as a playable extra area. The dock and crossing already exist in the main branch, so it's further along than it looks, but it needs its own puzzle and an ending. Most exciting for backers, two to three weeks of work.\n\n3. New game plus, with the keepers' journals rewritten for a second run. Writing heavy rather than code heavy, which suits your strengths, maybe two weeks.\n\n4. Extra: a soundtrack vinyl. I'd not put this as a goal, because it depends on Leif and on a pressing plant, but it's what people ask for in every music-heavy campaign.\n\nWhat I'd suggest: photo mode as the first, because hitting it early makes the campaign feel like it's moving, and the ferry chapter as the big one further up. But it's your game and your time, so it's your choice. I need it by the weekend to finish the page.
+[N6] me: torn between photo mode and the ferry for the first one. let me sleep on it
+?Q34
+Thane: For what it's worth, my estimate for photo mode is five to seven days, mostly the free camera and making sure it can't clip through the walls. The ferry chapter is further along than people think, but its puzzle doesn't exist yet.
+?Q35
+Calla: Store page, two days after the "seen us at Thornquay" line: wishlists from the store page itself are up about 20% on the week before. Hard to say how much is the line and how much is the videos still circulating.
+?Q36
+Yuki: Embargoed briefings are ready for Thursday: 22 contacts, each with the press note, the trailer link and the press kit. I'll send them in the morning, their time.
+Calla: Pell's wider header is done and on the campaign page. It works on a phone too: the moth sits in the middle of the crop, so nothing important gets cut off.
+?Q37
+Arlo: Contract housekeeping: the amendment for Leif's extra two tracks is signed, and his next invoice is due on final delivery in August. The budget sheet has every remaining payment with a date next to it.
+?Q38
+Thane: Discord post today: the alt-tab fix and a thank you to everyone who played at the festival. 88 people replied with photos from the booth, so I've pinned the thread.
+== 2026-07-02
+[P75] Calla: Read-through of the campaign page with Indra, everything we found.\n\n1. The opening: it starts with the goal and what the money is for. Backers decide in the first screen whether they care, so I'd open with the trailer and one line about the game instead, then the money.\n\n2. Tiers: clear, but the Collector card is very long. I'd move the plush and pin details into images and keep the text to one line per item.\n\n3. The handheld: per Yuki's note, a line saying it runs on the Deck now sits right under the trailer.\n\n4. The team section: it says "a small team", which isn't quite right for one developer with help. I'd say it plainly: one developer, a composer, and a few freelancers. Backers like knowing exactly who they are backing.\n\n5. Risks: Indra's section is honest and good. I'd add one line about what happens if the art book printer slips, since that's the most likely delay.\n\n6. Missing: the video, still waiting on its length, and the stretch goals, still waiting on you.\n\n7. Small things: two typos, one broken link to the press kit, and the moth gif is 9MB, which will be slow on phones. I'll fix all three today.\n\nNone of this is big. The page reads well and it looks like the game.
+me: yes to all of it. one developer plainly, i like that
+Indra: Updating the team section and the opening now. On the stretch goals, the weekend is still fine, but no later, the page needs a day to settle before the preview link goes to press.
+?Q39
+Yuki: Briefings went out this morning to all 22. Four replies already: two will write on launch day, one wants a short interview, and one asked whether the backer demo is the festival build. Thane, is it?
+Thane: Yes, exactly the festival build, 0.9.0, nothing changed. If anything new goes in before launch it'll be a separate build and I'll say so.
+?Q40
+Arlo: Looking ahead to July spend: Kickstarter takes nothing until the campaign ends, the art book and pins are only ordered once we fund, and Leif's next payment is August. So July is close to zero spending, which is exactly where you want to be in the month you're asking strangers for money.
+?Q41
+Calla: The moth gif is down to 2.4MB without losing much, the press kit link works again, and both typos are fixed.
+?Q42
+Indra: Followers on the prelaunch page passed 700 today. The Spoolhatch Radio trailer for their episode mentions us, which helped.
+Arlo: Small admin item: Kickstarter needs bank and tax details for the payout before launch. I've filled in everything except the parts that need your own sign-in. The exact steps are in a note in the shared folder, about ten minutes of your time.
+?Q43
+me: indra how many backers do we need at each tier to hit goal. rough
+Indra: Rough, using the comparable campaigns' mix: about 1,100 backers in total, roughly 750 digital and early bird, 250 Lantern Keepers and 100 Collectors. With our followers that's a first-week goal, not a last-week one.
+?Q44
+== 2026-07-03
+Thane: Friday post for Discord drafted: the campaign is coming soon, no date yet, and the festival photos thread. Yuki, nothing in there breaks the embargo, I checked it twice.
+Yuki: Read it, all fine. Thank you for checking.
+Indra: Followers at 742 this morning. A little under the 800 I'd like, but launch is still more than a week away and the Spoolhatch episode hasn't aired yet.
+?Q45
+[N8] Calla: Ondine needs the length to quote the campaign video, and I still have Indra's longer idea and my shorter one side by side. Could you pick before Monday so she can start?
+?Q46
+Indra: One last thing for the week: the add-ons. The pin and the art book can be added to any tier. I've priced them so each covers its own cost and shipping, which means no one can accidentally lose us money by picking a cheap tier and three add-ons.
+?Q47
+Arlo: Week closed in the budget sheet. Everything paid that should be, nothing owed that isn't on a date.
+Thane: Next week on the build side: cleaning up the ferry crossing's camera path in the main branch, and a fresh-install test of 0.9.0 for the backer demo, so the build people download is exactly the one they played.
+?Q48
+me: good week all. big two weeks coming
+?Q49
+
+

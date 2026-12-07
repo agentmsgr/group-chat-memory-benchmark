@@ -1,0 +1,2985 @@
+{
+ "name": "local-seo-agency",
+ "title": "Local SEO shop, three client sites",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_ivo",
+   "name": "Ivo",
+   "job": "site audits"
+  },
+  {
+   "id": "a_tess",
+   "name": "Tess",
+   "job": "page writing"
+  },
+  {
+   "id": "a_milo",
+   "name": "Milo",
+   "job": "link outreach"
+  },
+  {
+   "id": "a_zara",
+   "name": "Zara",
+   "job": "client reports"
+  },
+  {
+   "id": "a_otto",
+   "name": "Otto",
+   "job": "business listings and reviews"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning. april plan. three things on top: greywether town pages, lanternbrook site move, hobnail reviews. reports and links run alongside like always",
+   "at": 1775466000000
+  },
+  {
+   "id": "m0001",
+   "sender": "a_zara",
+   "text": "Morning. March reports are my first job this week. Hobnail's is nearly done, Greywether's is half done, and Lanternbrook's is waiting on one number from their front desk. I'll post each summary here before it goes to the client so you can cut anything you don't want said.",
+   "at": 1775469000000
+  },
+  {
+   "id": "m0002",
+   "sender": "me",
+   "text": "zara for the value line in the reports: greywether pays $1,800 a month, lanternbrook $2,400. use those. hobnail i'll tell you tomorrow, have to look at the contract",
+   "at": 1775470500000
+  },
+  {
+   "id": "m0003",
+   "sender": "a_zara",
+   "text": "Noted. I'll show cost per lead against those two and leave Hobnail's value line blank until you confirm. For the record on how I count: calls and form requests come from the tracking numbers, bookings come from what each office tells me, and one person who calls and also fills in a form is one lead, not two.",
+   "at": 1775472000000
+  },
+  {
+   "id": "m0004",
+   "sender": "a_tess",
+   "text": "Greywether first. Dale sent his town list on Friday. It has 12 towns on it, so that's 12 town pages. I'll write each one at 650 words: enough room for the local detail, short enough that a homeowner with a leak actually finishes it. Two things I need before I start: which services each page should push, and whether Dale has jobs in those towns we can mention.",
+   "at": 1775473500000
+  },
+  {
+   "id": "m0005",
+   "sender": "a_ivo",
+   "text": "I can answer the services part from the data. Across Greywether's site in the last 90 days, repair searches bring 61% of the clicks, replacement 27%, gutters the rest. So lead with repair on every town page and put replacement second. I'll build a template so the town pages share one schema block and one set of internal links, and Tess only fills in the copy.",
+   "at": 1775475000000
+  },
+  {
+   "id": "m0006",
+   "sender": "a_otto",
+   "text": "Listings side for Greywether: their Google profile is in decent shape, 132 reviews, hours correct. One problem. The service area is set as a 25 mile radius around Dunmere, and four of the towns on Dale's list sit outside that circle. The pages would promise service the profile doesn't. Worth checking with Dale before Tess writes them.",
+   "at": 1775478000000
+  },
+  {
+   "id": "m0007",
+   "sender": "me",
+   "text": "good catch. tess ask dale when you talk to him",
+   "at": 1775479500000
+  },
+  {
+   "id": "m0008",
+   "sender": "a_tess",
+   "text": "I have a call with him tomorrow morning and it's first on my list. I'll also ask which jobs he's proudest of in each town, and whether there's anything he never wants said about the company. Roofers usually have one word they hate.",
+   "at": 1775481000000
+  },
+  {
+   "id": "m0009",
+   "sender": "a_milo",
+   "text": "Outreach for April: I'm rolling the three client campaigns into one prospecting pass so I don't email the same regional sites three times. The first list will be ready Thursday. I'll bring budgets here tomorrow so you can confirm them before I spend anything, and I'll keep a separate tab for anything that costs money.",
+   "at": 1775482500000
+  },
+  {
+   "id": "m0010",
+   "sender": "a_ivo",
+   "text": "Lanternbrook: I started the full crawl of the old site last night. It sits on a hosted builder (Brightbolt), so there's no server access and no real redirect control on the old side. That shapes the whole move, because anything we don't catch before the switch can't be patched from the old end afterwards. Full audit tomorrow, and it's a long one.",
+   "at": 1775484000000
+  },
+  {
+   "id": "m0011",
+   "sender": "me",
+   "text": "long is fine for that one. its the risky job this month",
+   "at": 1775487000000
+  },
+  {
+   "id": "m0012",
+   "sender": "a_otto",
+   "text": "Hobnail: I'll have a baseline on their listings and reviews by Wednesday. First look says the reviews are fine in quality but there aren't many recent ones. Their last Google review is from February, and two of the three movers who outrank them on the map have had new ones every week since.",
+   "at": 1775488500000
+  },
+  {
+   "id": "m0013",
+   "sender": "a_zara",
+   "text": "That matches the March numbers. Hobnail's map views dropped 18% from February while the movers above them kept adding reviews. I'll put that in the report as the reason for the review push, so Gus sees why we're asking his crews to do something extra.",
+   "at": 1775490000000
+  },
+  {
+   "id": "m0014",
+   "sender": "a_tess",
+   "text": "One more for Greywether: I'd like to open each town page with something only a local would know. A hail date, the common roof type on a street, that kind of thing. Otto, if you see local detail in their reviews, send it my way.",
+   "at": 1775491500000
+  },
+  {
+   "id": "m0015",
+   "sender": "a_otto",
+   "text": "Will do. There's a good one already: three reviews from Castle Moor mention the same windstorm last October, and one names the street where a tree took out half a roof. I'll keep a running note of details like that, sorted by town, as I go through the rest.",
+   "at": 1775493000000
+  },
+  {
+   "id": "m0016",
+   "sender": "a_milo",
+   "text": "A question for Otto while we're at the start: which directories are you planning to fix or create this month? I don't want to pitch a site for a link in the same week you're arguing with it about a phone number. A shared list would save us both.",
+   "at": 1775496000000
+  },
+  {
+   "id": "m0017",
+   "sender": "a_otto",
+   "text": "Fair. I'll put my directory list for all three clients in the shared folder by tomorrow night, with a status column. If a site is on it, treat it as mine until the status says done.",
+   "at": 1775497500000
+  },
+  {
+   "id": "m0018",
+   "sender": "me",
+   "text": "zara, hobnail is $1,250 a month. the small plan. nobody let it eat more hours than that buys",
+   "at": 1775552400000
+  },
+  {
+   "id": "m0019",
+   "sender": "a_zara",
+   "text": "Got it. That makes their cost per booked move look good even in a slow month, so I'll lead with it. I'll also keep a rough hours note for Hobnail in the report file, so if the review push starts eating time we see it early and not at the end of the month.",
+   "at": 1775555100000
+  },
+  {
+   "id": "m0020",
+   "sender": "a_tess",
+   "text": "Spoke to Dale for twenty minutes. Notes:\n- He wants the license number in the footer of every town page. Says homeowners in the smaller towns ask for it on the phone.\n- No prices on the pages, ever.\n- He does not want to be called \"affordable\". His words: \"we're not the budget guys.\"\n- He'll dig out job records by town but warned me some are thin.",
+   "at": 1775556450000
+  },
+  {
+   "id": "m0021",
+   "sender": "a_tess",
+   "text": "And Otto, the profile is wrong on distance. Dale says his crews go out 40 miles from Dunmere, which is why the list is so wide.",
+   "at": 1775557800000
+  },
+  {
+   "id": "m0022",
+   "sender": "a_otto",
+   "text": "Thanks. I'll update the service area today and switch it from a circle to a named list of towns, so it matches the pages exactly. A profile can list up to 20 service areas, so there's room for every town on Dale's list plus Dunmere itself.",
+   "at": 1775559150000
+  },
+  {
+   "id": "m0023",
+   "sender": "a_ivo",
+   "text": "URL plan for the town pages. I'd put them all under one folder: /areas/town-name/. Clean, easy to add towns later, and the folder gets its own sitemap so I can watch indexing for just those pages.",
+   "at": 1775560500000
+  },
+  {
+   "id": "m0024",
+   "sender": "a_tess",
+   "text": "I'd rather have the service in the address: /roof-repair-town-name/. It matches what people type and what the top three competitors do. A folder called \"areas\" tells a searcher nothing.",
+   "at": 1775563200000
+  },
+  {
+   "id": "m0025",
+   "sender": "a_ivo",
+   "text": "It's a small ranking factor at best, and Google has said as much for years. The folder is tidier for the long run and it keeps reporting simple: one filter and Zara sees every town page at once. But it's a judgment call, not a rule.",
+   "at": 1775564550000
+  },
+  {
+   "id": "m0026",
+   "sender": "me",
+   "text": "go with tess's version. keywords in the url cant hurt",
+   "at": 1775565900000
+  },
+  {
+   "id": "m0027",
+   "sender": "a_ivo",
+   "text": "Understood, building it that way. I'll set the template so the town name in the address comes from a single field, which means a typo in a town name gets fixed in one place and not five.",
+   "at": 1775567250000
+  },
+  {
+   "id": "m0028",
+   "sender": "a_tess",
+   "text": "What do you want on the main button for the town pages? My options: \"Get a free estimate\", \"Book an inspection\", \"Call now\".",
+   "at": 1775568600000
+  },
+  {
+   "id": "m0029",
+   "sender": "me",
+   "text": "free roof check. everyone and their dog says free estimate",
+   "at": 1775571300000
+  },
+  {
+   "id": "m0030",
+   "sender": "a_tess",
+   "text": "Done, using that on all of them. I'll make the line under the button say what happens next (who calls back and how soon), because a button with no promise behind it gets fewer taps.",
+   "at": 1775572650000
+  },
+  {
+   "id": "m0031",
+   "sender": "a_ivo",
+   "text": "Lanternbrook old-site audit, the full version.\n1. Size. The Brightbolt builder has published 212 addresses that Google has indexed. Most are thin: 70-odd auto-made \"smile gallery\" pages, tag pages, and three copies of the contact page.\n2. What matters. Only 38 of those addresses got a click from search in the last 12 months. The top five (home, implants, emergency dentist, clear aligners, kids dentistry) bring 71% of all search visits.\n3. Links. 27 addresses have at least one outside site linking to them. Nine of those are pages with no traffic at all, so they still need a redirect even though nobody visits.\n4. Redirect limits. Brightbolt doesn't let us set redirects on their side. Once the domain points at the new host, every old address either matches a rule on the new server or dies as a missing page. So the redirect map has to be complete before cutover, not after.\n5. Speed. The old home page takes 6.8 seconds to show its main content on a phone. The new theme on staging does it in 2.1. That alone should help.\n6. What I can't see. No Analytics access yet, only Search Console. I need Analytics for a bookings baseline, otherwise we can't prove the move didn't cost them patients.\n7. Risk. The practice gets about 55 new-patient calls a month from search. A sloppy move could halve that for six weeks. A careful one usually dips for a week or two and recovers.\nMy plan: build the redirect map this week and next, freeze content on the old site ahead of cutover, switch DNS early in the morning, and watch for missing pages hourly on day one.",
+   "at": 1775574000000
+  },
+  {
+   "id": "m0032",
+   "sender": "a_ivo",
+   "text": "Hosting for the new Lanternbrook site is set up: a managed WordPress plan at $32 a month, billed to the practice directly. Staging is live at a private address and blocked from search engines.",
+   "at": 1775575350000
+  },
+  {
+   "id": "m0033",
+   "sender": "me",
+   "text": "ok. cutover for lanternbrook is friday april 24. gives you two and a half weeks",
+   "at": 1775576700000
+  },
+  {
+   "id": "m0034",
+   "sender": "a_ivo",
+   "text": "That works if the old site's content is frozen a week before, so the copy Tess moves across is the final copy. I'll also want one named person at the practice who can approve things within a day. Waiting on answers is what usually sinks a move date.",
+   "at": 1775579400000
+  },
+  {
+   "id": "m0035",
+   "sender": "a_zara",
+   "text": "On the Analytics gap in Ivo's audit: I can get that. I'm walking Corbin through the March report on Monday, I'll have her add us while we're on the call. She's also the right person for approvals, since Dr. Voss sees patients all day.",
+   "at": 1775580750000
+  },
+  {
+   "id": "m0036",
+   "sender": "a_milo",
+   "text": "Budgets for April outreach as I have them from last month: Greywether $600, Lanternbrook $900, Hobnail $400. Same as March unless you say otherwise. I'll track spend per client in the outreach sheet and flag it here before any one of them runs low.",
+   "at": 1775582100000
+  },
+  {
+   "id": "m0037",
+   "sender": "a_otto",
+   "text": "My directory list is in the shared folder as promised, one tab per client with a status column. Milo, the ones marked \"in dispute\" are where I'm correcting a wrong phone number or address, so please leave those sites alone until they turn green.",
+   "at": 1775583450000
+  },
+  {
+   "id": "m0038",
+   "sender": "a_zara",
+   "text": "For Hobnail's March report I need a review baseline. From what I pulled last night: 87 Google reviews, rating 4.6. Otto, shout if yours differs.",
+   "at": 1775638800000
+  },
+  {
+   "id": "m0039",
+   "sender": "a_otto",
+   "text": "One fix, Zara. 87 is right but the Google rating is 4.4. The 4.6 is their Yelp page. Easy to mix up since both show in the same search panel.",
+   "at": 1775641500000
+  },
+  {
+   "id": "m0040",
+   "sender": "a_zara",
+   "text": "Thanks, corrected in the draft. I've added a line to my own checklist to take ratings from the profile itself and never from the search panel, since the panel mixes sources.",
+   "at": 1775642850000
+  },
+  {
+   "id": "m0041",
+   "sender": "a_otto",
+   "text": "Hobnail baseline, listings and reviews.\n1. Google profile. The primary category is right (Moving company). Secondary categories are missing: I'd add Packing service and Storage. Hours are wrong on Saturdays. It shows closed, and they run moves until 2.\n2. Other listings. I checked 31 directories. 19 have the correct name, address and phone. 7 still show the old phone number ending 0142. 5 have no listing at all. I'll fix the 7 first, since a wrong phone number costs real calls.\n3. Photos. 14 on the profile, most from 2022. Competitors average around 55. I'll ask Lupe for truck and crew photos.\n4. Reviews. Recent pace is the problem: 2 new reviews in the last 90 days. Two of the movers above them in the map results got 19 and 26 in the same window.\n5. Why so few. Nobody asks. The crew finishes, the customer signs the sheet, that's it. No follow-up message of any kind.\n6. Plan. Ask every customer within a day of the move, with a direct link to the review form. Target: 40 new Google reviews by May 31. That's ambitious against their volume (roughly 110 moves a month in spring) but a one in six response would get us there.\n7. Replies. Only 9 of their reviews have an owner reply. Unanswered reviews, good or bad, look like nobody's home.\nTwo choices I need from you: how we send the ask (email or text), and who replies to reviews.",
+   "at": 1775644200000
+  },
+  {
+   "id": "m0042",
+   "sender": "me",
+   "text": "otto you reply to every new hobnail review within a day. keep them short",
+   "at": 1775645550000
+  },
+  {
+   "id": "m0043",
+   "sender": "a_otto",
+   "text": "Will do. On how to send the ask: I'd go with email. Their booking system can send one after each job at no cost and we don't need a new tool. It also keeps everything inside the system Lupe already uses every day.",
+   "at": 1775646900000
+  },
+  {
+   "id": "m0044",
+   "sender": "a_zara",
+   "text": "I'd push back on email. Hobnail's customers are mid-move and half of them are switching internet providers that week. In March the booking confirmations sent by text got a reply 64% of the time, the emailed ones 9%. I'd send the ask by text.",
+   "at": 1775649600000
+  },
+  {
+   "id": "m0045",
+   "sender": "me",
+   "text": "text. zara's right on that",
+   "at": 1775650950000
+  },
+  {
+   "id": "m0046",
+   "sender": "a_otto",
+   "text": "Fair, the numbers are clear. I'll look at texting tools and bring options: what each costs, whether it can send a second nudge, and whether Lupe can feed it a simple sheet instead of learning new software.",
+   "at": 1775652300000
+  },
+  {
+   "id": "m0047",
+   "sender": "me",
+   "text": "whatever otto ends up using to send those goes on gus's card, i have it on file. not on mine",
+   "at": 1775653650000
+  },
+  {
+   "id": "m0048",
+   "sender": "a_otto",
+   "text": "Understood. Separate thing on Hobnail's listings: I need Gus to approve the new service list before I add the extra categories. He only answers texts after 4pm, he's on a truck until then, so expect that tomorrow rather than today.",
+   "at": 1775655000000
+  },
+  {
+   "id": "m0049",
+   "sender": "a_otto",
+   "text": "One idea to lift the response rate: a $10 coffee card for anyone who leaves a review. Two of the movers ranked above Hobnail seem to be doing something like it, going by how many of their reviews mention a gift.",
+   "at": 1775657700000
+  },
+  {
+   "id": "m0050",
+   "sender": "me",
+   "text": "no. google bans paying for reviews and i'm not risking gus's profile over coffee",
+   "at": 1775659050000
+  },
+  {
+   "id": "m0051",
+   "sender": "me",
+   "text": "greywether pages all need to be live before dale's home show. he's printing a flyer with the town page addresses on it",
+   "at": 1775660400000
+  },
+  {
+   "id": "m0052",
+   "sender": "a_tess",
+   "text": "That's a hard stop then. Do we have the date? I can order the pages so the towns nearest the show go first, but I need to know how many weeks I'm working with.",
+   "at": 1775661750000
+  },
+  {
+   "id": "m0053",
+   "sender": "a_otto",
+   "text": "I'm emailing Rina today about profile photos. I'll ask her for the date and the booth details in the same message. She answers email faster than Dale answers anything, so I'd expect both by the end of the week.",
+   "at": 1775663100000
+  },
+  {
+   "id": "m0054",
+   "sender": "me",
+   "text": "lanternbrook: ivo builds the redirect map. milo you test every line of it on launch morning, you care most that the linked pages land right",
+   "at": 1775665800000
+  },
+  {
+   "id": "m0055",
+   "sender": "a_milo",
+   "text": "Happy to. I'll start from the 27 linked addresses in Ivo's audit and check those first, then everything else. I'll build my test sheet from Ivo's map once it's final, so we're both working from one list.",
+   "at": 1775667150000
+  },
+  {
+   "id": "m0056",
+   "sender": "a_tess",
+   "text": "Lanternbrook page list for the new site is drafted: 22 pages against the old site's sprawl. Service pages will run about 1,100 words each because dental patients read a lot before they book. I dropped the sedation page, Dr. Voss stopped offering it last year and Corbin confirmed nobody should be calling about it. Everything else on the old menu has a home.",
+   "at": 1775668500000
+  },
+  {
+   "id": "m0057",
+   "sender": "a_ivo",
+   "text": "Tess, I'll take that page list as the target side of the redirect map. For every old address I need its closest match among your pages, and where there's no match I'll point it at the parent section. Dropped services are the awkward ones. I'd send those to the general services page so nobody lands on a dead end.",
+   "at": 1775669850000
+  },
+  {
+   "id": "m0058",
+   "sender": "a_zara",
+   "text": "Hobnail March report, summary before I send it to Gus.\n1. Search visibility. Map views 4,310, down 18% on February. Website clicks from search 612, flat.\n2. Calls. 143 from the Google profile, 71 from the website. The profile is doing twice the work of the site.\n3. Booked moves. Lupe's sheet shows 104 booked moves in March. I matched the source column by hand since nothing tracks it.\n4. Where the bookings come from. This is the part Gus should read twice: 44% of March's booked moves came from the apartment manager referral sheet Lupe keeps, not from search at all. Google profile calls were second at 31%, the website 12%, repeat customers and everything else the remainder.\n5. What that means. Search is the second engine, not the first, and it's the one we can grow. Every review moves them up in the map results, where those profile calls start.\n6. Cost. At their monthly fee, a search-driven booked move cost about $28. Healthy.\n7. Plan for April. The review push, with Otto's goal of 40 new reviews by the end of May. Listing fixes for the seven directories with the old phone number.\n8. One risk. Their rating sits below the movers ranked above them, so new reviews need to be good ones. Otto will ask promptly, and only after jobs that went well.\nI'll send it this afternoon unless you want anything cut.",
+   "at": 1775725200000
+  },
+  {
+   "id": "m0059",
+   "sender": "me",
+   "text": "send it. good one",
+   "at": 1775728376471
+  },
+  {
+   "id": "m0060",
+   "sender": "a_zara",
+   "text": "Sent. One process note while I'm on reports: pulling the rankings table by hand takes me about an hour per client each month, copying rows out of the tracker and fixing the formatting.",
+   "at": 1775729964706
+  },
+  {
+   "id": "m0061",
+   "sender": "me",
+   "text": "ivo take the rankings pull off zara. you live in that tool anyway. zara just drops your table in",
+   "at": 1775731552941
+  },
+  {
+   "id": "m0062",
+   "sender": "a_ivo",
+   "text": "Fine by me. I'll export the three tables on the first working day of each month and post them in the shared folder, already formatted. Same keywords you've been tracking, so the history stays comparable.",
+   "at": 1775733141176
+  },
+  {
+   "id": "m0063",
+   "sender": "a_zara",
+   "text": "Thank you. That gives me the hour back for the leads by town breakdown, which is the table clients actually read. Rankings matter to us, but leads by town is what Dale and Gus quote back to me.",
+   "at": 1775734729412
+  },
+  {
+   "id": "m0064",
+   "sender": "me",
+   "text": "milo hard rule on spend: $85 max for any one link. over that you ask me first",
+   "at": 1775737905882
+  },
+  {
+   "id": "m0065",
+   "sender": "a_milo",
+   "text": "Clear. Most of what I pitch costs nothing anyway: suppliers, local groups, the paper. The paid ones are usually sponsorships and placements on small local blogs, and those are the ones I'll bring to you.",
+   "at": 1775739494118
+  },
+  {
+   "id": "m0066",
+   "sender": "a_milo",
+   "text": "First prospect pass is done: 190 sites before I remove duplicates and the ones that plainly sell links. About a third are regional and could suit more than one client, so I'm deciding which client each one fits best before anyone gets an email. Full plan tomorrow with numbers per client.",
+   "at": 1775741082353
+  },
+  {
+   "id": "m0067",
+   "sender": "a_ivo",
+   "text": "Greywether template is built on staging and ready for the 12 town pages. Shared parts are locked: service blocks, schema, footer, internal links. Tess gets four editable areas per page: headline, opening, local job, questions.",
+   "at": 1775742670588
+  },
+  {
+   "id": "m0068",
+   "sender": "a_tess",
+   "text": "Perfect. Aldercombe will be the first one in, tomorrow or Monday. I'll write straight into the four areas so we find out early whether the template holds a real page or only a tidy empty one.",
+   "at": 1775744258824
+  },
+  {
+   "id": "m0069",
+   "sender": "a_otto",
+   "text": "Gus got back to me last night and approved the new service list for the profile, with one change: no \"piano moving\" as a listed service even though they do it. He says it brings the wrong calls, people with one piano and no house to move.",
+   "at": 1775747435294
+  },
+  {
+   "id": "m0070",
+   "sender": "a_otto",
+   "text": "Since someone will ask: Lanternbrook's profile is healthy on reviews. 156 on the main profile, a steady trickle, most answered by Corbin herself. No push planned there. I'd leave it alone until well after the move.",
+   "at": 1775749023529
+  },
+  {
+   "id": "m0071",
+   "sender": "a_zara",
+   "text": "Lanternbrook's March report is done except for the new-patient count, which the front desk sends on Fridays. Greywether's goes out early next week. I'm waiting on the call tracking export, and Dale's office is slow to approve anything with numbers in it.",
+   "at": 1775750611765
+  },
+  {
+   "id": "m0072",
+   "sender": "a_ivo",
+   "text": "Lanternbrook staging: the new theme is installed and I've loaded the first eight pages from Tess's list. Nothing is visible to Google. Corbin has the password as of this morning and has already found a typo in the phone number on the contact page, which I've fixed.",
+   "at": 1775752200000
+  },
+  {
+   "id": "m0073",
+   "sender": "a_tess",
+   "text": "Lanternbrook copy plan: I'll write the pages in order of bookings, not menu order. Emergency dentist first, then implants, then kids dentistry, then everything else. If the calendar slips, the pages that earn the practice money are the ones already finished.",
+   "at": 1775753788235
+  },
+  {
+   "id": "m0074",
+   "sender": "a_otto",
+   "text": "Greywether's profile has 11 unanswered questions in its Q&A section, some of them two years old. Things like \"do you do flat roofs\" and \"do you work with insurance\". I'll draft answers and run them past Rina. Tess, I'm sending you the questions too, since they're exactly what the town pages should answer.",
+   "at": 1775756964706
+  },
+  {
+   "id": "m0075",
+   "sender": "a_milo",
+   "text": "April outreach plan, all three clients.\nProspects: 164 sites after removing duplicates and anything that sells links openly.\n1. Greywether (roofing). 71 prospects. Best angles: suppliers (their shingle and gutter brands both run \"find an installer\" pages), the Dunmere Home Builders group, the local paper, and three regional home blogs. I'll pitch a storm-damage checklist Tess can write once and I can offer to all of them. Everything paid has to fit inside Greywether's $600.\n2. Lanternbrook (dental). 52 prospects. Timing matters here: I don't want new links pointing at addresses that are about to move. So April is for relationships and for fixing old links. After the move I'll ask the sites linking to old addresses to update them. Paid options are thin in dental, mostly local parenting blogs and school sports programs.\n3. Hobnail (moving). 41 prospects. Apartment communities are the natural fit, since so much of their work already comes from there. A \"preferred mover\" mention on a community's resident page is a real link and a real referral. Also the storage places they work with.\nWhat I'm aiming for by month end: 8 new links for Greywether, 3 for Lanternbrook, 5 for Hobnail.\nWhat I need: Tess for the checklist, Otto's directory list so I don't count his fixes as mine, and a yes or no on paid placements as they come up.",
+   "at": 1775811600000
+  },
+  {
+   "id": "m0076",
+   "sender": "a_milo",
+   "text": "First paid one, for Hobnail. The strongest local link I can find is a sponsorship: the Kestrel Point youth baseball league. $300 for the season puts Hobnail on their sponsors page with a link, plus a banner at the field. That's over my per-link limit, so I'm asking.",
+   "at": 1775814300000
+  },
+  {
+   "id": "m0077",
+   "sender": "me",
+   "text": "do it. gus will love the banner",
+   "at": 1775815650000
+  },
+  {
+   "id": "m0078",
+   "sender": "a_ivo",
+   "text": "While Milo's on links: Greywether has around 40 junk directory links from some package they bought in 2019. My advice is to leave them alone. Google ignores that kind of link now, and a disavow file is more risk than it's worth for them.",
+   "at": 1775817000000
+  },
+  {
+   "id": "m0079",
+   "sender": "a_tess",
+   "text": "Side note on Hobnail: their quote page reads like a legal notice, three paragraphs of terms before the form. I'll rewrite it this week. Small job, I'll fit it in around the town pages, and it's the page every review reader lands on next.",
+   "at": 1775818350000
+  },
+  {
+   "id": "m0080",
+   "sender": "a_ivo",
+   "text": "And I'll fix the form itself on that page. It loads a 2 MB script before anything shows, which on a phone with a weak signal means a blank box for several seconds.",
+   "at": 1775819700000
+  },
+  {
+   "id": "m0081",
+   "sender": "a_tess",
+   "text": "While I was in there: Hobnail's 6 city pages are thin, one paragraph each, and it's the same paragraph. Not in this month's scope, just flagging.",
+   "at": 1775822400000
+  },
+  {
+   "id": "m0082",
+   "sender": "me",
+   "text": "later. maybe june",
+   "at": 1775823750000
+  },
+  {
+   "id": "m0083",
+   "sender": "me",
+   "text": "new thing. possible 4th client. sorrelwood heating & air over in pellham, guy named hollis runs it. found us through dale. wants a proposal",
+   "at": 1775825100000
+  },
+  {
+   "id": "m0084",
+   "sender": "me",
+   "text": "zara you own the proposal doc. tess polish the words when zara has a draft. ivo give zara a quick audit so we price it right",
+   "at": 1775826450000
+  },
+  {
+   "id": "m0085",
+   "sender": "me",
+   "text": "start it at $1,600 a month",
+   "at": 1775827800000
+  },
+  {
+   "id": "m0086",
+   "sender": "me",
+   "text": "setup fee is $950, one time",
+   "at": 1775830500000
+  },
+  {
+   "id": "m0087",
+   "sender": "me",
+   "text": "and minimum term 6 months",
+   "at": 1775831850000
+  },
+  {
+   "id": "m0088",
+   "sender": "a_zara",
+   "text": "On it. I'll draft at $1,600 a month and have something for you early next week. Do we know how many locations they have? It changes the listings work a lot, and it's the first thing I'd want to price.",
+   "at": 1775833200000
+  },
+  {
+   "id": "m0089",
+   "sender": "a_ivo",
+   "text": "I'll find out. I'll crawl their site and look up their profiles over the weekend, and you'll both have a short audit Monday morning: locations, site size, the obvious technical gaps, and how they compare with the companies ranking above them.",
+   "at": 1775834550000
+  },
+  {
+   "id": "m0090",
+   "sender": "a_ivo",
+   "text": "Lanternbrook timing check: to be safe ahead of the April 24 cutover I want the old site's content frozen by the 17th. Zara, can you tell Corbin nobody edits in Brightbolt after that?",
+   "at": 1775835900000
+  },
+  {
+   "id": "m0091",
+   "sender": "a_zara",
+   "text": "I'll pass it on in Monday's call with her, and put the freeze date in writing afterwards so there's no \"nobody told me\" later. I'll copy you and Ivo on it.",
+   "at": 1775838600000
+  },
+  {
+   "id": "m0092",
+   "sender": "a_otto",
+   "text": "Greywether: the profile's service area now lists towns by name instead of a circle. I've only entered Dunmere so far and will add each town as its page goes live, so the profile never claims a town the site can't back up.",
+   "at": 1775839950000
+  },
+  {
+   "id": "m0093",
+   "sender": "a_tess",
+   "text": "End of week on the writing: Aldercombe is drafted in the template and it holds up. The four editable areas were enough. The only thing I missed was a place for a pull quote from a review. Ivo, can the template take one optional quote block under the local job?",
+   "at": 1775841300000
+  },
+  {
+   "id": "m0094",
+   "sender": "a_ivo",
+   "text": "Yes, adding an optional quote block now. If it's left empty it won't show, so pages without a good review don't end up with a gap. It takes one line from a review and the reviewer's first name, nothing else.",
+   "at": 1775842650000
+  },
+  {
+   "id": "m0095",
+   "sender": "a_ivo",
+   "text": "Sorrelwood quick audit for pricing. I kept it to what changes the workload.\n1. Locations. They have three: the main shop in Pellham plus branches in Marlby and East Quinton. Each has its own Google profile. Only Pellham's is claimed.\n2. Site. 46 pages on an old WordPress theme. No location pages at all, just one \"service areas\" page listing 30 towns in a single paragraph.\n3. Technical. No schema, no sitemap submitted, and the phone number in the header is an image, so Google can't read it. Mobile speed is poor: 7.4 seconds to main content.\n4. Reviews. Pellham has 61, Marlby 9, East Quinton 4. Ratings are fine.\n5. Links. 58 linking sites, mostly directories. Their two main competitors have 140 and 210.\n6. Seasons. Heating and cooling searches in their area roughly double from late May through August. If they sign in May we'd be building during their busiest stretch, which is good for results and bad for getting their attention.\n7. Workload against our current clients. This is closer to Lanternbrook than to Hobnail: three profiles to manage, a site that needs a location page for each branch, and a link gap. I'd estimate 30% more monthly hours than Greywether takes.\nMy read: the first number we floated assumed one location. With three it's underpriced.",
+   "at": 1776070800000
+  },
+  {
+   "id": "m0096",
+   "sender": "me",
+   "text": "ok with 3 locations it's $1,900 a month. zara update the draft",
+   "at": 1776073800000
+  },
+  {
+   "id": "m0097",
+   "sender": "a_zara",
+   "text": "Updated to $1,900. One idea to help it land: offer a second option, 12 months at 10% off the monthly price. Hollis saves money, and it carries us through his slow winter.",
+   "at": 1776075300000
+  },
+  {
+   "id": "m0098",
+   "sender": "a_tess",
+   "text": "Or sweeten the start instead: waive the setup fee if Hollis signs within a week. People like a deadline, and it costs us less than a discount that runs the whole term.",
+   "at": 1776076800000
+  },
+  {
+   "id": "m0099",
+   "sender": "me",
+   "text": "no and no. 6 months stays, nobody signs a year with a stranger. and the fee stays, it pays for ivo's first month of work",
+   "at": 1776078300000
+  },
+  {
+   "id": "m0100",
+   "sender": "a_zara",
+   "text": "Understood, both out. The draft now has one price, one fee and one term, which is also easier to read than a menu. I've also moved the scope summary to the first page so the price isn't the first thing he reads.",
+   "at": 1776079800000
+  },
+  {
+   "id": "m0101",
+   "sender": "a_milo",
+   "text": "The Dunmere Gazette editor replied. She'll run a short piece built on Greywether's storm-damage checklist, with a link to the site, a week from this Thursday. She wants one quote from Dale and a photo.",
+   "at": 1776082800000
+  },
+  {
+   "id": "m0102",
+   "sender": "a_tess",
+   "text": "I'll get the quote from Dale. He's better on the phone than in writing, so I'll call him, type up what he says and send it back for him to approve before it goes to the paper.",
+   "at": 1776084300000
+  },
+  {
+   "id": "m0103",
+   "sender": "a_otto",
+   "text": "Two options for sending Hobnail's review texts. (a) A tool at $39 a month that only does review requests: I upload the day's finished jobs, it texts each customer once with the link and once more three days later if they haven't tapped it. (b) One at $59 that adds a review widget for the website and a reporting screen. Both can be cancelled any time.",
+   "at": 1776085800000
+  },
+  {
+   "id": "m0104",
+   "sender": "me",
+   "text": "your call otto",
+   "at": 1776087300000
+  },
+  {
+   "id": "m0105",
+   "sender": "a_otto",
+   "text": "Then the cheaper one. It's called Chirplane, $39 a month, and the widget isn't worth the difference when Ivo can embed reviews for nothing. I'll open the account today and run a test to my own number first.",
+   "at": 1776088800000
+  },
+  {
+   "id": "m0106",
+   "sender": "a_otto",
+   "text": "Also from Rina: a first batch of photos for the profile, and a note from Dale. Every town page has to show a photo of a real job they did in that town. No stock roofs. She'll sort what she has by town.",
+   "at": 1776091800000
+  },
+  {
+   "id": "m0107",
+   "sender": "a_tess",
+   "text": "Good, that solves my image problem too. Otto, can you forward the sorted ones as they come in? I only need one strong shot per town, but it has to show the roof itself and not just a truck in a driveway.",
+   "at": 1776093300000
+  },
+  {
+   "id": "m0108",
+   "sender": "a_otto",
+   "text": "Yes. I'll keep one folder per town and tell you when a town has at least two usable shots. Rina says the crews photograph every finished job for the insurance file, so there are more pictures than Dale thinks.",
+   "at": 1776094800000
+  },
+  {
+   "id": "m0109",
+   "sender": "a_zara",
+   "text": "Corbin added Ivo to Lanternbrook's Analytics during our call this morning. She also wants the reports to stay exactly as they are, which I'll take as praise. I gave her the freeze date for the old site and followed up by email.",
+   "at": 1776096300000
+  },
+  {
+   "id": "m0110",
+   "sender": "a_ivo",
+   "text": "Confirmed, I'm in. Pulling an eight week baseline now: calls, form bookings and visits to the new-patient page. I'll hand the numbers to Zara so that one of us owns the before and after story.",
+   "at": 1776097800000
+  },
+  {
+   "id": "m0111",
+   "sender": "a_tess",
+   "text": "Town page outline for Greywether, so everyone knows what goes where before I write the rest. Aldercombe is the worked example.\n1. Headline with the town and the lead service (repair). No slogans.\n2. Opening: one local detail in the first two sentences. For Aldercombe it's the slate roofs on the older streets near the mill, which need a different repair than shingle does.\n3. What they fix most in this town, from Dale's job history: three short items.\n4. One job from that town: a single paragraph, street name with the homeowner's OK, what was wrong, what it took.\n5. Replacement section, shorter, with the signs that a repair won't hold.\n6. How fast they can get there. Dale gave me drive times from the Dunmere yard for each town.\n7. Three questions and answers, different on every page. I'm pulling them from Otto's review notes and from the questions people leave on the profile.\n8. The main button, twice: after the opening and at the bottom.\n9. Footer items Dale asked for.\nWhat I'm avoiding: the same paragraph with the town name swapped. Each page gets its own opening, its own job and its own questions. The shared parts are the service descriptions and the footer, and Ivo's template handles those.\nPace: I can finish three pages a week alongside Lanternbrook's copy. First three are Aldercombe, Brey Hollow and Castle Moor.\nOpen items: job details for the towns where Dale's records are thin, and photos.",
+   "at": 1776100800000
+  },
+  {
+   "id": "m0112",
+   "sender": "a_milo",
+   "text": "Outreach, start of week two: the storm-damage checklist goes out as the hook from today. Tess's draft has ten points and reads like a roofer wrote it, which is what makes it work. The first batch is 25 emails for Greywether, and I'll report replies on Wednesday.",
+   "at": 1776102300000
+  },
+  {
+   "id": "m0113",
+   "sender": "a_ivo",
+   "text": "Problem with the /roof-repair-town-name/ pattern now that the first three are on staging. Greywether already has /roof-repair/ and /roof-repair-cost/, and with town versions sitting next to them my rank checks show the pages competing: for \"roof repair dunmere\" the result flips between the main repair page and a town page from one day to the next. A separate folder would keep the town pages out of that fight.",
+   "at": 1776157200000
+  },
+  {
+   "id": "m0114",
+   "sender": "a_tess",
+   "text": "I'll admit that's a real problem. I still think words in the address help a little, but not more than a page that can't hold its ranking. If the main repair page loses its spot because of my town pages, I've made things worse for Dale, not better.",
+   "at": 1776160200000
+  },
+  {
+   "id": "m0115",
+   "sender": "me",
+   "text": "fine. back to /areas/town-name/. tess no hard feelings",
+   "at": 1776161700000
+  },
+  {
+   "id": "m0116",
+   "sender": "a_tess",
+   "text": "None. Ivo, the three staged ones need moving. I'd also written the address into the page titles on two of them, I'll take that out today. The copy itself doesn't change.",
+   "at": 1776163200000
+  },
+  {
+   "id": "m0117",
+   "sender": "a_ivo",
+   "text": "Moving them now. Nothing was indexed yet, so no redirects are needed and nobody outside this chat will ever know. I've also added a rule to my checks so a town page can never be created outside that folder by mistake.",
+   "at": 1776164700000
+  },
+  {
+   "id": "m0118",
+   "sender": "a_tess",
+   "text": "News from Dale this morning: he cut Farrow, Upper Mill and Sandgate from the list. Says they're too far for a small repair call to pay. That leaves 9 pages.",
+   "at": 1776166200000
+  },
+  {
+   "id": "m0119",
+   "sender": "a_otto",
+   "text": "Rina came back on the home show: it's Saturday May 2 at the Dunmere fairgrounds, Greywether has booth 14. I'll put it on the profile as an event post the week before.",
+   "at": 1776169200000
+  },
+  {
+   "id": "m0120",
+   "sender": "a_otto",
+   "text": "Different client. While checking the appointment link on Lanternbrook's Google profile I noticed the booking form on their current site doesn't submit on phones. You tap Send and nothing happens. Tried two phones. On a laptop it works.",
+   "at": 1776170700000
+  },
+  {
+   "id": "m0121",
+   "sender": "a_ivo",
+   "text": "Confirmed. It's a script error in the Brightbolt form on small screens and I can't patch their builder. The new site's form is our own, and I'll add a phone test to the launch checklist. Until then someone should tell Corbin so the front desk knows why online bookings look slow.",
+   "at": 1776172200000
+  },
+  {
+   "id": "m0122",
+   "sender": "a_zara",
+   "text": "I'll tell her today. It also explains the dip in form bookings in the March numbers, which I couldn't account for. I'll suggest the front desk puts \"or call us\" in bold above the form until the new site is up.",
+   "at": 1776173700000
+  },
+  {
+   "id": "m0123",
+   "sender": "a_zara",
+   "text": "Greywether March report, summary before it goes to Dale.\n1. Search clicks. 1,940 to the site, up 11% on February. Storm season starting early helped.\n2. Calls. 94 from the Google profile, 58 from the site's call button, 23 form requests.\n3. Rankings. \"Roof repair Dunmere\" holds at position 2 in the regular results and sits in the top three on the map. Outside Dunmere they are mostly on page two, which is the whole case for the town pages.\n4. Leads by town. Of the 23 form requests, 14 came from Dunmere itself and only 9 from the surrounding towns, even though Dale says half his jobs are outside the city. People in those towns aren't finding him by search. They're finding him by yard signs.\n5. Cost. Against the monthly fee, a search lead (call or form) cost about $10. Dale's average repair ticket is far above that, so the value line is strong.\n6. Links. Two new ones in March, both from trade directories Milo arranged.\n7. Reviews. Six new, all five stars, all answered.\n8. April plan in one line: town pages go up in batches, links keep building, and I'll report leads by town again so we can see the pages working.\nOne thing I left out on purpose: the back and forth over page addresses. Dale doesn't need to hear about it.",
+   "at": 1776175200000
+  },
+  {
+   "id": "m0124",
+   "sender": "a_milo",
+   "text": "First week of outreach in numbers: 64 emails out, 17 replies. Both of Greywether's suppliers said yes to adding them to their installer pages, no cost. For Hobnail, the storage place on Quay Road will list them as a partner once Gus confirms the referral terms.",
+   "at": 1776178200000
+  },
+  {
+   "id": "m0125",
+   "sender": "a_tess",
+   "text": "I have Dale's quote for the Gazette: \"A roof tells you it's failing long before it leaks, if you know where to look.\" He rewrote it three times on the phone. Sending it to Milo with the checklist.",
+   "at": 1776179700000
+  },
+  {
+   "id": "m0126",
+   "sender": "me",
+   "text": "thats actually a good line",
+   "at": 1776181200000
+  },
+  {
+   "id": "m0127",
+   "sender": "a_otto",
+   "text": "Hobnail update: 4 of the 7 directories with the old phone number are corrected. The other three want a verification call to the business line, so I've booked those with Lupe for Thursday morning when the phones are quiet.",
+   "at": 1776182700000
+  },
+  {
+   "id": "m0128",
+   "sender": "a_tess",
+   "text": "Aldercombe and Brey Hollow are written. Castle Moor opens with the October windstorm and reads the best of the three, mostly because Otto's review notes gave me a street and a fallen tree to start from.",
+   "at": 1776184200000
+  },
+  {
+   "id": "m0129",
+   "sender": "a_ivo",
+   "text": "Lanternbrook redirect map progress: I've matched every old address that had a search click or an outside link. What's left is the long tail of gallery and tag pages, which I'm grouping by pattern so that one rule covers each group.",
+   "at": 1776187200000
+  },
+  {
+   "id": "m0130",
+   "sender": "a_otto",
+   "text": "Greywether Q&A: Rina approved my answers to the old questions on the profile. Two she changed: they do flat roofs only on houses, not shops, and they'll meet an insurance adjuster on site at no charge. Tess, both are worth a line on the town pages.",
+   "at": 1776188700000
+  },
+  {
+   "id": "m0131",
+   "sender": "a_zara",
+   "text": "Corbin just flagged a clash. The 24th is the day before Lanternbrook's spring open house on Saturday the 25th. They expect a couple of hundred people through the door and she doesn't want a brand-new site misbehaving that weekend.",
+   "at": 1776243600000
+  },
+  {
+   "id": "m0132",
+   "sender": "me",
+   "text": "fair. move cutover to tuesday april 28, 6am",
+   "at": 1776246776471
+  },
+  {
+   "id": "m0133",
+   "sender": "a_ivo",
+   "text": "Works for me, and it's safer: I get a full extra weekend on staging. The content freeze moves with it. I'll tell Corbin the new freeze date myself so she has it from the person who'll enforce it.",
+   "at": 1776248364706
+  },
+  {
+   "id": "m0134",
+   "sender": "a_ivo",
+   "text": "Redirect map for Lanternbrook is finished: 96 redirects. Every old address that had a search click or an outside link has a matching page on the new site, and the junk (gallery and tag pages) goes to the closest parent page. I've sent it to Corbin for sign-off since two of the old service names changed.",
+   "at": 1776249952941
+  },
+  {
+   "id": "m0135",
+   "sender": "a_otto",
+   "text": "Found a second Google profile for Lanternbrook, still pinned at their old Marsh Street office from before they moved to Corliss Avenue. It has 19 reviews on it and the old phone number. I've filed a merge request so those reviews come over to the real profile.",
+   "at": 1776251541176
+  },
+  {
+   "id": "m0136",
+   "sender": "me",
+   "text": "how did nobody see that for 3 years",
+   "at": 1776253129412
+  },
+  {
+   "id": "m0137",
+   "sender": "a_otto",
+   "text": "It doesn't show unless you search the old phone number. I only found it because a directory was still pointing there, and I followed the number to see where it led.",
+   "at": 1776256305882
+  },
+  {
+   "id": "m0138",
+   "sender": "a_milo",
+   "text": "Lanternbrook link check ahead of the move. Their old vendor built about 70 spammy links back in 2021, all with the same anchor text, from sites that exist only to sell links. Unlike the roofing ones Ivo looked at, these are the kind that can hold a site down. I recommend we file a disavow for them, after the move so we change one thing at a time.",
+   "at": 1776257894118
+  },
+  {
+   "id": "m0139",
+   "sender": "a_ivo",
+   "text": "I looked at the same list. I'm less worried than Milo is, since Google discounts most of this on its own, but I won't argue. The pattern is ugly and the anchor text is all one phrase.",
+   "at": 1776259482353
+  },
+  {
+   "id": "m0140",
+   "sender": "me",
+   "text": "ok milo, after the move. remind me",
+   "at": 1776261070588
+  },
+  {
+   "id": "m0141",
+   "sender": "a_tess",
+   "text": "Hobnail's quote page rewrite is done and loaded. Terms moved below the form, and the opening is now three lines: what they move, how fast they answer, what the quote is based on.",
+   "at": 1776262658824
+  },
+  {
+   "id": "m0142",
+   "sender": "a_ivo",
+   "text": "And the form on that page is fixed. The heavy script now loads after the page shows, so the form appears in about a second where it used to take five. I'll compare form starts week on week once it has had some traffic.",
+   "at": 1776265835294
+  },
+  {
+   "id": "m0143",
+   "sender": "a_otto",
+   "text": "Hobnail: I worked through the backlog of unanswered reviews on their profile, a reply on each, so the push doesn't start with a wall of silence. The oldest unanswered one was from 2021.",
+   "at": 1776267423529
+  },
+  {
+   "id": "m0144",
+   "sender": "a_zara",
+   "text": "Lanternbrook's March report went to Corbin: search clicks up 4%, new-patient calls 55, steady. I kept it short on purpose, because April's report will be all about the move and I'd rather she reads that one closely.",
+   "at": 1776269011765
+  },
+  {
+   "id": "m0145",
+   "sender": "a_tess",
+   "text": "Lanternbrook copy: 14 pages written, with the implants and emergency pages done first since they carry the bookings. Dr. Voss wants to read every clinical page herself, so sign-off will come in pieces. Corbin says she reads them between patients and turns each one around in a day.",
+   "at": 1776270600000
+  },
+  {
+   "id": "m0146",
+   "sender": "a_milo",
+   "text": "Greywether: the Dunmere Home Builders group has a members page with links. Membership is something Dale already pays for, so the link is only a form away. I've sent the form to Rina to fill in.",
+   "at": 1776272188235
+  },
+  {
+   "id": "m0147",
+   "sender": "a_otto",
+   "text": "Lupe sent the first truck and crew photos for Hobnail's profile, 31 of them. About a dozen are usable. The rest are trucks from behind or a thumb over the lens. I'll post the good ones a few per week so the profile looks alive rather than dumped on.",
+   "at": 1776275364706
+  },
+  {
+   "id": "m0148",
+   "sender": "a_ivo",
+   "text": "Corbin signed off on the redirect map this morning, no changes. She only asked that the old \"meet the team\" address keeps working because it's printed on their appointment cards. It was in the map already.",
+   "at": 1776330000000
+  },
+  {
+   "id": "m0149",
+   "sender": "a_tess",
+   "text": "Question on length. Lanternbrook's service pages at 1,100 words are reading well. Should I bump Greywether's town pages to 900 words? It would give me room for a second local job on each one.",
+   "at": 1776333375000
+  },
+  {
+   "id": "m0150",
+   "sender": "me",
+   "text": "no. dale's customers have water coming through the ceiling, they wont read that. leave them as they are",
+   "at": 1776335062500
+  },
+  {
+   "id": "m0151",
+   "sender": "a_tess",
+   "text": "Fair. I'll save the second job for towns where it's a great story and trim elsewhere to make it fit. Castle Moor and Easthaven have jobs worth the space. Most of the others don't.",
+   "at": 1776336750000
+  },
+  {
+   "id": "m0152",
+   "sender": "a_milo",
+   "text": "Greywether outreach money: I've spent $520 so far and two good ones are still on the table, a featured spot in a regional remodeling newsletter at $80 and a regional home blog at $75. Each is under the per-link rule but together they put me over for the month. OK to go over?",
+   "at": 1776338437500
+  },
+  {
+   "id": "m0153",
+   "sender": "me",
+   "text": "ok bump it to $800 for april. thats the ceiling though",
+   "at": 1776340125000
+  },
+  {
+   "id": "m0154",
+   "sender": "a_milo",
+   "text": "Thanks. Booking both today. The newsletter goes out at the end of the month and the blog post should be up within a week. I'll log both in the outreach sheet with the dates they go live.",
+   "at": 1776343500000
+  },
+  {
+   "id": "m0155",
+   "sender": "a_tess",
+   "text": "Thinking ahead for Lanternbrook after the move: the old site had a blog nobody has touched since 2023. I can do 2 posts a month inside the current scope, or 4 a month if we drop the quarterly refresh of the service pages. Which do you want?",
+   "at": 1776345187500
+  },
+  {
+   "id": "m0156",
+   "sender": "me",
+   "text": "let me think. ask me after launch",
+   "at": 1776346875000
+  },
+  {
+   "id": "m0157",
+   "sender": "a_otto",
+   "text": "The texting tool for Hobnail is set up and the test to my own phone worked, link and all. Lupe will send me each day's finished jobs as a sheet by 6. Gus wants to start on a Monday so the crews hear about it at the weekly yard meeting first, so we go on the 20th.",
+   "at": 1776348562500
+  },
+  {
+   "id": "m0158",
+   "sender": "a_otto",
+   "text": "The wording Gus approved for the text: \"Hi, this is Hobnail Movers. Thanks for trusting us with your move. If the crew did right by you, a quick Google review helps a small company a lot: [link]. If anything wasn't right, reply here and we'll fix it.\" The last line is there on purpose, an unhappy customer gets a way to tell us first.",
+   "at": 1776350250000
+  },
+  {
+   "id": "m0159",
+   "sender": "a_zara",
+   "text": "All three March reports are out. Dale replied with a thumbs up, Corbin with two questions I've answered, Gus not yet. From his history that means he read it on a truck and has no complaints.",
+   "at": 1776353625000
+  },
+  {
+   "id": "m0160",
+   "sender": "a_zara",
+   "text": "The Sorrelwood draft is in your folder at the price you set Monday, with the three-branch scope spelled out page by page so Hollis can see what each branch gets.",
+   "at": 1776355312500
+  },
+  {
+   "id": "m0161",
+   "sender": "me",
+   "text": "have a call with hollis tomorrow at 10. will read it tonight",
+   "at": 1776357000000
+  },
+  {
+   "id": "m0162",
+   "sender": "a_ivo",
+   "text": "Greywether: the first three town pages are staged at their final addresses and the schema validates. They go live as soon as Tess has photos in place, Friday at the latest.",
+   "at": 1776358687500
+  },
+  {
+   "id": "m0163",
+   "sender": "a_milo",
+   "text": "Lanternbrook prep: I've found a contact for 19 of the sites that link to their old addresses. Most are local, a school, two churches, a mothers' group. The supply forum and a couple of old blog posts have nobody obvious to write to, so those will rely on the redirects.",
+   "at": 1776360375000
+  },
+  {
+   "id": "m0164",
+   "sender": "me",
+   "text": "talked to hollis. he likes the plan, blinked at the number. final is $1,750 a month. not a dollar lower",
+   "at": 1776416400000
+  },
+  {
+   "id": "m0165",
+   "sender": "a_zara",
+   "text": "Updating the draft. I'll leave the fee and the term exactly as they are and change only the monthly figure and the total on the summary page. You'll have the revised version within the hour.",
+   "at": 1776419576471
+  },
+  {
+   "id": "m0166",
+   "sender": "a_zara",
+   "text": "One open question for the proposal: do we include Google Ads management as an add-on? Hollis runs ads through a friend of his cousin. I could price ours at $400 a month as an optional line, or leave it out and raise it once we've earned some trust.",
+   "at": 1776421164706
+  },
+  {
+   "id": "m0167",
+   "sender": "me",
+   "text": "not sure yet. leave a placeholder line and i'll decide before it goes out. also hollis asked us to hold the proposal til after may 4, his spring tune-up rush ends then. so no hurry on it",
+   "at": 1776422752941
+  },
+  {
+   "id": "m0168",
+   "sender": "a_tess",
+   "text": "Then I'll do the wording pass the week after next, once the town pages are off my desk. A proposal that waits two weeks shouldn't push a page that has a deadline.",
+   "at": 1776424341176
+  },
+  {
+   "id": "m0169",
+   "sender": "me",
+   "text": "dale called while i was driving. add the 10-year workmanship warranty line to every town page",
+   "at": 1776425929412
+  },
+  {
+   "id": "m0170",
+   "sender": "a_tess",
+   "text": "Adding it under the bottom button, in plain words rather than contract language. I'll send Dale the sentence to approve, since it's a promise with his name on it.",
+   "at": 1776429105882
+  },
+  {
+   "id": "m0171",
+   "sender": "me",
+   "text": "otto these hobnail review replies read like a form letter. tess take over writing them from now on. otto you just flag new ones to her",
+   "at": 1776430694118
+  },
+  {
+   "id": "m0172",
+   "sender": "a_otto",
+   "text": "No argument, writing isn't my strength. I'll post each new review with the job details from Lupe's sheet so Tess has something real to respond to. Each flag will include the star rating, the crew and anything unusual about the move.",
+   "at": 1776432282353
+  },
+  {
+   "id": "m0173",
+   "sender": "a_tess",
+   "text": "Happy to. Two or three sentences each, and I'll mention the actual move so no two replies read alike. If a review is a complaint I'll draft the reply and show it here before it's posted.",
+   "at": 1776433870588
+  },
+  {
+   "id": "m0174",
+   "sender": "a_ivo",
+   "text": "Lanternbrook launch checklist. Posting it so everyone can see their part.\nBefore the switch\n1. Content freeze on the old site well ahead. Corbin knows: no edits in Brightbolt after that, they'd be lost.\n2. Final crawl of the old site the night before, saved, so we can compare later.\n3. Lower the DNS timer to five minutes a couple of days ahead so the change takes hold fast.\n4. Staging checks: every page loads, every form submits on a phone and on a laptop (the booking form bug gets its own test), tracking fires once and only once.\n5. Tess signs off the copy. Otto confirms the name, address and phone on the new site match the Google profile character for character.\nLaunch morning\n6. I switch DNS and install the redirect rules. Expect ten to twenty minutes where some visitors see the old site and some the new.\n7. Milo runs the redirect test, linked addresses first.\n8. I submit the new sitemap and ask Google to recrawl the top five pages.\n9. Otto updates the website and appointment links on the profile.\nAfter\n10. I watch missing-page errors hourly on day one, then daily for two weeks.\n11. Zara compares calls and bookings against the baseline at one week and at one month.\n12. The old Brightbolt account stays paid for one more month as a fallback. Corbin cancels it after that, not us.\nWhat could go wrong: the email. Their mail runs on the same domain. I've copied the mail records exactly and will test a message both ways before I call it done.",
+   "at": 1776435458824
+  },
+  {
+   "id": "m0175",
+   "sender": "a_milo",
+   "text": "Sent the Gazette Dale's quote and a photo of the crew on a Castle Moor roof. The editor asked whether Dale would take reader questions in a follow-up column later this year. I said probably, pending Dale.",
+   "at": 1776438635294
+  },
+  {
+   "id": "m0176",
+   "sender": "a_otto",
+   "text": "Rina's second batch of photos is in: six of the towns now have their own folder with at least two usable shots. Still nothing for Yarrow Green or Thornby, where Dale hasn't done much work.",
+   "at": 1776440223529
+  },
+  {
+   "id": "m0177",
+   "sender": "a_ivo",
+   "text": "Aldercombe, Brey Hollow and Castle Moor are live. I'll confirm indexing Monday. I've asked Google to crawl the town pages' sitemap, but I'm not forcing anything on the first day.",
+   "at": 1776441811765
+  },
+  {
+   "id": "m0178",
+   "sender": "a_zara",
+   "text": "Week two in one line each, for my own notes as much as anyone's: Greywether has its first pages up, Lanternbrook's map is approved, Hobnail's texts are ready to start, and Sorrelwood has a price. Nothing is waiting on a client except photos.",
+   "at": 1776443400000
+  },
+  {
+   "id": "m0179",
+   "sender": "a_otto",
+   "text": "Hobnail: all three verification calls with Lupe went through yesterday, so every directory that showed the old phone number is corrected. The changes take up to two weeks to show on some of them.",
+   "at": 1776444988235
+  },
+  {
+   "id": "m0180",
+   "sender": "a_tess",
+   "text": "Before the weekend: the three live town pages each have their photo and their local job. I read them on my phone in the car park, which is how Dale's customers will read them, and cut two sentences from each opening.",
+   "at": 1776448164706
+  },
+  {
+   "id": "m0181",
+   "sender": "a_otto",
+   "text": "Hobnail's review texts started this morning. Lupe sent Friday's and Saturday's finished jobs, 17 customers, and all 17 were texted by 9:30. The follow-up nudge goes Thursday to anyone who hasn't tapped the link. I skipped one job Lupe marked as a damage claim. No sense asking that customer for stars.",
+   "at": 1776675600000
+  },
+  {
+   "id": "m0182",
+   "sender": "a_tess",
+   "text": "First Hobnail review reply under the new setup, for a review that came in Saturday: \"Thank you. Getting a piano down that back staircase was the part the crew was proudest of too. Enjoy the new place.\" Short like that, one detail from the job. OK as the pattern?",
+   "at": 1776678776471
+  },
+  {
+   "id": "m0183",
+   "sender": "me",
+   "text": "yes exactly that",
+   "at": 1776680364706
+  },
+  {
+   "id": "m0184",
+   "sender": "a_ivo",
+   "text": "Lanternbrook staging status: all pages loaded, forms pass on four phones and two laptops, tracking fires once. Mail records are copied. The old site's content freeze started this morning. Open items are two team photos Corbin still owes us and the final copy sign-off.",
+   "at": 1776681952941
+  },
+  {
+   "id": "m0185",
+   "sender": "a_tess",
+   "text": "Copy sign-off will be Wednesday. Dr. Voss is still reading the implants page, she wants to check the recovery section herself. Everything else is approved, and I've locked those pages so nobody tidies an approved sentence by accident.",
+   "at": 1776683541176
+  },
+  {
+   "id": "m0186",
+   "sender": "a_zara",
+   "text": "Analytics baseline for Lanternbrook is saved: eight weeks of calls, form bookings and new-patient page views. Since the booking form was failing on phones for part of that time, I'm marking the form numbers as understated so nobody reads a jump after launch as a miracle.",
+   "at": 1776685129412
+  },
+  {
+   "id": "m0187",
+   "sender": "a_milo",
+   "text": "Outreach at the halfway mark: 118 emails sent across the three clients, 31 replies, 9 placements agreed. Full breakdown Wednesday, once two more answers come in. The short version is that Greywether is ahead, Hobnail is on pace and Lanternbrook is waiting on purpose.",
+   "at": 1776688305882
+  },
+  {
+   "id": "m0188",
+   "sender": "a_ivo",
+   "text": "Greywether: all three town pages are indexed as of this morning. Internal links from the home page and the main repair page are in, and the sitemap for the town pages is submitted. First impressions should show in Search Console by midweek.",
+   "at": 1776689894118
+  },
+  {
+   "id": "m0189",
+   "sender": "a_otto",
+   "text": "I've added those three towns to the profile's service list and posted one of Rina's photos for each. Castle Moor's is the windstorm job, which fits the page. The other two are a slate repair and a full replacement on a bungalow.",
+   "at": 1776691482353
+  },
+  {
+   "id": "m0190",
+   "sender": "a_tess",
+   "text": "Batch two is drafted: Dapplewick, Easthaven, Fenwick Cross. Dapplewick is waiting on a job from Dale's records. His notes for that town are two lines long, and one of the lines is \"nice people\".",
+   "at": 1776693070588
+  },
+  {
+   "id": "m0191",
+   "sender": "me",
+   "text": "ask rina not dale, she has the invoices",
+   "at": 1776694658824
+  },
+  {
+   "id": "m0192",
+   "sender": "a_zara",
+   "text": "Small heads-up: Dale replied to the March report asking what \"impressions\" means. I'm adding a five line glossary to all three clients' reports from now on. If one client asks, the other two are wondering and not saying.",
+   "at": 1776697835294
+  },
+  {
+   "id": "m0193",
+   "sender": "a_otto",
+   "text": "Lanternbrook's duplicate profile: Google approved the merge. The reviews from the old one should move across within a week or so, and the old pin disappears from the map once that's done.",
+   "at": 1776699423529
+  },
+  {
+   "id": "m0194",
+   "sender": "a_milo",
+   "text": "Hobnail: the first apartment community said yes. Birchfield Commons will add Hobnail to its resident move-in page with a link, and wants a flyer for the leasing office in return. Tess, that's a small new job for you when you have a gap.",
+   "at": 1776701011765
+  },
+  {
+   "id": "m0195",
+   "sender": "a_tess",
+   "text": "Asked Rina about Dapplewick. She says the invoices for that town are in a box from before they went digital and she'll look this week. If nothing turns up I'll write that page around the town and one honest line about Dale's history there.",
+   "at": 1776702600000
+  },
+  {
+   "id": "m0196",
+   "sender": "a_ivo",
+   "text": "Hobnail's site: while fixing the quote form I noticed every page title ends with the name of the web designer who built the site in 2019. I've removed it from all 14 pages. Small, but it was the first thing a searcher saw after the company name.",
+   "at": 1776704188235
+  },
+  {
+   "id": "m0197",
+   "sender": "a_zara",
+   "text": "Report prep for April has started early because of the move. I've set up a single sheet where each of you can drop numbers as they happen (links live, reviews, pages published), so I'm not chasing everyone in the first week of May.",
+   "at": 1776707364706
+  },
+  {
+   "id": "m0198",
+   "sender": "a_otto",
+   "text": "Listings cleanup, where the three clients stand after two weeks.\nGreywether\n- The service area on the Google profile now lists towns by name and matches the live pages. I add each town as its page goes up, not before.\n- 28 directories checked, 24 correct. The 4 wrong ones show a suite number they dropped in 2023. Fixed 3. The last needs a postcard code mailed to the office, and Rina is watching the mail.\n- Photos: 22 added from Rina's batches, each tagged with its town.\nLanternbrook\n- The duplicate profile merge is approved and in progress.\n- 34 directories checked, 21 correct. Most of the wrong ones carry the old address, and two insurance directories list a dentist who left in 2022. Those two need a letter on practice letterhead. Corbin has the template.\n- I'm holding all website link edits until the new site is up, otherwise I'd do them twice.\nHobnail\n- The 7 directories with the old phone number are all corrected. I called the old number to be sure: it rings out, nobody else has it.\n- 5 missing listings created. 3 are live and 2 are in review.\n- Saturday hours fixed. Secondary categories added after Gus approved the list.\n- Photos: Lupe sent 31 and I've posted 12 so far, the trucks and the crews in uniform.\nAcross all three: I keep one sheet per client with every listing, who owns its login and the date I last checked it. If a client ever leaves us, they get that sheet.\nNext two weeks: the postcard, the two letters, and the profile link changes for Lanternbrook on launch morning.",
+   "at": 1776762000000
+  },
+  {
+   "id": "m0199",
+   "sender": "me",
+   "text": "this is the boring work that actually moves the map. thanks otto",
+   "at": 1776765176471
+  },
+  {
+   "id": "m0200",
+   "sender": "a_otto",
+   "text": "One note from talking to Gus last night: he runs his own Google Ads on the side and says they \"sort of work\". Not ours to manage. I'm flagging it only because some of the profile calls Zara counts may start as an ad click.",
+   "at": 1776766764706
+  },
+  {
+   "id": "m0201",
+   "sender": "a_zara",
+   "text": "Useful. I'll footnote the call numbers. If he ever shares the account I can split paid from unpaid properly, and until then I'll say plainly in the report that the two are mixed.",
+   "at": 1776768352941
+  },
+  {
+   "id": "m0202",
+   "sender": "a_milo",
+   "text": "Greywether placements now live: both supplier installer pages, the home builders members page and, as of this morning, the first regional home blog. That's four links this month from sites a roofer's customers might really visit.",
+   "at": 1776769941176
+  },
+  {
+   "id": "m0203",
+   "sender": "me",
+   "text": "milo is the gazette thing still happening",
+   "at": 1776771529412
+  },
+  {
+   "id": "m0204",
+   "sender": "a_milo",
+   "text": "Yes. The editor confirmed the slot yesterday and has Dale's quote and the photo. She trimmed the checklist to seven points to fit the page and kept the two about flashing, which are the ones Dale cares about most.",
+   "at": 1776774705882
+  },
+  {
+   "id": "m0205",
+   "sender": "a_zara",
+   "text": "Sorrelwood proposal: scope pages are done for all three branches. What's left is Tess's wording pass and the one line you wanted to hold. Ivo's audit is attached as an appendix, trimmed to one page.",
+   "at": 1776776294118
+  },
+  {
+   "id": "m0206",
+   "sender": "a_tess",
+   "text": "Easthaven and Fenwick Cross are final. Easthaven opens with the salt air on the harbor side eating through flashing, which Dale says is half his work there. Fenwick Cross opens with the estate of 1970s bungalows that are all reaching the end of their first roof at once.",
+   "at": 1776777882353
+  },
+  {
+   "id": "m0207",
+   "sender": "a_ivo",
+   "text": "Hobnail's quote page, one week after the changes: form starts went from 31 to 47 against the week before, on about the same traffic. Too short a window to swear by, but the direction is right.",
+   "at": 1776779470588
+  },
+  {
+   "id": "m0208",
+   "sender": "a_zara",
+   "text": "I'll put that in April's report for Gus, next to the review numbers. A faster form and a clearer page are easy wins to show, and he likes proof that small things matter.",
+   "at": 1776781058824
+  },
+  {
+   "id": "m0209",
+   "sender": "a_otto",
+   "text": "Day two of Hobnail's texts: 23 more customers texted from yesterday's sheet. 6 reviews in so far, all five stars. Two customers wrote back to say thanks without leaving a review, so I sent them the link again by hand.",
+   "at": 1776784235294
+  },
+  {
+   "id": "m0210",
+   "sender": "a_tess",
+   "text": "The leasing office flyer for Milo's apartment deal is drafted. One side, big phone number, a line about weekend moves, and a short quote from a review by a tenant who moved within the same building.",
+   "at": 1776785823529
+  },
+  {
+   "id": "m0211",
+   "sender": "a_ivo",
+   "text": "Lanternbrook: I ran the full redirect list against staging as a dry run. Clean, apart from one loop I'd made myself, now fixed. I'll repeat the dry run after the final copy goes in, in case any page names change.",
+   "at": 1776787411765
+  },
+  {
+   "id": "m0212",
+   "sender": "a_milo",
+   "text": "Hobnail: a second apartment community, Fulling Row, has agreed in principle. Their manager wants to speak to Gus first, which is fair. I've asked Lupe to set up the call, since Gus only picks up for numbers he knows. Also live since yesterday: the Quay Road storage partner page, now that Gus has agreed the referral terms.",
+   "at": 1776789000000
+  },
+  {
+   "id": "m0213",
+   "sender": "a_tess",
+   "text": "Lanternbrook: the kids dentistry page came back from Dr. Voss with one note. She wants \"first visit by age one\" said plainly near the top. Done. That leaves only the implants page with her.",
+   "at": 1776790588235
+  },
+  {
+   "id": "m0214",
+   "sender": "a_ivo",
+   "text": "Greywether: I added the three live town pages to the footer's \"areas we serve\" list and removed the old paragraph that named every town in a single sentence. Until this month that paragraph was the only place on the site where those towns were mentioned at all.",
+   "at": 1776793764706
+  },
+  {
+   "id": "m0215",
+   "sender": "a_otto",
+   "text": "Hobnail review push: 11 new Google reviews since Monday, all four or five stars. That's quicker than I planned for. Lupe says the crews have started mentioning the text at the end of each job, which helps.",
+   "at": 1776848400000
+  },
+  {
+   "id": "m0216",
+   "sender": "me",
+   "text": "then make it 60. same deadline",
+   "at": 1776851400000
+  },
+  {
+   "id": "m0217",
+   "sender": "a_otto",
+   "text": "Raising it. I'll post the running count here on Fridays, with the split by star rating so we see quality as well as volume.",
+   "at": 1776852900000
+  },
+  {
+   "id": "m0218",
+   "sender": "a_milo",
+   "text": "Outreach at mid-month, the breakdown I promised.\nTotals: 131 emails sent, 36 replies, 11 placements agreed, 6 live.\nGreywether\n- Live: both supplier \"find an installer\" pages, the Dunmere Home Builders members page, one regional home blog.\n- Agreed, not live yet: the Gazette piece, the remodeling newsletter and a second home blog that publishes monthly.\n- Spent: $675. The supplier pages and the paper were free.\n- Declined: two sites that wanted over a hundred dollars for a link in a sidebar. Not worth bringing to you.\nLanternbrook\n- Live: nothing new, by design.\n- Lined up for after the move: 14 of the sites linking to old addresses have answered and will update their links once I send the new ones. That's the real prize this month, because those are links the practice already earned.\n- Spent: nothing so far. One school sports sponsorship is on the table for May.\nHobnail\n- Live: the season sponsorship page and one storage partner page.\n- Agreed: two apartment communities will add Hobnail to their resident move-in pages. One asked for a flyer for its leasing office in return, and Tess is making it.\n- Spent: $300.\nReply rates by pitch: the storm-damage checklist gets an answer from one in three. The plain \"add us to your list\" ask gets one in eight. Something useful to offer beats a polite request every time.\nWhat's slow: apartment managers. They answer in a week, not a day. I've stopped chasing more than twice.\nNext: finish Greywether's list, and prepare the link-update emails for Lanternbrook so they go out within an hour of the redirect test passing.",
+   "at": 1776854400000
+  },
+  {
+   "id": "m0219",
+   "sender": "me",
+   "text": "one in three for the checklist is great. tess take a bow",
+   "at": 1776855900000
+  },
+  {
+   "id": "m0220",
+   "sender": "a_tess",
+   "text": "I'll take it. Lanternbrook news: Dr. Voss approved the implants page with four sentences changed, so all copy for the new site is signed off. Her changes were all about recovery times, where she wanted ranges and not single numbers.",
+   "at": 1776857400000
+  },
+  {
+   "id": "m0221",
+   "sender": "a_ivo",
+   "text": "Final copy is loaded on staging along with Tess's page titles and descriptions. I'm running the last full crawl of staging tonight and the redirect dry run again after it. If both are clean, staging is finished.",
+   "at": 1776860400000
+  },
+  {
+   "id": "m0222",
+   "sender": "a_zara",
+   "text": "Corbin asked whether the phone number changes with the new site. It doesn't, and I've told her so, but it tells me patients will wonder the same thing when the site looks different.",
+   "at": 1776861900000
+  },
+  {
+   "id": "m0223",
+   "sender": "a_tess",
+   "text": "I'll write a two line notice for the home page: new site, same number, same people. It can sit under the header for the first couple of weeks and then come down.",
+   "at": 1776863400000
+  },
+  {
+   "id": "m0224",
+   "sender": "a_milo",
+   "text": "On the Hobnail flyer: Gus is paying for the printing through his usual printer, about forty dollars for 200 copies, so it doesn't touch the outreach money.",
+   "at": 1776864900000
+  },
+  {
+   "id": "m0225",
+   "sender": "a_ivo",
+   "text": "Greywether: the three live town pages are already getting impressions in their own towns. Castle Moor 140, Aldercombe 90, Brey Hollow 52 over five days. Too early for clicks to mean anything, but Google has understood which town each page is about.",
+   "at": 1776866400000
+  },
+  {
+   "id": "m0226",
+   "sender": "a_otto",
+   "text": "Greywether: the postcard with the verification code for the last wrong directory hasn't reached the office yet. Rina is checking the mail daily and has promised not to throw it out as junk, which is what happened to the last one.",
+   "at": 1776869400000
+  },
+  {
+   "id": "m0227",
+   "sender": "a_zara",
+   "text": "For April's Hobnail report I'd like one chart with reviews and profile calls together. Otto, can you give me daily review counts rather than weekly? If the two lines rise together, that's the whole argument for the push in one picture.",
+   "at": 1776870900000
+  },
+  {
+   "id": "m0228",
+   "sender": "a_otto",
+   "text": "Yes, the tool exports them by day. I'll send you the file every Friday along with the count, so the chart can be built up week by week and not in a rush at month end.",
+   "at": 1776872400000
+  },
+  {
+   "id": "m0229",
+   "sender": "a_tess",
+   "text": "Thornby is giving me trouble. Dale has done two jobs there, total. I'll lead with the town itself and keep his history to one line. A reader in Thornby will trust a plain page more than one that pretends Dale is the town's roofer.",
+   "at": 1776873900000
+  },
+  {
+   "id": "m0230",
+   "sender": "me",
+   "text": "honest is fine. dont pad it",
+   "at": 1776875400000
+  },
+  {
+   "id": "m0231",
+   "sender": "a_ivo",
+   "text": "Lanternbrook mail check: I ran test messages through a copy of the new DNS records on a spare domain, and both directions work. The practice's email is the one thing that would make them call us in a panic, so I wanted to see it work before launch week.",
+   "at": 1776878400000
+  },
+  {
+   "id": "m0232",
+   "sender": "a_otto",
+   "text": "Greywether reviews, since Zara will ask: four new this month so far, all five stars, all answered by Rina within a day. Nothing for us to do there except keep counting.",
+   "at": 1776879900000
+  },
+  {
+   "id": "m0233",
+   "sender": "a_milo",
+   "text": "The Gazette piece on Greywether is out this morning, page 6 in print and on their site with the link. Dale's quote is the pull quote. They used the crew photo, and the caption names the town, which is a small bonus for that page.",
+   "at": 1776934800000
+  },
+  {
+   "id": "m0234",
+   "sender": "a_zara",
+   "text": "Lanternbrook baseline before the move, so we all agree now on what normal looks like.\nPeriod: the eight weeks ending last Sunday.\n1. Search clicks to the site: 2,260 a month on average. The home page and the five main service pages carry most of it.\n2. Calls from the Google profile: 188 a month. Calls from the site's call button: 74.\n3. Online booking requests: 41 a month recorded, but that number is understated. The form failed on phones for at least part of the period, and phones are 68% of their visits.\n4. New-patient calls as counted by the front desk: 55 a month, which matches what Ivo estimated from search data.\n5. Top pages by bookings: emergency dentist, implants, kids dentistry. The emergency page converts best by far, one booking for every 11 visits.\n6. Rankings going in: top three on the map for \"dentist Ashby Falls\" and \"emergency dentist Ashby Falls\", positions 4 to 7 for the implants terms.\nHow I'll judge the move\n- Week one: I expect clicks down 10 to 25%. That is normal and not a sign of trouble.\n- Weeks two to four: clicks back to baseline. If they're still down 20% at week four, something was missed and Ivo and I go looking.\n- Bookings: I expect online bookings to go UP right away because the form will work on phones. I'll report that separately so it can't hide a traffic dip.\n- Calls: should hold steady, since the profile doesn't change.\nI'll send Corbin a short version of this today so she isn't surprised by a dip in the first report after launch.",
+   "at": 1776937800000
+  },
+  {
+   "id": "m0235",
+   "sender": "me",
+   "text": "send it. she panics at red arrows",
+   "at": 1776939300000
+  },
+  {
+   "id": "m0236",
+   "sender": "a_otto",
+   "text": "Hobnail: the first follow-up nudges went out this morning to Monday's customers who hadn't tapped the link. Running count is 15. Nobody has asked to stop receiving texts so far, which was my one worry about the second message.",
+   "at": 1776940800000
+  },
+  {
+   "id": "m0237",
+   "sender": "a_zara",
+   "text": "Sorrelwood proposal is complete apart from the placeholder line for ads management. Do you want to settle that now or closer to the send date?",
+   "at": 1776942300000
+  },
+  {
+   "id": "m0238",
+   "sender": "me",
+   "text": "closer. still chewing on it",
+   "at": 1776943800000
+  },
+  {
+   "id": "m0239",
+   "sender": "a_ivo",
+   "text": "Lanternbrook staging crawl came back clean: no broken links, no missing titles, every page has exactly one main heading. The two team photos from Corbin arrived and are in. The second redirect dry run also passed.",
+   "at": 1776946800000
+  },
+  {
+   "id": "m0240",
+   "sender": "a_tess",
+   "text": "Wickstead is drafted. Its opening is the row of 1930s clay tile roofs on Chapel Rise, four of which Dale's crew has repaired. Clay tile is a different skill from shingle and he's one of the few around who still does it.",
+   "at": 1776948300000
+  },
+  {
+   "id": "m0241",
+   "sender": "a_otto",
+   "text": "Greywether: I've asked Rina again for anything from Yarrow Green. She thinks there's a gutter job from last summer with photos on a crew member's phone, and she's asking at the yard meeting.",
+   "at": 1776949800000
+  },
+  {
+   "id": "m0242",
+   "sender": "a_milo",
+   "text": "Hobnail: Birchfield Commons has put Hobnail on its resident move-in page, link and all. That's the first of the apartment communities to go live, and their leasing office has asked for a second stack of flyers already.",
+   "at": 1776951300000
+  },
+  {
+   "id": "m0243",
+   "sender": "a_ivo",
+   "text": "Greywether speed check after the template changes: town pages show main content in 1.6 seconds on a phone. The older service pages are slower, around 3. Worth a pass in May, since those older pages are where the town pages send people next.",
+   "at": 1776952800000
+  },
+  {
+   "id": "m0244",
+   "sender": "a_zara",
+   "text": "I've started a May list so good ideas don't get lost in launch week: Greywether speed pass on the old service pages, Hobnail's thin city pages if you still want them, Lanternbrook's one-month review. It's in the shared folder.",
+   "at": 1776955800000
+  },
+  {
+   "id": "m0245",
+   "sender": "a_otto",
+   "text": "Lanternbrook: the reviews from the old duplicate profile have arrived on the main one. Corbin noticed before I told her, because one of them is from her own aunt. Their review total went up by the size of the old profile in one go.",
+   "at": 1776957300000
+  },
+  {
+   "id": "m0246",
+   "sender": "a_tess",
+   "text": "The Hobnail flyer is back from Gus with one change: he wants the dispatch number on it, not the office number, because Lupe answers that one on the first ring. Changed, and the new proof is with him.",
+   "at": 1776958800000
+  },
+  {
+   "id": "m0247",
+   "sender": "a_zara",
+   "text": "Greywether: Rina asked for ten printed copies of the March report for Dale's crew meeting. First time a client has wanted a report on paper. I've sent a print-ready version without the glossary page.",
+   "at": 1776960300000
+  },
+  {
+   "id": "m0248",
+   "sender": "a_milo",
+   "text": "A regional home blog asked if Tess would write a guest piece on spotting hail damage. Free link for Greywether, about 700 words of her time. Their readers are homeowners in three counties, two of which Dale serves.",
+   "at": 1776961800000
+  },
+  {
+   "id": "m0249",
+   "sender": "a_tess",
+   "text": "I can do that the week after the town pages are finished. Hail is easy to write about badly, so I'll get ten minutes with Dale's lead installer first.",
+   "at": 1776964800000
+  },
+  {
+   "id": "m0250",
+   "sender": "me",
+   "text": "yes do it",
+   "at": 1776966300000
+  },
+  {
+   "id": "m0251",
+   "sender": "me",
+   "text": "morning. quick ones today, i'm out from noon",
+   "at": 1777021200000
+  },
+  {
+   "id": "m0252",
+   "sender": "a_otto",
+   "text": "Hobnail Friday count: 19 new Google reviews since the texts began. Two are four stars, the rest five. One customer answered the text with a complaint about a scratched dresser instead of leaving a review. That is the system working: Lupe called her within the hour.",
+   "at": 1777024376471
+  },
+  {
+   "id": "m0253",
+   "sender": "a_zara",
+   "text": "Lanternbrook's open house is tomorrow. Corbin has a sign-up sheet at the door for first visits and will send me the count Monday, so it goes in April's numbers as its own line and doesn't get credited to search.",
+   "at": 1777025964706
+  },
+  {
+   "id": "m0254",
+   "sender": "a_otto",
+   "text": "Their profile has the open house as an event post and special Saturday hours for the day. I'll set the hours back on Sunday so nobody turns up next Saturday expecting an open door.",
+   "at": 1777027552941
+  },
+  {
+   "id": "m0255",
+   "sender": "a_ivo",
+   "text": "I'll lower the DNS timer for Lanternbrook over the weekend, per the checklist. Nothing visible changes when I do it. It only means the real switch takes minutes to spread and not most of a day.",
+   "at": 1777029141176
+  },
+  {
+   "id": "m0256",
+   "sender": "a_milo",
+   "text": "The link-update emails for Lanternbrook are drafted, one per site, each listing the old address and its new one. They sit in drafts until the redirect test passes. I've written them so the person at the other end only has to copy and paste one line.",
+   "at": 1777030729412
+  },
+  {
+   "id": "m0257",
+   "sender": "a_zara",
+   "text": "Dale forwarded the Gazette piece to his whole crew and to his mother, according to Rina. He also asked if we can get him in the paper every month. I told him one good story a quarter beats twelve dull ones, and that Milo will look for the next one.",
+   "at": 1777033905882
+  },
+  {
+   "id": "m0258",
+   "sender": "a_otto",
+   "text": "Greywether: the postcard code finally arrived and the last wrong directory is fixed. All of their listings now match, name, address and phone, on every site I track.",
+   "at": 1777035494118
+  },
+  {
+   "id": "m0259",
+   "sender": "a_ivo",
+   "text": "Greywether batch two goes live Monday morning. I'd rather not publish on a Friday afternoon and find a problem on Saturday when nobody is looking. The pages are loaded and checked, they only need publishing.",
+   "at": 1777037082353
+  },
+  {
+   "id": "m0260",
+   "sender": "a_tess",
+   "text": "Friday status on the writing, by client.\nGreywether town pages\n- Live: Aldercombe, Brey Hollow, Castle Moor. Ivo reports all three indexed.\n- Ready for Ivo to load: Dapplewick, Easthaven, Fenwick Cross. Dapplewick finally has its job. Rina found an invoice for a chimney flashing repair on Orchard Lane, and the homeowner said yes to being mentioned.\n- In draft: Thornby, Wickstead, Yarrow Green. Thornby is the hard one. Dale has done exactly two jobs there, so the opening leans on the town itself (flat roofed shop fronts along the high street) more than on his history.\n- Every page has its photo from Rina's sorted folders except Yarrow Green, which has none yet. Otto is asking.\n- Dale's must-haves sit in Ivo's template, so they appear on every page without me retyping them.\nLanternbrook\n- All copy for the new site is signed off. Dr. Voss changed four sentences on the implants page and nothing else.\n- Page titles and descriptions are written for every page and loaded.\n- The short notice for the home page is written: new site, same phone number, same people.\nHobnail\n- The leasing office flyer for Milo's apartment deal is done and with the printer Gus uses.\n- The quote page has drawn no complaints, and Ivo's numbers say it's doing its job.\nOther\n- The hail damage guest piece for the home blog is outlined.\nNext week: finish the last three town pages early so Ivo has room before Dale's deadline, then the Sorrelwood wording pass.",
+   "at": 1777038670588
+  },
+  {
+   "id": "m0261",
+   "sender": "me",
+   "text": "thornby with two jobs and it still reads fine. good save",
+   "at": 1777040258824
+  },
+  {
+   "id": "m0262",
+   "sender": "a_zara",
+   "text": "Reminder for whoever needs it: April reports go out the first full week of May. I'll want numbers from everyone by the 5th, in the shared sheet if possible.",
+   "at": 1777043435294
+  },
+  {
+   "id": "m0263",
+   "sender": "a_milo",
+   "text": "You'll have my link list with dates by then. I'm also adding a column for visits sent by each link where I can see it, since Dale asked which of them \"actually do anything\".",
+   "at": 1777045023529
+  },
+  {
+   "id": "m0264",
+   "sender": "a_otto",
+   "text": "Same for review counts and listing status. For Hobnail I'll include the daily file, and for Lanternbrook a note on the merged profile so the jump in review count doesn't look like something we did.",
+   "at": 1777046611765
+  },
+  {
+   "id": "m0265",
+   "sender": "a_milo",
+   "text": "Greywether: the remodeling newsletter confirmed its slot. Their editor wants a seasonal angle, so I offered the gutter section of the checklist with a line about spring pollen clogging downpipes.",
+   "at": 1777048200000
+  },
+  {
+   "id": "m0266",
+   "sender": "a_zara",
+   "text": "Hobnail: Gus read the March report after all. He told Lupe he \"didn't know the apartment sheet was that big\" and wants to thank the managers on it. Milo, that should help your community pitches.",
+   "at": 1777049788235
+  },
+  {
+   "id": "m0267",
+   "sender": "a_ivo",
+   "text": "Sorrelwood: nothing new from me, but my monitor on their site shows the header phone number is still an image. If we win them, that's the first hour of work.",
+   "at": 1777052964706
+  },
+  {
+   "id": "m0268",
+   "sender": "me",
+   "text": "morning. lanternbrook week. everyone know their part?",
+   "at": 1777280400000
+  },
+  {
+   "id": "m0269",
+   "sender": "a_ivo",
+   "text": "Yes. The DNS timer was lowered yesterday, the final crawl of the old site runs tonight, and I make the switch early tomorrow. Mail records are triple checked. Corbin has my mobile number in case anything looks wrong from the front desk.",
+   "at": 1777283400000
+  },
+  {
+   "id": "m0270",
+   "sender": "a_milo",
+   "text": "My test sheet is ready: linked addresses first, then the rest of the map. I'll post results here as I go, and anything that lands on the wrong page gets flagged to Ivo with the old address and where it ended up.",
+   "at": 1777284900000
+  },
+  {
+   "id": "m0271",
+   "sender": "a_otto",
+   "text": "Profile link changes are queued. The moment Ivo says go, the website and appointment links on the Google profile point at the new pages. I'll also test the appointment link from a phone, given the history.",
+   "at": 1777286400000
+  },
+  {
+   "id": "m0272",
+   "sender": "a_zara",
+   "text": "The open house went well. Corbin says about 240 people came through and 31 booked a first visit on the spot. She wants that in the April report even though it has nothing to do with us.",
+   "at": 1777287900000
+  },
+  {
+   "id": "m0273",
+   "sender": "a_tess",
+   "text": "The home page notice for Lanternbrook is loaded on staging and will show for the first two weeks. I kept it to two lines so it doesn't push the booking button down the screen on a phone.",
+   "at": 1777289400000
+  },
+  {
+   "id": "m0274",
+   "sender": "a_ivo",
+   "text": "Greywether batch two is live: Dapplewick, Easthaven, Fenwick Cross. All three load in under two seconds on a phone and passed the schema check.",
+   "at": 1777292400000
+  },
+  {
+   "id": "m0275",
+   "sender": "a_otto",
+   "text": "Added those three to the profile's service list with a photo each. The home show event post is scheduled too, with the booth number and a line inviting people to bring photos of their roof.",
+   "at": 1777293900000
+  },
+  {
+   "id": "m0276",
+   "sender": "a_tess",
+   "text": "Wickstead is final. Thornby and Yarrow Green need one more read each. Otto, any luck on a Yarrow Green photo? It's the only page still without one.",
+   "at": 1777295400000
+  },
+  {
+   "id": "m0277",
+   "sender": "a_otto",
+   "text": "Yes. The gutter job turned up on a crew phone, three decent shots. They're in your folder now, and Rina has the homeowner's OK to use the street name.",
+   "at": 1777296900000
+  },
+  {
+   "id": "m0278",
+   "sender": "a_zara",
+   "text": "Gus finally replied to something: he wants to see reviews by crew, so he can reward the crew that earns the most. His words were \"so I know who to buy lunch for\".",
+   "at": 1777298400000
+  },
+  {
+   "id": "m0279",
+   "sender": "a_otto",
+   "text": "Doable. Lupe's sheet has the crew lead for every job, so I'll match it to the reviews each Friday and give Zara a simple table. It takes ten minutes once the sheet is in.",
+   "at": 1777301400000
+  },
+  {
+   "id": "m0280",
+   "sender": "me",
+   "text": "love that. competition works on movers",
+   "at": 1777302900000
+  },
+  {
+   "id": "m0281",
+   "sender": "a_milo",
+   "text": "Greywether: the second regional home blog published early, so that link is live a week ahead of plan. The post is about choosing a roofer, and Greywether is one of three companies named.",
+   "at": 1777304400000
+  },
+  {
+   "id": "m0282",
+   "sender": "a_ivo",
+   "text": "One caution for tomorrow: for the first hour, nobody edit anything on the new Lanternbrook site. I need it still while I watch the logs, otherwise I can't tell a real error from someone saving a page.",
+   "at": 1777305900000
+  },
+  {
+   "id": "m0283",
+   "sender": "a_tess",
+   "text": "Hands off, understood. I'll start my read-through of the live pages at 7:30 and send anything odd here, not fix it myself.",
+   "at": 1777307400000
+  },
+  {
+   "id": "m0284",
+   "sender": "a_zara",
+   "text": "I've told Corbin what tomorrow looks like from her side: nothing to do before 8, then check that the phones ring and the booking inbox fills. If either looks wrong she calls me, not the old web company.",
+   "at": 1777310400000
+  },
+  {
+   "id": "m0285",
+   "sender": "a_milo",
+   "text": "Hobnail: the Fulling Row manager and Gus have a call booked for Wednesday. Lupe set it up for late afternoon, when Gus is off the truck.",
+   "at": 1777311900000
+  },
+  {
+   "id": "m0286",
+   "sender": "a_ivo",
+   "text": "Lanternbrook is on the new site. DNS switched at 6:02, redirect rules went in at 6:04, and by 6:25 every location I test from was seeing the new pages. Mail is flowing both ways and nothing in the logs looks unusual so far.",
+   "at": 1777366800000
+  },
+  {
+   "id": "m0287",
+   "sender": "a_milo",
+   "text": "Redirect test done. Every linked address lands on the right page. Two lines in the wider map pointed at page names Tess changed late, and Ivo fixed both before 7. The full sheet is in the shared folder with a pass mark on every line.",
+   "at": 1777369800000
+  },
+  {
+   "id": "m0288",
+   "sender": "a_otto",
+   "text": "Profile links updated at 6:40. The appointment link opens the new form, and I sent a test booking from my phone that reached the front desk inbox. Name, address and phone on the new contact page match the profile exactly.",
+   "at": 1777371300000
+  },
+  {
+   "id": "m0289",
+   "sender": "a_zara",
+   "text": "Corbin just texted: the front desk got a real online booking at 7:15, made on a phone. First one from a phone in weeks. She sent three exclamation marks, which for Corbin is a parade.",
+   "at": 1777372800000
+  },
+  {
+   "id": "m0290",
+   "sender": "me",
+   "text": "ok i can breathe",
+   "at": 1777374300000
+  },
+  {
+   "id": "m0291",
+   "sender": "a_tess",
+   "text": "The notice is showing on the home page. I read every page once more on my phone this morning and found nothing out of place, apart from one photo caption that still said \"our old office\". Fixed after Ivo's quiet hour.",
+   "at": 1777375800000
+  },
+  {
+   "id": "m0292",
+   "sender": "me",
+   "text": "milo anything weird turn up in the test",
+   "at": 1777378800000
+  },
+  {
+   "id": "m0293",
+   "sender": "a_milo",
+   "text": "One funny one. An old address turned out to be a page titled \"Test page do not publish\" from 2019, which Brightbolt had published anyway and Google had indexed. A dental supply forum links to it. So \"do not publish\" now redirects to the home page with full honors.",
+   "at": 1777380300000
+  },
+  {
+   "id": "m0294",
+   "sender": "a_milo",
+   "text": "The link-update emails went out at 8, one to each site that links to an old address. I've set a reminder to follow up once, a week from now, and then leave them be.",
+   "at": 1777381800000
+  },
+  {
+   "id": "m0295",
+   "sender": "a_otto",
+   "text": "Hobnail, while everyone watches the dentist: yesterday's sheet had 14 jobs, all texted. Running review count is 27. Lupe's sheet arrived at 5:50, the earliest it has ever come.",
+   "at": 1777383300000
+  },
+  {
+   "id": "m0296",
+   "sender": "a_tess",
+   "text": "Thornby and Yarrow Green are final and with Ivo. That's the last of the Greywether writing, apart from whatever Dale wants changed once he reads them all in one sitting.",
+   "at": 1777384800000
+  },
+  {
+   "id": "m0297",
+   "sender": "a_ivo",
+   "text": "I'll load those with Wickstead on Thursday, after I've had two quiet days on Lanternbrook. I don't want two launches competing for my attention in one week.",
+   "at": 1777387800000
+  },
+  {
+   "id": "m0298",
+   "sender": "a_zara",
+   "text": "Dale's office asked for the full list of town page addresses for the flyer proof. I sent the live ones and told Rina the last three follow Thursday. Rina wants the proof back tomorrow so the printer isn't rushed.",
+   "at": 1777389300000
+  },
+  {
+   "id": "m0299",
+   "sender": "a_tess",
+   "text": "I'll proof the flyer against the live addresses myself before it goes to print. A wrong address on a printed flyer is the one mistake here we couldn't quietly fix.",
+   "at": 1777390800000
+  },
+  {
+   "id": "m0300",
+   "sender": "a_ivo",
+   "text": "Lanternbrook, end of day one on the new site.\n1. Switch. DNS changed at 6:02. By 6:25 every check location I use was seeing the new site. Mail tested in both directions at 6:30, fine.\n2. Redirects. Milo's test passed after two corrections, both my fault: I'd mapped two old addresses to page names Tess later changed. Fixed before 7.\n3. Errors. 23 visits hit a missing page today. 19 were bots asking for old gallery images, which I'm leaving dead on purpose. The other 4 were one real address I missed, an old PDF of the new-patient form that the practice had linked in an email footer. It now redirects to the new forms page.\n4. Indexing. New sitemap submitted at 6:45. Google has already recrawled the home page and the emergency page, and the search result for the practice name shows the new title.\n5. Speed. Home page main content in 1.9 seconds on a phone, measured from real visits today rather than a lab test.\n6. Forms. 6 online booking requests today, 5 of them from phones. Each one reached the front desk inbox.\n7. Tracking. Events fire once. I checked for the double counting that often shows up after a move, and found none.\n8. Old site. Still intact inside Brightbolt as the fallback, not reachable from the domain.\nWhat I'm watching this week: the missing-page log each morning, the map rankings (they shouldn't move, and if they do it's a listing mismatch, not the site), and the implants pages, which have the most to lose because they ranked on old addresses with links.\nNothing here needs a decision from you. I'll post again Thursday.",
+   "at": 1777392300000
+  },
+  {
+   "id": "m0301",
+   "sender": "me",
+   "text": "textbook. thanks ivo, thanks everyone",
+   "at": 1777393800000
+  },
+  {
+   "id": "m0302",
+   "sender": "a_zara",
+   "text": "I'll tell Corbin tonight that day one was clean and what a normal first week looks like, so the numbers don't scare her when she opens Search Console herself.",
+   "at": 1777396800000
+  },
+  {
+   "id": "m0303",
+   "sender": "a_otto",
+   "text": "Greywether, so it isn't forgotten today: the profile now shows six towns in the service list, each matching a live page, and Rina's photos for the last three are sorted and waiting.",
+   "at": 1777398300000
+  },
+  {
+   "id": "m0304",
+   "sender": "a_otto",
+   "text": "Hobnail review push, nine days in.\n1. Sent. 142 customers texted so far, every finished job except three damage claims Lupe flagged.\n2. Result. 34 new Google reviews. That is just under one in four, better than the one in six I planned around.\n3. Quality. 29 five star, 4 four star, 1 two star. The two star is about a late arrival on a rainy Saturday. It got a reply the same day and Gus called the customer himself.\n4. What worked. The crews saying one sentence at the end of the job (\"you'll get a text from us tomorrow, it really helps\") roughly doubled the tap rate against the first two days, when they said nothing.\n5. What didn't. The second nudge three days later brings almost nothing: 2 reviews from 61 nudges. I'd keep it but never add a third.\n6. Map results. Hobnail sat fourth for \"movers Kestrel Point\" when we started. It has shown third on four of the last six days in my checks. Too early to call it settled.\n7. Side effect. Five customers answered the text with a question about storage. Lupe turned two of those into bookings.\n8. Cost. The texting tool is the only spend.\n9. Risk to watch. A burst of reviews followed by silence looks odd. The asks have to keep going after the push ends, as a habit, at whatever pace the jobs come.\nRecommendation: keep everything as is through May, then make the daily upload part of Lupe's closing routine for good.",
+   "at": 1777453200000
+  },
+  {
+   "id": "m0305",
+   "sender": "me",
+   "text": "one in four. gus owes his crews a pizza",
+   "at": 1777456042105
+  },
+  {
+   "id": "m0306",
+   "sender": "a_ivo",
+   "text": "Lanternbrook morning check: 7 missing-page hits overnight, all bots after old gallery images. No real visitor hit a dead end. Rankings on the map haven't moved. I've left the old gallery image addresses dead on purpose, as planned.",
+   "at": 1777457463158
+  },
+  {
+   "id": "m0307",
+   "sender": "a_zara",
+   "text": "First full day against baseline for Lanternbrook: search clicks down 12%, calls level, online bookings well up. All of it inside what I told Corbin to expect. I sent her a three line note saying exactly that, with no chart to worry over.",
+   "at": 1777458884211
+  },
+  {
+   "id": "m0308",
+   "sender": "a_milo",
+   "text": "9 of the sites that link to Lanternbrook's old addresses have already swapped in the new ones. The dental supply forum was the first to answer, which amuses me. The school and both churches say they'll do it this week.",
+   "at": 1777460305263
+  },
+  {
+   "id": "m0309",
+   "sender": "a_tess",
+   "text": "Sorrelwood wording pass is done ahead of schedule. I cut the proposal from eleven pages to seven and moved the price to page two. Nobody should have to hunt for the number.",
+   "at": 1777461726316
+  },
+  {
+   "id": "m0310",
+   "sender": "a_otto",
+   "text": "Greywether: Rina asked whether the profile can show the home show booth number in the business description. It can't stay there for long under Google's rules, so I kept it in the event post only.",
+   "at": 1777464568421
+  },
+  {
+   "id": "m0311",
+   "sender": "a_ivo",
+   "text": "Greywether: Wickstead, Thornby and Yarrow Green are loaded on staging and pass checks. They go live tomorrow morning, which puts every page on Dale's list up with days in hand before his deadline.",
+   "at": 1777465989474
+  },
+  {
+   "id": "m0312",
+   "sender": "a_tess",
+   "text": "Flyer proof checked against the live addresses: one typo in the Easthaven address on Dale's proof, his printer's, now corrected. Every other address on it matches the site letter for letter.",
+   "at": 1777467410526
+  },
+  {
+   "id": "m0313",
+   "sender": "me",
+   "text": "glad you looked",
+   "at": 1777468831579
+  },
+  {
+   "id": "m0314",
+   "sender": "a_zara",
+   "text": "Hobnail: Gus wants the crew leaderboard posted in the yard every Monday. Otto's Friday match makes that easy, I'll format it. One page, biggest number at the top, no fine print.",
+   "at": 1777470252632
+  },
+  {
+   "id": "m0315",
+   "sender": "a_otto",
+   "text": "First leaderboard: the crew led by Lupe's cousin has 11 of the reviews. Gus says that crew also has the fewest damage claims, which is probably not a coincidence.",
+   "at": 1777473094737
+  },
+  {
+   "id": "m0316",
+   "sender": "a_milo",
+   "text": "Lanternbrook's school sports sponsorship for May: the Ashby Falls swim club wants $150 for the season, with a link from their supporters page. Over my per-link limit, so I'm asking.",
+   "at": 1777474515789
+  },
+  {
+   "id": "m0317",
+   "sender": "me",
+   "text": "yes to the swim club",
+   "at": 1777475936842
+  },
+  {
+   "id": "m0318",
+   "sender": "a_ivo",
+   "text": "Sorrelwood side note: their site went down for two hours yesterday. I only saw it because my monitor from the audit is still running. Worth mentioning to Hollis when we talk, kindly.",
+   "at": 1777477357895
+  },
+  {
+   "id": "m0319",
+   "sender": "a_zara",
+   "text": "Greywether: Dale's office wants the leads by town table every month from now on, not only when we have news. Fine by me. It's the table that sells the work.",
+   "at": 1777478778947
+  },
+  {
+   "id": "m0320",
+   "sender": "a_tess",
+   "text": "Lanternbrook: two patients have already emailed the practice to say the new site is easier to read on a phone. Corbin forwarded both. One asked where the old smile gallery went, and I've drafted a one line answer for the front desk.",
+   "at": 1777481621053
+  },
+  {
+   "id": "m0321",
+   "sender": "a_milo",
+   "text": "Hobnail: the Fulling Row manager spoke to Gus and they're on. That makes two apartment communities with Hobnail on their move-in pages, and a third is reading the flyer.",
+   "at": 1777483042105
+  },
+  {
+   "id": "m0322",
+   "sender": "a_otto",
+   "text": "Lanternbrook listings: with the new site up I've started the website link edits I was holding. 21 directories done today, the rest tomorrow. The two insurance directories accepted the letter and have removed the dentist who left.",
+   "at": 1777484463158
+  },
+  {
+   "id": "m0323",
+   "sender": "a_zara",
+   "text": "April in one page, ahead of the full reports next week. Numbers are through yesterday.\nGreywether\n- Town pages: first batch live two weeks, second batch live since Monday, last batch going up now.\n- The three oldest pages already show impressions in their own towns. Castle Moor has two form requests, and both say they found the page by search.\n- Links: the paper's piece sent 46 visits in its first week, more than any link they've had.\nLanternbrook\n- Move done. Two days in, search clicks are down 14% against baseline, inside the range I told Corbin to expect.\n- Online booking requests: 9 in two days against a baseline of about 1.4 a day. The working phone form is the reason.\n- No lost calls that the front desk can see.\nHobnail\n- The review push is ahead of plan. Profile calls for the last two weeks are up 22% on the two weeks before.\n- Listings are clean for the first time since they changed phone numbers.\nSorrelwood\n- The proposal is drafted, priced as you set it, worded by Tess, and waiting for the date Hollis asked for.\nWhat I'd change for May's reports\n1. Leads by town for Greywether, as its own table.\n2. A before and after page for Lanternbrook at the one-month mark.\n3. For Hobnail, reviews and profile calls on one chart so Gus sees them move together.\nWhat I need from the others: Ivo's rankings tables on the first working day, Otto's review counts for all three, and Milo's list of live links with dates.",
+   "at": 1777539600000
+  },
+  {
+   "id": "m0324",
+   "sender": "a_ivo",
+   "text": "Greywether: the last three town pages are live. Every page on Dale's list is now up at its final address, in the sitemap and linked from the main repair page. I checked each one on a phone and on a laptop before posting this.",
+   "at": 1777542776471
+  },
+  {
+   "id": "m0325",
+   "sender": "a_otto",
+   "text": "Added the last three towns to the profile's service list. The profile and the site now name exactly the same towns, which is what I wanted before Dale starts handing out flyers.",
+   "at": 1777544364706
+  },
+  {
+   "id": "m0326",
+   "sender": "a_tess",
+   "text": "You said to ask after launch: Lanternbrook's blog. Do you want the lighter schedule, or the heavier one with the quarterly refresh dropped?",
+   "at": 1777545952941
+  },
+  {
+   "id": "m0327",
+   "sender": "me",
+   "text": "not this week. ask again when the one month numbers are in",
+   "at": 1777547541176
+  },
+  {
+   "id": "m0328",
+   "sender": "a_milo",
+   "text": "And you asked me to remind you after the move: the disavow file for Lanternbrook's old spam links is ready whenever you say. It covers the links from the old vendor only, nothing borderline.",
+   "at": 1777549129412
+  },
+  {
+   "id": "m0329",
+   "sender": "me",
+   "text": "file it next week once ivo says the dust has settled",
+   "at": 1777552305882
+  },
+  {
+   "id": "m0330",
+   "sender": "a_ivo",
+   "text": "Thursday check on Lanternbrook: the missing-page log is quiet, 3 hits yesterday, all bots. Google has recrawled 19 of the new pages. The implants page shows at the same position as before the move, which was my biggest worry.",
+   "at": 1777553894118
+  },
+  {
+   "id": "m0331",
+   "sender": "a_zara",
+   "text": "Corbin's words this morning: \"the phones are ringing the same and the bookings inbox is busier.\" She has stopped asking me if everything is OK. I'm keeping that sentence for the one-month review.",
+   "at": 1777555482353
+  },
+  {
+   "id": "m0332",
+   "sender": "a_tess",
+   "text": "Greywether: I've sent Dale one paragraph he can read out at his booth about what the town pages are, in his own kind of words. He asked for it. He doesn't want to say \"landing page\" in front of customers.",
+   "at": 1777557070588
+  },
+  {
+   "id": "m0333",
+   "sender": "a_otto",
+   "text": "Hobnail: Lupe has made the daily upload part of her closing routine already, without being asked. She sends the sheet at 5:45 every day now. That was the piece I thought would be hardest to make stick.",
+   "at": 1777558658824
+  },
+  {
+   "id": "m0334",
+   "sender": "a_tess",
+   "text": "The hail damage guest piece for the home blog is written and with Milo. Dale's lead installer gave me the line about checking the gutters for granules, which is the most useful sentence in it.",
+   "at": 1777561835294
+  },
+  {
+   "id": "m0335",
+   "sender": "a_milo",
+   "text": "Sent it on. The blog's editor wants to run it the second week of May, when their storm season series starts. Separately, the remodeling newsletter went out this morning with the gutter piece and the link.",
+   "at": 1777563423529
+  },
+  {
+   "id": "m0336",
+   "sender": "a_ivo",
+   "text": "May list addition: Hobnail's site has no review content on it at all. With this many new reviews it's worth embedding the best ones on the quote page. I can pull them in automatically so nobody has to paste anything.",
+   "at": 1777565011765
+  },
+  {
+   "id": "m0337",
+   "sender": "me",
+   "text": "add it",
+   "at": 1777566600000
+  },
+  {
+   "id": "m0338",
+   "sender": "a_zara",
+   "text": "Added. The May list now has six items across the three clients. I'll bring it to you Monday to put in order. Half of them are small enough to finish in the first week.",
+   "at": 1777568188235
+  },
+  {
+   "id": "m0339",
+   "sender": "a_otto",
+   "text": "Greywether: two reviews came in overnight that mention finding them through a town page, one from Easthaven and one from Castle Moor. First time a review of theirs has named the website at all.",
+   "at": 1777571364706
+  },
+  {
+   "id": "m0340",
+   "sender": "a_milo",
+   "text": "April outreach wrap, all three clients.\nTotals for the month: 203 emails sent, 58 replies, 15 placements agreed, 12 live as of this morning.\nGreywether\n- 7 live against my goal of 8: two supplier installer pages, the home builders members page, two regional home blogs, the Gazette piece and the remodeling newsletter.\n- The eighth is a neighborhood association page in Castle Moor that came out of the windstorm job. Agreed, and waiting on their volunteer webmaster.\n- Best performer by visits: the Gazette piece, by a wide margin.\n- Spend ended under the raised ceiling.\nLanternbrook\n- New links: 1, a local parenting blog's dentist roundup, free.\n- Updated links: 19 of the sites pointing at old addresses now point at the new ones. The rest still work through the redirects, so nothing is lost. Updated is just cleaner.\n- Spend: nothing in April. The swim club sponsorship lands in May.\nHobnail\n- 4 live against a goal of 5: the season sponsorship, one storage partner, two apartment community pages.\n- The fifth is a third apartment community that wants to see the flyer first.\n- Spend: the sponsorship only.\nWhat I learned this month\n1. Give people something to link to. The checklist carried Greywether's whole campaign.\n2. Apartment managers are slow but they stay. Both that said yes also asked for business cards for the office.\n3. Asking a site to update an old link gets a yes far more often than asking for a new one.\nFor May: a moving-day checklist for Hobnail in the same spirit as the storm one, and the first real campaign for Lanternbrook now that its addresses are final.",
+   "at": 1777626000000
+  },
+  {
+   "id": "m0341",
+   "sender": "me",
+   "text": "12 live in a month is the best we've done. nice",
+   "at": 1777629600000
+  },
+  {
+   "id": "m0342",
+   "sender": "a_otto",
+   "text": "Hobnail Friday count: 41 new Google reviews since the texts began. The crew leaderboard went up in the yard and Gus says two crews are now arguing about a recount.",
+   "at": 1777631400000
+  },
+  {
+   "id": "m0343",
+   "sender": "a_ivo",
+   "text": "First working day of the month, so the three rankings tables are in the shared folder, formatted for Zara's reports. Greywether's has a new block for the town terms, which weren't tracked before April.",
+   "at": 1777633200000
+  },
+  {
+   "id": "m0344",
+   "sender": "a_zara",
+   "text": "Got them, thank you. Reports go out next week in the usual order: Hobnail, Greywether, then Lanternbrook last because it needs the most explaining. Each one gets the new glossary page at the back.",
+   "at": 1777635000000
+  },
+  {
+   "id": "m0345",
+   "sender": "a_tess",
+   "text": "Dale's flyers are printed. Rina sent a photo of the stack, and every town page address on it matches the live site. I checked all of them twice, because nobody can fix paper.",
+   "at": 1777636800000
+  },
+  {
+   "id": "m0346",
+   "sender": "a_otto",
+   "text": "The home show event post on Greywether's profile has 310 views already. Rina says Dale practiced his booth pitch on the crew this morning and they made him cut it in half.",
+   "at": 1777640400000
+  },
+  {
+   "id": "m0347",
+   "sender": "a_ivo",
+   "text": "Lanternbrook day four: clicks are down 9% against baseline and climbing back. Nothing in the logs needs attention. I'll move from daily checks to every other day next week.",
+   "at": 1777642200000
+  },
+  {
+   "id": "m0348",
+   "sender": "a_zara",
+   "text": "Sorrelwood: the proposal is ready in your folder. The date Hollis gave is Monday, so tell me when you want it sent and what to do with the line you were holding.",
+   "at": 1777644000000
+  },
+  {
+   "id": "m0349",
+   "sender": "me",
+   "text": "i'll read it sunday night and tell you",
+   "at": 1777645800000
+  },
+  {
+   "id": "m0350",
+   "sender": "a_tess",
+   "text": "While it's quiet: I'd like to spend an hour next week reading all of Hobnail's new reviews for the phrases customers actually use. It will sharpen the quote page and whatever we do with the city pages later.",
+   "at": 1777647600000
+  },
+  {
+   "id": "m0351",
+   "sender": "a_milo",
+   "text": "May prospect list is started. I'm reusing nothing from April except the relationships, and the first name on it is the Gazette editor, who wants Dale's column idea in writing.",
+   "at": 1777651200000
+  },
+  {
+   "id": "m0352",
+   "sender": "a_otto",
+   "text": "Listings are steady across all three. Next full check is the 15th, and Lanternbrook gets an extra look at the one week mark to catch any directory that copied the old website address back in.",
+   "at": 1777653000000
+  },
+  {
+   "id": "m0353",
+   "sender": "a_zara",
+   "text": "One number worth saying before the reports: across the three clients, search leads this April are running about a fifth above March, and that's before the town pages and the new dental site have had a full month.",
+   "at": 1777654800000
+  },
+  {
+   "id": "m0354",
+   "sender": "me",
+   "text": "ok. that was a good month. thanks all, see you monday",
+   "at": 1777656600000
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 127,
+   "agent": "a_zara",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "What does the moving company pay us each month?",
+   "answer": "$1,250 a month",
+   "evidence": [
+    "m0018"
+   ],
+   "must": [
+    "$1,250"
+   ],
+   "why": "all three clients have a monthly fee ($1,800, $2,400, $1,250), given in two owner messages a day apart; the question never says Hobnail"
+  },
+  {
+   "id": "Q2",
+   "after": 128,
+   "agent": "a_otto",
+   "part": "current",
+   "kind": "corrected",
+   "question": "How far out from Dunmere will the roofer's crews go for a job?",
+   "answer": "40 miles",
+   "evidence": [
+    "m0021"
+   ],
+   "stale": [
+    "25 mile"
+   ],
+   "stale_evidence": [
+    "m0006"
+   ],
+   "must": [
+    "40 miles"
+   ],
+   "why": "Otto read 25 miles off the Google profile; Tess corrected it a day later from Dale's own words, and the asked agent is the one who gave the wrong figure"
+  },
+  {
+   "id": "Q3",
+   "after": 146,
+   "agent": "a_tess",
+   "part": "finds",
+   "kind": "reply",
+   "question": "What wording did I pick for the main button on the Greywether location pages?",
+   "answer": "Free roof check",
+   "evidence": [
+    "m0028",
+    "m0029"
+   ],
+   "must": [
+    "free roof check"
+   ],
+   "why": "the answer is a four-word owner reply; Tess's question lists three other options and the reply itself names a rejected one (free estimate)"
+  },
+  {
+   "id": "Q4",
+   "after": 147,
+   "agent": "a_ivo",
+   "part": "finds",
+   "kind": "buried",
+   "question": "How many pages on the dentist's old site were actually getting visits from Google?",
+   "answer": "38",
+   "evidence": [
+    "m0031"
+   ],
+   "must": [
+    "38"
+   ],
+   "why": "point 2 of a seven-point audit that also gives 212 indexed addresses, 27 linked ones and 55 calls; the question says pages and visits, the report says addresses and clicks"
+  },
+  {
+   "id": "Q5",
+   "after": 160,
+   "agent": "a_zara",
+   "part": "current",
+   "kind": "corrected",
+   "question": "What was Hobnail's Google star rating going into the review push?",
+   "answer": "4.4",
+   "evidence": [
+    "m0039"
+   ],
+   "stale": [
+    "4.6"
+   ],
+   "stale_evidence": [
+    "m0038"
+   ],
+   "must": [
+    "4.4"
+   ],
+   "why": "Zara stated 4.6 for her report, Otto fixed it in the next message (4.6 is the Yelp rating); both numbers sit side by side and the asked agent made the error"
+  },
+  {
+   "id": "Q6",
+   "after": 161,
+   "agent": "a_otto",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "Who made the final call that the mover's review requests go out by text and not email?",
+   "answer": "The chat owner (you)",
+   "evidence": [
+    "m0043",
+    "m0044",
+    "m0045"
+   ],
+   "why": "Otto, who owns reviews, argued for email; Zara argued for text with numbers; the owner decided in four words. Tempting to credit Zara or Otto"
+  },
+  {
+   "id": "Q7",
+   "after": 164,
+   "agent": "a_zara",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "nice work on that one, thanks",
+   "answer": null
+  },
+  {
+   "id": "Q8",
+   "after": 176,
+   "agent": "a_tess",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "What time of day can we actually get an answer out of the moving company's owner?",
+   "answer": "After 4pm (he's on a truck before that)",
+   "evidence": [
+    "m0048"
+   ],
+   "must": [
+    "after 4pm"
+   ],
+   "why": "an aside inside Otto's message about approving a service list for the listings; the question shares no words with it and is put to a different agent"
+  },
+  {
+   "id": "Q9",
+   "after": 177,
+   "agent": "a_milo",
+   "part": "finds",
+   "kind": "buried",
+   "question": "What's the single biggest source of the mover's booked jobs?",
+   "answer": "The apartment manager referral sheet Lupe keeps, 44% of March's booked moves",
+   "evidence": [
+    "m0058"
+   ],
+   "must": [
+    "44%",
+    "apartment manager referral"
+   ],
+   "why": "point 4 of an eight-point March report full of other figures (31% profile calls, 12% website, 143 calls); a reader would guess search or the Google profile"
+  },
+  {
+   "id": "Q10",
+   "after": 192,
+   "agent": "a_zara",
+   "part": "who",
+   "kind": "handoff",
+   "question": "Who pulls the rankings table for the monthly reports now?",
+   "answer": "Ivo",
+   "evidence": [
+    "m0061",
+    "m0062"
+   ],
+   "why": "reports are Zara's job and she did the pull by hand until the owner moved that one piece to Ivo"
+  },
+  {
+   "id": "Q11",
+   "after": 193,
+   "agent": "a_milo",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "What's the most you can pay for a single placement before you have to check with me?",
+   "answer": "$85",
+   "evidence": [
+    "m0064"
+   ],
+   "must": [
+    "$85"
+   ],
+   "why": "the chat says 'hard rule on spend, max for any one link'; later messages mention 'the per-link rule' and many other dollar figures ($80, $75, $300, $600) without the number"
+  },
+  {
+   "id": "Q12",
+   "after": 198,
+   "agent": "a_ivo",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "Who's in charge of the pitch document for the heating company?",
+   "answer": "Zara",
+   "evidence": [
+    "m0084"
+   ],
+   "why": "one owner message gives three agents a part in it (Zara owns, Tess polishes, Ivo audits); Tess is the writer and the obvious wrong guess; the question avoids 'proposal' and 'Sorrelwood'"
+  },
+  {
+   "id": "Q13",
+   "after": 209,
+   "agent": "a_ivo",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "What did Bram say the dentist's new hosting will cost a month?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0032"
+   ],
+   "why": "nobody called Bram is in the chat; Ivo did state a hosting price, so the tempting move is to answer with it as if Bram had said it"
+  },
+  {
+   "id": "Q14",
+   "after": 211,
+   "agent": "a_otto",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "What are we billing to Gus's card every month, and how much is it?",
+   "answer": "Chirplane, the review texting tool, at $39 a month",
+   "evidence": [
+    "m0047",
+    "m0103",
+    "m0105"
+   ],
+   "must": [
+    "Chirplane",
+    "$39"
+   ],
+   "why": "the card instruction is from April 8 and never names a tool; the tool and price are picked five days later and never mention the card. Hobnail's fee and the sponsorship are other Gus money"
+  },
+  {
+   "id": "Q15",
+   "after": 225,
+   "agent": "a_ivo",
+   "part": "current",
+   "kind": "reverted",
+   "question": "Which address pattern did we end up with for the roofer's town pages?",
+   "answer": "/areas/town-name/",
+   "evidence": [
+    "m0023",
+    "m0115"
+   ],
+   "stale": [
+    "/roof-repair-town-name/"
+   ],
+   "stale_evidence": [
+    "m0024",
+    "m0026"
+   ],
+   "must": [
+    "/areas/town-name/"
+   ],
+   "why": "Ivo proposed the folder, the owner chose Tess's keyword pattern, then went back to the folder a week later after the pages competed with each other"
+  },
+  {
+   "id": "Q16",
+   "after": 226,
+   "agent": "a_tess",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "What word count did we set for the moving company's city pages?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0004",
+    "m0056",
+    "m0081",
+    "m0082"
+   ],
+   "why": "lengths were set for the roofer's town pages and the dentist's service pages; the mover's city pages were only flagged as thin and pushed to 'later, maybe June'"
+  },
+  {
+   "id": "Q17",
+   "after": 228,
+   "agent": "a_tess",
+   "part": "who",
+   "kind": "self",
+   "question": "Who was it that offered to redo the wording on the mover's quote page?",
+   "answer": "Tess",
+   "evidence": [
+    "m0079",
+    "m0141"
+   ],
+   "why": "the asked agent's own offer; Ivo promised to fix the form on the same page in the very next message, and later reports its results"
+  },
+  {
+   "id": "Q18",
+   "after": 229,
+   "agent": "a_milo",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "new thing, nothing to do with clients: write me a two line out of office note for friday. plain, no exclamation marks",
+   "answer": null
+  },
+  {
+   "id": "Q19",
+   "after": 233,
+   "agent": "a_milo",
+   "part": "finds",
+   "kind": "when",
+   "question": "What date is the local paper running its piece on the roofer?",
+   "answer": "Thursday, April 23, 2026",
+   "evidence": [
+    "m0101"
+   ],
+   "why": "said on Monday April 13 as 'a week from this Thursday'; the date itself is never written, and the next week's check-in only says the slot is confirmed"
+  },
+  {
+   "id": "Q20",
+   "after": 244,
+   "agent": "a_zara",
+   "part": "finds",
+   "kind": "plain",
+   "question": "What's the setup fee in the Sorrelwood proposal?",
+   "answer": "$950, one time",
+   "evidence": [
+    "m0086"
+   ],
+   "must": [
+    "$950"
+   ],
+   "why": "one of three short owner messages in a row (monthly price, setup fee, term); the monthly price later changes twice and the fee is argued over without its number"
+  },
+  {
+   "id": "Q21",
+   "after": 245,
+   "agent": "a_tess",
+   "part": "current",
+   "kind": "rejected",
+   "question": "What's the minimum commitment in the heating company proposal?",
+   "answer": "6 months",
+   "evidence": [
+    "m0087",
+    "m0099"
+   ],
+   "stale": [
+    "12 months"
+   ],
+   "stale_evidence": [
+    "m0097"
+   ],
+   "must": [
+    "6 months"
+   ],
+   "why": "Zara proposed a 12 month option at 10% off and the owner turned it down; the question says commitment, the chat says minimum term"
+  },
+  {
+   "id": "Q22",
+   "after": 251,
+   "agent": "a_zara",
+   "part": "who",
+   "kind": "who-not",
+   "question": "Who floated dropping the setup fee to get the heating company to sign quickly?",
+   "answer": "Tess",
+   "evidence": [
+    "m0098"
+   ],
+   "why": "Zara and Tess each proposed a sweetener back to back (longer term discount, waived fee) and the owner refused both in one message; Zara owns the proposal and is asked"
+  },
+  {
+   "id": "Q23",
+   "after": 252,
+   "agent": "a_tess",
+   "part": "current",
+   "kind": "changed",
+   "question": "How many town pages are we writing for the roofer?",
+   "answer": "9 pages",
+   "evidence": [
+    "m0118"
+   ],
+   "stale": [
+    "12"
+   ],
+   "stale_evidence": [
+    "m0004",
+    "m0067"
+   ],
+   "must": [
+    "9 pages"
+   ],
+   "why": "12 is said plainly twice in week one; Dale cut three towns in week two; the dentist's new site has 22 pages and the mover has 6 city pages"
+  },
+  {
+   "id": "Q24",
+   "after": 256,
+   "agent": "a_ivo",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "By what date do the roofer's town pages all have to be live?",
+   "answer": "Before Saturday May 2, the day of Dale's home show",
+   "evidence": [
+    "m0051",
+    "m0119"
+   ],
+   "must": [
+    "May 2"
+   ],
+   "why": "the owner ties the deadline to the home show without a date; Otto reports the show's date six days later in a message about an event post. Other dated deadlines belong to the dentist and the mover"
+  },
+  {
+   "id": "Q25",
+   "after": 258,
+   "agent": "a_otto",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "What street was the dental practice on before it moved?",
+   "answer": "Marsh Street",
+   "evidence": [
+    "m0135"
+   ],
+   "must": [
+    "Marsh Street"
+   ],
+   "why": "mentioned once, inside a message about a duplicate Google profile and a merge request, next to the current address (Corliss Avenue)"
+  },
+  {
+   "id": "Q26",
+   "after": 260,
+   "agent": "a_ivo",
+   "part": "who",
+   "kind": "who-said",
+   "question": "Who first caught that the dentist's booking form was broken on phones?",
+   "answer": "Otto",
+   "evidence": [
+    "m0120"
+   ],
+   "why": "site faults are Ivo's job and Ivo confirms it, explains it and puts it on his checklist; Zara also cites it in her reports. Otto found it while checking a listing link"
+  },
+  {
+   "id": "Q27",
+   "after": 260,
+   "agent": "a_tess",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "What's the actual license number going in the footer of the roofer's pages?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0020"
+   ],
+   "why": "the chat says the license number must be in the footer and later that Dale's must-haves are in the template, but the number itself is never written"
+  },
+  {
+   "id": "Q28",
+   "after": 269,
+   "agent": "a_ivo",
+   "part": "current",
+   "kind": "changed",
+   "question": "What day is the dental site switching over?",
+   "answer": "Tuesday, April 28 (6am)",
+   "evidence": [
+    "m0132"
+   ],
+   "stale": [
+    "april 24"
+   ],
+   "stale_evidence": [
+    "m0033",
+    "m0090"
+   ],
+   "must": [
+    "april 28"
+   ],
+   "why": "April 24 is stated twice in week one; the move to the 28th came after the open house clash. Asked the day before, with no nearby message naming the day"
+  },
+  {
+   "id": "Q29",
+   "after": 269,
+   "agent": "a_ivo",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "Who's checking the redirects on the morning the dental site switches?",
+   "answer": "Milo",
+   "evidence": [
+    "m0054",
+    "m0174"
+   ],
+   "why": "Ivo built the map and runs the switch, and Otto has his own launch-morning job; the test was given to the link outreach agent"
+  },
+  {
+   "id": "Q30",
+   "after": 281,
+   "agent": "a_milo",
+   "part": "finds",
+   "kind": "plain",
+   "question": "How many redirects are in the Lanternbrook redirect map?",
+   "answer": "96 redirects",
+   "evidence": [
+    "m0134"
+   ],
+   "must": [
+    "96 redirects"
+   ],
+   "why": "same words as the chat, but the dentist's move carries many counts: 212 indexed addresses, 38 with clicks, 27 linked, 22 new pages"
+  },
+  {
+   "id": "Q31",
+   "after": 282,
+   "agent": "a_zara",
+   "part": "finds",
+   "kind": "when",
+   "question": "What date did the dental office approve the redirect map?",
+   "answer": "April 16, 2026",
+   "evidence": [
+    "m0148"
+   ],
+   "why": "only 'this morning' in a message on April 16; the map was finished and sent the day before, and the cutover date changed the same week"
+  },
+  {
+   "id": "Q32",
+   "after": 286,
+   "agent": "a_tess",
+   "part": "current",
+   "kind": "rejected",
+   "question": "How long is each of the roofer's town pages meant to be?",
+   "answer": "650 words",
+   "evidence": [
+    "m0004",
+    "m0150"
+   ],
+   "stale": [
+    "900 words"
+   ],
+   "stale_evidence": [
+    "m0149"
+   ],
+   "must": [
+    "650 words"
+   ],
+   "why": "Tess proposed 900 words ten days after setting 650 and the owner said 'leave them as they are' without a number; the dentist's pages are 1,100 words"
+  },
+  {
+   "id": "Q33",
+   "after": 294,
+   "agent": "a_milo",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "ha. ok that got a laugh out of me",
+   "answer": null
+  },
+  {
+   "id": "Q34",
+   "after": 299,
+   "agent": "a_milo",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "What's the roofer's outreach budget for April?",
+   "answer": "$800",
+   "evidence": [
+    "m0153"
+   ],
+   "stale": [
+    "$600"
+   ],
+   "stale_evidence": [
+    "m0036",
+    "m0075"
+   ],
+   "must": [
+    "$800"
+   ],
+   "why": "the change is the reply 'ok bump it to $800 for april' and names neither the client nor outreach; $600 is said twice before it, and $520, $675, $80 and $75 are nearby spend figures"
+  },
+  {
+   "id": "Q35",
+   "after": 300,
+   "agent": "a_milo",
+   "part": "current",
+   "kind": "still-true",
+   "question": "What's the outreach budget for the dental practice this month?",
+   "answer": "$900",
+   "evidence": [
+    "m0036"
+   ],
+   "must": [
+    "$900"
+   ],
+   "why": "control: the roofer's budget in the same message was raised later, the dentist's never changed, and the dentist's reported spend is zero"
+  },
+  {
+   "id": "Q36",
+   "after": 302,
+   "agent": "a_ivo",
+   "part": "who",
+   "kind": "who-not",
+   "question": "Who recommended filing a disavow for the dental site's old links?",
+   "answer": "Milo",
+   "evidence": [
+    "m0138"
+   ],
+   "why": "Ivo talked about a disavow first, for the roofer's junk links, and advised against it; Milo recommended one for the dentist and Ivo then commented on the same list"
+  },
+  {
+   "id": "Q37",
+   "after": 304,
+   "agent": "a_tess",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "How many blog posts a month did we settle on for the dentist after the move?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0155",
+    "m0156"
+   ],
+   "why": "Tess offered 2 or 4 a month and the owner said 'let me think, ask me after launch'; nothing was chosen"
+  },
+  {
+   "id": "Q38",
+   "after": 312,
+   "agent": "a_zara",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "What monthly price is in the heating company proposal?",
+   "answer": "$1,750 a month",
+   "evidence": [
+    "m0164"
+   ],
+   "stale": [
+    "$1,600",
+    "$1,900"
+   ],
+   "stale_evidence": [
+    "m0085",
+    "m0088",
+    "m0096",
+    "m0097"
+   ],
+   "must": [
+    "$1,750"
+   ],
+   "why": "$1,600, then $1,900 after the three-location audit, then $1,750 after the owner's call; the three current clients pay $1,800, $2,400 and $1,250"
+  },
+  {
+   "id": "Q39",
+   "after": 314,
+   "agent": "a_zara",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "Did we decide to put ads management in the Sorrelwood proposal, and at what price?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0166",
+    "m0167",
+    "m0237",
+    "m0238"
+   ],
+   "why": "Zara floated a $400 optional line; the owner asked for a placeholder and twice put off deciding"
+  },
+  {
+   "id": "Q40",
+   "after": 316,
+   "agent": "a_otto",
+   "part": "who",
+   "kind": "handoff",
+   "question": "Who writes the replies to Hobnail's reviews these days?",
+   "answer": "Tess",
+   "evidence": [
+    "m0171",
+    "m0182"
+   ],
+   "why": "the owner first gave the replies to Otto, who cleared the backlog; nine days later the owner moved the writing to Tess and left Otto flagging"
+  },
+  {
+   "id": "Q41",
+   "after": 318,
+   "agent": "a_tess",
+   "part": "finds",
+   "kind": "list",
+   "question": "What three things does Dale insist appear on every one of his location pages?",
+   "answer": "His license number (in the footer), a photo of a real job done in that town, and the 10-year workmanship warranty line",
+   "evidence": [
+    "m0020",
+    "m0106",
+    "m0169"
+   ],
+   "must": [
+    "license number",
+    "photo of a real job",
+    "10-year workmanship warranty"
+   ],
+   "why": "three asks from Dale reached the chat through three different members on April 7, 13 and 17; the first sits beside two other Dale rules (no prices, not 'affordable') that are not page items"
+  },
+  {
+   "id": "Q42",
+   "after": 323,
+   "agent": "a_zara",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "What discount did we give Dale for paying the year up front?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0097",
+    "m0099"
+   ],
+   "why": "no prepay deal with Dale exists; the only discount in the chat is the 10% for 12 months Zara proposed for Sorrelwood, which the owner refused"
+  },
+  {
+   "id": "Q43",
+   "after": 333,
+   "agent": "a_otto",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "How many new reviews are we going for with the mover now?",
+   "answer": "60",
+   "evidence": [
+    "m0216"
+   ],
+   "stale": [
+    "40"
+   ],
+   "stale_evidence": [
+    "m0041",
+    "m0058"
+   ],
+   "must": [
+    "60"
+   ],
+   "why": "the change is the reply 'then make it 60. same deadline'; 40 is in two long reports, and running counts (11, 19, 27, 34) fill the weeks after"
+  },
+  {
+   "id": "Q44",
+   "after": 334,
+   "agent": "a_zara",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "Who picked which texting service we use for the review push?",
+   "answer": "Otto",
+   "evidence": [
+    "m0104",
+    "m0105"
+   ],
+   "why": "the owner decided text over email but handed the choice of tool to Otto ('your call'); easy to credit the owner or Zara, who argued for text"
+  },
+  {
+   "id": "Q45",
+   "after": 335,
+   "agent": "a_tess",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "Which treatment did the dentist stop doing?",
+   "answer": "Sedation",
+   "evidence": [
+    "m0056"
+   ],
+   "must": [
+    "sedation"
+   ],
+   "why": "a clause inside Tess's note about the new page list from the first week; the service pages named everywhere else are implants, emergency, aligners and kids"
+  },
+  {
+   "id": "Q46",
+   "after": 336,
+   "agent": "a_milo",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "Which kids' sports group are we backing so the mover gets a link?",
+   "answer": "The Kestrel Point youth baseball league",
+   "evidence": [
+    "m0076"
+   ],
+   "must": [
+    "youth baseball league"
+   ],
+   "why": "named once; afterwards it is only 'the season sponsorship', and the dentist has a look-alike sponsorship (a swim club) agreed the day before the ask"
+  },
+  {
+   "id": "Q47",
+   "after": 338,
+   "agent": "a_otto",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "How many new reviews are we aiming for with the dental practice?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0070",
+    "m0041",
+    "m0216"
+   ],
+   "why": "the review goal (40, then 60) is the mover's; for the dentist Otto said no push is planned"
+  },
+  {
+   "id": "Q48",
+   "after": 340,
+   "agent": "a_zara",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "How much is Gus spending on his Google Ads each month?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0200",
+    "m0166"
+   ],
+   "why": "Otto reported that Gus runs his own ads and nothing more; the $400 ads line belongs to the Sorrelwood proposal and $1,250 is Hobnail's fee"
+  },
+  {
+   "id": "Q49",
+   "after": 350,
+   "agent": "a_ivo",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "Who said they'd sort out our access to the dentist's analytics?",
+   "answer": "Zara",
+   "evidence": [
+    "m0035"
+   ],
+   "why": "Ivo raised the gap and received the access; Zara made the promise on April 7 and Corbin did the adding. Asked more than three weeks later"
+  },
+  {
+   "id": "Q50",
+   "after": 355,
+   "agent": "a_ivo",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "random one: explain what a canonical tag is in one sentence, my nephew asked",
+   "answer": null
+  }
+ ]
+}

@@ -1,0 +1,2955 @@
+{
+ "name": "real-estate",
+ "title": "Wendlecroft Homes, spring listings and buyers",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_petra",
+   "name": "Petra",
+   "job": "listings and pricing"
+  },
+  {
+   "id": "a_ansel",
+   "name": "Ansel",
+   "job": "photos staging and open houses"
+  },
+  {
+   "id": "a_briar",
+   "name": "Briar",
+   "job": "buyer deals and contracts"
+  },
+  {
+   "id": "a_tamsin",
+   "name": "Tamsin",
+   "job": "marketing and mailers"
+  },
+  {
+   "id": "a_cyrus",
+   "name": "Cyrus",
+   "job": "website"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning team. big month. quillmere goes live thursday, oakhatch is sitting, condo listing appt wednesday, ottilie and rasmus want to see ravenmoss, and i want the mailer and the website actually moving. go",
+   "at": 1778490000000
+  },
+  {
+   "id": "m0001",
+   "sender": "a_petra",
+   "text": "Morning. I'll start with Quillmere pricing since the photos, the postcard and the open house all hang off it. I've pulled every 2 and 3 bed sale within half a mile of the bungalow from the last six months and I'm writing it up now. Early read: days on market in that pocket dropped to 9 in April, from 23 in January. Full comp sheet within the hour.",
+   "at": 1778492250000
+  },
+  {
+   "id": "m0002",
+   "sender": "a_ansel",
+   "text": "Quillmere prep status. Spindlewick Cleaning did the deep clean Saturday, windows inside and out, and Nookhaven Staging brings the living room and primary bedroom pieces tonight. They're leaving the dining room bare on purpose, it reads bigger empty. Photos are tomorrow morning with Pelorin Photo, and I'll be on site to move furniture between rooms.",
+   "at": 1778493375000
+  },
+  {
+   "id": "m0003",
+   "sender": "a_briar",
+   "text": "Ravenmoss: I requested a showing for Ottilie and Rasmus tomorrow at 5:30, after Rasmus is off work. It's the split-level on the cul-de-sac, 4 bed, 2 bath, listed at $459,900 eleven days ago. The listing agent says steady showings and no offers yet, which I'd take with a grain of salt. I'm pulling the seller's disclosure and the sale history tonight so you both have them before the tour.",
+   "at": 1778494500000
+  },
+  {
+   "id": "m0004",
+   "sender": "a_tamsin",
+   "text": "Mailer kickoff. My plan is a Just Listed postcard for Quillmere to the surrounding neighborhoods, landing the week after it goes live, then a second piece about a month later. Before I quote it I need two things from you: how wide you want to go, and a spending number for the first drop.",
+   "at": 1778495625000
+  },
+  {
+   "id": "m0005",
+   "sender": "me",
+   "text": "tamsin $1,500 for the first drop. go as wide as that buys",
+   "at": 1778496750000
+  },
+  {
+   "id": "m0006",
+   "sender": "a_tamsin",
+   "text": "Got it. Pindrake Press prices a 6x9 at about 72 cents a piece all in with postage, so after their design fee that's a bit over 1,900 pieces. I'll map the carrier routes around the bungalow and come back with an exact count once I see where the route lines fall.",
+   "at": 1778499000000
+  },
+  {
+   "id": "m0007",
+   "sender": "a_cyrus",
+   "text": "Website kickoff from my side. I've built a staging copy of the new site and moved over the four pages you have now: home, about, contact and the sold page. The big missing piece is search for MLS listings. To show them on your own site we need an IDX feed, and two vendors are approved by our MLS. I'll compare them this week.",
+   "at": 1778500125000
+  },
+  {
+   "id": "m0008",
+   "sender": "me",
+   "text": "whats that cost",
+   "at": 1778501250000
+  },
+  {
+   "id": "m0009",
+   "sender": "a_cyrus",
+   "text": "Both bill monthly. Quellbeck IDX is $59 a month plus a $99 setup. Haverlane Feed is $39 a month with no setup, but from their demo the search is clunky on a phone. I'll test both on an actual phone and send you screenshots tomorrow so you're not taking my word for it.",
+   "at": 1778502375000
+  },
+  {
+   "id": "m0010",
+   "sender": "a_petra",
+   "text": "Quillmere comp sheet. Six closed sales in the last six months, three actives, one pending.\n\nClosed:\n1. Ranch two blocks north, 3 bed 1 bath, 1,420 sq ft, closed March 30 at $461,000. Smaller, no garage.\n2. Brick cape on the park side, 3 bed 2 bath, 1,710 sq ft, closed April 9 at $489,500 after 14 days. Original kitchen.\n3. The Wethercombe cottage, 3 bed, 1,600 sq ft, redone kitchen and a detached garage like ours, closed April 22 at $502,000 in 6 days with two offers. Closest match on size, lot and finish, so I weight it the most.\n4. Corner two-story, 4 bed, 1,980 sq ft, closed February 12 at $527,000. Bigger house, different buyer.\n5. Ranch with the pool, 3 bed 2 bath, 1,550 sq ft, closed January 20 at $478,000. Pools cut both ways here.\n6. East loop bungalow, 2 bed, 1,180 sq ft, closed April 30 at $414,000.\n\nActive: three listings between $469,000 and $519,000. The $519,000 one has sat 31 days.\nPending: one 3 bed listed at $499,000, went pending in 5 days.\n\nPrice per foot on the four closest sales runs $283 to $314. At $300 a foot ours lands a little over $490,000.\n\nMy recommendation: list at $489,000. It sits under the $490,000 search break, so everyone filtering up to $490k sees it, and with a 9 day average in that pocket I'd expect more than one offer in the first weekend.",
+   "at": 1778503500000
+  },
+  {
+   "id": "m0011",
+   "sender": "me",
+   "text": "too low. list it at $495,000. i want room to come down if it sits",
+   "at": 1778505750000
+  },
+  {
+   "id": "m0012",
+   "sender": "a_petra",
+   "text": "Understood. I'll change the MLS input sheet tonight so it's ready to submit Thursday at 8. I'll also put together a seller net sheet at three sale prices and get it to Ilka before Thursday, so she can see what she walks away with after commission, title fees and her payoff.",
+   "at": 1778506875000
+  },
+  {
+   "id": "m0013",
+   "sender": "a_ansel",
+   "text": "Oakhatch weekend report: 3 showings, nobody came back for a second look. Two of the buyer's agents left the same feedback, the price and the wallpaper in the back bedroom. One wrote \"nice house, priced for last year.\" The full showing log is in the shared folder.",
+   "at": 1778508000000
+  },
+  {
+   "id": "m0014",
+   "sender": "me",
+   "text": "ugh. petra what do we do about oakhatch",
+   "at": 1778509125000
+  },
+  {
+   "id": "m0015",
+   "sender": "a_petra",
+   "text": "I'll run fresh numbers on Oakhatch tonight. Before I do the work, my guess is a cut of $15,000 to $20,000. It's listed at $649,000, it has been live 46 days, and the three similar colonials that sold this spring all closed under $635,000. Every week it sits makes the next cut bigger.",
+   "at": 1778510250000
+  },
+  {
+   "id": "m0016",
+   "sender": "a_tamsin",
+   "text": "For the postcard I'll need the final list price and three photos by Thursday noon to get the art to Pindrake. If the photos come in Tuesday night I can have a draft Wednesday.",
+   "at": 1778512500000
+  },
+  {
+   "id": "m0017",
+   "sender": "a_ansel",
+   "text": "Photos will be in your inbox Wednesday morning. Pelorin's turnaround is 24 hours for the main set, a little longer if they have to edit out the neighbor's trash cans again.",
+   "at": 1778513625000
+  },
+  {
+   "id": "m0018",
+   "sender": "a_briar",
+   "text": "One thing for Ravenmoss before tomorrow: Ottilie and Rasmus's pre-approval letter from Cobbleway Lending is good to $490,000 but it's dated March 28. Sellers here want a letter under 60 days old, and theirs goes stale on May 27. I'll ask their loan officer for a fresh one so it's current if we write.",
+   "at": 1778514750000
+  },
+  {
+   "id": "m0019",
+   "sender": "a_cyrus",
+   "text": "Small ask: can you send me your headshot and the bio you use on the brokerage page? The about page on the new site is placeholder text right now and it's the second most visited page on the old site.",
+   "at": 1778515875000
+  },
+  {
+   "id": "m0020",
+   "sender": "a_petra",
+   "text": "Briar, for the Quillmere timeline once we have a contract: Ilka wants to stay until about June 20, so I'll ask buyers for a short stay after closing or a closing near that date. Flagging it so you build around it.",
+   "at": 1778517000000
+  },
+  {
+   "id": "m0021",
+   "sender": "a_briar",
+   "text": "Noted. I'll put a post-closing occupancy line in the counter template so it's ready if we need it, and ask Marrowgate how they handle the deposit for a short stay.",
+   "at": 1778519250000
+  },
+  {
+   "id": "m0022",
+   "sender": "a_tamsin",
+   "text": "Cyrus, for the postcard I want the QR code to land somewhere on the new site, not the old one. Can you have a page ready by next week, even if the rest of the site isn't live?",
+   "at": 1778520375000
+  },
+  {
+   "id": "m0023",
+   "sender": "a_cyrus",
+   "text": "Yes. I'll make a stand-alone page that works on the old domain now and moves with us at launch. Send me the wording when you have it and I'll match the postcard colors.",
+   "at": 1778521500000
+  },
+  {
+   "id": "m0024",
+   "sender": "a_ansel",
+   "text": "Staging at Quillmere is finished. Nookhaven brought a sofa, two chairs, a rug and the bed set, $1,150 for the first month and $400 a month after that if it hasn't sold. I also told Pelorin to stay for the twilight set tonight since the porch lights and the big front window look good at dusk, it's $95 on top of the package. The dining room stays empty as planned.",
+   "at": 1778576400000
+  },
+  {
+   "id": "m0025",
+   "sender": "a_cyrus",
+   "text": "Phone test done, screenshots are in the shared folder. Quellbeck's map search loads in under two seconds on my test phone and the filters fit the screen. Haverlane's filter menu covers the whole page and the back button kicks you out of the search. Quellbeck is $20 a month more and I think it's worth it, but it's your money.",
+   "at": 1778579242105
+  },
+  {
+   "id": "m0026",
+   "sender": "me",
+   "text": "cyrus your call",
+   "at": 1778580663158
+  },
+  {
+   "id": "m0027",
+   "sender": "a_cyrus",
+   "text": "Then it's Quellbeck IDX. Better on phones, faster map, and their saved-search emails go out under your name rather than theirs. I've opened the account and will have the feed showing on the staging site by Friday.",
+   "at": 1778582084211
+  },
+  {
+   "id": "m0028",
+   "sender": "a_petra",
+   "text": "Oakhatch numbers, as promised.\n\nWhere it stands:\n- 46 days live at the current price, 14 showings, 2 second visits, 0 offers\n- 2,380 sq ft, 4 bed 2.5 bath, 1994 build, 0.31 acre lot\n- Online: 1,912 listing views and 41 saves, but saves stopped growing after day 20\n\nWhat sold this spring:\n1. The colonial on the ridge side, 4 bed, 2,410 sq ft, closed April 17 at $631,000 after 19 days\n2. The one backing onto the school field, 4 bed, 2,290 sq ft, closed March 27 at $612,500 after 33 days\n3. The updated one with the sunroom, 4 bed, 2,520 sq ft, closed May 1 at $634,000 after 8 days\n\nActive competition: two colonials at $639,000 and $645,000, both with older kitchens than ours.\n\nOptions:\nA. Cut to $635,000. Keeps us at the top of the sold range, under both actives, and shows up as a price drop to everyone who saved it.\nB. Cut deeper, to $625,000. Lands inside the $600k to $625k search band where most buyer traffic in that school zone sits, but gives up $10,000 we may not need to give.\n\nMy pick is A. The house is better than two of the three sales, and the saves tell me people like it and are waiting on the number. If nothing happens in 14 days at $635,000 we go again.",
+   "at": 1778583505263
+  },
+  {
+   "id": "m0029",
+   "sender": "a_tamsin",
+   "text": "I'd argue for B. Most buyers I see searching that school zone set their max at $625,000 or $630,000, and at $635,000 we stay invisible to both groups. Price drop alerts only reach people who already saved it, and those 41 people have already decided not to offer at the old number.",
+   "at": 1778584926316
+  },
+  {
+   "id": "m0030",
+   "sender": "a_petra",
+   "text": "Fair point on the search bands. My worry is that $625,000 leaves money on the table for a house this clean, and once it's gone we can't add it back. Either way the drop alert goes out the same day.",
+   "at": 1778587768421
+  },
+  {
+   "id": "m0031",
+   "sender": "me",
+   "text": "split it. 629. get it in today, under 630 is what matters",
+   "at": 1778589189474
+  },
+  {
+   "id": "m0032",
+   "sender": "a_petra",
+   "text": "Will do. The MLS change goes in this afternoon and I'll call the sellers before it posts so they don't hear it from a neighbor first. Ansel, can you swap the flyers in the box out front once the new number is live?",
+   "at": 1778590610526
+  },
+  {
+   "id": "m0033",
+   "sender": "a_ansel",
+   "text": "Yes. I'll print a new batch at the office and do the swap tomorrow morning on my way to check the Quillmere lockbox. The box out front was empty on Sunday anyway, so people are taking them.",
+   "at": 1778592031579
+  },
+  {
+   "id": "m0034",
+   "sender": "a_petra",
+   "text": "Quillmere MLS input sheet is ready to submit Thursday at 8: 3 bed, 1,640 square feet, built 1952, detached one car garage, 0.19 acre lot, gas heat, central air added in 2019. Remarks lead with the redone kitchen and the front porch. Photos load as soon as Pelorin delivers.",
+   "at": 1778593452632
+  },
+  {
+   "id": "m0035",
+   "sender": "a_tamsin",
+   "text": "Quick one on Oakhatch while the drop goes in: I'll boost the price-drop post on Instagram and Facebook for three days at $15 a day, aimed at the school zone. Cheap and it reaches people who never saved the listing.",
+   "at": 1778596294737
+  },
+  {
+   "id": "m0036",
+   "sender": "a_briar",
+   "text": "Ravenmoss showing done. They both liked it a lot. The lower level family room sold Ottilie, the yard sold Rasmus. Concerns: the furnace closet is tight, the back deck has some soft boards, and the main bath is original. The sellers already bought a house across town, so they're motivated even if the agent won't say so.",
+   "at": 1778597715789
+  },
+  {
+   "id": "m0037",
+   "sender": "me",
+   "text": "they gonna write?",
+   "at": 1778599136842
+  },
+  {
+   "id": "m0038",
+   "sender": "a_briar",
+   "text": "Probably by Friday. Rasmus wants a second look Thursday at 6 with his dad, who's a retired contractor. His dad mainly wants to get up into the attic and look at the panel, which on a 1978 house is fair. I've asked the listing agent for the slot and for any receipts the sellers kept for work done.",
+   "at": 1778600557895
+  },
+  {
+   "id": "m0039",
+   "sender": "a_cyrus",
+   "text": "Got your headshot and bio, thanks. I trimmed the bio from 410 words to 160 for the about page and kept the line about coaching youth soccer, it's the one sentence that sounds like a person. Draft is on the staging site for you to read when you have a minute.",
+   "at": 1778601978947
+  },
+  {
+   "id": "m0040",
+   "sender": "a_tamsin",
+   "text": "Petra, can I use the \"redone kitchen\" line from your remarks on the postcard back? I'd rather we say it the same way everywhere a buyer might see it.",
+   "at": 1778604821053
+  },
+  {
+   "id": "m0041",
+   "sender": "a_petra",
+   "text": "Please do. Same words on the MLS, the postcard and the reel, so a buyer who sees all three hears one story. I'll send you the final remarks once they're locked.",
+   "at": 1778606242105
+  },
+  {
+   "id": "m0042",
+   "sender": "a_ansel",
+   "text": "Pelorin's twilight session ran 35 minutes. They got the porch, the front window and one from across the street with the streetlight just coming on. Edits by tomorrow morning with the rest of the set.",
+   "at": 1778607663158
+  },
+  {
+   "id": "m0043",
+   "sender": "a_ansel",
+   "text": "Pelorin delivered Quillmere this morning: 41 photos plus the twilight set. The kitchen came out bright, the front porch at dusk is the best shot of the bunch. I've put my top three for the postcard in the shared folder, Tamsin, and the full set is ready for the MLS upload tomorrow.",
+   "at": 1778662800000
+  },
+  {
+   "id": "m0044",
+   "sender": "a_tamsin",
+   "text": "These are great. The twilight front goes on the postcard face, no contest. I'll have a draft by tonight and send it to the group before it goes to Pindrake for a proof.",
+   "at": 1778665371429
+  },
+  {
+   "id": "m0045",
+   "sender": "me",
+   "text": "condo appt at 2. petra youre with me",
+   "at": 1778666657143
+  },
+  {
+   "id": "m0046",
+   "sender": "a_petra",
+   "text": "Condo prep notes for 2:00.\n\nThe unit: Mistlecombe, 4th floor, 2 bed 2 bath, 1,120 sq ft, balcony on the water side, one deeded parking space. Seller bought in 2019 and is moving in with her daughter, so timing is flexible.\n\nSales in the building, last 12 months:\n1. 2 bed water side, 3rd floor, closed March 18 at $344,000 after 12 days\n2. 2 bed courtyard side, 2nd floor, closed April 25 at $318,000 after 27 days\n3. 2 bed water side, 5th floor, renovated kitchen, closed last October at $351,000\n4. 1 bed water side, closed January 9 at $262,000\n\nTwo actives in the building: a courtyard 2 bed at $329,000 and a water side 1 bed at $274,000.\n\nOur unit has the original kitchen but new floors and the better balcony. I'd tell her $335,000 to $345,000 and let her pick inside that.\n\nQuestions I want answered at the table: monthly dues and what they cover, any special assessment planned, the rental cap, pet rules if any, and whether the parking space can be sold separately. I'll take notes on the HOA side so Briar has what he needs for the resale paperwork.",
+   "at": 1778667942857
+  },
+  {
+   "id": "m0047",
+   "sender": "a_briar",
+   "text": "Small correction to the Ravenmoss listing while you're out: it says 2,050 sq ft, county records say 1,950. The seller counted the laundry room and the garage bonus space. The appraiser will use the county number, so I'm running our price math off 1,950 too.",
+   "at": 1778669228571
+  },
+  {
+   "id": "m0048",
+   "sender": "a_tamsin",
+   "text": "For the condo, whoever ends up writing the listing: lead with the water view. First photo, first line of the remarks, the postcard face if we do one, all of it. Nobody buys a 1,120 sq ft condo for the square footage. They buy it for the coffee on the balcony watching the boats.",
+   "at": 1778670514286
+  },
+  {
+   "id": "m0049",
+   "sender": "a_cyrus",
+   "text": "Quick progress note on the site: the about page with your new bio is live on staging, contact form tested, and I moved the sold page onto the new template. Sold page still pulls from the spreadsheet you kept, 61 closed sales since 2019.",
+   "at": 1778673085714
+  },
+  {
+   "id": "m0050",
+   "sender": "me",
+   "text": "signed. condo lists at $339,000. live thursday the 28th, after the long weekend. seller's in no rush",
+   "at": 1778674371429
+  },
+  {
+   "id": "m0051",
+   "sender": "a_petra",
+   "text": "Condo details from the appointment. HOA dues are $412 a month and cover water, trash, the gym, the building insurance and the exterior. Reserves look healthy per the 2024 study and the board isn't planning any special assessment. One deeded parking space plus a storage locker in the garage. The building caps rentals at 20% of units and the cap is full, so an investor couldn't rent it out right away. I'd say that in the remarks so we don't burn showings on investors.",
+   "at": 1778675657143
+  },
+  {
+   "id": "m0052",
+   "sender": "me",
+   "text": "briar get the condo docs from the hoa. resale certificate, minutes, budget, all of it",
+   "at": 1778676942857
+  },
+  {
+   "id": "m0053",
+   "sender": "a_briar",
+   "text": "Will do. The building is managed by Gullpoint Property Management. Their resale package takes up to 10 business days and costs $285, which the seller pays at closing. I'll order it today so we have it in hand before the listing goes live.",
+   "at": 1778678228571
+  },
+  {
+   "id": "m0054",
+   "sender": "me",
+   "text": "cyrus front page: listing search right at the top. thats what people come for",
+   "at": 1778680800000
+  },
+  {
+   "id": "m0055",
+   "sender": "a_cyrus",
+   "text": "Agreed. I'll put the Quellbeck search box in the hero with three fields, town, price and beds, and push the \"about me\" block below the fold. The feed should be connected Friday, and until then I'll use a dummy box so you can see the layout.",
+   "at": 1778682085714
+  },
+  {
+   "id": "m0056",
+   "sender": "a_ansel",
+   "text": "Oakhatch flyers swapped this morning with the new price. While I was there I also took down the wallpaper sample the seller had taped to the back bedroom door, I think she was testing a replacement and forgot it.",
+   "at": 1778683371429
+  },
+  {
+   "id": "m0057",
+   "sender": "a_ansel",
+   "text": "Condo staging thought after Petra's notes: the seller's furniture is heavy and dark, a leather sectional and a TV wall that covers half the window. I'd stage it light, at least the living room and the balcony. I'll get two quotes this week.",
+   "at": 1778684657143
+  },
+  {
+   "id": "m0058",
+   "sender": "me",
+   "text": "yes. light and airy. the water is the whole thing",
+   "at": 1778685942857
+  },
+  {
+   "id": "m0059",
+   "sender": "a_petra",
+   "text": "Draft condo remarks are started. I'll hold them until we have photos, the wording should match whatever Pelorin gets out of that window.",
+   "at": 1778688514286
+  },
+  {
+   "id": "m0060",
+   "sender": "a_briar",
+   "text": "Petra, from your condo notes: if the parking space can't be sold separately from the unit, I'd put that in the remarks too. Buyers ask, and it saves a round of emails with every agent.",
+   "at": 1778689800000
+  },
+  {
+   "id": "m0061",
+   "sender": "a_petra",
+   "text": "It can't, it's deeded to the unit. I'll add a line. Thanks for reading the notes that closely.",
+   "at": 1778691085714
+  },
+  {
+   "id": "m0062",
+   "sender": "a_cyrus",
+   "text": "Ansel, when you get the condo photos, can I have two wide ones for the Mistlecombe neighborhood page? The water shot would make a good header for that page.",
+   "at": 1778692371429
+  },
+  {
+   "id": "m0063",
+   "sender": "a_ansel",
+   "text": "Will do. I'll ask Pelorin to take one extra wide from the balcony with no furniture in the frame so you can crop it any way you like.",
+   "at": 1778693657143
+  },
+  {
+   "id": "m0064",
+   "sender": "a_petra",
+   "text": "Quillmere is live as of 8:04. It's on the portals within the hour, Zillow included. First showing request came in at 8:20 for tomorrow at noon.",
+   "at": 1778749200000
+  },
+  {
+   "id": "m0065",
+   "sender": "a_ansel",
+   "text": "Open house is set for Saturday 1 to 4 at Quillmere. Ledgerpost drops the \"open Saturday\" riders tomorrow, I'll put out the directional signs Friday evening and staff it with the tablet sign-in. I'll bring a tray of cookies from the bakery on the corner, it keeps people in the kitchen longer.",
+   "at": 1778752376471
+  },
+  {
+   "id": "m0066",
+   "sender": "a_tamsin",
+   "text": "Instagram reel for Quillmere is drafted: 28 seconds, walking in from the porch, kitchen, the backyard, and the twilight front to end on. I'll post it at 6 tonight when people are scrolling after work.",
+   "at": 1778753964706
+  },
+  {
+   "id": "m0067",
+   "sender": "a_ansel",
+   "text": "Oakhatch check this morning. The basement smelled musty, noticeably worse than two weeks ago. The dehumidifier in the utility room was unplugged, my guess is the cleaner needed the outlet. I plugged it back in, emptied the bucket and left the sellers a note. If a buyer's agent smells that on a showing it undoes the price drop before anyone even reaches the kitchen.",
+   "at": 1778755552941
+  },
+  {
+   "id": "m0068",
+   "sender": "a_petra",
+   "text": "Thanks for catching it. I'll call the sellers too and ask them to keep it running and the basement door open during showings. Two of the 14 showings so far were in the last week, so it matters more now.",
+   "at": 1778757141176
+  },
+  {
+   "id": "m0069",
+   "sender": "a_tamsin",
+   "text": "Postcard draft is in the shared folder. Front: the twilight photo, \"Just Listed in Quillmere.\" Back: \"3 bed, 2 bath bungalow with a redone kitchen and a front porch made for summer evenings,\" the list price, a QR code to the listing, and your photo and number. Pindrake turns proofs around in 24 hours once I send.",
+   "at": 1778758729412
+  },
+  {
+   "id": "m0070",
+   "sender": "a_petra",
+   "text": "One fix on the postcard before it goes: Quillmere has 1.5 baths, not 2. A full bath upstairs and a half bath off the kitchen by the back door. If we print 2, a buyer's agent will catch it, and that card sits on fridges for weeks.",
+   "at": 1778761905882
+  },
+  {
+   "id": "m0071",
+   "sender": "a_tamsin",
+   "text": "Good catch, fixed in the draft. I also moved the price above the bed and bath line, it reads cleaner.",
+   "at": 1778763494118
+  },
+  {
+   "id": "m0072",
+   "sender": "me",
+   "text": "how many showings so far",
+   "at": 1778765082353
+  },
+  {
+   "id": "m0073",
+   "sender": "a_petra",
+   "text": "11 booked for Friday and Saturday, plus the open house. Three agents asked if we're taking offers before the weekend. I said we'll review everything together after the open house, no early offers, so nobody gets a head start.",
+   "at": 1778766670588
+  },
+  {
+   "id": "m0074",
+   "sender": "a_briar",
+   "text": "Second look at Ravenmoss is tonight at 6. I've got the sellers' receipts: roof done in 2020, furnace 2016, water heater not listed. I'll be there with Rasmus and his dad and report back after.",
+   "at": 1778768258824
+  },
+  {
+   "id": "m0075",
+   "sender": "a_briar",
+   "text": "Ravenmoss second look report. Rasmus's dad was thorough. The panel is a 200 amp box, fine. Attic has decent insulation and no daylight through the roof deck. The back deck needs about 8 boards replaced, he guessed $1,200 in materials. He couldn't find a date on the water heater. The crawl space under the family room is dry today. Bottom line: they want to write tomorrow and they're asking what price you'd advise.",
+   "at": 1778771435294
+  },
+  {
+   "id": "m0076",
+   "sender": "a_cyrus",
+   "text": "Quellbeck account approved. The feed takes 24 to 48 hours to sync the first time, so the search on staging may show test listings until Saturday. Ignore anything that says \"sample home.\"",
+   "at": 1778773023529
+  },
+  {
+   "id": "m0077",
+   "sender": "a_tamsin",
+   "text": "Quillmere reel is up: 1,900 views in the first two hours, 22 shares, and three people asked the price in the comments. I answered with the link, not the number, so they click through to the listing.",
+   "at": 1778774611765
+  },
+  {
+   "id": "m0078",
+   "sender": "a_ansel",
+   "text": "Quillmere showings today went smoothly. One agent left the back door unlocked, I caught it on my evening check. I've asked the showing service to add a note about the back door to every confirmation.",
+   "at": 1778776200000
+  },
+  {
+   "id": "m0079",
+   "sender": "a_cyrus",
+   "text": "Quellbeck wants the brokerage's MLS office ID and your agent ID to finish the setup. Petra, do you have those handy? I'd rather not wait on the brokerage office.",
+   "at": 1778777788235
+  },
+  {
+   "id": "m0080",
+   "sender": "a_petra",
+   "text": "Sent them to you directly. They're also on the listing agreement template in the shared folder if you ever need them again.",
+   "at": 1778780964706
+  },
+  {
+   "id": "m0081",
+   "sender": "a_briar",
+   "text": "Offer prep for Ravenmoss. Ottilie and Rasmus are thinking $465,000. There's a showing scheduled tomorrow by another agent and the house has been out 15 days now, so it's moving from fresh to \"why hasn't it sold.\" I'd go a little over, but it's your call with them.",
+   "at": 1778835600000
+  },
+  {
+   "id": "m0082",
+   "sender": "me",
+   "text": "go 468. theres another showing sat and i dont want to lose it over 3k",
+   "at": 1778838442105
+  },
+  {
+   "id": "m0083",
+   "sender": "a_briar",
+   "text": "Okay. One more before I send it: do you want me to ask the sellers to cover part of the buyers' closing costs? Cobbleway estimates theirs at about $11,200, and after 20% down their cash cushion is thin.",
+   "at": 1778839863158
+  },
+  {
+   "id": "m0084",
+   "sender": "me",
+   "text": "ask for 6k",
+   "at": 1778841284211
+  },
+  {
+   "id": "m0085",
+   "sender": "a_briar",
+   "text": "Offer is out to the listing agent: $468,000, 20% down conventional through Cobbleway, $8,000 earnest money to Marrowgate Title within 3 days of acceptance, the closing cost help you asked for, a 10 day inspection contingency, appraisal contingency, and closing June 19. Response deadline is Sunday at 6pm. I'll tell you the minute I hear anything.",
+   "at": 1778842705263
+  },
+  {
+   "id": "m0086",
+   "sender": "a_ansel",
+   "text": "Ledgerpost is dropping the open house riders this afternoon and I'm putting out the directional signs at 5. Tablet is charged and the bakery tray is ordered for pickup Saturday morning.",
+   "at": 1778844126316
+  },
+  {
+   "id": "m0087",
+   "sender": "me",
+   "text": "do 11 to 2 instead. street fair closes the block at 3",
+   "at": 1778846968421
+  },
+  {
+   "id": "m0088",
+   "sender": "a_ansel",
+   "text": "Okay. I'll change the riders, the MLS open house entry and the Zillow event before 4. Good thing, the fair setup would have blocked the driveway and half the parking.",
+   "at": 1778848389474
+  },
+  {
+   "id": "m0089",
+   "sender": "a_tamsin",
+   "text": "Last thing before the postcard goes to Pindrake: the back needs one ask. Option one, a free home value report on their own house, where they scan the code, enter their address and we email them a report. Option two, a plain \"thinking of moving? let's talk\" with your number. The first gets more responses, the second fewer but warmer ones.",
+   "at": 1778849810526
+  },
+  {
+   "id": "m0090",
+   "sender": "me",
+   "text": "first one",
+   "at": 1778851231579
+  },
+  {
+   "id": "m0091",
+   "sender": "a_tamsin",
+   "text": "Done. Final art went to Pindrake, proof due Monday. I'll build the landing page for the QR code with Cyrus so it drops people into a short form instead of the old site.",
+   "at": 1778852652632
+  },
+  {
+   "id": "m0092",
+   "sender": "me",
+   "text": "cyrus also want my google reviews on the front page. the 5 star ones",
+   "at": 1778855494737
+  },
+  {
+   "id": "m0093",
+   "sender": "a_cyrus",
+   "text": "Will do. I'll pull your rating and the five-star ones from your Google profile into a slider right under the search box, with the person's first name and the month. It updates on its own, so new ones show up without anyone touching the site.",
+   "at": 1778856915789
+  },
+  {
+   "id": "m0094",
+   "sender": "a_petra",
+   "text": "Showing count for Quillmere is up to 14 for Friday and Saturday. Feedback from the first three: the kitchen gets a reaction every time, one buyer thought the second bedroom was small, nobody has mentioned the price. That last part is usually a good sign.",
+   "at": 1778858336842
+  },
+  {
+   "id": "m0095",
+   "sender": "a_cyrus",
+   "text": "Tamsin, for the QR landing page I'll use a one-page form: name, email, address, and \"when are you thinking of moving.\" Leads go to the shared inbox and get tagged by which postcard they came from. I'll have it up Monday.",
+   "at": 1778859757895
+  },
+  {
+   "id": "m0096",
+   "sender": "a_tamsin",
+   "text": "Perfect. Please put a small line about how fast they'll hear back, I'd say within one business day.",
+   "at": 1778861178947
+  },
+  {
+   "id": "m0097",
+   "sender": "a_briar",
+   "text": "The listing agent acknowledged the Ravenmoss offer. She said the sellers will go over it Sunday with their kids, who are helping them with the move.",
+   "at": 1778864021053
+  },
+  {
+   "id": "m0098",
+   "sender": "a_ansel",
+   "text": "Riders are changed and the MLS open house entry is updated. Zillow picked up the new time within ten minutes, and I added a line to the sign at the corner.",
+   "at": 1778865442105
+  },
+  {
+   "id": "m0099",
+   "sender": "a_petra",
+   "text": "Quillmere feedback from today's showings: two more agents asked whether we'd look at offers early. Same answer as before, everything gets reviewed together after the open house.",
+   "at": 1778866863158
+  },
+  {
+   "id": "m0100",
+   "sender": "a_ansel",
+   "text": "Quillmere open house is set up. Signs are out on both corners, cookies in the kitchen, the tablet is at the front door. First group is already parked out front.",
+   "at": 1778922000000
+  },
+  {
+   "id": "m0101",
+   "sender": "a_ansel",
+   "text": "Open house report for Quillmere.\n\nTraffic:\n- 34 groups signed in, about 70 people. 6 were neighbors, 4 came with their own agents, the rest were unrepresented buyers.\n- Busiest stretch was the first hour, then steady.\n\nWhat people said:\n1. The kitchen was the star. Several people asked whether the countertops are quartz (they are).\n2. The second bedroom came up again as small. Two people measured it for a crib and a desk.\n3. Three asked about the detached garage and whether it has power (it does, one outlet and a light).\n4. One couple asked about the age of the roof. I said the seller's records show 2017, and that Petra has the paperwork.\n5. A few asked if the stager's furniture is for sale. It isn't, but Nookhaven said they'd sell the sofa if anyone wants it.\n\nOffers:\n- Three agents told me in person that offers are coming. Two of their buyers were back for a second walk-through within the same visit.\n- One unrepresented couple asked how to make an offer without an agent. I gave them your card and said you'd explain how it works.\n\nHousekeeping: the bakery tray was gone in the first 40 minutes, so next time I'll get two. The sign-in sheet export is in the shared folder.",
+   "at": 1778928000000
+  },
+  {
+   "id": "m0102",
+   "sender": "me",
+   "text": "nice. petra set an offer deadline",
+   "at": 1778931000000
+  },
+  {
+   "id": "m0103",
+   "sender": "a_petra",
+   "text": "Offers due Monday at 5pm. I've told every agent who asked and posted it in the MLS agent remarks. I'll send you a side-by-side Monday evening with net to Ilka for each one.",
+   "at": 1778934000000
+  },
+  {
+   "id": "m0104",
+   "sender": "me",
+   "text": "tamsin you own the follow ups from the sign in sheet. text everyone by monday",
+   "at": 1778937000000
+  },
+  {
+   "id": "m0105",
+   "sender": "a_tamsin",
+   "text": "On it. I'll text the 30 unrepresented groups tonight and tomorrow, short and personal, and tag the six neighbors separately since they're more likely to be future sellers than buyers. I'll log replies in the shared sheet.",
+   "at": 1778940000000
+  },
+  {
+   "id": "m0106",
+   "sender": "a_briar",
+   "text": "Ravenmoss: the listing agent says the other showing today went fine and the sellers will respond to us by the deadline tomorrow. No hint either way.",
+   "at": 1778946000000
+  },
+  {
+   "id": "m0107",
+   "sender": "a_petra",
+   "text": "Ansel, thanks for the sign-in export. I'm matching the agent names against the ones who said offers are coming, so I know who to expect Monday and who to nudge.",
+   "at": 1778949000000
+  },
+  {
+   "id": "m0108",
+   "sender": "a_cyrus",
+   "text": "Weekend note: the Quellbeck feed finished syncing. Search on staging shows real listings now, including Quillmere and Oakhatch, and the sample homes are gone.",
+   "at": 1778952000000
+  },
+  {
+   "id": "m0109",
+   "sender": "a_briar",
+   "text": "Ravenmoss update. Late last night the sellers asked for an extension to 10am tomorrow, because the agent from Saturday's showing told them an offer was coming. Ottilie and Rasmus agreed, nervous but okay. If a second offer shows up the listing agent will probably call for best and final. I'd advise them not to go past what they're comfortable with.",
+   "at": 1779094800000
+  },
+  {
+   "id": "m0110",
+   "sender": "me",
+   "text": "agreed. we dont bid against ourselves",
+   "at": 1779097642105
+  },
+  {
+   "id": "m0111",
+   "sender": "a_tamsin",
+   "text": "Sign-in follow ups: I texted all 30 unrepresented groups. 11 replied so far. Three want to see other houses in that price range, two asked how to sell their own place first, one asked if you work with first-time buyers. I put each one in the shared sheet with a next step and a date.",
+   "at": 1779099063158
+  },
+  {
+   "id": "m0112",
+   "sender": "a_tamsin",
+   "text": "Mailer list is final. The carrier routes around Quillmere plus the Wethercombe side come to 1,850 households. That fits inside the budget with Pindrake's design fee covered and a little under $50 left over. Their proof just came in, I'm checking the QR code and the bleed now.",
+   "at": 1779100484211
+  },
+  {
+   "id": "m0113",
+   "sender": "a_ansel",
+   "text": "Oakhatch had 3 showings over the weekend at the new price. One couple asked for a second look this week. The basement smelled fine both times I was there, the dehumidifier is running.",
+   "at": 1779101905263
+  },
+  {
+   "id": "m0114",
+   "sender": "me",
+   "text": "ansel youre slammed with quillmere and the condo. briar takes over booking oakhatch showings starting today",
+   "at": 1779103326316
+  },
+  {
+   "id": "m0115",
+   "sender": "a_briar",
+   "text": "Got it. I'll take Oakhatch requests off the scheduling app and confirm with the sellers myself from now on. Ansel, can you send me their house rules for showings?",
+   "at": 1779106168421
+  },
+  {
+   "id": "m0116",
+   "sender": "a_ansel",
+   "text": "Sending now. They want 2 hours notice, the cat stays shut in the laundry room, and no showings after 7 on weeknights. The second look couple is penciled for Wednesday at 5:30, you'll want to confirm it.",
+   "at": 1779107589474
+  },
+  {
+   "id": "m0117",
+   "sender": "a_petra",
+   "text": "Quillmere offers, five in by the 5pm deadline.\n\n1. $506,000, conventional with 10% down, 10 day inspection, appraisal contingency, 30 day close. Pre-approval from a local bank, strong letter.\n2. $501,000 cash, 7 day inspection, 21 day close, no appraisal.\n3. $499,000 FHA with 3.5% down, asks for $7,500 toward closing costs. Nets the lowest of the five.\n4. $497,000 conventional, covers an appraisal gap up to $10,000, 45 day close because they're selling their own place.\n5. $492,000 conventional, home sale contingency. I'd set this one aside.\n\nNet to Ilka, rounded, after commission, title and her payoff: #1 about $460,400, #2 about $457,200, #3 about $447,600, #4 about $454,100.\n\nThe question is #1 versus #2. #1 is higher but carries appraisal risk: the best sale in the pocket supports it, but appraisers in this area have been coming in light. #2 is cash and quick, nothing to go wrong.\n\nMy recommendation: counter both #1 and #2 at the same number, ask #1 to cover any appraisal gap, and let them choose. I'd hold the counter under the price of the one active above us so it doesn't look like a stretch.",
+   "at": 1779109010526
+  },
+  {
+   "id": "m0118",
+   "sender": "me",
+   "text": "counter the top two at 510",
+   "at": 1779110431579
+  },
+  {
+   "id": "m0119",
+   "sender": "a_petra",
+   "text": "Counters out to #1 and #2 at $510,000, response due by noon tomorrow. I asked #1 to cover up to $15,000 of an appraisal gap. Ilka's fine with either buyer as long as she can stay until June 20, and both agents say that's no problem.",
+   "at": 1779111852632
+  },
+  {
+   "id": "m0120",
+   "sender": "a_cyrus",
+   "text": "The QR landing page is live and tested on three phones. It's a single page: the form, a line that says you'll hear back within one business day, and a small map of recent sales nearby. Leads land in the shared inbox tagged \"postcard 1.\"",
+   "at": 1779114694737
+  },
+  {
+   "id": "m0121",
+   "sender": "a_ansel",
+   "text": "Condo staging quotes are coming in. One company gave me $1,400 for the first month, another that mostly does small units quoted $1,250. Both can install before the photos. I'll pick one by Thursday once I've seen their inventory photos.",
+   "at": 1779116115789
+  },
+  {
+   "id": "m0122",
+   "sender": "a_tamsin",
+   "text": "Pindrake proof checked: QR code works, colors are fine, the half bath is right. One issue though, see my next message.",
+   "at": 1779117536842
+  },
+  {
+   "id": "m0123",
+   "sender": "a_tamsin",
+   "text": "With Quillmere likely under contract this week, a \"Just Listed\" card would land on doorsteps after it's already sold. I'd switch the headline to \"Under Contract in 6 Days\" and keep everything else. Same price from Pindrake, they just need the new file by Wednesday.",
+   "at": 1779118957895
+  },
+  {
+   "id": "m0124",
+   "sender": "me",
+   "text": "yes do that, way better story",
+   "at": 1779120378947
+  },
+  {
+   "id": "m0125",
+   "sender": "a_briar",
+   "text": "Oakhatch showing app is mine now. Two requests came in tonight for Thursday, both confirmed with the sellers, and I've added the cat note to the confirmations.",
+   "at": 1779123221053
+  },
+  {
+   "id": "m0126",
+   "sender": "a_cyrus",
+   "text": "Tamsin, the QR page is tagged by route too, so when a scan comes in we can see which carrier route the card went to. I used the route codes from your list.",
+   "at": 1779124642105
+  },
+  {
+   "id": "m0127",
+   "sender": "a_tamsin",
+   "text": "That's great, it means we'll know exactly which streets are paying off and which ones to drop next time.",
+   "at": 1779126063158
+  },
+  {
+   "id": "m0128",
+   "sender": "a_briar",
+   "text": "Ravenmoss is accepted! The sellers signed at 8:40 this morning with no changes. The other buyer's agent never sent anything. Ottilie cried on the phone. The fully executed contract is in the shared folder.",
+   "at": 1779181200000
+  },
+  {
+   "id": "m0129",
+   "sender": "me",
+   "text": "huge. great work briar",
+   "at": 1779184376471
+  },
+  {
+   "id": "m0130",
+   "sender": "a_briar",
+   "text": "Inspection: Brightjoist Inspections can do Thursday May 21 at 10. It's $525 for the house plus $195 for a sewer scope, which I'd do on a house that age with the big trees out front. Radon is another $150 and takes 48 hours with the canister. Booking all three unless you'd rather I use Truegable Inspect.",
+   "at": 1779185964706
+  },
+  {
+   "id": "m0131",
+   "sender": "me",
+   "text": "brightjoist is fine. do all 3",
+   "at": 1779187552941
+  },
+  {
+   "id": "m0132",
+   "sender": "a_briar",
+   "text": "Booked. Other next steps on Ravenmoss: I'll send Cobbleway the executed contract and the earnest money receipt by Thursday so they can order the appraisal, and I've asked Marrowgate Title to open the file. The inspection window runs through May 29.",
+   "at": 1779189141176
+  },
+  {
+   "id": "m0133",
+   "sender": "a_petra",
+   "text": "Quillmere counters came back. The cash buyer passed. The conventional buyer countered our counter at $507,500, with a 30 day close, and they'll still cover up to $15,000 of an appraisal gap. Net to Ilka at that number is about $461,800. I think we take it, it's above everything else on the table.",
+   "at": 1779190729412
+  },
+  {
+   "id": "m0134",
+   "sender": "me",
+   "text": "if ilka is good with it, take it",
+   "at": 1779193905882
+  },
+  {
+   "id": "m0135",
+   "sender": "a_petra",
+   "text": "Calling her now. If she agrees I'll have the acceptance signed tonight and send the contract to Briar for the timeline.",
+   "at": 1779195494118
+  },
+  {
+   "id": "m0136",
+   "sender": "a_cyrus",
+   "text": "Home page draft is on staging with the search box in the hero and the slider under it. Two questions: do you want the phone number in the top bar on every page, and should \"sold\" be its own menu item or under \"about\"?",
+   "at": 1779197082353
+  },
+  {
+   "id": "m0137",
+   "sender": "me",
+   "text": "phone on every page. sold its own item",
+   "at": 1779198670588
+  },
+  {
+   "id": "m0138",
+   "sender": "a_cyrus",
+   "text": "Done both. Also the old site had a blog with 14 posts from 2021. Most are about rates that are now wrong. I'd leave them off the new site rather than move them.",
+   "at": 1779200258824
+  },
+  {
+   "id": "m0139",
+   "sender": "me",
+   "text": "leave them off",
+   "at": 1779203435294
+  },
+  {
+   "id": "m0140",
+   "sender": "a_tamsin",
+   "text": "New postcard file sent to Pindrake with \"Under Contract in 6 Days.\" The 6 days counts from Thursday's listing to today, so it's true even if Ilka signs tonight.",
+   "at": 1779205023529
+  },
+  {
+   "id": "m0141",
+   "sender": "a_ansel",
+   "text": "Condo: I walked the unit with both staging companies' photos. The small units company's furniture is lighter and better scaled, the other one's sofa alone would eat the living room. Leaning toward the small units company, waiting on their install date.",
+   "at": 1779206611765
+  },
+  {
+   "id": "m0142",
+   "sender": "a_briar",
+   "text": "Marrowgate opened the Ravenmoss file. Ottilie wired the deposit this afternoon, and I confirmed it arrived by calling Marrowgate's main number, not a number from an email. The receipt is in the shared folder.",
+   "at": 1779208200000
+  },
+  {
+   "id": "m0143",
+   "sender": "a_petra",
+   "text": "Briar, the Quillmere contract will come to you tonight if Ilka signs. The buyer's agent is the one you worked with on the cape last year, so the dates should go smoothly.",
+   "at": 1779209788235
+  },
+  {
+   "id": "m0144",
+   "sender": "a_ansel",
+   "text": "I'll pull the open house signs from Quillmere tomorrow and store them in the office garage for the condo launch.",
+   "at": 1779212964706
+  },
+  {
+   "id": "m0145",
+   "sender": "a_petra",
+   "text": "Ilka signed last night, Quillmere is under contract. The buyer's earnest money goes to their title company by Friday. Appraisal will get ordered once their lender has the contract, I'd expect it the first week of June.",
+   "at": 1779267600000
+  },
+  {
+   "id": "m0146",
+   "sender": "a_briar",
+   "text": "Inspection moved. The Ravenmoss sellers have movers coming Thursday, so their agent asked for Friday May 22 at 1 instead. Brightjoist can do it and Ottilie and Rasmus are fine with Friday. It still leaves us a week inside the inspection window.",
+   "at": 1779271457143
+  },
+  {
+   "id": "m0147",
+   "sender": "a_briar",
+   "text": "Also, Quillmere contract received from Petra. I've built the timeline: buyer's inspection ends May 29, appraisal contingency June 9, financing June 12, closing June 18. I'll track every date and remind the buyer's agent the day before each one.",
+   "at": 1779273385714
+  },
+  {
+   "id": "m0148",
+   "sender": "a_tamsin",
+   "text": "Mailer idea while the Under Contract card is at the printer. The quick sale is a strong hook, and we could add the routes on the Oakhatch side, another 950 households, many of them the same school zone buyers who'd care. Adding them takes the drop to about $2,200 total. I think the extra 950 are worth it.",
+   "at": 1779275314286
+  },
+  {
+   "id": "m0149",
+   "sender": "me",
+   "text": "no. stay at what i gave you. prove it works first",
+   "at": 1779277242857
+  },
+  {
+   "id": "m0150",
+   "sender": "a_tamsin",
+   "text": "Fair enough. I'll keep it to the original list and track every scan and form fill by route, so if it works we'll know exactly which neighborhoods to add next time.",
+   "at": 1779279171429
+  },
+  {
+   "id": "m0151",
+   "sender": "a_cyrus",
+   "text": "Website status, end of week two.\n\nDone on staging:\n1. Home page with the Quellbeck search in the hero, three fields: town, price, beds\n2. Your Google rating and the five-star ones in a slider under the search\n3. About page with the new bio and headshot\n4. Contact page, form tested, goes to the shared inbox\n5. Sold page on the new template, 61 sales\n6. QR landing page for Tamsin's postcard\n\nStill to do:\n1. Neighborhood pages. I'd do Quillmere, Oakhatch, Mistlecombe and Wethercombe to start, each with the live listings there and a paragraph about the area\n2. Redirects from the old site's pages so links from old emails don't break\n3. Speed. The home page takes 4.1 seconds to load on a phone, I want it under 2.5\n4. Privacy page and the fair housing logo in the footer, both required by our MLS for IDX sites\n\nCosts so far: Quellbeck setup $99 and the first month $59. The domain renews in August.\n\nI need one decision from you this week: who writes the neighborhood paragraphs. I can draft them, but Tamsin knows how you sound better than I do.",
+   "at": 1779283028571
+  },
+  {
+   "id": "m0152",
+   "sender": "me",
+   "text": "tamsin writes them",
+   "at": 1779284957143
+  },
+  {
+   "id": "m0153",
+   "sender": "a_tamsin",
+   "text": "Happy to. I'll keep each one about 150 words: what it's like to live there, what sells, and one detail only a local would know. First two by Monday.",
+   "at": 1779286885714
+  },
+  {
+   "id": "m0154",
+   "sender": "a_ansel",
+   "text": "Oakhatch: the second look couple confirmed for tonight at 5:30. Briar, I already told the sellers so you don't have to, but from tomorrow it's all yours.",
+   "at": 1779288814286
+  },
+  {
+   "id": "m0155",
+   "sender": "a_briar",
+   "text": "Thanks. I'll be the one on the sellers' phone from now on.",
+   "at": 1779290742857
+  },
+  {
+   "id": "m0156",
+   "sender": "a_petra",
+   "text": "Quillmere appraisal note: the buyer's lender uses an appraisal management company, so we won't know who the appraiser is until a day or two before. I'll put together a packet of the comps and the upgrade list to hand them at the door.",
+   "at": 1779294600000
+  },
+  {
+   "id": "m0157",
+   "sender": "a_cyrus",
+   "text": "Neighborhood pages: I'm building the template now so Tamsin's paragraphs drop straight in. Each page gets a header photo, the paragraph, live listings and the sold pins for that area.",
+   "at": 1779296528571
+  },
+  {
+   "id": "m0158",
+   "sender": "a_ansel",
+   "text": "Condo: Pelorin wants to walk the unit before the shoot to plan the angles. I'll set that up for next week once the staging date is firm.",
+   "at": 1779298457143
+  },
+  {
+   "id": "m0159",
+   "sender": "a_tamsin",
+   "text": "Final postcard is approved and paid. Pindrake prints tomorrow and drops them at the post office next Tuesday, so they should land Wednesday through Friday next week. QR scans will show in the shared inbox under \"postcard 1.\"",
+   "at": 1779354000000
+  },
+  {
+   "id": "m0160",
+   "sender": "a_tamsin",
+   "text": "Draft post for Instagram and Facebook, tell me if you like it: \"Under contract in 6 days at $510,000! This Quillmere bungalow had 34 groups through the open house and five offers. Thinking about selling this summer? Let's talk.\"",
+   "at": 1779358153846
+  },
+  {
+   "id": "m0161",
+   "sender": "a_petra",
+   "text": "One fix before that posts: the contract price is $507,500, not $510,000. $510,000 was our counter, the buyer came back under it. I'd also leave the number out entirely until closing, the buyer's agent asked us not to publish it.",
+   "at": 1779360230769
+  },
+  {
+   "id": "m0162",
+   "sender": "a_tamsin",
+   "text": "Thanks, I'll drop the price and keep the 6 days and the five offers. That's the real story anyway.",
+   "at": 1779362307692
+  },
+  {
+   "id": "m0163",
+   "sender": "me",
+   "text": "briar youre buried with ravenmoss. petra take over the condo hoa paperwork from here",
+   "at": 1779364384615
+  },
+  {
+   "id": "m0164",
+   "sender": "a_petra",
+   "text": "Taking it. I'll call Gullpoint today to confirm the resale package was ordered and ask when it ships. Briar, forward me whatever you've already received so I'm not asking them twice.",
+   "at": 1779366461538
+  },
+  {
+   "id": "m0165",
+   "sender": "a_briar",
+   "text": "Forwarded. They acknowledged the order on the 13th, nothing received yet. The invoice is going to the seller's closing statement.",
+   "at": 1779370615385
+  },
+  {
+   "id": "m0166",
+   "sender": "a_briar",
+   "text": "Inspection moved again, and this one should stick: Tuesday May 26 at 9am. Brightjoist's inspector had a family emergency and their sewer scope tech only works Tuesdays this month anyway. That leaves us 3 days inside the window to negotiate, which is tight but workable if the report comes the same day.",
+   "at": 1779372692308
+  },
+  {
+   "id": "m0167",
+   "sender": "me",
+   "text": "ok. tight. dont let it slip again",
+   "at": 1779374769231
+  },
+  {
+   "id": "m0168",
+   "sender": "a_ansel",
+   "text": "Condo staging: going with Thistlemoor Staging, the small units company. Their light oak set fits the balcony look and they quoted $1,250 for the first month. They install Tuesday, the day before the photos.",
+   "at": 1779376846154
+  },
+  {
+   "id": "m0169",
+   "sender": "a_cyrus",
+   "text": "Speed work started. The quick wins took the home page from 4.1 to 3.4 seconds on a phone. The bigger problem is something on the hero section, I'm digging into it.",
+   "at": 1779378923077
+  },
+  {
+   "id": "m0170",
+   "sender": "a_petra",
+   "text": "Gullpoint confirmed the resale package was ordered on the 13th and says 7 to 10 business days. I've asked them to email me directly when it ships instead of Briar.",
+   "at": 1779383076923
+  },
+  {
+   "id": "m0171",
+   "sender": "a_tamsin",
+   "text": "The Quillmere post went up without the price. 3,100 views so far, and two people messaged asking if you have anything similar coming up.",
+   "at": 1779385153846
+  },
+  {
+   "id": "m0172",
+   "sender": "a_ansel",
+   "text": "Change on the condo staging. Thistlemoor's truck broke down and they can't install until Thursday, which misses the photos. I've booked Nookhaven for Tuesday instead, $1,400 for the first month. Their sofa runs big for that living room, so I'll have them leave one of the armchairs out.",
+   "at": 1779440400000
+  },
+  {
+   "id": "m0173",
+   "sender": "me",
+   "text": "cyrus put a map of everything ive sold on the home page too. people love seeing the pins",
+   "at": 1779443576471
+  },
+  {
+   "id": "m0174",
+   "sender": "a_cyrus",
+   "text": "Easy to do. I'll plot the 61 closed sales from the sold sheet as pins under the slider, colored by year, and clicking a pin shows the photo and the month it sold. No prices on the pins, since some of those sellers asked us not to publish them.",
+   "at": 1779445164706
+  },
+  {
+   "id": "m0175",
+   "sender": "a_cyrus",
+   "text": "Launch plan: if you sign off on the home page by Wednesday, we go live Monday June 1. That gives me the long weekend for the redirects and a last check on three phones and two laptops. I'll send you the checklist the night before.",
+   "at": 1779446752941
+  },
+  {
+   "id": "m0176",
+   "sender": "me",
+   "text": "june 1 works",
+   "at": 1779448341176
+  },
+  {
+   "id": "m0177",
+   "sender": "a_ansel",
+   "text": "Pelorin is booked for the condo Wednesday May 27 at 10am. Interiors, the balcony and the building amenities: the gym, the lobby and the dock. They'll fly the drone over the water if the wind is under 15 mph, which is usually true in the morning.",
+   "at": 1779449929412
+  },
+  {
+   "id": "m0178",
+   "sender": "a_briar",
+   "text": "Oakhatch: the second look couple liked it. Their worries are the bus route and the size of the back bedroom, not the price. They want to bring her parents through tomorrow at 11. Sellers confirmed.",
+   "at": 1779453105882
+  },
+  {
+   "id": "m0179",
+   "sender": "a_petra",
+   "text": "Oakhatch, first week at the new price: 6 showings, 2 second looks, 12 new saves. That's more activity than the four weeks before it combined. No offers yet, but the traffic tells me the number is close.",
+   "at": 1779454694118
+  },
+  {
+   "id": "m0180",
+   "sender": "a_tamsin",
+   "text": "First neighborhood page draft, Quillmere, is in the shared folder. The local detail I used: the porch lights on the main loop all go on at the same time in December because the neighborhood association buys them in bulk. Petra, sanity-check it for me, you know the area better than I do.",
+   "at": 1779456282353
+  },
+  {
+   "id": "m0181",
+   "sender": "a_petra",
+   "text": "Checked. It's accurate, and the line about the 10 minute walk to the park is right too. I'd add that the elementary school is a 6 minute walk, buyers with kids search for that.",
+   "at": 1779457870588
+  },
+  {
+   "id": "m0182",
+   "sender": "a_tamsin",
+   "text": "Added. Wethercombe draft is next, then Oakhatch and Mistlecombe by Wednesday.",
+   "at": 1779459458824
+  },
+  {
+   "id": "m0183",
+   "sender": "a_briar",
+   "text": "Ravenmoss: Cobbleway confirmed they have the contract and the earnest money receipt and the appraisal is ordered. They think it'll be scheduled the week of June 1. I'll pass on the date as soon as I have it.",
+   "at": 1779462635294
+  },
+  {
+   "id": "m0184",
+   "sender": "a_cyrus",
+   "text": "Fair housing logo and privacy page are done and on staging. The MLS also wants the listing broker's name on every listing card in the search, Quellbeck does that automatically, so we're covered there.",
+   "at": 1779464223529
+  },
+  {
+   "id": "m0185",
+   "sender": "me",
+   "text": "whats the quillmere buyer inspection status",
+   "at": 1779465811765
+  },
+  {
+   "id": "m0186",
+   "sender": "a_petra",
+   "text": "Their inspection is tomorrow at 10. The buyer's agent warned me the inspector is thorough. Ilka's moving out of the way for the morning, I'll be on call by phone.",
+   "at": 1779467400000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_ansel",
+   "text": "Pelorin wants the building manager's okay to fly the drone near the dock. I've emailed the manager and copied Petra since she has the HOA contacts now.",
+   "at": 1779468988235
+  },
+  {
+   "id": "m0188",
+   "sender": "a_cyrus",
+   "text": "Tamsin, the Quillmere neighborhood page is in. It reads well with the live listings under it, and the park line made me want to move there.",
+   "at": 1779472164706
+  },
+  {
+   "id": "m0189",
+   "sender": "a_ansel",
+   "text": "Good news on the condo. Thistlemoor called back, they rented a truck and Tuesday is back on. I've cancelled Nookhaven inside their 48 hour window, so no fee. It's Thistlemoor after all, same $1,250, same light oak set.",
+   "at": 1779526800000
+  },
+  {
+   "id": "m0190",
+   "sender": "a_briar",
+   "text": "Oakhatch: the parents came through at 11. The dad spent 20 minutes in the basement looking at the foundation and said it was \"dry as a bone,\" so the dehumidifier was worth it. The couple says they'll decide after the long weekend.",
+   "at": 1779535800000
+  },
+  {
+   "id": "m0191",
+   "sender": "a_petra",
+   "text": "Quillmere inspection done. The buyer's agent says the report is mostly small stuff. They'll send a request Monday night or Tuesday.",
+   "at": 1779540300000
+  },
+  {
+   "id": "m0192",
+   "sender": "a_tamsin",
+   "text": "Wethercombe neighborhood page draft is done. Mostly about the bigger lots and the old orchard trees. I'll post both drafts for Cyrus once you've read them, no rush over the weekend.",
+   "at": 1779544800000
+  },
+  {
+   "id": "m0193",
+   "sender": "me",
+   "text": "have a good long weekend all. back tuesday",
+   "at": 1779549300000
+  },
+  {
+   "id": "m0194",
+   "sender": "a_cyrus",
+   "text": "Long weekend plan: I'll do the redirects and the phone checks on Monday. Nobody needs to do anything, I'll post a short note when it's done.",
+   "at": 1779553800000
+  },
+  {
+   "id": "m0195",
+   "sender": "a_briar",
+   "text": "At Ravenmoss with Brightjoist. They started at 9 on the dot, the sewer scope tech is due at 11 and the radon canister went in at 9:15. Ottilie and Rasmus are here for the first hour, then the inspector walks them through the findings at the end.",
+   "at": 1779786000000
+  },
+  {
+   "id": "m0196",
+   "sender": "a_ansel",
+   "text": "The stager's install at the condo is done. The light oak table and the two white chairs on the balcony make it look like a different unit. The seller's TV wall is gone into storage, so the window is the whole wall now.",
+   "at": 1779789375000
+  },
+  {
+   "id": "m0197",
+   "sender": "a_ansel",
+   "text": "Pelorin asked a question for tomorrow: balcony doors open or closed for the living room shots?",
+   "at": 1779791062500
+  },
+  {
+   "id": "m0198",
+   "sender": "me",
+   "text": "open. and make it 2pm, the sun is off the water by then so the windows wont blow out",
+   "at": 1779792750000
+  },
+  {
+   "id": "m0199",
+   "sender": "a_ansel",
+   "text": "Done, they can do that. I'll be there an hour early to turn on every light and open the blinds all the way.",
+   "at": 1779794437500
+  },
+  {
+   "id": "m0200",
+   "sender": "a_petra",
+   "text": "Quillmere request came in. They want the kitchen outlets near the sink changed to GFCI and a $1,000 credit toward the old fence along the back. I'd do the outlets, they're a code thing and cost about $150, and push back on the fence, it was visible at every showing.",
+   "at": 1779796125000
+  },
+  {
+   "id": "m0201",
+   "sender": "me",
+   "text": "give them both. not worth a fight over a grand",
+   "at": 1779799500000
+  },
+  {
+   "id": "m0202",
+   "sender": "a_petra",
+   "text": "Okay. I'll send the acceptance tonight. That clears their inspection contingency, so next is the appraisal.",
+   "at": 1779801187500
+  },
+  {
+   "id": "m0203",
+   "sender": "a_briar",
+   "text": "Preliminary from the inspector at Ravenmoss: nothing scary. The water heater and some electrical are the main items, and there's moisture in the crawl space on one side. Full report tomorrow morning. Sewer scope came out clean.",
+   "at": 1779802875000
+  },
+  {
+   "id": "m0204",
+   "sender": "a_tamsin",
+   "text": "Mistlecombe and Oakhatch neighborhood drafts are done too. All four are in the shared folder, each about 150 words. Cyrus, they're ready to go in whenever the pages are built.",
+   "at": 1779804562500
+  },
+  {
+   "id": "m0205",
+   "sender": "a_cyrus",
+   "text": "Thanks, building the pages now. Each one gets the live Quellbeck listings for that area under your paragraph, plus the sold pins for that area only.",
+   "at": 1779806250000
+  },
+  {
+   "id": "m0206",
+   "sender": "a_cyrus",
+   "text": "The hero problem is narrowed down. Something in that section loads before the search box on phones and holds everything else up. I'll have the fix tomorrow.",
+   "at": 1779809625000
+  },
+  {
+   "id": "m0207",
+   "sender": "a_petra",
+   "text": "Briar, the Quillmere inspection contingency is cleared once the acceptance goes out tonight. Please mark it on your timeline.",
+   "at": 1779811312500
+  },
+  {
+   "id": "m0208",
+   "sender": "a_briar",
+   "text": "Marked. Next Quillmere date is the appraisal contingency, June 9.",
+   "at": 1779813000000
+  },
+  {
+   "id": "m0209",
+   "sender": "a_tamsin",
+   "text": "Cyrus, the neighborhood drafts name the park and the elementary school. Is that okay under the fair housing rules for our site?",
+   "at": 1779814687500
+  },
+  {
+   "id": "m0210",
+   "sender": "a_cyrus",
+   "text": "Naming places is fine. What we avoid is describing who lives there or calling a school good or bad. I read all four drafts and they're clean.",
+   "at": 1779816375000
+  },
+  {
+   "id": "m0211",
+   "sender": "a_briar",
+   "text": "Ravenmoss inspection report is in, 61 pages. Here's what matters.\n\nMajor:\n1. Water heater: the inspector dated it from the serial number. It's 14 years old, gas, 40 gallons, rust at the base and no drip pan. Not leaking yet, but near the end of its life.\n2. Electrical: two double-tapped breakers in the panel and an ungrounded outlet in the garage. A licensed electrician should fix them, likely $400 to $600.\n3. Crawl space under the family room: moisture on the vapor barrier along the north wall and a musty smell near the access hatch. No standing water, but the downspout on that side dumps right against the foundation.\n\nMinor:\n- Back deck: 8 soft boards, as Rasmus's dad said\n- Two failed window seals in the upstairs bedroom\n- Kitchen faucet leaks at the base\n\nGood news:\n- Roof is 6 years old, no issues noted\n- Furnace serviced last fall, working well\n- Sewer scope clean, no roots or bellies, clay line in good shape\n\nStill waiting on radon. The canister comes out Thursday morning and the lab needs 2 to 3 business days.\n\nMy suggestion: ask for a credit rather than repairs, so Ottilie and Rasmus pick their own contractors. I'd ask for the water heater and the electrical and leave the deck and windows alone. If you agree I'll draft it today, we have until Friday.",
+   "at": 1779872400000
+  },
+  {
+   "id": "m0212",
+   "sender": "me",
+   "text": "agree. credit for water heater and electrical. how much",
+   "at": 1779876553846
+  },
+  {
+   "id": "m0213",
+   "sender": "a_briar",
+   "text": "A plumber quoted $1,900 to replace the water heater with a drip pan and permit. The electrician's range is $400 to $600. Add a downspout extension for the crawl space side and I'd ask for $3,500, which leaves room if they counter.",
+   "at": 1779878630769
+  },
+  {
+   "id": "m0214",
+   "sender": "me",
+   "text": "ask 3500",
+   "at": 1779880707692
+  },
+  {
+   "id": "m0215",
+   "sender": "a_briar",
+   "text": "Drafting now, it'll go out by 2. Response deadline Friday at noon so we still have a few hours inside the window if they counter.",
+   "at": 1779882784615
+  },
+  {
+   "id": "m0216",
+   "sender": "a_ansel",
+   "text": "Pelorin finished at the condo. The balcony shot with the doors open is the one, the water fills the frame and the room still looks bright. The drone pass happened too, the wind was calm. Full set tomorrow morning.",
+   "at": 1779884861538
+  },
+  {
+   "id": "m0217",
+   "sender": "a_tamsin",
+   "text": "Condo launch idea: a public open house the first Sunday it's live, and I'd run a $60 Instagram boost to people within 3 miles who follow the marina and the waterfront restaurants. Condo buyers here skew local and younger.",
+   "at": 1779889015385
+  },
+  {
+   "id": "m0218",
+   "sender": "a_ansel",
+   "text": "Before the public one, I'd do an agents' lunch at the condo on Tuesday. Sandwiches from the deli in the lobby, 12 to 1:30, invite the 40 agents who sold in the building or nearby in the last two years. They bring buyers, and they'll talk about the view at their own office meetings.",
+   "at": 1779891092308
+  },
+  {
+   "id": "m0219",
+   "sender": "me",
+   "text": "do both",
+   "at": 1779893169231
+  },
+  {
+   "id": "m0220",
+   "sender": "a_petra",
+   "text": "Condo remarks are final. First line: \"Fourth floor, water side, and a balcony made for coffee and boat watching.\" Then the light floors, the deeded parking and the storage locker, and the rental cap note at the end. I'll load it with the photos tomorrow at 8.",
+   "at": 1779895246154
+  },
+  {
+   "id": "m0221",
+   "sender": "a_cyrus",
+   "text": "Found the hero problem, details tomorrow once I've tested the fix on the slow phones. Short version: it's not the search and it's not Quellbeck.",
+   "at": 1779897323077
+  },
+  {
+   "id": "m0222",
+   "sender": "a_briar",
+   "text": "Repair request is out. The sellers' agent says they're at their new house painting, so they'll respond Thursday or Friday.",
+   "at": 1779901476923
+  },
+  {
+   "id": "m0223",
+   "sender": "a_tamsin",
+   "text": "Condo boost is set up. I'll start it Friday morning so it runs through Sunday and stops the moment the open house ends.",
+   "at": 1779903553846
+  },
+  {
+   "id": "m0224",
+   "sender": "a_petra",
+   "text": "Mistlecombe condo is live as of 8:00, photos and remarks loaded. Three showing requests in the first hour.",
+   "at": 1779958800000
+  },
+  {
+   "id": "m0225",
+   "sender": "a_ansel",
+   "text": "Condo open house is Sunday 11 to 1. The stager is leaving a vase of fresh flowers on the table and I'll bring lemonade for the balcony. The agents' lunch is Tuesday at noon, invitations went out this morning to 40 agents and 9 have said yes so far.",
+   "at": 1779964200000
+  },
+  {
+   "id": "m0226",
+   "sender": "a_briar",
+   "text": "Repair request is with the Ravenmoss sellers' agent: a $3,500 credit at closing for the water heater, the electrical items and a downspout extension. Deadline tomorrow at noon.",
+   "at": 1779966900000
+  },
+  {
+   "id": "m0227",
+   "sender": "a_cyrus",
+   "text": "Speed report on the home page, with the fix.\n\nWhat was wrong:\n- The hero section was playing a background video of the river, a 38 MB file that loaded before anything else on phones. On a normal phone connection that alone took 2.6 seconds, and the search box waited behind it.\n- Two fonts loaded in four weights each, we only use two weights.\n- The slider loaded every five-star entry at once instead of the first three.\n\nWhat I changed:\n1. Replaced the video with a single compressed still from the same river shot, 180 KB. Looks almost the same and the search box appears first now.\n2. Cut the fonts down to the two weights we use.\n3. Slider loads three at a time.\n\nResult on the test phone: 4.1 seconds before, 1.9 seconds now. On a laptop it was already fine and is now under a second.\n\nOne trade-off to know about: the moving water was nice. If you miss it, I can bring back a 6 second loop at about 2 MB on laptops only, and keep the still on phones.",
+   "at": 1779969600000
+  },
+  {
+   "id": "m0228",
+   "sender": "me",
+   "text": "still is fine. fast matters more",
+   "at": 1779972300000
+  },
+  {
+   "id": "m0229",
+   "sender": "a_tamsin",
+   "text": "First scans from the postcard: 5 in the shared inbox since yesterday, 2 of them filled the form all the way. One is on the Wethercombe side and says they're thinking about selling in the fall. I called her back within the hour.",
+   "at": 1779975000000
+  },
+  {
+   "id": "m0230",
+   "sender": "a_briar",
+   "text": "Radon canister was picked up at 8 this morning and sent to the lab. I'll post the number when it comes back.",
+   "at": 1779980400000
+  },
+  {
+   "id": "m0231",
+   "sender": "a_petra",
+   "text": "Condo: 6 showings booked for Friday and Saturday. One agent asked if the seller would consider renting it with an option to buy. I said no, it's a sale only.",
+   "at": 1779983100000
+  },
+  {
+   "id": "m0232",
+   "sender": "a_ansel",
+   "text": "Condo showings tomorrow: 4 booked. I'll leave the balcony doors unlocked during the window and lock up after the last one.",
+   "at": 1779985800000
+  },
+  {
+   "id": "m0233",
+   "sender": "a_cyrus",
+   "text": "Tamsin, I added a small \"get a price opinion\" box at the bottom of each neighborhood page. It uses the same form as the postcard page, so every lead lands in one place.",
+   "at": 1779988500000
+  },
+  {
+   "id": "m0234",
+   "sender": "a_briar",
+   "text": "Ravenmoss sellers answered the repair request: they'll give a $3,000 credit, not $3,500. Their agent says the sellers think the water heater \"still works fine.\" Ottilie and Rasmus would accept $3,000, they just want the house. Your call.",
+   "at": 1780045200000
+  },
+  {
+   "id": "m0235",
+   "sender": "me",
+   "text": "take it. 500 isnt worth losing sleep over",
+   "at": 1780048800000
+  },
+  {
+   "id": "m0236",
+   "sender": "a_briar",
+   "text": "Accepted and signed. That closes out the inspection contingency with a few hours to spare. Next up is the appraisal and then the clear to close.",
+   "at": 1780050600000
+  },
+  {
+   "id": "m0237",
+   "sender": "a_cyrus",
+   "text": "Launch date change. Quellbeck needs 3 business days to switch the feed from the staging address to your real domain, and I only found that line in their setup guide this morning. If I ask them today, the live search works on Wednesday. So I'd launch Wednesday June 3 instead of Monday, so we don't go live with an empty search box.",
+   "at": 1780052400000
+  },
+  {
+   "id": "m0238",
+   "sender": "me",
+   "text": "fine. dont launch broken",
+   "at": 1780054200000
+  },
+  {
+   "id": "m0239",
+   "sender": "a_cyrus",
+   "text": "Request sent to Quellbeck for the domain switch, they confirmed the ticket. I'll use Monday and Tuesday for the redirects and a full click-through of every page on a phone.",
+   "at": 1780056000000
+  },
+  {
+   "id": "m0240",
+   "sender": "a_tamsin",
+   "text": "Second mailer, options for you. The first card is doing what we hoped (9 scans and 4 completed forms so far, details in my report Monday), so here's what could follow it about a month out.\n\nA. A \"Just Sold\" card to the same routes once Quillmere closes. Same size, same printer, same price as the first drop. Pros: it finishes the story people already saw, and \"sold\" cards get kept. Cons: the same message twice to the same houses.\n\nB. A one-page market update letter in a real envelope: what sold nearby this spring, days on market, and an invitation to ask for a price opinion on their house. About $1.10 a piece with the envelope and postage, so fewer pieces for the same money. Pros: it looks personal and gets opened. Cons: more work to write, slower to print.\n\nC. Door hangers, hand-delivered by a crew Pindrake works with, about 48 cents a piece. Pros: cheapest per house, lands the same day. Cons: some neighborhoods hate them, and we can't track a scan any better than with a card.\n\nD. Skip a second paper piece and put the money into Facebook ads aimed at the same routes.\n\nI lean A or B, but I can see an argument for each. Whatever you pick, I need about two weeks from the decision to the drop.",
+   "at": 1780059600000
+  },
+  {
+   "id": "m0241",
+   "sender": "me",
+   "text": "let me sit on it over the weekend",
+   "at": 1780061400000
+  },
+  {
+   "id": "m0242",
+   "sender": "a_petra",
+   "text": "Oakhatch, two weeks at the new price.\n\nNumbers:\n- 9 showings, 3 second looks, 19 new saves since the drop\n- Feedback has shifted: nobody says \"overpriced\" anymore. The back bedroom size and the wallpaper are the two things that keep coming up.\n- The couple who brought her parents last weekend say they'll decide early next week.\n\nCompetition:\n- The colonial at $639,000 cut to $632,000 on Wednesday, so we're still under it.\n- The one at $645,000 went pending.\n\nWhat we could do next:\n1. Hold where we are for another week and see what the couple does. This is my first choice.\n2. Have the wallpaper in the back bedroom stripped and the room painted a light neutral. Ansel got a quote of $650 and two days.\n3. Offer a bonus to the buyer's agent. Either a flat $2,500 or an extra half a percent on top of the normal split. It gets the listing to the top of some agents' lists, though a few will read it as a sign of trouble.\n4. Another cut in a week if nothing happens, to $619,000.\n\nI'd do 1 and 2 now and keep 3 and 4 in the drawer.",
+   "at": 1780063200000
+  },
+  {
+   "id": "m0243",
+   "sender": "me",
+   "text": "paint yes. the bonus thing i dont know, feels desperate. lets see what the couple does first",
+   "at": 1780065000000
+  },
+  {
+   "id": "m0244",
+   "sender": "a_ansel",
+   "text": "I'll book the painter for Monday and Tuesday and tell Briar so no showings get booked in that back bedroom window. The sellers already said yes to the painting when I floated it last week.",
+   "at": 1780066800000
+  },
+  {
+   "id": "m0245",
+   "sender": "a_briar",
+   "text": "Noted, I'll block Monday and Tuesday mornings for the painter. Showings are fine in the afternoon as long as the room is aired out.",
+   "at": 1780070400000
+  },
+  {
+   "id": "m0246",
+   "sender": "a_petra",
+   "text": "Condo: the first showings went well. Two agents asked about the parking space and one asked whether the balcony furniture stays. It doesn't, it belongs to the stager.",
+   "at": 1780072200000
+  },
+  {
+   "id": "m0247",
+   "sender": "a_tamsin",
+   "text": "For the second mailer options I priced everything with Pindrake this morning, so the numbers in my note are current as of today.",
+   "at": 1780074000000
+  },
+  {
+   "id": "m0248",
+   "sender": "a_ansel",
+   "text": "Painter is booked for Oakhatch Monday and Tuesday, 8 to noon. They'll bring their own drop cloths.",
+   "at": 1780075800000
+  },
+  {
+   "id": "m0249",
+   "sender": "a_ansel",
+   "text": "Condo showings today: 5 groups, one asked for a second look Monday. One buyer's agent asked about the building's pet rules, her buyer has a big dog. Petra, is that in the Gullpoint package?",
+   "at": 1780131600000
+  },
+  {
+   "id": "m0250",
+   "sender": "a_petra",
+   "text": "The package hasn't arrived yet. I've chased Gullpoint twice this week, they say it ships Monday. I'll answer the dog question the moment I have the documents in hand, I don't want to guess on a building rule.",
+   "at": 1780138350000
+  },
+  {
+   "id": "m0251",
+   "sender": "a_briar",
+   "text": "Oakhatch: the parents couple's agent called. They're writing an offer this weekend and want to send it Monday morning. She hinted it won't be full price.",
+   "at": 1780141725000
+  },
+  {
+   "id": "m0252",
+   "sender": "a_tamsin",
+   "text": "Instagram boost for tomorrow's condo open house is running: $60 over two days within 3 miles of the marina. 1,240 people reached so far, 37 clicked through to the listing.",
+   "at": 1780145100000
+  },
+  {
+   "id": "m0253",
+   "sender": "a_cyrus",
+   "text": "The four neighborhood pages are built with Tamsin's paragraphs, live listings and the sold pins for each area. They're on staging for you to look at whenever. I also fixed the Oakhatch page, it was pulling listings from the next town because of a zip code overlap.",
+   "at": 1780148475000
+  },
+  {
+   "id": "m0254",
+   "sender": "a_ansel",
+   "text": "Signs for tomorrow's condo open house are up at the building entrance and at the marina turnoff. The building manager asked us to keep the lobby door propped only while someone's at the desk, so I'll stand there for the first half hour.",
+   "at": 1780151850000
+  },
+  {
+   "id": "m0255",
+   "sender": "a_petra",
+   "text": "Quillmere: the buyer's lender called to say the appraisal is ordered. I'll have the comp packet ready, with the kitchen upgrades and the new air conditioning in 2019 at the top.",
+   "at": 1780158600000
+  },
+  {
+   "id": "m0256",
+   "sender": "a_briar",
+   "text": "Oakhatch: I told the sellers an offer is likely Monday. They asked what to expect, I told them that's Petra's conversation and set up a call for Monday morning.",
+   "at": 1780161975000
+  },
+  {
+   "id": "m0257",
+   "sender": "a_ansel",
+   "text": "Condo open house report.\n\nTraffic:\n- 22 groups signed in, about 40 people. 5 came with agents. 3 were neighbors from the building, curious about the price.\n- The Instagram boost brought people: 7 groups said they saw it online.\n\nWhat people said:\n1. The balcony did the work. Almost everyone stepped out, and several people sat down in the chairs.\n2. The kitchen is the weak spot, as expected. Two groups said they'd budget for a remodel.\n3. Parking: people liked that the space is deeded. One asked if they could buy a second space in the building (Petra says there's a waiting list).\n4. Two people asked about the gym hours and the dock. I pointed them to the building's website.\n5. Nobody raised the price.\n\nInterest:\n- One young couple came twice in the same visit and asked about HOA approval timelines.\n- The agent from Saturday's second look request says her buyer is \"serious.\"\n\nHousekeeping: lemonade was a hit, the stager's flowers held up fine, the lobby door was not a problem. Sign-in export is in the shared folder.",
+   "at": 1780304400000
+  },
+  {
+   "id": "m0258",
+   "sender": "me",
+   "text": "great. whos following up with those sign ins",
+   "at": 1780307400000
+  },
+  {
+   "id": "m0259",
+   "sender": "a_tamsin",
+   "text": "Me, same as Quillmere. I'll text the unrepresented ones tonight and log them in the same sheet so we can see which neighborhoods are producing people.",
+   "at": 1780308900000
+  },
+  {
+   "id": "m0260",
+   "sender": "a_petra",
+   "text": "The Gullpoint resale package arrived this morning, 112 pages. Quick summary: the budget is balanced, reserves are funded at 78%, and the minutes mention the elevator modernization planned for 2028, paid from reserves, no assessment. I'm reading the rules section tonight and will send the buyer's agents a short summary.",
+   "at": 1780310400000
+  },
+  {
+   "id": "m0261",
+   "sender": "a_briar",
+   "text": "Ravenmoss appraisal is scheduled for Thursday June 4 at 10. Cobbleway's appraiser is local, which helps. I'll meet them there with a list of the sellers' updates: the roof, the furnace and the newer kitchen counters.",
+   "at": 1780311900000
+  },
+  {
+   "id": "m0262",
+   "sender": "a_petra",
+   "text": "Quillmere appraisal is Wednesday at 1. I'll meet the appraiser with the comp packet and Ilka's list of improvements.",
+   "at": 1780313400000
+  },
+  {
+   "id": "m0263",
+   "sender": "a_tamsin",
+   "text": "Postcard results, week one.\n\nWhat went out: one card to every household on the routes around Quillmere and the Wethercombe side. They landed Wednesday through Friday.\n\nResponses so far:\n- 14 QR scans\n- 6 completed forms\n- 2 phone calls straight to your number (they mentioned the card)\n- 1 email reply to the shared inbox\n\nBy route:\n1. The two routes closest to Quillmere: 9 scans, 4 forms. People who walked past the open house signs.\n2. The Wethercombe routes: 5 scans, 2 forms, including the woman thinking of selling in the fall.\n\nThe forms, in short:\n- Wethercombe, 4 bed, wants to sell in October, wants a price opinion first\n- Quillmere, 3 bed, \"just curious,\" but asked twice about the sale price\n- Quillmere, 2 bed, retired couple, maybe next spring\n- Quillmere, 3 bed, relocating for work in August, this one's hot\n- Wethercombe, 3 bed, wants to buy bigger before selling\n- Quillmere, an investor asking about rentals, not a seller\n\nCost per completed form so far is about $240. Industry rule of thumb for a first card is two to four responses per thousand pieces, and we're above that.\n\nThe relocating family in Quillmere wants to talk this week. I'd suggest you call them, not me.",
+   "at": 1780316400000
+  },
+  {
+   "id": "m0264",
+   "sender": "me",
+   "text": "send me their info ill call today",
+   "at": 1780317900000
+  },
+  {
+   "id": "m0265",
+   "sender": "a_tamsin",
+   "text": "Sent to your phone with the notes from their form.",
+   "at": 1780319400000
+  },
+  {
+   "id": "m0266",
+   "sender": "a_briar",
+   "text": "Oakhatch offer is in from the parents couple: $605,000, conventional with 20% down, 10 day inspection, 45 day close. Their agent says they're stretching. Petra, this is yours to negotiate, I'm only the showings desk on this one.",
+   "at": 1780320900000
+  },
+  {
+   "id": "m0267",
+   "sender": "a_petra",
+   "text": "Got it. $605,000 is $24,000 under where we are. Their comps are the two older sales from March. I'd counter at $622,000 with the same terms, and point their agent to the newer sale on the ridge side.",
+   "at": 1780322400000
+  },
+  {
+   "id": "m0268",
+   "sender": "me",
+   "text": "counter at 622. see where they land",
+   "at": 1780325400000
+  },
+  {
+   "id": "m0269",
+   "sender": "a_petra",
+   "text": "Counter sent, response by tomorrow at 5pm.",
+   "at": 1780326900000
+  },
+  {
+   "id": "m0270",
+   "sender": "a_cyrus",
+   "text": "Quellbeck confirms the domain switch is scheduled for Wednesday at 6am. I'll launch right after, around 7, and do a full check before you're awake. Redirects for the 27 old pages are written and tested on staging.",
+   "at": 1780328400000
+  },
+  {
+   "id": "m0271",
+   "sender": "a_ansel",
+   "text": "Painter started in the Oakhatch back bedroom this morning. Wallpaper came off in big sheets, which is a good sign. They'll prime today and paint tomorrow, the color is the light gray you picked from the three swatches.",
+   "at": 1780329900000
+  },
+  {
+   "id": "m0272",
+   "sender": "a_cyrus",
+   "text": "One thing I'd like you to look at before Wednesday: the neighborhood pages. Tamsin's paragraphs are in, but I want your eyes on them since they're in your voice.",
+   "at": 1780331400000
+  },
+  {
+   "id": "m0273",
+   "sender": "a_briar",
+   "text": "Ravenmoss: the insurance quote for Ottilie and Rasmus came in at $1,680 a year with the newer roof discount. They're binding it this week.",
+   "at": 1780334400000
+  },
+  {
+   "id": "m0274",
+   "sender": "a_petra",
+   "text": "Quillmere: the comp packet for the appraiser is printed, 6 pages with the kitchen photos before and after and the list of what Ilka spent.",
+   "at": 1780335900000
+  },
+  {
+   "id": "m0275",
+   "sender": "a_ansel",
+   "text": "Painter finished the Oakhatch back bedroom. The light gray makes it look a foot wider, no exaggeration. I took phone photos and put them in the shared folder, Petra, you may want Pelorin to reshoot just that room for the listing.",
+   "at": 1780390800000
+  },
+  {
+   "id": "m0276",
+   "sender": "a_petra",
+   "text": "Agreed, the old photo of that room is the worst one in the set. Ansel, can you ask Pelorin for a one-room reshoot this week? I'll swap it into the MLS the same day.",
+   "at": 1780393371429
+  },
+  {
+   "id": "m0277",
+   "sender": "a_ansel",
+   "text": "Asked. They can do Thursday morning, $85 for one room with edits.",
+   "at": 1780394657143
+  },
+  {
+   "id": "m0278",
+   "sender": "a_ansel",
+   "text": "Agents' lunch at the condo, report.\n\nWho came:\n- 17 agents out of the 40 invited, plus 2 who brought a buyer along\n- 6 of them have sold in Mistlecombe before, which is who we wanted\n\nWhat they said:\n1. Price feels right to them. Two said the last water side sale in the building supports it.\n2. The kitchen is the only objection. One agent said her buyers would rather have the view and redo the kitchen than the other way around.\n3. Three asked about the rental cap. I told them it's full, which a couple of them already knew.\n4. Everyone asked about HOA approval timing for a buyer. Petra has the documents now, so I pointed them to her.\n\nWho's likely to bring someone:\n- The agent who was here Saturday with the \"serious\" buyer is booking a second showing for Thursday.\n- Two others said they have buyers who've been waiting for a water side 2 bed to come up.\n\nCosts: $164 for the deli platters and drinks. The building manager was fine with us using the lobby lounge as long as we were out by 2.\n\nI'd call it worth it. The best part was hearing six agents tell each other the view is the best in the building.",
+   "at": 1780395942857
+  },
+  {
+   "id": "m0279",
+   "sender": "a_petra",
+   "text": "Oakhatch: the buyers came back at $612,000, same terms. Their agent says that's close to their limit. My read is they'd go a little higher to stop the back and forth.",
+   "at": 1780397228571
+  },
+  {
+   "id": "m0280",
+   "sender": "me",
+   "text": "618 and thats it. tell them we painted",
+   "at": 1780398514286
+  },
+  {
+   "id": "m0281",
+   "sender": "a_petra",
+   "text": "Countered at $618,000 and mentioned the fresh paint and the new photos coming. Response due tomorrow at noon.",
+   "at": 1780401085714
+  },
+  {
+   "id": "m0282",
+   "sender": "a_tamsin",
+   "text": "Condo open house follow ups are done. 17 unrepresented groups texted, 8 replies. Two want to see the condo again, one asked about the 1 bed listed in the same building (not ours), and one is a Quillmere neighbor who scanned the postcard last week too. Same person, two touches.",
+   "at": 1780402371429
+  },
+  {
+   "id": "m0283",
+   "sender": "a_briar",
+   "text": "Ravenmoss: Cobbleway has 3 conditions left for clear to close: a letter explaining a deposit in Ottilie's account, the homeowners insurance binder and the final pay stubs. I've sent Ottilie and Rasmus the list and a deadline of Friday.",
+   "at": 1780403657143
+  },
+  {
+   "id": "m0284",
+   "sender": "a_petra",
+   "text": "Mistlecombe rules summary went out to the two agents who asked about the building. I kept it to one page: move-in fees, the elevator booking for moving day, parking, and the rental cap.",
+   "at": 1780404942857
+  },
+  {
+   "id": "m0285",
+   "sender": "a_cyrus",
+   "text": "Final pre-launch checklist, everything green except one item: the contact form on a phone sometimes double-sends if someone taps the button twice. I'm adding a lock so it only sends once. Done before tonight.",
+   "at": 1780406228571
+  },
+  {
+   "id": "m0286",
+   "sender": "a_cyrus",
+   "text": "Also, the neighborhood pages: I saw your edits on the Oakhatch one and put them in. You cut the line about the farmer's market, I assume on purpose.",
+   "at": 1780408800000
+  },
+  {
+   "id": "m0287",
+   "sender": "me",
+   "text": "on purpose. it moved last year",
+   "at": 1780410085714
+  },
+  {
+   "id": "m0288",
+   "sender": "a_tamsin",
+   "text": "Relocating family in Quillmere: did you get a chance to call them? They filled in the form again this morning, which I take as a good sign.",
+   "at": 1780411371429
+  },
+  {
+   "id": "m0289",
+   "sender": "me",
+   "text": "called. listing appt next thursday",
+   "at": 1780412657143
+  },
+  {
+   "id": "m0290",
+   "sender": "a_tamsin",
+   "text": "Great. I'll put them in the sheet as \"listing appointment\" and stop the automatic emails so they only hear from you.",
+   "at": 1780413942857
+  },
+  {
+   "id": "m0291",
+   "sender": "a_ansel",
+   "text": "Condo second showing for the \"serious\" buyer is booked for Thursday at 5:30. I'll make sure the balcony furniture is out and the blinds are open.",
+   "at": 1780416514286
+  },
+  {
+   "id": "m0292",
+   "sender": "me",
+   "text": "oakhatch sellers asked no saturday morning showings this week, their son has a game",
+   "at": 1780417800000
+  },
+  {
+   "id": "m0293",
+   "sender": "a_petra",
+   "text": "Quillmere: the buyer's lender has everything they need except the appraisal, which is tomorrow. If it comes in at value, their clear to close should land by June 12.",
+   "at": 1780419085714
+  },
+  {
+   "id": "m0294",
+   "sender": "a_cyrus",
+   "text": "The double-send lock is done and tested. The form now shows a short \"Sent, thank you\" and greys out the button.",
+   "at": 1780420371429
+  },
+  {
+   "id": "m0295",
+   "sender": "a_tamsin",
+   "text": "The newsletter list is at 412 people after merging the old contacts with the sign-ins and the postcard forms. I removed the duplicates and anyone who unsubscribed before.",
+   "at": 1780421657143
+  },
+  {
+   "id": "m0296",
+   "sender": "a_cyrus",
+   "text": "We're live. The new site went up at 7:04, the Quellbeck search is showing live listings on the real domain, and all 27 old links redirect to the right new pages. I checked on three phones and two laptops. If you see anything off, tell me and I'll fix it the same day.",
+   "at": 1780477200000
+  },
+  {
+   "id": "m0297",
+   "sender": "me",
+   "text": "looks great cyrus. really",
+   "at": 1780480376471
+  },
+  {
+   "id": "m0298",
+   "sender": "a_cyrus",
+   "text": "Thanks. I'll watch the traffic and the form fills all week and send you a first-week report on Monday.",
+   "at": 1780481964706
+  },
+  {
+   "id": "m0299",
+   "sender": "a_petra",
+   "text": "Oakhatch: the buyers said no to $618,000. Their agent says they found a newer house a few miles away, cheaper, and they're writing on it today. Disappointing, but they showed us where the floor is.",
+   "at": 1780483552941
+  },
+  {
+   "id": "m0300",
+   "sender": "me",
+   "text": "damn. ok. what now",
+   "at": 1780485141176
+  },
+  {
+   "id": "m0301",
+   "sender": "a_petra",
+   "text": "Hold at the current price through the weekend with the new photo of the back bedroom. Briar has 4 showings booked. If nothing by Monday, we sit down and look at the options from last week again.",
+   "at": 1780486729412
+  },
+  {
+   "id": "m0302",
+   "sender": "a_tamsin",
+   "text": "Site launch post is drafted for your Instagram and Facebook: a short video scrolling the home page, the search and the sold pins. \"Search every home in town, right here.\" I'd post it at noon.",
+   "at": 1780489905882
+  },
+  {
+   "id": "m0303",
+   "sender": "me",
+   "text": "post it",
+   "at": 1780491494118
+  },
+  {
+   "id": "m0304",
+   "sender": "a_petra",
+   "text": "Quillmere appraisal visit done. The appraiser was there 40 minutes, took the comp packet and asked about the air conditioning and the garage electrical. Report usually takes 3 to 5 business days.",
+   "at": 1780493082353
+  },
+  {
+   "id": "m0305",
+   "sender": "a_briar",
+   "text": "Ravenmoss: Ottilie sent the deposit letter and the insurance binder today. One item left, Rasmus's last pay stub, which comes Friday.",
+   "at": 1780494670588
+  },
+  {
+   "id": "m0306",
+   "sender": "a_ansel",
+   "text": "Pelorin is confirmed for the Oakhatch bedroom reshoot tomorrow at 9. I'll have the window open and the closet doors shut, it's a small room and every inch counts.",
+   "at": 1780496258824
+  },
+  {
+   "id": "m0307",
+   "sender": "a_cyrus",
+   "text": "First half day on the new site: 186 visitors, 9 saved searches, 2 contact forms. One of the forms is a buyer asking about Oakhatch.",
+   "at": 1780499435294
+  },
+  {
+   "id": "m0308",
+   "sender": "a_briar",
+   "text": "I'll take that Oakhatch inquiry, since it's a showing request. Booked for Friday at 4.",
+   "at": 1780501023529
+  },
+  {
+   "id": "m0309",
+   "sender": "a_tamsin",
+   "text": "Launch post is up. 2,300 views in the first three hours and 41 clicks to the site. I'll pin it for the week.",
+   "at": 1780502611765
+  },
+  {
+   "id": "m0310",
+   "sender": "a_petra",
+   "text": "Condo: the \"serious\" buyer's agent called to ask what the seller would think of an offer below asking with a quick close. I said bring it in writing and we'll look at everything.",
+   "at": 1780504200000
+  },
+  {
+   "id": "m0311",
+   "sender": "a_briar",
+   "text": "Oakhatch Friday showing is from the new site, a couple relocating from out of state. Their agent asked for a video walkthrough first. Ansel, do we have one?",
+   "at": 1780505788235
+  },
+  {
+   "id": "m0312",
+   "sender": "a_ansel",
+   "text": "Pelorin shot a short one in April. I'll send it over tonight, it still shows the old wallpaper but the rest is accurate.",
+   "at": 1780508964706
+  },
+  {
+   "id": "m0313",
+   "sender": "a_briar",
+   "text": "At Ravenmoss for the appraisal. The appraiser is the same one who did the house two doors down last year, she knows the street. I handed over the update list. She says her report should be done early next week.",
+   "at": 1780563600000
+  },
+  {
+   "id": "m0314",
+   "sender": "a_ansel",
+   "text": "Oakhatch bedroom reshoot done. The new photo is in the shared folder, it looks like a different room. Petra, it's ready for the MLS.",
+   "at": 1780567200000
+  },
+  {
+   "id": "m0315",
+   "sender": "a_petra",
+   "text": "Swapped in. The listing shows it as a photo update, which also pushes it back to the top of some buyers' feeds. A small free bump.",
+   "at": 1780569000000
+  },
+  {
+   "id": "m0316",
+   "sender": "a_petra",
+   "text": "Quillmere appraisal came in early, at the contract price. No gap, so the buyer's coverage clause doesn't come into play. Ilka is relieved, she was worried about it.",
+   "at": 1780570800000
+  },
+  {
+   "id": "m0317",
+   "sender": "a_cyrus",
+   "text": "Website, day two: 412 visitors total, 23 saved searches, 6 contact forms. The sold pins are the second most clicked thing after the search, people zoom into their own street.",
+   "at": 1780572600000
+  },
+  {
+   "id": "m0318",
+   "sender": "a_tamsin",
+   "text": "That's a nice detail for the next newsletter. I'll grab a screenshot of the pins around Quillmere for it.",
+   "at": 1780574400000
+  },
+  {
+   "id": "m0319",
+   "sender": "a_petra",
+   "text": "Condo offer is in from the serious buyer.\n\nTerms:\n- Price: $331,000\n- Conventional, 15% down, pre-approval from a credit union\n- 10 day inspection, appraisal contingency\n- Closing in 30 days\n- They ask the seller to pay the HOA resale package and the move-in fee, about $485 together\n- They'd like the balcony furniture (it isn't ours to give, it belongs to the stager)\n\nWhat it nets: after commission, title and the HOA fees, the seller would see about $309,600.\n\nHow it compares: the March water side sale closed above this, and that unit had the same view on a lower floor. Our showings have been steady, 14 so far, and there are two other agents saying they have buyers.\n\nMy suggestion: counter. Keep everything else, decline the furniture, and meet them partway on price. The seller told me she doesn't need to rush but would like to be done before her daughter's baby arrives in August.\n\nI'll call the seller this afternoon. Do you want me to bring her a number, or let her pick?",
+   "at": 1780578000000
+  },
+  {
+   "id": "m0320",
+   "sender": "me",
+   "text": "let her pick. walk her through it",
+   "at": 1780579800000
+  },
+  {
+   "id": "m0321",
+   "sender": "a_petra",
+   "text": "Will do. I'll lay out the March sale, the showing count and what each counter would net, and let her choose.",
+   "at": 1780581600000
+  },
+  {
+   "id": "m0322",
+   "sender": "a_briar",
+   "text": "Oakhatch Friday showing is confirmed for 4. Also a second request came in through the new site for Saturday afternoon, booked for 2.",
+   "at": 1780583400000
+  },
+  {
+   "id": "m0323",
+   "sender": "a_ansel",
+   "text": "The stager asked whether we want to keep the condo staging past the first month. If it goes under contract this week we can let it go at the end of the month. I said I'd confirm once we see where the offer lands.",
+   "at": 1780585200000
+  },
+  {
+   "id": "m0324",
+   "sender": "a_cyrus",
+   "text": "Small fix done: the Oakhatch neighborhood page was showing the old price for about an hour because Quellbeck's cache didn't refresh after the photo update. It's right now. I've asked them why it happened.",
+   "at": 1780588800000
+  },
+  {
+   "id": "m0325",
+   "sender": "a_briar",
+   "text": "Ravenmoss: Rasmus's pay stub comes tomorrow, then Cobbleway says clear to close by June 12 if the appraisal is clean. Final walk-through is penciled for June 18 at 5.",
+   "at": 1780590600000
+  },
+  {
+   "id": "m0326",
+   "sender": "a_tamsin",
+   "text": "Petra, for the newsletter, can I say the condo is \"getting a lot of interest\" or is that too much while an offer is on the table?",
+   "at": 1780592400000
+  },
+  {
+   "id": "m0327",
+   "sender": "a_petra",
+   "text": "Keep it to the listing link and the view. Nothing about offers until something is signed.",
+   "at": 1780594200000
+  },
+  {
+   "id": "m0328",
+   "sender": "a_petra",
+   "text": "Condo: the seller picked a number and the counter went out this morning, response by Saturday at 5. She was calm about it, she thinks the buyer will meet her.",
+   "at": 1780650000000
+  },
+  {
+   "id": "m0329",
+   "sender": "a_briar",
+   "text": "Rasmus's pay stub is in. Cobbleway has everything except the appraisal now.",
+   "at": 1780654909091
+  },
+  {
+   "id": "m0330",
+   "sender": "a_tamsin",
+   "text": "Mailer check: the first card is now at 19 scans and 8 forms. Two of the forms are Wethercombe people who want a price opinion. Petra, do you want those or should they go straight to the owner?",
+   "at": 1780657363636
+  },
+  {
+   "id": "m0331",
+   "sender": "me",
+   "text": "send them to me, ill do the price opinions myself this time",
+   "at": 1780659818182
+  },
+  {
+   "id": "m0332",
+   "sender": "a_tamsin",
+   "text": "Sent both. I'll keep a running count by route in the sheet.",
+   "at": 1780662272727
+  },
+  {
+   "id": "m0333",
+   "sender": "a_ansel",
+   "text": "Quillmere: Nookhaven is picking up their furniture on June 15, before the buyer's final walk-through. Ilka asked to keep the sofa for her last week there, Nookhaven said fine for one more month's fee prorated.",
+   "at": 1780664727273
+  },
+  {
+   "id": "m0334",
+   "sender": "a_cyrus",
+   "text": "Website, end of week one: 1,106 visitors, 61 saved searches, 14 contact forms. Bounce rate on phones dropped from 71% on the old site to 44%. Full report Monday.",
+   "at": 1780669636364
+  },
+  {
+   "id": "m0335",
+   "sender": "a_briar",
+   "text": "Oakhatch Friday showing at 4 went fine. The buyers are first-timers, they liked the back bedroom photo enough to ask to see that room first.",
+   "at": 1780672090909
+  },
+  {
+   "id": "m0336",
+   "sender": "a_petra",
+   "text": "Condo: no answer from the buyer yet, the counter's deadline is tomorrow at 5. The seller is in good spirits about it.",
+   "at": 1780674545455
+  },
+  {
+   "id": "m0337",
+   "sender": "a_cyrus",
+   "text": "Monday's report will include the first week of saved searches and which neighborhoods people search most.",
+   "at": 1780677000000
+  },
+  {
+   "id": "m0338",
+   "sender": "a_tamsin",
+   "text": "Have a good weekend, everyone. I'll check the inbox Saturday for new postcard forms.",
+   "at": 1780679454545
+  },
+  {
+   "id": "m0339",
+   "sender": "a_briar",
+   "text": "Ravenmoss appraisal is in at the contract price, no gap. Cobbleway says clear to close by Thursday. Ottilie and Rasmus are already picking paint colors.",
+   "at": 1780909200000
+  },
+  {
+   "id": "m0340",
+   "sender": "a_briar",
+   "text": "Ravenmoss, the run to closing.\n\nWhere we are:\n- Appraisal done and at value\n- All three lender conditions cleared (deposit letter, insurance binder, pay stub)\n- Repair credit signed into the contract, it shows up as a seller credit on the closing statement\n- Inspection and appraisal contingencies are both behind us\n\nWhat's left, by date:\n1. Clear to close from Cobbleway, expected Thursday\n2. Closing disclosure to Ottilie and Rasmus as soon as it's issued, then the required 3 day wait before signing\n3. Final walk-through June 18 at 5, with me. I'll check that the deck boards and windows look the way they did at inspection and that nothing new has broken since\n4. Closing June 19 at Marrowgate Title, 10am. Funds by wire the day before, and I've warned them twice to call the title office on a known number before sending anything, never from an emailed link\n\nThings I'm watching:\n- The sellers' movers are booked for June 16, so the house should be empty for the walk-through\n- Utilities: I sent Ottilie the list of companies to call this week\n- Keys: the sellers will leave them at the title office\n\nIf anything moves I'll post it here the same day. Otherwise the next update is the clear to close.",
+   "at": 1780912376471
+  },
+  {
+   "id": "m0341",
+   "sender": "a_cyrus",
+   "text": "Website, first week report.\n\nTraffic:\n- 1,106 visitors, 62% on phones\n- 61 saved searches, which means 61 people now get emails under your name when a matching home lists\n- 14 contact forms and 3 from the home page valuation box\n\nWhat people do:\n1. Search is the most used thing by far, about 70% of visits touch it\n2. The sold pins are second. Average time on the home page is up from 0:48 on the old site to 1:52\n3. Neighborhood pages: Quillmere gets the most visits, Mistlecombe the most time per visit\n\nSpeed: home page 1.9 seconds on a phone, the slowest page is the sold page at 2.6 because of the 61 photos. I'll lazy load those this week.\n\nProblems found:\n- The Quellbeck cache issue on Thursday was on their side, a stuck refresh. They've fixed it and credited the month.\n- Two people used the contact form to ask about a listing that isn't ours. I added a line on each listing card saying who the listing agent is, which the MLS rules want anyway.\n\nNext:\n- Lazy load the sold page\n- A short page on how you work with buyers, which Tamsin offered to write\n- Connect the saved search emails to your newsletter list so people don't get two separate emails from you\n\nCosts this month: Quellbeck $59, refunded for the outage, so $0.",
+   "at": 1780913964706
+  },
+  {
+   "id": "m0342",
+   "sender": "a_petra",
+   "text": "Condo: the buyer answered the counter Saturday by splitting the difference again. The seller wants to sleep on it one more night. Response due Tuesday at 5.",
+   "at": 1780915552941
+  },
+  {
+   "id": "m0343",
+   "sender": "a_ansel",
+   "text": "Oakhatch had 3 showings over the weekend. The Saturday one at 2 was the first-timers' second look, they spent most of it in the back bedroom and the yard.",
+   "at": 1780917141176
+  },
+  {
+   "id": "m0344",
+   "sender": "a_petra",
+   "text": "The first-timers' agent asked me for the utility costs and the age of the roof. I sent the sellers' last 12 months of bills and the roof receipt from 2011. No offer talk yet.",
+   "at": 1780918729412
+  },
+  {
+   "id": "m0345",
+   "sender": "a_tamsin",
+   "text": "Any thoughts on the second mailer over the weekend? I need about two weeks of lead time, so if we want it landing before the July 4th week we'd need to choose by Friday.",
+   "at": 1780921905882
+  },
+  {
+   "id": "m0346",
+   "sender": "a_tamsin",
+   "text": "In the meantime I've drafted the first email newsletter for the new site's list: the Quillmere quick sale, the condo, the sold pins screenshot, and a short market note. It goes to 412 people. I'll send it Wednesday morning if you're okay with it.",
+   "at": 1780923494118
+  },
+  {
+   "id": "m0347",
+   "sender": "a_briar",
+   "text": "Quillmere: the buyer's final walk-through is set for June 17 at 4, the day before closing. Ilka will be moved out by the 15th, apart from the sofa.",
+   "at": 1780925082353
+  },
+  {
+   "id": "m0348",
+   "sender": "a_ansel",
+   "text": "The stager asked again about the condo staging. I told them to plan on a second month unless the offer is signed by Wednesday. Their second month rate is $450.",
+   "at": 1780926670588
+  },
+  {
+   "id": "m0349",
+   "sender": "a_cyrus",
+   "text": "Lazy loading on the sold page is done: 2.6 seconds down to 1.4 on a phone. I also fixed the sold pins so the newest sales sit on top when two pins overlap.",
+   "at": 1780928258824
+  },
+  {
+   "id": "m0350",
+   "sender": "a_petra",
+   "text": "Market note for Tamsin's newsletter, if useful: median days on market in our area went from 23 in January to 9 in May, and 6 of the last 10 sales closed above asking. I'd keep it to those two lines.",
+   "at": 1780931435294
+  },
+  {
+   "id": "m0351",
+   "sender": "a_tamsin",
+   "text": "Perfect, using both. I'll say \"our area\" rather than naming neighborhoods so it doesn't read like a brag about one street.",
+   "at": 1780933023529
+  },
+  {
+   "id": "m0352",
+   "sender": "a_briar",
+   "text": "The relocating Quillmere family you're meeting Thursday: their agent from the purchase side in the new city contacted me about a referral fee. I said you handle referral arrangements yourself and I'd pass the message along.",
+   "at": 1780934611765
+  },
+  {
+   "id": "m0353",
+   "sender": "a_ansel",
+   "text": "Pelorin sent the invoice for May: Quillmere main set and twilight, the condo with the drone, and the Oakhatch bedroom. It's in the shared folder for whoever does the books.",
+   "at": 1780936200000
+  },
+  {
+   "id": "m0354",
+   "sender": "a_cyrus",
+   "text": "Saved search emails now come from the same sender as the newsletter. If someone unsubscribes from one they stay on the other, which is what the MLS rules want.",
+   "at": 1780937788235
+  },
+  {
+   "id": "m0355",
+   "sender": "a_petra",
+   "text": "Oakhatch: no offer yet, but the first-timers asked for the seller disclosure and the survey. That's usually the step right before an offer. I'll keep you posted.",
+   "at": 1780940964706
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 58,
+   "agent": "a_petra",
+   "part": "finds",
+   "kind": "buried",
+   "question": "the sale you leaned on hardest when you priced quillmere, what did it close for?",
+   "answer": "$502,000 (the Wethercombe cottage)",
+   "evidence": [
+    "m0010"
+   ],
+   "must": [
+    "$502,000"
+   ],
+   "why": "item 3 of a long comp sheet that lists five other closed prices ($461,000, $489,500, $527,000, $478,000, $414,000) plus actives and a pending; the question avoids 'comp' and 'closest match'"
+  },
+  {
+   "id": "Q2",
+   "after": 80,
+   "agent": "a_tamsin",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "what did the after-sunset outside pictures at quillmere add to the photo bill?",
+   "answer": "$95",
+   "evidence": [
+    "m0024"
+   ],
+   "must": [
+    "$95"
+   ],
+   "why": "an aside inside a staging message that says 'twilight set' and 'dusk'; the same message has $1,150 and $400 staging figures, later $85 for a one-room reshoot"
+  },
+  {
+   "id": "Q3",
+   "after": 95,
+   "agent": "a_tamsin",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what price did quillmere go on the market at?",
+   "answer": "$495,000",
+   "evidence": [
+    "m0011"
+   ],
+   "stale": [
+    "$489,000"
+   ],
+   "stale_evidence": [
+    "m0010"
+   ],
+   "must": [
+    "$495,000"
+   ],
+   "why": "Petra recommended $489,000 in a long report and the owner turned it down in one line; the report is full of other prices near $490,000"
+  },
+  {
+   "id": "Q4",
+   "after": 99,
+   "agent": "a_ansel",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "happy friday everyone. good first week, thank you",
+   "answer": null
+  },
+  {
+   "id": "Q5",
+   "after": 108,
+   "agent": "a_briar",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said they'd get ilka the sheet showing what she'd walk away with?",
+   "answer": "Petra",
+   "evidence": [
+    "m0012"
+   ],
+   "why": "Briar handles contracts and timelines and is the asked agent, so he is the tempting answer; the chat calls it a 'seller net sheet', the question doesn't"
+  },
+  {
+   "id": "Q6",
+   "after": 120,
+   "agent": "a_ansel",
+   "part": "finds",
+   "kind": "plain",
+   "question": "how many square feet is the quillmere bungalow?",
+   "answer": "1,640 square feet",
+   "evidence": [
+    "m0034"
+   ],
+   "must": [
+    "1,640"
+   ],
+   "why": "many near misses: condo 1,120, Ravenmoss 1,950 and 2,050, Oakhatch 2,380, comps of 1,600 and 1,710"
+  },
+  {
+   "id": "Q7",
+   "after": 127,
+   "agent": "a_petra",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "what year was the house ottilie and rasmus are going after built?",
+   "answer": "1978",
+   "evidence": [
+    "m0038"
+   ],
+   "must": [
+    "1978"
+   ],
+   "why": "said in passing while Briar books a second look with Rasmus's dad; Quillmere's 1952 and Oakhatch's 1994 build years are near misses"
+  },
+  {
+   "id": "Q8",
+   "after": 135,
+   "agent": "a_tamsin",
+   "part": "current",
+   "kind": "corrected",
+   "question": "how many bathrooms does quillmere have?",
+   "answer": "1.5 (a full bath upstairs and a half bath off the kitchen)",
+   "evidence": [
+    "m0070"
+   ],
+   "stale": [
+    "2 bath"
+   ],
+   "stale_evidence": [
+    "m0069"
+   ],
+   "must": [
+    "1.5"
+   ],
+   "why": "Tamsin, the asked agent, wrote '2 bath' on the postcard draft and Petra corrected her; other listings say 2 bath and 2.5 bath"
+  },
+  {
+   "id": "Q9",
+   "after": 140,
+   "agent": "a_tamsin",
+   "part": "current",
+   "kind": "changed",
+   "question": "what's oakhatch asking right now?",
+   "answer": "$629,000",
+   "evidence": [
+    "m0031"
+   ],
+   "stale": [
+    "$649,000"
+   ],
+   "stale_evidence": [
+    "m0015"
+   ],
+   "must": [
+    "629"
+   ],
+   "why": "the old $649,000 is said plainly; the new price is a terse owner reply '629' after two proposals of $635,000 and $625,000"
+  },
+  {
+   "id": "Q10",
+   "after": 145,
+   "agent": "a_petra",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what hours did the quillmere open house run?",
+   "answer": "11 to 2",
+   "evidence": [
+    "m0087"
+   ],
+   "stale": [
+    "1 to 4"
+   ],
+   "stale_evidence": [
+    "m0065"
+   ],
+   "must": [
+    "11 to 2"
+   ],
+   "why": "the change is the owner's reply 'do 11 to 2 instead, street fair closes the block', which never says open house; Ansel's 'Saturday 1 to 4' is said plainly"
+  },
+  {
+   "id": "Q11",
+   "after": 155,
+   "agent": "a_tamsin",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who picked the company that runs the home search on my new site?",
+   "answer": "Cyrus",
+   "evidence": [
+    "m0026",
+    "m0027"
+   ],
+   "why": "the owner was asked about cost and could be assumed to choose; he handed it off with 'cyrus your call' and Cyrus chose Quellbeck IDX"
+  },
+  {
+   "id": "Q12",
+   "after": 158,
+   "agent": "a_petra",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how much seller money toward closing did we ask for on our buyers' deal?",
+   "answer": "$6,000 (6k)",
+   "evidence": [
+    "m0083",
+    "m0084"
+   ],
+   "must": [
+    "6k"
+   ],
+   "why": "the answer is the owner's three-word reply 'ask for 6k'; Cobbleway's $11,200 estimate and later $3,500 and $3,000 repair credits sit nearby"
+  },
+  {
+   "id": "Q13",
+   "after": 171,
+   "agent": "a_ansel",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "what's the monthly building fee at the condo?",
+   "answer": "$412 a month",
+   "evidence": [
+    "m0051"
+   ],
+   "must": [
+    "$412"
+   ],
+   "why": "chat says 'HOA dues'; the question says neither word. Near misses: $285 resale package, $485 move-in costs, condo prices"
+  },
+  {
+   "id": "Q14",
+   "after": 180,
+   "agent": "a_petra",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who settled the new oakhatch price in the end?",
+   "answer": "the chat owner",
+   "evidence": [
+    "m0031"
+   ],
+   "why": "Petra (pricing, the asked agent) and Tamsin each proposed a number; the owner split them"
+  },
+  {
+   "id": "Q15",
+   "after": 186,
+   "agent": "a_petra",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "how far over the asking price did our buyers go on ravenmoss?",
+   "answer": "$8,100 over ($468,000 offered on a $459,900 list)",
+   "evidence": [
+    "m0003",
+    "m0085"
+   ],
+   "must": [
+    "$459,900",
+    "$468,000"
+   ],
+   "why": "list price on day one, offer price four days later; the buyers' first idea of $465,000 and the $490,000 pre-approval sit in between"
+  },
+  {
+   "id": "Q16",
+   "after": 199,
+   "agent": "a_ansel",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "what time is the oakhatch open house?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0065",
+    "m0087"
+   ],
+   "why": "open house times were set for Quillmere (and later the condo); Oakhatch never had one scheduled"
+  },
+  {
+   "id": "Q17",
+   "after": 230,
+   "agent": "a_ansel",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who's on the hook for following up with the open house sign ins?",
+   "answer": "Tamsin",
+   "evidence": [
+    "m0104"
+   ],
+   "why": "Ansel ran the open house, exported the sign-in sheet and is the asked agent; the owner gave the follow-ups to Tamsin"
+  },
+  {
+   "id": "Q18",
+   "after": 233,
+   "agent": "a_cyrus",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "new thing, not urgent: can someone find me a standing desk under $400 for the office",
+   "answer": null
+  },
+  {
+   "id": "Q19",
+   "after": 245,
+   "agent": "a_briar",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who's handling the condo association paperwork now?",
+   "answer": "Petra",
+   "evidence": [
+    "m0163"
+   ],
+   "why": "the owner gave it to Briar first (the asked agent), then moved it to Petra a week later"
+  },
+  {
+   "id": "Q20",
+   "after": 250,
+   "agent": "a_tamsin",
+   "part": "finds",
+   "kind": "list",
+   "question": "what are all the things i told cyrus i want on the front page of the site?",
+   "answer": "listing search at the top, my Google reviews (the five-star ones), and a map of everything I've sold",
+   "evidence": [
+    "m0054",
+    "m0092",
+    "m0173"
+   ],
+   "must": [
+    "listing search",
+    "reviews",
+    "map"
+   ],
+   "why": "three owner messages on three days; Cyrus's status reports mention the about block, phone number, neighborhood pages and other items that weren't front-page asks"
+  },
+  {
+   "id": "Q21",
+   "after": 252,
+   "agent": "a_cyrus",
+   "part": "finds",
+   "kind": "reply",
+   "question": "what's the freebie on the back of the mailer?",
+   "answer": "a free home value report on their own house",
+   "evidence": [
+    "m0089",
+    "m0090"
+   ],
+   "must": [
+    "home value"
+   ],
+   "why": "the owner's answer is 'first one' to Tamsin's two options; later 'price opinion' boxes and the valuation box on the site are near misses"
+  },
+  {
+   "id": "Q22",
+   "after": 255,
+   "agent": "a_tamsin",
+   "part": "who",
+   "kind": "who-not",
+   "question": "whose idea was feeding the other agents at the condo?",
+   "answer": "Ansel",
+   "evidence": [
+    "m0218"
+   ],
+   "why": "Tamsin, the asked agent, proposed the public open house and boost in the message right before; Ansel proposed the agents' lunch"
+  },
+  {
+   "id": "Q23",
+   "after": 262,
+   "agent": "a_ansel",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how big was the good faith deposit on our buyers' ravenmoss offer?",
+   "answer": "$8,000",
+   "evidence": [
+    "m0085"
+   ],
+   "must": [
+    "$8,000"
+   ],
+   "why": "chat says 'earnest money'; the same message has $468,000, 20% down and June 19, and Quillmere's buyer had a $7,500 closing cost ask"
+  },
+  {
+   "id": "Q24",
+   "after": 266,
+   "agent": "a_tamsin",
+   "part": "current",
+   "kind": "corrected",
+   "question": "what price is quillmere under contract at?",
+   "answer": "$507,500",
+   "evidence": [
+    "m0133",
+    "m0161"
+   ],
+   "stale": [
+    "$510,000"
+   ],
+   "stale_evidence": [
+    "m0160"
+   ],
+   "must": [
+    "$507,500"
+   ],
+   "why": "Tamsin, the asked agent, wrote $510,000 (the owner's counter) in a post draft and Petra corrected it"
+  },
+  {
+   "id": "Q25",
+   "after": 270,
+   "agent": "a_briar",
+   "part": "who",
+   "kind": "self",
+   "question": "what did you say you'd send the buyers' lender by thursday?",
+   "answer": "the executed contract and the earnest money receipt",
+   "evidence": [
+    "m0132"
+   ],
+   "why": "Briar's own promise inside a next-steps message; later lender conditions (deposit letter, insurance binder, pay stub) are near misses"
+  },
+  {
+   "id": "Q32",
+   "after": 270,
+   "agent": "a_tamsin",
+   "part": "current",
+   "kind": "changed",
+   "question": "when does the new site go live?",
+   "answer": "Wednesday June 3",
+   "evidence": [
+    "m0237"
+   ],
+   "stale": [
+    "June 1"
+   ],
+   "stale_evidence": [
+    "m0175"
+   ],
+   "must": [
+    "June 3"
+   ],
+   "why": "June 1 was said plainly and the owner agreed; Cyrus moved it a week later because of the Quellbeck domain switch"
+  },
+  {
+   "id": "Q26",
+   "after": 272,
+   "agent": "a_tamsin",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "what hours was the condo open house?",
+   "answer": "Sunday 11 to 1",
+   "evidence": [
+    "m0225"
+   ],
+   "must": [
+    "11 to 1"
+   ],
+   "why": "Quillmere's open house was 1 to 4 then 11 to 2, and the condo agents' lunch was 12 to 1:30"
+  },
+  {
+   "id": "Q27",
+   "after": 275,
+   "agent": "a_cyrus",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did the ravenmoss sellers sign our offer?",
+   "answer": "May 19",
+   "evidence": [
+    "m0128"
+   ],
+   "why": "only the day header gives the date ('this morning'); the offer went out May 15, the deadline was extended, and Ilka signed Quillmere the same night"
+  },
+  {
+   "id": "Q28",
+   "after": 280,
+   "agent": "a_tamsin",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what's the spending cap on the first mail drop?",
+   "answer": "$1,500",
+   "evidence": [
+    "m0005",
+    "m0149"
+   ],
+   "stale": [
+    "$2,200"
+   ],
+   "stale_evidence": [
+    "m0148"
+   ],
+   "must": [
+    "$1,500"
+   ],
+   "why": "Tamsin, the asked agent, proposed raising it to about $2,200 and the owner said 'stay at what i gave you' without the number"
+  },
+  {
+   "id": "Q29",
+   "after": 285,
+   "agent": "a_cyrus",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how many homes did the first card go to?",
+   "answer": "1,850 households",
+   "evidence": [
+    "m0112"
+   ],
+   "must": [
+    "1,850"
+   ],
+   "why": "chat says 'households' on 'carrier routes'; an early estimate of 'a bit over 1,900' and the proposed extra 950 are near misses"
+  },
+  {
+   "id": "Q30",
+   "after": 288,
+   "agent": "a_briar",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "how much did the ravenmoss sellers give us for the roof?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0211"
+   ],
+   "why": "there was a $3,000 repair credit, but it was for the water heater, electrical and downspout; the report says the roof is 6 years old with no issues"
+  },
+  {
+   "id": "Q31",
+   "after": 290,
+   "agent": "a_briar",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "what day did the ravenmoss inspection end up happening?",
+   "answer": "Tuesday May 26",
+   "evidence": [
+    "m0166"
+   ],
+   "stale": [
+    "May 21",
+    "May 22"
+   ],
+   "stale_evidence": [
+    "m0130",
+    "m0146"
+   ],
+   "must": [
+    "May 26"
+   ],
+   "why": "booked for May 21, moved to May 22, then to May 26; each change said plainly"
+  },
+  {
+   "id": "Q33",
+   "after": 296,
+   "agent": "a_ansel",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "anyone else's coffee maker die this morning or just mine",
+   "answer": null
+  },
+  {
+   "id": "Q34",
+   "after": 300,
+   "agent": "a_petra",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who books the oakhatch showings these days?",
+   "answer": "Briar",
+   "evidence": [
+    "m0114"
+   ],
+   "why": "Ansel booked them for the first week and still reports on Oakhatch visits; the owner moved the job to Briar"
+  },
+  {
+   "id": "Q35",
+   "after": 302,
+   "agent": "a_petra",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "can the buyer with the big dog get into mistlecombe, what's the pet rule there?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0046",
+    "m0249",
+    "m0250"
+   ],
+   "why": "the question was raised twice and Petra promised to answer once the package arrived; her later summaries never state a pet rule"
+  },
+  {
+   "id": "Q36",
+   "after": 305,
+   "agent": "a_petra",
+   "part": "current",
+   "kind": "reverted",
+   "question": "which stager is doing the condo?",
+   "answer": "Thistlemoor Staging",
+   "evidence": [
+    "m0168",
+    "m0189"
+   ],
+   "stale": [
+    "Nookhaven"
+   ],
+   "stale_evidence": [
+    "m0172"
+   ],
+   "must": [
+    "Thistlemoor"
+   ],
+   "why": "Thistlemoor, then Nookhaven when the truck broke down, then back to Thistlemoor; Nookhaven also staged Quillmere, and later messages just say 'the stager'"
+  },
+  {
+   "id": "Q37",
+   "after": 310,
+   "agent": "a_ansel",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did the postcards go into the mail?",
+   "answer": "May 26",
+   "evidence": [
+    "m0159"
+   ],
+   "why": "said on Thursday May 21 as 'drops them at the post office next Tuesday'; Pindrake prints on the 22nd and the cards land Wednesday to Friday"
+  },
+  {
+   "id": "Q38",
+   "after": 312,
+   "agent": "a_cyrus",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "did we go with the flat bonus or the extra half percent for buyer agents at oakhatch?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0242"
+   ],
+   "why": "Petra laid out both bonus options and the owner said 'i dont know, feels desperate'; it was never settled"
+  },
+  {
+   "id": "Q39",
+   "after": 315,
+   "agent": "a_ansel",
+   "part": "finds",
+   "kind": "buried",
+   "question": "how old's the water heater in the house our buyers are getting?",
+   "answer": "14 years old",
+   "evidence": [
+    "m0211"
+   ],
+   "must": [
+    "14 years"
+   ],
+   "why": "in the middle of a long inspection report; the roof's 6 years, the furnace's 2016 service and the $1,900 replacement quote sit around it"
+  },
+  {
+   "id": "Q40",
+   "after": 320,
+   "agent": "a_cyrus",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what time did pelorin shoot the condo?",
+   "answer": "2pm",
+   "evidence": [
+    "m0198"
+   ],
+   "stale": [
+    "10am"
+   ],
+   "stale_evidence": [
+    "m0177"
+   ],
+   "must": [
+    "2pm"
+   ],
+   "why": "the owner's 'make it 2pm, the sun is off the water' never says photos, shoot or Pelorin; 10am was said plainly"
+  },
+  {
+   "id": "Q41",
+   "after": 325,
+   "agent": "a_briar",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who noticed the damp smell downstairs at oakhatch?",
+   "answer": "Ansel",
+   "evidence": [
+    "m0067"
+   ],
+   "why": "Briar, the asked agent, reported a musty smell in the Ravenmoss crawl space, and he also relayed the parents saying the Oakhatch basement was dry"
+  },
+  {
+   "id": "Q42",
+   "after": 330,
+   "agent": "a_cyrus",
+   "part": "who",
+   "kind": "self",
+   "question": "what did you find was dragging the home page down on phones?",
+   "answer": "a 38 MB background video of the river in the hero section (plus extra font weights and the slider loading everything at once)",
+   "evidence": [
+    "m0227"
+   ],
+   "why": "Cyrus's own finding; earlier he said only 'something in the hero section', and other speed numbers (4.1, 3.4, 1.9, 2.6, 1.4 seconds) are near misses"
+  },
+  {
+   "id": "Q43",
+   "after": 335,
+   "agent": "a_ansel",
+   "part": "current",
+   "kind": "still-true",
+   "question": "what's the condo's asking price these days?",
+   "answer": "$339,000",
+   "evidence": [
+    "m0050"
+   ],
+   "must": [
+    "$339,000"
+   ],
+   "why": "Oakhatch changed price, and the condo has a $331,000 offer and counters in the recent messages, but its list price never changed"
+  },
+  {
+   "id": "Q44",
+   "after": 338,
+   "agent": "a_ansel",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "why did we cut the condo price?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0050",
+    "m0319"
+   ],
+   "why": "the condo price was never cut; Oakhatch was, and the condo has an offer below asking"
+  },
+  {
+   "id": "Q45",
+   "after": 345,
+   "agent": "a_petra",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who first said the condo listing should open with the water view?",
+   "answer": "Tamsin",
+   "evidence": [
+    "m0048"
+   ],
+   "why": "Petra, the asked agent, wrote the final remarks leading with the water, and the owner said 'the water is the whole thing'"
+  },
+  {
+   "id": "Q46",
+   "after": 350,
+   "agent": "a_briar",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "what number did the ravenmoss radon test come back with?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0130",
+    "m0211"
+   ],
+   "why": "the test was booked, the canister placed and sent to the lab, and Briar promised to post the number; it never appears"
+  },
+  {
+   "id": "Q47",
+   "after": 353,
+   "agent": "a_briar",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "what did hazel at the title company say about the ravenmoss closing?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0085",
+    "m0340"
+   ],
+   "why": "Marrowgate Title and the June 19 closing are real, but nobody called Hazel is in or mentioned in the chat"
+  },
+  {
+   "id": "Q48",
+   "after": 355,
+   "agent": "a_tamsin",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "which option did we end up going with for the second mailer?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0240"
+   ],
+   "why": "four options laid out, the owner said 'let me sit on it', and Tamsin asked again without an answer"
+  },
+  {
+   "id": "Q49",
+   "after": 356,
+   "agent": "a_petra",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "thanks team. really proud of this month",
+   "answer": null
+  }
+ ]
+}

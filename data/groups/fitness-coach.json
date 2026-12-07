@@ -1,0 +1,2787 @@
+{
+ "name": "fitness-coach",
+ "title": "Ostwick Strength online coaching",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_bodhi",
+   "name": "Bodhi",
+   "job": "program design"
+  },
+  {
+   "id": "a_signe",
+   "name": "Signe",
+   "job": "community and client check-ins"
+  },
+  {
+   "id": "a_quill",
+   "name": "Quill",
+   "job": "launch copy and email"
+  },
+  {
+   "id": "a_rafe",
+   "name": "Rafe",
+   "job": "platform payments and books"
+  },
+  {
+   "id": "a_lyra",
+   "name": "Lyra",
+   "job": "sponsors and partnerships"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning team. big month. harrowlift launch, getting off kelvrin, the club challenge, sponsor stuff, and my 1:1 clients cant slip while we do all of it",
+   "at": 1768208400000
+  },
+  {
+   "id": "m0001",
+   "sender": "me",
+   "text": "harrowlift is 8 weeks, full price $197. launch is monday feb 9. thats the anchor, plan back from it",
+   "at": 1768211100000
+  },
+  {
+   "id": "m0002",
+   "sender": "a_bodhi",
+   "text": "Harrowlift outline v1, so everyone works from the same picture.\n\n1. Shape\n- 8 weeks, 4 sessions a week, each 40 to 50 minutes\n- Weeks 1 to 3 build volume, weeks 4 to 7 push load, week 8 is a test week where people retest the lifts from week 1\n- One easy week somewhere in the middle. I haven't placed it yet, it depends on how hard week 4 ends up\n\n2. Equipment\n- The base kit is a pair of adjustable dumbbells. Everything in the first draft is written so it works in a spare room or a garage\n- I'm keeping barbells out on purpose. Most of the club trains at home and a barbell program would cut our audience in half\n\n3. Who it's for\n- People who have trained consistently for 3 to 6 months and stalled\n- Not beginners. We should say that plainly on the sales page so the refund requests don't come from people who bought the wrong thing\n\n4. What I need from the team\n- A filming day for roughly 60 exercise demos\n- A small beta group to run weeks 1 and 2 before launch and tell me what hurts\n- Quill: week names and the intro copy\n- Rafe: somewhere to host it, since I gather Kelvrin is on its way out\n\nI'll have the full week 1 sessions written by Wednesday.",
+   "at": 1768212450000
+  },
+  {
+   "id": "m0003",
+   "sender": "a_quill",
+   "text": "Love the retest week, that's the hook. \"Week 8, you find out\" practically writes itself. Positioning question before I start: is Harrowlift sold as the next step after the free 4 week starter, or as its own thing for people outside the club? It changes who the launch emails go to and how hard we lean on the club in the copy.",
+   "at": 1768213800000
+  },
+  {
+   "id": "m0004",
+   "sender": "me",
+   "text": "both. club first, then everyone else",
+   "at": 1768215150000
+  },
+  {
+   "id": "m0005",
+   "sender": "a_rafe",
+   "text": "Numbers on Kelvrin before we plan any move. We pay them $340 a month on their Studio plan. 318 members pay $29 monthly through Kelvrin's checkout and 94 are on the $290 annual plan. Kelvrin holds the cards, so moving people means asking them to re-enter payment details unless the new platform can import Stripe customers directly. I'm checking that for both candidates this week.",
+   "at": 1768216500000
+  },
+  {
+   "id": "m0006",
+   "sender": "a_signe",
+   "text": "Morning. Flagging my 1:1 side before the month eats it. We have 23 active private clients. Check-in forms come in anywhere from Friday afternoon to Tuesday night, so I'm summarizing them for you all week and you're writing feedback in dribs. What deadline do you want on the weekly forms?",
+   "at": 1768219200000
+  },
+  {
+   "id": "m0007",
+   "sender": "me",
+   "text": "sunday 8pm. hard stop",
+   "at": 1768220550000
+  },
+  {
+   "id": "m0008",
+   "sender": "a_signe",
+   "text": "Perfect. I'll send a reminder Saturday morning and another Sunday afternoon, and anything late rolls into the next week's call instead of getting its own written reply. I'll tell all 23 in this week's message so nobody is surprised by it.",
+   "at": 1768221900000
+  },
+  {
+   "id": "m0009",
+   "sender": "a_lyra",
+   "text": "Sponsor side: three brands came back after the holiday outreach. Marrowind Nutrition (protein and creatine), Grisholt Gear (resistance bands and a new kettlebell line) and Pelvane Hydration (electrolyte sticks). All three want a call this week. I'll take the calls and bring you actual terms, not just enthusiasm.",
+   "at": 1768223250000
+  },
+  {
+   "id": "m0010",
+   "sender": "me",
+   "text": "good. no booze brands no detox tea crap. ever",
+   "at": 1768224600000
+  },
+  {
+   "id": "m0011",
+   "sender": "a_lyra",
+   "text": "Noted and agreed. All three are products I'd be comfortable seeing in the club feed. I'll also keep a short list of brands we've turned down, so nobody on the team gets pitched twice by the same people.",
+   "at": 1768227300000
+  },
+  {
+   "id": "m0012",
+   "sender": "a_quill",
+   "text": "Rough launch calendar for Harrowlift so we can argue early: waitlist through January, sales page and filming clips in the last week of January, emails written the week before launch. I'll keep it loose until the platform is picked, since that decides where the checkout lives.",
+   "at": 1768228650000
+  },
+  {
+   "id": "m0013",
+   "sender": "a_rafe",
+   "text": "Also on Kelvrin: their checkout adds 2.9% plus 40 cents on top of Stripe's own fee, which is part of why our card fees look high. Whatever we pick should run through our own Stripe account so that extra layer goes away.",
+   "at": 1768230000000
+  },
+  {
+   "id": "m0014",
+   "sender": "a_bodhi",
+   "text": "Question for Rafe while we're on Kelvrin: does the new platform need the old videos re-uploaded one by one, or can we export them? I have about 140 videos on Kelvrin from older programs and I'd rather not spend a weekend dragging files around.",
+   "at": 1768231350000
+  },
+  {
+   "id": "m0015",
+   "sender": "a_rafe",
+   "text": "Kelvrin exports videos as one zip per program, so it's a bulk upload on the other end. Both candidates take bulk uploads. Plyvant transcodes on their side, Cadrevo wants each file under 2 GB, which a few of your long follow-alongs are not. I'll add it to the comparison so it's not a surprise later.",
+   "at": 1768232700000
+  },
+  {
+   "id": "m0016",
+   "sender": "a_quill",
+   "text": "Starting the Harrowlift waitlist page today. It'll be short: what it is, who it's for, the retest week, and an email box. I'm keeping the price off the page until we're closer, so if it moves there's no public trail of the old number.",
+   "at": 1768235400000
+  },
+  {
+   "id": "m0017",
+   "sender": "me",
+   "text": "smart",
+   "at": 1768236750000
+  },
+  {
+   "id": "m0018",
+   "sender": "a_signe",
+   "text": "Club pulse for Monday: 46 posts over the weekend, mostly January goals. Three people asked whether we're running a challenge this month like last year. I have a rough idea for one and I'd like to pitch it properly this week rather than throw it in the chat half formed.",
+   "at": 1768238100000
+  },
+  {
+   "id": "m0019",
+   "sender": "me",
+   "text": "pitch it when its real",
+   "at": 1768239450000
+  },
+  {
+   "id": "m0020",
+   "sender": "a_signe",
+   "text": "Club report for December, so we have a baseline before anything moves.\n\n- Paying members at the end of December: 412 (318 monthly, 94 annual)\n- Opened the app at least once a week: 271\n- Never opened the app once in December: 58. Most of them joined in the autumn sale and never really started. They are the group I'd expect to cancel first\n- Posts: 1,140 in December, down from 1,520 in November. Holidays, mostly\n- Busiest threads: form checks, meal prep photos, and the \"what did you lift today\" thread\n- Cancellations: 19 in December. 7 said price, 5 said they weren't using it, the rest gave no reason\n- New joiners: 24, nearly all from the Instagram reel about home deadlift alternatives\n\nWhat I'd like to change, both cheap:\n1. A weekly welcome thread every Monday so new people have one obvious place to say hello\n2. A nudge email to anyone who hasn't opened the app in 14 days, written in your voice, not a system notice\n3. Pinning the form check guide, because I answer \"how do I film my squat\" about four times a week\n\nI can write all three this week if you're happy with them. None of it depends on which platform we end up on.",
+   "at": 1768294800000
+  },
+  {
+   "id": "m0021",
+   "sender": "me",
+   "text": "yes to all 3. the never opened number is ugly",
+   "at": 1768297500000
+  },
+  {
+   "id": "m0022",
+   "sender": "a_signe",
+   "text": "It is. The autumn sale brought in a lot of people who bought on impulse. I'll write the nudge so it's a genuine invite back, not a guilt trip, and I'll track how many of them open the app in the week after it goes out.",
+   "at": 1768298850000
+  },
+  {
+   "id": "m0023",
+   "sender": "a_bodhi",
+   "text": "Filming update. I want to shoot the Harrowlift demos at Pennock Studio again, they have the white wall, the rubber floor and decent light. They can take us Thursday of next week, a full day, 9 to 5. That's enough for 60 demos if I don't fuss over takes.",
+   "at": 1768300200000
+  },
+  {
+   "id": "m0024",
+   "sender": "me",
+   "text": "book it",
+   "at": 1768301550000
+  },
+  {
+   "id": "m0025",
+   "sender": "a_bodhi",
+   "text": "Booked. Liesl will shoot it, she did the kettlebell series last spring and already knows I like the side angle for hinges and the front angle for presses. I'll send her the shot list a few days ahead.",
+   "at": 1768302900000
+  },
+  {
+   "id": "m0026",
+   "sender": "a_lyra",
+   "text": "First call done: Grisholt Gear. Their focus is content. Their offer is $400 a post for feed posts or reels that feature their bands, plus a full set of bands and two of the new kettlebells sent to us for filming. They didn't commit to a number of posts yet. I said I'd come back after the other two calls.",
+   "at": 1768305600000
+  },
+  {
+   "id": "m0027",
+   "sender": "me",
+   "text": "hm ok. hear the other two first",
+   "at": 1768306950000
+  },
+  {
+   "id": "m0028",
+   "sender": "a_signe",
+   "text": "Small one: the weekly live Q&A is still Tuesdays at 8pm and attendance has slid to 31 from about 60 in the autumn. A few people told me it's too late once kids are in bed and they're too tired to sit up for it. Not urgent, but worth a look once the launch dust settles.",
+   "at": 1768308300000
+  },
+  {
+   "id": "m0029",
+   "sender": "me",
+   "text": "noted. after launch",
+   "at": 1768309650000
+  },
+  {
+   "id": "m0030",
+   "sender": "a_signe",
+   "text": "Also, the most common support message this week: the Kelvrin video player freezes on Android phones partway through a workout video. 11 messages since Friday. Closing and reopening the app fixes it for a few minutes. I've reported it to Kelvrin support, no reply yet.",
+   "at": 1768311000000
+  },
+  {
+   "id": "m0031",
+   "sender": "a_rafe",
+   "text": "That's a known Kelvrin bug according to their own forum, open since November with no fix date. One more reason to move. I'll put video playback on Android at the top of the test list for both candidates.",
+   "at": 1768313700000
+  },
+  {
+   "id": "m0032",
+   "sender": "a_signe",
+   "text": "Two cancellations this morning, both from the autumn sale group. One said she couldn't find the workouts in the app, which is honestly fair, Kelvrin's menu buries them three taps deep. I've sent her a direct link and asked her to give it one more week.",
+   "at": 1768315050000
+  },
+  {
+   "id": "m0033",
+   "sender": "a_bodhi",
+   "text": "Related but different: on my own uploads for the Harrowlift week 1 videos, the audio drifts out of sync after about two minutes on the longer demos. That's my export settings, not the platform. I'll re-export everything before any of it goes to testers.",
+   "at": 1768316400000
+  },
+  {
+   "id": "m0034",
+   "sender": "a_quill",
+   "text": "Waitlist page is up. 37 signups in the first six hours, nearly all from the club post. Conversion from the page is about 41%, which is high, but that's a warm crowd. The real test is when we push it to Instagram.",
+   "at": 1768317750000
+  },
+  {
+   "id": "m0035",
+   "sender": "a_rafe",
+   "text": "Demo calls booked with both platforms tomorrow morning. What I'm testing: Stripe customer import, Android video playback, a community feed that doesn't feel like a forum from 2009, program scheduling by week, and what the bill looks like at 400 to 500 members. I'll write it up the same day.",
+   "at": 1768319100000
+  },
+  {
+   "id": "m0036",
+   "sender": "a_lyra",
+   "text": "Pelvane call is tomorrow afternoon, Marrowind on Thursday. Pelvane already hinted they're less interested in feed posts and more interested in \"an event\", which I suspect means Signe's challenge if it happens.",
+   "at": 1768321800000
+  },
+  {
+   "id": "m0037",
+   "sender": "a_bodhi",
+   "text": "Week 1 draft note: I'm calling the four sessions Push, Pull, Legs and Full, so people know at a glance what's coming. Quill, if you want to give the weeks names, the sessions themselves should stay plain.",
+   "at": 1768323150000
+  },
+  {
+   "id": "m0038",
+   "sender": "a_quill",
+   "text": "Agreed, plain session names. I'd name the blocks instead: Groundwork, Build and Proof, with the weeks just numbered inside them. Draft of the block intros by Friday.",
+   "at": 1768324500000
+  },
+  {
+   "id": "m0039",
+   "sender": "a_signe",
+   "text": "Ha, good timing. Challenge pitch comes tomorrow morning. I want the rules sketched properly before I send it, because last year we changed the scoring halfway through and people were annoyed.",
+   "at": 1768325850000
+  },
+  {
+   "id": "m0040",
+   "sender": "a_rafe",
+   "text": "Platform comparison, after both demos this morning.\n\n1. Plyvant\n- Price: $79 a month base plus $1.10 per active member per month. At our 412 that's about $532 a month\n- Imports Stripe customers with their saved cards, so members don't retype anything. This is the big one\n- Community feed built in, threads and photo posts, looks modern\n- Android video: played a 40 minute follow-along on a cheap test phone with no freezing\n- Program builder is fine, a little clunky for week by week scheduling\n\n2. Cadrevo\n- Price: $249 a month flat, plus $40 a month for their community add-on, so $289\n- No card import. Every member would have to re-enter payment details through a link\n- Program builder is the best I've seen, drag and drop by week\n- Community add-on is basic, closer to a comment section\n- 2 GB file limit per video, a handful of Bodhi's long follow-alongs would need splitting\n\n3. My read\nOn cost alone Cadrevo wins by roughly $240 a month, and the gap grows as we grow. On migration Plyvant wins clearly. When businesses make members re-enter cards, my rough expectation from what I've read is that 8 to 12% never do.\n\nMy recommendation is Cadrevo, with a proper re-entry campaign and a small thank-you for anyone who updates in the first week. The program builder alone would save Bodhi hours a month. But it's your call, and the card question is the real risk.",
+   "at": 1768381200000
+  },
+  {
+   "id": "m0041",
+   "sender": "a_signe",
+   "text": "I'd push back on Cadrevo. The club is the reason people stay, and their community add-on is a comment box. If we lose 10% of 412 on card re-entry, that's about 40 people at $29, which is more than the $240 we'd save. And I'm the one who'd be chasing those 40 people.",
+   "at": 1768384042105
+  },
+  {
+   "id": "m0042",
+   "sender": "a_rafe",
+   "text": "Fair point on the math, I was comparing the steady state and not the switch month. I still think the gap matters at 800 members. But I'm not going to pretend the card risk is small.",
+   "at": 1768385463158
+  },
+  {
+   "id": "m0043",
+   "sender": "me",
+   "text": "let me read it properly tonight",
+   "at": 1768386884211
+  },
+  {
+   "id": "m0044",
+   "sender": "a_quill",
+   "text": "Timeline check for the switch: Kelvrin renews March 1, so we have roughly six weeks to get everyone across without paying for another cycle. I'll pace the member emails around that so nobody gets three in one week.",
+   "at": 1768388305263
+  },
+  {
+   "id": "m0045",
+   "sender": "a_signe",
+   "text": "Challenge pitch. Name: Cinderstep. 21 days, starting Monday January 26. Every day you log steps, three times a week you do a short Cinderstep workout from Bodhi, and you post one photo or note in the challenge thread. Points for each, team totals on a leaderboard, prizes for the top team and the top individual. Teams get assigned by me so friends don't stack one team. Team size I'd set once we see how many sign up. Free to enter for members, the point is to get the quiet ones moving again.",
+   "at": 1768389726316
+  },
+  {
+   "id": "m0046",
+   "sender": "a_quill",
+   "text": "I'd sketched names too, \"Spark 21\" and \"Firstlight Weeks\", but Cinderstep is better than both, it sounds like something you earn. I'll do the announcement post once the rules are final.",
+   "at": 1768392568421
+  },
+  {
+   "id": "m0047",
+   "sender": "me",
+   "text": "cinderstep. love it. go",
+   "at": 1768393989474
+  },
+  {
+   "id": "m0048",
+   "sender": "a_bodhi",
+   "text": "For the Cinderstep workouts I'd do three 20 minute sessions a week, bodyweight plus whatever someone has at home. Nothing that needs the Harrowlift kit, otherwise it turns into a sales pitch and the people who need it most will feel left out.",
+   "at": 1768395410526
+  },
+  {
+   "id": "m0049",
+   "sender": "a_signe",
+   "text": "On Cinderstep prizes, I'd like ideas before I commit to anything. Last year's prize was a t-shirt and nobody cared. Something that keeps people in the club afterwards would be smarter than merch.",
+   "at": 1768396831579
+  },
+  {
+   "id": "m0050",
+   "sender": "a_quill",
+   "text": "Pricing idea for Harrowlift: an early bird at $147 for the first 72 hours after launch, then full price. It gives the club a reason to buy on day one and gives me a hard deadline to write the emails toward.",
+   "at": 1768398252632
+  },
+  {
+   "id": "m0051",
+   "sender": "me",
+   "text": "yes do the early bird",
+   "at": 1768401094737
+  },
+  {
+   "id": "m0052",
+   "sender": "a_lyra",
+   "text": "Pelvane call done. As suspected, they want an event, not posts. They'd like to sponsor the challenge, with their name on it and a sample in the hands of anyone who finishes. They're sending numbers next week. I told them the challenge name and dates aren't public yet.",
+   "at": 1768402515789
+  },
+  {
+   "id": "m0053",
+   "sender": "a_signe",
+   "text": "Refund question on the 1:1 side. Delphy, one of the private clients, wants her January month refunded because she's travelling for three weeks and won't train. She paid at the start of the month. Who decides these? Up to now it's been whoever saw the email first, which isn't great.",
+   "at": 1768403936842
+  },
+  {
+   "id": "m0054",
+   "sender": "me",
+   "text": "thinking. tmrw",
+   "at": 1768405357895
+  },
+  {
+   "id": "m0055",
+   "sender": "a_rafe",
+   "text": "One extra note from the Plyvant demo: they can run the member import for us, but they schedule it with their import team, it isn't a button we press ourselves. I'll ask about their lead time if we go that way.",
+   "at": 1768406778947
+  },
+  {
+   "id": "m0056",
+   "sender": "a_lyra",
+   "text": "For the challenge, if Pelvane comes in I'd want their name to sit next to Cinderstep, not on top of it. Signe built it, it should feel like the club's thing with a sponsor, not an ad with a club attached.",
+   "at": 1768409621053
+  },
+  {
+   "id": "m0057",
+   "sender": "a_bodhi",
+   "text": "Week 1 sessions are written. Signe, for the beta: I want people who've trained at least three months, own adjustable weights, and will actually tell me when something hurts. Could you pull a list from the club?",
+   "at": 1768411042105
+  },
+  {
+   "id": "m0058",
+   "sender": "a_signe",
+   "text": "Yes. I'll pull people who post in form checks regularly and have been members since at least summer. I'll send you names tomorrow, and you pick who's in.",
+   "at": 1768412463158
+  },
+  {
+   "id": "m0059",
+   "sender": "me",
+   "text": "read rafes writeup twice. going with plyvant. the card import wins it, im not asking 400 people to retype their cards",
+   "at": 1768467600000
+  },
+  {
+   "id": "m0060",
+   "sender": "a_rafe",
+   "text": "Understood, Plyvant it is. I'll take their Growth plan today and set up a workspace so Bodhi can start uploading. For the record I still like Cadrevo's builder, but the card import is the bigger risk and I agree it decides it.",
+   "at": 1768470171429
+  },
+  {
+   "id": "m0061",
+   "sender": "a_signe",
+   "text": "Thank you. I'll start a list of what members will ask when they get moved, so the help post is written before the questions come in instead of after.",
+   "at": 1768471457143
+  },
+  {
+   "id": "m0062",
+   "sender": "a_rafe",
+   "text": "Small correction to Quill's timeline from yesterday: Kelvrin renews February 14, not March 1. It's on the last invoice. March 1 is when their new price list kicks in, which is probably where that date came from. So we have about a month, not six weeks.",
+   "at": 1768472742857
+  },
+  {
+   "id": "m0063",
+   "sender": "a_quill",
+   "text": "Thanks Rafe, my mistake, I was reading their price email instead of the invoice. I'll tighten the email spacing to fit.",
+   "at": 1768474028571
+  },
+  {
+   "id": "m0064",
+   "sender": "a_rafe",
+   "text": "Proposed cutover: Sunday February 1. Plyvant's team runs the import overnight Saturday, members get their login email Sunday morning, and Kelvrin stays read-only until it lapses. Plyvant asked for at least a week's notice to slot us in, so I'll request it today if nobody objects.",
+   "at": 1768475314286
+  },
+  {
+   "id": "m0065",
+   "sender": "a_rafe",
+   "text": "One choice for you on the import. Plyvant can bring across past payment history, so receipts and refunds still work for old charges and members can see what they paid. How many months back do you want brought over?",
+   "at": 1768477885714
+  },
+  {
+   "id": "m0066",
+   "sender": "me",
+   "text": "12 is plenty",
+   "at": 1768479171429
+  },
+  {
+   "id": "m0067",
+   "sender": "a_rafe",
+   "text": "Done, I've put it on the import request. Anything older stays downloadable from Kelvrin as a CSV until the account closes, and I'll keep a copy in the books folder too.",
+   "at": 1768480457143
+  },
+  {
+   "id": "m0068",
+   "sender": "a_signe",
+   "text": "For the member FAQ about the move, my starting list: do I pay again, does my progress come across, where are my old programs, what happens to my posts, and can I still use Kelvrin for a while. Rafe, I'll need you to check my answers before anything goes public.",
+   "at": 1768481742857
+  },
+  {
+   "id": "m0069",
+   "sender": "a_rafe",
+   "text": "Happy to. Short answers: no, yes for program progress, every program comes across, only the threads you pick come across, and Kelvrin goes read-only for a while so people can look but not post.",
+   "at": 1768483028571
+  },
+  {
+   "id": "m0070",
+   "sender": "me",
+   "text": "quill you write the emails telling everyone how to get into the new app. plain and short, no hype",
+   "at": 1768485600000
+  },
+  {
+   "id": "m0071",
+   "sender": "a_quill",
+   "text": "On it. A heads-up a week before, one on the day with the login link, and a nudge for anyone who hasn't logged in after three days. Plain, short, and the first line tells them their payment carries over so nobody panics.",
+   "at": 1768486885714
+  },
+  {
+   "id": "m0072",
+   "sender": "a_lyra",
+   "text": "Marrowind call done. Good people, and they move fast. Full terms in my roundup tomorrow once I have their offer in writing, but the headline is a short paid deal with a discount code for members, not a one-off post.",
+   "at": 1768488171429
+  },
+  {
+   "id": "m0073",
+   "sender": "a_bodhi",
+   "text": "Beta logistics: testers get weeks 1 and 2 as PDFs plus my phone videos, since the proper demos won't exist until after filming. Two weeks is enough to see whether the session lengths and the jumps in load are right.",
+   "at": 1768489457143
+  },
+  {
+   "id": "m0074",
+   "sender": "a_signe",
+   "text": "Sent Bodhi 34 names for the beta, everyone who posts in form checks at least twice a month and has been with us since the summer. Bodhi picks who's in.",
+   "at": 1768490742857
+  },
+  {
+   "id": "m0075",
+   "sender": "a_bodhi",
+   "text": "Thanks Signe, good list. I've invited my picks this afternoon and told them week 1 lands Monday. I asked each of them to log every session, how long it took, and anything that hurt or felt pointless.",
+   "at": 1768493314286
+  },
+  {
+   "id": "m0076",
+   "sender": "a_quill",
+   "text": "Harrowlift launch messaging plan, first full pass. Tear it apart.\n\n1. The core promise\n- \"Eight weeks, four sessions a week, and in week 8 you find out exactly how much stronger you got\"\n- The retest week is the hero. Every email ends on it\n\n2. Sales page sections, in order\n- Who it's for (and a clear line that it's not for beginners)\n- What a week looks like, with one real session shown in full\n- The kit list, so nobody buys and then finds out they need gear\n- Your story: why you built it after the autumn plateau posts in the club\n- Price: full price $197, with the early bird for the first 72 hours shown as a countdown\n- 14-day money-back guarantee, worded plainly\n- FAQ: time per session, home or gym, can I pause, what if I miss a week\n\n3. Channels\n- Club post and a pinned thread first\n- Email list (about 3,900 people, of whom about 400 are members)\n- Instagram: three reels from the filming day, one per training block\n- Your stories during launch week\n\n4. What I need\n- Bodhi: one full week 1 session I can show on the page\n- Filming day clips by early the following week\n- Your story in your words, even voice notes\n\nI'm not writing the email sequence yet. I'd like the page settled first so the emails don't promise anything the page doesn't.",
+   "at": 1768494600000
+  },
+  {
+   "id": "m0077",
+   "sender": "me",
+   "text": "good. move the not for beginners bit higher up. top 3rd",
+   "at": 1768495885714
+  },
+  {
+   "id": "m0078",
+   "sender": "a_quill",
+   "text": "Moved it to right under the headline. It might cost a few sales, but it'll save Signe a lot of awkward refund emails later.",
+   "at": 1768497171429
+  },
+  {
+   "id": "m0079",
+   "sender": "a_signe",
+   "text": "On Delphy's refund, I've told her you'll get back to her by tomorrow. She was nice about it, she just wants an answer.",
+   "at": 1768498457143
+  },
+  {
+   "id": "m0080",
+   "sender": "a_signe",
+   "text": "1:1 check-in report for December, so we know where the private clients actually stand before the new deadline kicks in.\n\n1. The basics\n- 23 active clients, 2 joined in December, 1 finished her 6 month block and didn't renew\n- Average time from form to your written reply: 2.6 days. Some waited 5\n\n2. Check-ins\n- 71% of clients sent every check-in in December\n- 3 clients sent none at all after the first week of the month: Orrin, Kesia and Marlo. All three are still paying\n- The forms that came in late were mostly Monday and Tuesday, which is why your feedback piled up midweek\n\n3. What clients mention most\n- Sleep, by a mile. 9 of 23 mentioned it at least twice\n- Knee pain on lunges, 4 clients, all of them doing the reverse lunge variation\n- Food over the holidays, nearly everyone, no surprise\n\n4. Progress\n- 15 clients logged a lift PR during the month\n- 6 sent progress photos, which you asked for monthly\n\nMy suggestions:\n- A short personal message from you to Orrin, Kesia and Marlo, not a form reminder. People who go quiet usually feel behind, not lazy\n- Bodhi could swap reverse lunges for split squats for the four with knee pain\n- With the new deadline, I'll have the summaries to you Monday morning in one batch\n\nThat's the whole picture. I'll do the same report for January in early February so we can compare.",
+   "at": 1768554000000
+  },
+  {
+   "id": "m0081",
+   "sender": "me",
+   "text": "ill message those 3 today. bodhi do the lunge swap for the 4",
+   "at": 1768557375000
+  },
+  {
+   "id": "m0082",
+   "sender": "a_bodhi",
+   "text": "Will do. Signe, send me the four names and their current programs and I'll swap the reverse lunges for split squats with a shorter range to start. Should take me an hour.",
+   "at": 1768559062500
+  },
+  {
+   "id": "m0083",
+   "sender": "a_lyra",
+   "text": "Sponsor roundup, all three calls done. Terms first, then my take.\n\n1. Marrowind Nutrition\n- $900 a month for three months, paid monthly in advance\n- A members' discount code, 15% off a first order, plus 10% commission to us on sales through the code\n- They want two feed posts a month and the code pinned in the club\n- No exclusivity on other categories, only on protein powder\n\n2. Grisholt Gear\n- The per-post offer I mentioned on Tuesday. Still no fixed number of posts, they're checking budget with their marketing lead\n- They'll send a full band set and two kettlebells for filming and keep them in our hands afterwards\n- One condition their rep was firm on: the unboxing reel has to go up within 10 days of the kit arriving, because they time their own ads around it\n- They'd like first look at any Harrowlift demo that uses bands\n\n3. Pelvane Hydration\n- Want to sponsor the challenge, not run posts. Numbers next week\n- They'd send sample sticks for everyone who finishes\n\n4. My take\n- Marrowind is the cleanest deal and the easiest yes\n- Grisholt is good money if they commit to a number\n- Pelvane fits the challenge perfectly, if the number is real\n\nI'll start Marrowind's paperwork if you're happy with it. Nothing gets signed without your OK.",
+   "at": 1768560750000
+  },
+  {
+   "id": "m0084",
+   "sender": "me",
+   "text": "marrowind sounds right. get the paper going",
+   "at": 1768562437500
+  },
+  {
+   "id": "m0085",
+   "sender": "me",
+   "text": "and on refunds. signe you own refund decisions from now on. rafe just processes what signe approves",
+   "at": 1768564125000
+  },
+  {
+   "id": "m0086",
+   "sender": "me",
+   "text": "for 1:1 the rule stays what its always been. pro-rated refund in the first 30 days, nothing after that. delphy is past it, offer her a pause instead",
+   "at": 1768567500000
+  },
+  {
+   "id": "m0087",
+   "sender": "a_signe",
+   "text": "Got it. I've offered Delphy a three week pause with her start date moved, and she's happy with that, she mostly wanted not to pay for weeks she couldn't use. I'll keep a refunds thread so every decision is written down in one place.",
+   "at": 1768569187500
+  },
+  {
+   "id": "m0088",
+   "sender": "a_rafe",
+   "text": "Understood. I'll only process refunds that have Signe's OK in that thread, and I'll note the amount and date next to each one so the books match.",
+   "at": 1768570875000
+  },
+  {
+   "id": "m0089",
+   "sender": "a_bodhi",
+   "text": "Kit list update for Harrowlift. I'm adding a flat bench. The press days and the step-ups in weeks 4 to 7 really need one, and doing them off the floor makes the progression fall apart. If someone doesn't own one, a sturdy box or a solid coffee table works for step-ups, but I'm not putting presses on furniture in the official program.",
+   "at": 1768572562500
+  },
+  {
+   "id": "m0090",
+   "sender": "a_quill",
+   "text": "Noted, the kit list on the page now has the bench with a short line on why. I'll keep the list in one box so it's easy to scan on a phone.",
+   "at": 1768574250000
+  },
+  {
+   "id": "m0091",
+   "sender": "a_signe",
+   "text": "Delphy replied to the pause offer with a thumbs up and a photo of a hotel gym, so she might train anyway. I've told her the pause stands either way and her billing date simply moves.",
+   "at": 1768577625000
+  },
+  {
+   "id": "m0092",
+   "sender": "a_rafe",
+   "text": "Plyvant workspace is set up. I ran a test import of 25 members from a Kelvrin export and the cards came across clean, including two people with cards that expire next month, which is a nice touch: Plyvant emails them a week before.",
+   "at": 1768579312500
+  },
+  {
+   "id": "m0093",
+   "sender": "a_signe",
+   "text": "First weekend with the new check-in deadline. The reminder goes out tomorrow morning and I'll post the batch summary to you Monday before 9.",
+   "at": 1768581000000
+  },
+  {
+   "id": "m0094",
+   "sender": "a_lyra",
+   "text": "Asked Grisholt again for a firm post count. Their marketing lead is back Monday. I'll nudge then rather than now, they're clearly waiting on a budget sign-off.",
+   "at": 1768582687500
+  },
+  {
+   "id": "m0095",
+   "sender": "a_quill",
+   "text": "Friday wrap from me: the waitlist is at 164, the sales page is drafted down to the FAQ, and the block names are Groundwork, Build and Proof, with the retest week closing out Proof. I'll share the page link Monday.",
+   "at": 1768584375000
+  },
+  {
+   "id": "m0096",
+   "sender": "me",
+   "text": "thinking about cinderstep over the weekend. make it 28 days. 4 weeks sounds like a real thing, 3 sounds like a trial",
+   "at": 1768813200000
+  },
+  {
+   "id": "m0097",
+   "sender": "a_signe",
+   "text": "Can do. I'll rebuild the point table for 28 days and add a fourth weekly bonus. One thing I'll watch: the extra week lands right around the app switch, so I'll make sure nothing in the rules depends on Kelvrin features.",
+   "at": 1768816042105
+  },
+  {
+   "id": "m0098",
+   "sender": "a_signe",
+   "text": "Monday batch of check-ins is done: 21 of 23 in by the deadline, the two late ones were travel. Summaries are in your inbox, sorted by who needs a reply most. Kesia sent one, for the first time since early December.",
+   "at": 1768817463158
+  },
+  {
+   "id": "m0099",
+   "sender": "me",
+   "text": "kesia!! good",
+   "at": 1768818884211
+  },
+  {
+   "id": "m0100",
+   "sender": "a_bodhi",
+   "text": "Filming prep. Shot list is 64 demos in the order we'll shoot them, grouped by setup so Liesl isn't moving lights every five minutes: floor work first, then bench, then standing. Side note, the 20 beta testers all started week 1 this morning, so I'll have real session times by midweek. Grisholt's kit hasn't arrived, so any band demos will use my own bands for now and we can reshoot later if they mind.",
+   "at": 1768820305263
+  },
+  {
+   "id": "m0101",
+   "sender": "me",
+   "text": "add a mini band to the kit. its cheap and half the club already owns one",
+   "at": 1768821726316
+  },
+  {
+   "id": "m0102",
+   "sender": "a_bodhi",
+   "text": "Done. It goes into the warm-up of every lower body day and into the glute work in weeks 2 and 6. I'll film those demos with it on Thursday so the videos match the written program.",
+   "at": 1768824568421
+  },
+  {
+   "id": "m0103",
+   "sender": "a_quill",
+   "text": "Marrowind announcement for the club, draft one: \"We've teamed up with Marrowind Nutrition because their protein is what I actually drink after training. Use code OSTWICK15 for 15% off your first order.\" Plus two lines about why we picked them and one about the creatine. I'll hold it until Lyra says the paper is signed.",
+   "at": 1768825989474
+  },
+  {
+   "id": "m0104",
+   "sender": "a_lyra",
+   "text": "Marrowind's contract draft is in. It matches what they told me, three months at $900, paid monthly in advance, protein exclusivity only. I'm reading the small print tonight, mainly the clause about what happens if we post late.",
+   "at": 1768827410526
+  },
+  {
+   "id": "m0105",
+   "sender": "a_rafe",
+   "text": "Asked Plyvant to slot our import. Their scheduler hasn't confirmed a date yet, they said by midweek. Meanwhile I'm uploading Bodhi's older programs from the Kelvrin zips into the Plyvant workspace so the library is ready whatever the date.",
+   "at": 1768828831579
+  },
+  {
+   "id": "m0106",
+   "sender": "a_signe",
+   "text": "Cinderstep signups open Wednesday morning with a pinned post and a link in the app. I'm writing the rules post now. I'm also lining up two members to be team captains who are good at cheering people on without being annoying about it.",
+   "at": 1768830252632
+  },
+  {
+   "id": "m0107",
+   "sender": "a_lyra",
+   "text": "Grisholt's marketing lead is back. She says the budget is approved \"in principle\" and she'll confirm the number of posts this week. I'll believe it when it's in an email.",
+   "at": 1768833094737
+  },
+  {
+   "id": "m0108",
+   "sender": "a_rafe",
+   "text": "Plyvant library progress: 6 of the 9 older programs are uploaded and checked. The two long follow-alongs that would have been too big for Cadrevo went straight in, so that problem went away with the choice.",
+   "at": 1768834515789
+  },
+  {
+   "id": "m0109",
+   "sender": "a_quill",
+   "text": "Instagram push for the waitlist ran over the weekend: two reels and three stories. We're at 212 on the Harrowlift waitlist now, 61 of them not in the club, which is the number I care about most.",
+   "at": 1768835936842
+  },
+  {
+   "id": "m0110",
+   "sender": "me",
+   "text": "good. more of that",
+   "at": 1768837357895
+  },
+  {
+   "id": "m0111",
+   "sender": "a_signe",
+   "text": "Nudge email results from last week: of the December no-shows, 14 have opened the app since it went out and 5 posted in the welcome thread. 3 replied to the email directly, one to say she'd been in hospital. I sent her a kind note and paused her billing for a month, which Rafe has done.",
+   "at": 1768838778947
+  },
+  {
+   "id": "m0112",
+   "sender": "a_rafe",
+   "text": "Confirmed, her billing is paused until February 19. That's on Kelvrin for now; I'll make sure the pause comes across in the import so she doesn't get charged on Plyvant by accident.",
+   "at": 1768841621053
+  },
+  {
+   "id": "m0113",
+   "sender": "a_bodhi",
+   "text": "Cinderstep workouts are written: three 20 minute sessions a week, bodyweight only, each with an easier and a harder version. Signe, they're in the shared folder for the rules post. I kept squats and push-ups in every one so people can see progress over the weeks.",
+   "at": 1768843042105
+  },
+  {
+   "id": "m0114",
+   "sender": "a_quill",
+   "text": "Cinderstep announcement draft is ready for whenever Signe's rules are final. It's short: one line on what it is, how teams work and a sign up button. I'm keeping prizes vague until they're decided.",
+   "at": 1768844463158
+  },
+  {
+   "id": "m0115",
+   "sender": "me",
+   "text": "beta people are saying harrowlift feels like way more than 197. lets go 227",
+   "at": 1768899600000
+  },
+  {
+   "id": "m0116",
+   "sender": "a_quill",
+   "text": "Updating the page and my drafts. The early bird stays as agreed, so the gap between early bird and full price gets bigger, which actually helps the countdown.",
+   "at": 1768902975000
+  },
+  {
+   "id": "m0117",
+   "sender": "a_quill",
+   "text": "Related question: should we cap the number of launch spots? I'd cap at 150. A real limit gives people a reason to buy and gives us a clean \"sold out\" moment for Instagram.",
+   "at": 1768904662500
+  },
+  {
+   "id": "m0118",
+   "sender": "a_bodhi",
+   "text": "If we cap, I'd say 100. I promised a form check on video for every buyer in the first two weeks, and at 150 that's most of my February gone. A smaller first round also gives cleaner feedback for round two.",
+   "at": 1768906350000
+  },
+  {
+   "id": "m0119",
+   "sender": "me",
+   "text": "hmm both fair. let me sit on it",
+   "at": 1768908037500
+  },
+  {
+   "id": "m0120",
+   "sender": "a_lyra",
+   "text": "Before Marrowind signs: I'd like to push them to 25% off for our members. They have room, their margins are fine, and a bigger number makes the code more likely to get used, which is where our commission comes from.",
+   "at": 1768909725000
+  },
+  {
+   "id": "m0121",
+   "sender": "me",
+   "text": "no. 15 is fine. dont haggle on the discount, haggle on the fee if anything",
+   "at": 1768913100000
+  },
+  {
+   "id": "m0122",
+   "sender": "a_lyra",
+   "text": "Fair. I tried the fee instead: asked for $1,000 a month. They held at $900 but threw in a box of product for the filming day and a creatine sample for every Harrowlift buyer who asks. I'll take that, it's a better deal than the extra $100.",
+   "at": 1768914787500
+  },
+  {
+   "id": "m0123",
+   "sender": "a_rafe",
+   "text": "Migration plan, as it stands today.\n\n1. Before the cutover\n- Library: all older programs uploaded to Plyvant by Friday, Harrowlift goes up after the filming edit\n- Community: Signe picks which Kelvrin threads come across. Plyvant can import posts, but old threads look odd, so I'd bring only the form check guide, the welcome thread and the recipes\n- Billing: renewal dates come across exactly as they are, so nobody is charged twice or skipped\n- Pauses: 3 members have paused billing. I'll check each by hand after the import\n\n2. Cutover weekend\n- Target is Sunday February 1, still waiting on Plyvant's scheduler to confirm\n- Saturday 6pm Kelvrin goes read-only, Plyvant imports overnight\n- Sunday morning: login emails go out, help post goes live, Signe and I are online all day\n\n3. After\n- Kelvrin stays read-only until it lapses, then I download the final exports and close it\n- I compare member counts and billing totals on both sides the Monday after\n\n4. Risks\n- Members who signed up with Apple's hide-my-email address: 17 of them. Plyvant matches by email, so they'll get their login at the relay address, which usually works but sometimes lands in spam\n- Annual members whose renewal falls in the cutover week: 4. I'll handle those by hand\n\nAnything you'd change, tell me this week.",
+   "at": 1768916475000
+  },
+  {
+   "id": "m0124",
+   "sender": "a_signe",
+   "text": "For the help post I'll have a short version (three steps, screenshots) and a longer FAQ. The question I expect most is \"do I need to pay again\", so it goes first in both.",
+   "at": 1768918162500
+  },
+  {
+   "id": "m0125",
+   "sender": "a_lyra",
+   "text": "Marrowind wants to see the Harrowlift week 1 recovery notes before their launch week post, so their product claim lines up with what Bodhi actually recommends. Bodhi, could you share that page with me?",
+   "at": 1768919850000
+  },
+  {
+   "id": "m0126",
+   "sender": "a_bodhi",
+   "text": "Shared. The recovery note is simple: a meal with some protein within a couple of hours of training, nothing more specific. If they want to say their shake counts, that's fine, but I'm not rewriting the note around a product.",
+   "at": 1768923225000
+  },
+  {
+   "id": "m0127",
+   "sender": "a_bodhi",
+   "text": "Beta day 2 feedback: session 2 is running 58 minutes for most testers, which is too long for a program I'm calling 45 minutes. I'll cut one accessory and shorten the rest periods on the last two exercises. Nobody has reported pain yet, which is good.",
+   "at": 1768924912500
+  },
+  {
+   "id": "m0128",
+   "sender": "a_quill",
+   "text": "Page is live with the new full price. I also added a \"what if I miss a week\" answer in the FAQ, since three waitlist people asked it in replies to the Instagram story.",
+   "at": 1768926600000
+  },
+  {
+   "id": "m0129",
+   "sender": "a_signe",
+   "text": "The new check-in deadline is working. Your replies went out by Monday afternoon instead of trickling into Wednesday, and two clients said they like knowing exactly when to send it.",
+   "at": 1768928287500
+  },
+  {
+   "id": "m0130",
+   "sender": "a_lyra",
+   "text": "Grisholt still hasn't sent the post count. I've stopped chasing until Thursday, otherwise we look more eager than they are.",
+   "at": 1768929975000
+  },
+  {
+   "id": "m0131",
+   "sender": "a_bodhi",
+   "text": "About Cinderstep at 28 days. Daily steps plus three workouts a week with no planned rest week is a lot for the people we're actually trying to reach. In last year's challenge, the drop-off started in week 3. A fourth week mostly adds more people who quit and feel bad about it.",
+   "at": 1768986000000
+  },
+  {
+   "id": "m0132",
+   "sender": "a_signe",
+   "text": "I'd back Bodhi. Last year we lost 40% of participants in week 3. I'd rather 200 people finish something short than 120 finish something long. The quiet members are the point, and they're the first to drop.",
+   "at": 1768988842105
+  },
+  {
+   "id": "m0133",
+   "sender": "me",
+   "text": "ok fine. back to 21. you two win",
+   "at": 1768990263158
+  },
+  {
+   "id": "m0134",
+   "sender": "a_signe",
+   "text": "Restored the original point table, nothing else in the rules changes. The rules post goes up tomorrow morning when signups open, so no one outside this chat ever saw the longer version.",
+   "at": 1768991684211
+  },
+  {
+   "id": "m0135",
+   "sender": "a_lyra",
+   "text": "Quill, one fix on the Marrowind post: the code they set up is OSTWICKFIT, not OSTWICK15. Their store system won't take codes that end in numbers. The discount itself is the same.",
+   "at": 1768993105263
+  },
+  {
+   "id": "m0136",
+   "sender": "a_quill",
+   "text": "Thanks, fixed in the draft, and I've double-checked the code on their store so it doesn't fail on day one.",
+   "at": 1768994526316
+  },
+  {
+   "id": "m0137",
+   "sender": "me",
+   "text": "bodhi your call where the easy week goes in harrowlift. youre closer to the beta data than i am",
+   "at": 1768997368421
+  },
+  {
+   "id": "m0138",
+   "sender": "a_bodhi",
+   "text": "Week 5 then. The first heavy block ends in week 4, and the beta data says that's where sleep and joints start complaining. Putting the easy week right after it means people come into weeks 6 and 7 fresh, which is where the program earns its retest numbers.",
+   "at": 1768998789474
+  },
+  {
+   "id": "m0139",
+   "sender": "a_signe",
+   "text": "That makes sense from the club side too, people are most likely to quit in the week after their first hard week.",
+   "at": 1769000210526
+  },
+  {
+   "id": "m0140",
+   "sender": "a_quill",
+   "text": "With the easy week placed, I'll redo the block layout on the sales page so the week by week table matches the program. Groundwork, Build and Proof stay as names, only the week ranges shift.",
+   "at": 1769001631579
+  },
+  {
+   "id": "m0141",
+   "sender": "a_rafe",
+   "text": "Plyvant's scheduler finally answered. Their import team is fully booked the weekend of the 31st. The next free slot is the following weekend, Saturday night into Sunday, or we wait two more weeks after that.",
+   "at": 1769003052632
+  },
+  {
+   "id": "m0142",
+   "sender": "me",
+   "text": "the 8th then. dont wait 2 more weeks",
+   "at": 1769005894737
+  },
+  {
+   "id": "m0143",
+   "sender": "a_rafe",
+   "text": "Booked, they've confirmed in writing. I'm moving every date in my plan by a week, including when Kelvrin goes read-only and when the login emails go out.",
+   "at": 1769007315789
+  },
+  {
+   "id": "m0144",
+   "sender": "a_quill",
+   "text": "I'll shift the switch email schedule to match, same spacing, one week later.",
+   "at": 1769008736842
+  },
+  {
+   "id": "m0145",
+   "sender": "a_signe",
+   "text": "Cinderstep signups opened this morning: 88 in the first four hours. Way ahead of last year. Two captains confirmed. I'll start making teams once we're past 150.",
+   "at": 1769010157895
+  },
+  {
+   "id": "m0146",
+   "sender": "a_rafe",
+   "text": "Plyvant library is complete: all 9 older programs uploaded and checked on Android. Bodhi, the Harrowlift folder is empty and waiting for Liesl's edits.",
+   "at": 1769011578947
+  },
+  {
+   "id": "m0147",
+   "sender": "a_rafe",
+   "text": "Plyvant import file note: they want one CSV with name, email, plan, renewal date, pause status and the Stripe customer ID, in that order. Kelvrin's export gives everything except the Stripe ID, which I'm pulling from Stripe directly and matching by email. Tedious, but I'd rather do it now than on the night.",
+   "at": 1769014421053
+  },
+  {
+   "id": "m0148",
+   "sender": "a_lyra",
+   "text": "Pelvane promised their number by tomorrow. They asked how many people signed up for the challenge so far, I gave them today's count. Good leverage.",
+   "at": 1769015842105
+  },
+  {
+   "id": "m0149",
+   "sender": "a_bodhi",
+   "text": "Ready for tomorrow. Bench, dumbbells, the small loops, my own long bands, chalk, two outfits so the videos don't all look like one day. I'll be at Pennock at 8:30 to set up.",
+   "at": 1769017263158
+  },
+  {
+   "id": "m0150",
+   "sender": "a_rafe",
+   "text": "Thought overnight about dates. With members moving apps that weekend, launching Harrowlift the very next morning is asking for trouble: half the club will be resetting passwords, the help inbox will be full, and the people we most want to buy on day one will be stuck on a login screen. I'd push the launch back a week.",
+   "at": 1769072400000
+  },
+  {
+   "id": "m0151",
+   "sender": "a_quill",
+   "text": "I'd been worried about the same thing from the email side. Launch emails and switch emails in the same 48 hours would bury each other, and nobody reads the fourth email from the same sender in two days.",
+   "at": 1769075242105
+  },
+  {
+   "id": "m0152",
+   "sender": "me",
+   "text": "ok. harrowlift launch moves to monday feb 16. dont tell the waitlist a date yet, just say february",
+   "at": 1769076663158
+  },
+  {
+   "id": "m0153",
+   "sender": "a_quill",
+   "text": "Understood. I'll keep \"February\" on the page and in the waitlist emails until we're a week out, then put the date everywhere at once.",
+   "at": 1769078084211
+  },
+  {
+   "id": "m0154",
+   "sender": "a_bodhi",
+   "text": "At Pennock, Liesl is setting up lights. First demo goes at 9:10. I'll post a photo of the setup for Quill's stories later, the white wall looks great with the new rubber floor they put in.",
+   "at": 1769079505263
+  },
+  {
+   "id": "m0155",
+   "sender": "a_signe",
+   "text": "While Bodhi films: I've drafted the Cinderstep FAQ. Biggest question from early signups is whether walking on a treadmill counts. I've said yes, steps are steps, and a treadmill screenshot is fine.",
+   "at": 1769080926316
+  },
+  {
+   "id": "m0156",
+   "sender": "a_lyra",
+   "text": "Pelvane's number is in: $750 flat to be title sponsor of Cinderstep, plus sample packs of their electrolyte sticks for everyone who finishes. Their logo on the rules post and the leaderboard, a mention in your stories at the start and the end. No posts after the challenge, no exclusivity. I think it's fair for one event.",
+   "at": 1769083768421
+  },
+  {
+   "id": "m0157",
+   "sender": "me",
+   "text": "yes. pelvane in",
+   "at": 1769085189474
+  },
+  {
+   "id": "m0158",
+   "sender": "a_quill",
+   "text": "I'll put together a one-page media kit for Pelvane: club size, engagement, what last year's challenge looked like, and where their logo goes. I'll have it to Anouk at Pelvane by Monday so they can sign off on placement before the rules post goes up.",
+   "at": 1769086610526
+  },
+  {
+   "id": "m0159",
+   "sender": "a_lyra",
+   "text": "Thank you Quill, that frees me up for the Grisholt chase. Anouk is lovely but she likes things in writing, so a proper one-pager will go down well.",
+   "at": 1769088031579
+  },
+  {
+   "id": "m0160",
+   "sender": "a_rafe",
+   "text": "Also worth knowing: Plyvant's per-member charge only counts members who log in during the month, so people who never open the app cost us only the base fee. Small upside of their pricing for the quiet group.",
+   "at": 1769089452632
+  },
+  {
+   "id": "m0161",
+   "sender": "a_signe",
+   "text": "Timing worry on Cinderstep. The current start date lands in the same week the switch emails start going out, and the second week of the challenge would sit right on top of the move itself. People will be logging steps in one app while being told to download another. I'm worried we confuse the exact people we're trying to re-engage.",
+   "at": 1769092294737
+  },
+  {
+   "id": "m0162",
+   "sender": "me",
+   "text": "push it a week then",
+   "at": 1769093715789
+  },
+  {
+   "id": "m0163",
+   "sender": "a_signe",
+   "text": "Done, Monday the 2nd. Pinned post, signup form and the captain notes are updated, and I've messaged the 41 people who signed up since yesterday so nobody plans around the old date.",
+   "at": 1769095136842
+  },
+  {
+   "id": "m0164",
+   "sender": "a_rafe",
+   "text": "One practical problem: the challenge now runs straight across the move, so the leaderboard can't live inside either app. Kelvrin's goes away and Plyvant's won't have the first week's data. I'd keep it in a shared spreadsheet and post a screenshot daily.",
+   "at": 1769096557895
+  },
+  {
+   "id": "m0165",
+   "sender": "a_bodhi",
+   "text": "Filming day report.\n\n1. What we got\n- 61 of the 64 demos on the shot list, all in two angles, side and front\n- The three we skipped are band demos: the banded pull-apart, banded face pull and band-resisted push-up. I want those on Grisholt's bands if they're sponsoring, so I'll shoot them at home against the garage wall on my phone. Liesl says that will cut in fine as long as I match the light\n- No second studio day needed. Everything else is in the can\n\n2. Quality\n- Audio is clean this time. I used the new export settings and checked the sync on the long demos before we left\n- Two outfits, as planned, so the program doesn't look like one long day\n- Liesl also shot about 20 minutes of b-roll for Quill: chalk, close-ups of hands on handles, me setting up the bench\n\n3. Timing\n- Liesl delivers the edited clips by Wednesday\n- I'll upload them into Plyvant as they come in, week by week, so the program is built and checked before the import weekend\n- The beta testers get the new videos for week 2 instead of my phone versions\n\n4. One thing I'd change next time\n- We lost 40 minutes on the bench setups because the studio's bench wobbled. I'll bring my own bench next time\n\nThank you all for keeping the chat quiet today, it helped.",
+   "at": 1769097978947
+  },
+  {
+   "id": "m0166",
+   "sender": "me",
+   "text": "amazing. thank liesl for me",
+   "at": 1769100821053
+  },
+  {
+   "id": "m0167",
+   "sender": "a_signe",
+   "text": "Cinderstep signup count end of day: 236. I'll build the teams over the weekend and send the team lists Monday so people have a week to say hello before day one.",
+   "at": 1769102242105
+  },
+  {
+   "id": "m0168",
+   "sender": "a_lyra",
+   "text": "Grisholt said they'd confirm tomorrow. Third \"tomorrow\" so far, but this time it came from the marketing lead herself, in writing.",
+   "at": 1769103663158
+  },
+  {
+   "id": "m0169",
+   "sender": "a_signe",
+   "text": "Cinderstep rules, final. Posting this to the club once you and Pelvane have seen it.\n\n1. Teams\n- 236 signed up so far, I'm putting people into teams of six\n- I mix new members, regulars and a captain on each team, and I keep friends apart unless they asked to be together\n- Teams get a private thread for the whole challenge\n\n2. Points\n- Steps: 1 point for every 2,000 steps, up to 5 points a day\n- Cinderstep workout: 5 points, three a week count\n- Daily check-in post in the team thread: 2 points\n- Team score is the average per person, so a team that loses someone isn't punished twice\n\n3. Daily rhythm\n- The day's prompt goes up at 6am\n- Points close at midnight, no backfilling after that\n- Leaderboard updates once a day around noon\n\n4. Prizes\n- Winning team: you decide\n- Top individual: also yours to decide\n- Every finisher gets the Pelvane sample pack\n\n5. Rules on honesty\n- Step screenshots only for the top 10 individuals at the end. Everyone else is on trust\n\nWhat I need from you: the two prizes, and a yes on the rules.",
+   "at": 1769158800000
+  },
+  {
+   "id": "m0170",
+   "sender": "me",
+   "text": "rules yes. prize: everyone on the winning team gets two months free. top individual gets a grisholt kettlebell if lyra can get one out of them",
+   "at": 1769162175000
+  },
+  {
+   "id": "m0171",
+   "sender": "a_lyra",
+   "text": "I'll ask Grisholt for one extra kettlebell as a prize. It's good for them too, it's a photo of a happy winner holding their product.",
+   "at": 1769163862500
+  },
+  {
+   "id": "m0172",
+   "sender": "me",
+   "text": "rafe you run the leaderboard. signe has enough on",
+   "at": 1769165550000
+  },
+  {
+   "id": "m0173",
+   "sender": "a_rafe",
+   "text": "Will do. Shared spreadsheet, members submit through a short form, I check the totals and post the screenshot at noon. I'll build it this weekend and test it with the captains on Sunday.",
+   "at": 1769167237500
+  },
+  {
+   "id": "m0174",
+   "sender": "a_signe",
+   "text": "Captains are briefed. I've asked them to post once a day in their team thread and to message me if anyone goes quiet for two days, rather than nagging people themselves.",
+   "at": 1769168925000
+  },
+  {
+   "id": "m0175",
+   "sender": "a_lyra",
+   "text": "Grisholt finally confirmed in writing: three posts between now and the end of March, the first one being the unboxing reel. The kit ships Monday. And yes to the extra kettlebell for the Cinderstep prize, they loved that idea.",
+   "at": 1769172300000
+  },
+  {
+   "id": "m0176",
+   "sender": "me",
+   "text": "finally. good",
+   "at": 1769173987500
+  },
+  {
+   "id": "m0177",
+   "sender": "me",
+   "text": "quill youre drowning in launch stuff. rafe take over the switch emails from quill, you know the steps better anyway",
+   "at": 1769175675000
+  },
+  {
+   "id": "m0178",
+   "sender": "a_rafe",
+   "text": "Taking them. Quill, send me what you've drafted and I'll fit them to the plan. I'll keep your tone and just make the steps exact, links and dates.",
+   "at": 1769177362500
+  },
+  {
+   "id": "m0179",
+   "sender": "a_quill",
+   "text": "Sent: the heads-up draft and half of the day-of email. The nudge isn't started. Honestly, thank you, I was going to be writing those at midnight.",
+   "at": 1769179050000
+  },
+  {
+   "id": "m0180",
+   "sender": "a_bodhi",
+   "text": "The easy week is written: same exercises as week 4, about 60% of the sets, and one mobility session in place of the fourth day. I also swapped the lunge pattern for the four 1:1 clients with knee trouble, Signe has the new sheets.",
+   "at": 1769182425000
+  },
+  {
+   "id": "m0181",
+   "sender": "a_signe",
+   "text": "Got them, sent to all four with a note from me on what changed and why. I'll ask about their knees in next week's check-ins.",
+   "at": 1769184112500
+  },
+  {
+   "id": "m0182",
+   "sender": "a_lyra",
+   "text": "Pelvane's agreement for Cinderstep came through. It's two pages and matches what they said on the call. I'll send it over for your OK once Quill's media kit is with Anouk.",
+   "at": 1769185800000
+  },
+  {
+   "id": "m0183",
+   "sender": "a_rafe",
+   "text": "Kelvrin read-only now starts a week later than in my first plan. I've told Kelvrin support so they don't think it's a cancellation and try to win us back on the phone.",
+   "at": 1769187487500
+  },
+  {
+   "id": "m0184",
+   "sender": "a_quill",
+   "text": "For the weekend I'm drafting the Harrowlift email sequence, the page is settled enough now. First version Monday.",
+   "at": 1769189175000
+  },
+  {
+   "id": "m0185",
+   "sender": "me",
+   "text": "move the live q&a to wednesdays 6:30. people have kids. start this week",
+   "at": 1769418000000
+  },
+  {
+   "id": "m0186",
+   "sender": "a_signe",
+   "text": "Done. I've changed the recurring event in the app, updated the pinned schedule post, and the reminder will go out on the morning of each one. I'll count attendance for the first three so we know if it actually helped.",
+   "at": 1769421600000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_quill",
+   "text": "Harrowlift email sequence, first draft of the plan. Five emails across launch week:\n\n1. Launch morning: \"Harrowlift is open.\" What it is, who it's for, the retest week, early bird price and the countdown\n2. Day 2: a beta tester's story. One of Bodhi's testers wrote a lovely note about adding weight to her split squats for the first time in a year. I'd build the email around her, with her permission\n3. Day 3, the last early bird day: \"Early bird ends tonight.\" Short, the countdown, three FAQ answers\n4. Day 5: \"What a week inside Harrowlift looks like.\" One full session laid out, so people can picture doing it\n5. Day 7: last call before the welcome cohort starts, with a clear \"not for beginners\" line so we don't sell to the wrong people at the last minute\n\nSegments:\n- Club members get a slightly different first email that thanks them and mentions the beta came from the club\n- People who bought the free starter get a line connecting the two\n- Anyone who already bought gets pulled out of the sequence the moment they buy\n\nSubject lines are drafted for all five, I'll share them separately so we can argue about them one at a time.\n\nOne open question: do you want the full price shown in every email, or only after the early bird ends? I'd show it from email 1 so the early bird looks like what it is.",
+   "at": 1769423400000
+  },
+  {
+   "id": "m0188",
+   "sender": "me",
+   "text": "show it from email 1",
+   "at": 1769425200000
+  },
+  {
+   "id": "m0189",
+   "sender": "a_signe",
+   "text": "Team lists went out to all 240 Cinderstep people this morning, along with the captain names and a short \"say hello to your team\" prompt. The team threads are already busy, one team has named itself the Step Goblins.",
+   "at": 1769427000000
+  },
+  {
+   "id": "m0190",
+   "sender": "a_quill",
+   "text": "Pelvane media kit is done and sent to Anouk, as promised: one page with club size, engagement, last year's challenge numbers and the logo placements. She replied within the hour, happy with all of it.",
+   "at": 1769428800000
+  },
+  {
+   "id": "m0191",
+   "sender": "a_bodhi",
+   "text": "Liesl's edits arrived on Saturday, a few days early. Weeks 1 to 4 are uploaded, weeks 5 to 8 by Thursday. The beta testers are on the proper videos from today.",
+   "at": 1769432400000
+  },
+  {
+   "id": "m0192",
+   "sender": "a_lyra",
+   "text": "Grisholt says the kit left their warehouse this morning, tracking shows Wednesday. I'll let Bodhi know the moment it's on the doorstep so the clock on their reel starts when we expect it to.",
+   "at": 1769434200000
+  },
+  {
+   "id": "m0193",
+   "sender": "a_rafe",
+   "text": "Marrowind's first monthly payment landed this morning, $900, on time. I've set up a sponsors tab in the books so each brand's money, product and posting dates sit in one place.",
+   "at": 1769436000000
+  },
+  {
+   "id": "m0194",
+   "sender": "a_quill",
+   "text": "The Marrowind post went live in the club on Saturday. The code has been used 19 times so far, mostly on the creatine, which surprised me. Their rep says that's a good start for a first weekend.",
+   "at": 1769437800000
+  },
+  {
+   "id": "m0195",
+   "sender": "a_bodhi",
+   "text": "Beta week 2 results are in from 19 of the testers. One dropped out for a work trip, nothing to do with the program. Average session time is down to 47 minutes after the cuts. The most common note is that the tempo squats in day 3 are brutal, which is the point, so I'm keeping them and adding a line about why.",
+   "at": 1769439600000
+  },
+  {
+   "id": "m0196",
+   "sender": "a_signe",
+   "text": "Monday batch: 22 of 23 check-ins in on time. Orrin is back too, he wrote a long one about work being chaos and said your message made him laugh. Summaries are in your inbox.",
+   "at": 1769443200000
+  },
+  {
+   "id": "m0197",
+   "sender": "me",
+   "text": "love that",
+   "at": 1769445000000
+  },
+  {
+   "id": "m0198",
+   "sender": "a_rafe",
+   "text": "Switch emails: the heads-up is scheduled a week ahead of the move as planned. I rewrote the steps to match Plyvant's actual screens, with screenshots, and added a line at the top that their card and renewal date come across unchanged.",
+   "at": 1769446800000
+  },
+  {
+   "id": "m0199",
+   "sender": "a_lyra",
+   "text": "Grisholt's tracking still says Wednesday. Bodhi, the unboxing reel needs to be one of the first things you shoot once the box is open, their marketing team asked about it again this morning.",
+   "at": 1769448600000
+  },
+  {
+   "id": "m0200",
+   "sender": "me",
+   "text": "5 is too many. 3 max. people unsubscribe when they get hammered",
+   "at": 1769504400000
+  },
+  {
+   "id": "m0201",
+   "sender": "a_quill",
+   "text": "Cut to three emails: launch morning, the beta tester story the day after, and \"early bird ends tonight\" on the last early bird day. The \"what a week looks like\" content goes onto the sales page instead, and the last call becomes a short club post rather than an email.",
+   "at": 1769508257143
+  },
+  {
+   "id": "m0202",
+   "sender": "me",
+   "text": "also ill do a youtube live on launch night, 7:30 eastern. quill put it in the launch email",
+   "at": 1769510185714
+  },
+  {
+   "id": "m0203",
+   "sender": "a_quill",
+   "text": "Will do. I'll add a \"join me live tonight\" line to the launch morning email and a calendar link. Do you want questions collected beforehand, or keep it loose?",
+   "at": 1769512114286
+  },
+  {
+   "id": "m0204",
+   "sender": "me",
+   "text": "loose. people can ask in the chat",
+   "at": 1769514042857
+  },
+  {
+   "id": "m0205",
+   "sender": "me",
+   "text": "and change harrowlift refunds to 7 days. they can do week 1 and know if its for them. 14 is too long for a digital program",
+   "at": 1769515971429
+  },
+  {
+   "id": "m0206",
+   "sender": "a_signe",
+   "text": "Got it, Harrowlift only. I'll update the refund reply template for the program, and I'll make sure the wording says \"from purchase\", so nobody argues it starts when they first log in.",
+   "at": 1769519828571
+  },
+  {
+   "id": "m0207",
+   "sender": "a_quill",
+   "text": "Updated the guarantee on the sales page and the FAQ. I made it plain: \"Try week 1. If it's not for you, email us within 7 days of buying and you get your money back.\"",
+   "at": 1769521757143
+  },
+  {
+   "id": "m0208",
+   "sender": "a_rafe",
+   "text": "On Plyvant's checkout, I've set up Harrowlift as a one-time product with the early bird as a separate price that switches off automatically after 72 hours, so nobody has to be awake at midnight to change it.",
+   "at": 1769523685714
+  },
+  {
+   "id": "m0209",
+   "sender": "a_signe",
+   "text": "For the Harrowlift refunds, I'd like to see the purchase date next to each request, so I don't have to dig through emails to check whether someone is inside the window. Rafe, is that possible in Plyvant?",
+   "at": 1769525614286
+  },
+  {
+   "id": "m0210",
+   "sender": "a_rafe",
+   "text": "Yes, the order view shows the purchase date and time. I'll give you read access to orders so you can check without asking me.",
+   "at": 1769527542857
+  },
+  {
+   "id": "m0211",
+   "sender": "a_bodhi",
+   "text": "Uploading week 1 to 4 videos into Plyvant now. Liesl's edits are lovely. I'm checking each one on an Android phone before I mark it done, since that's what bit us on Kelvrin.",
+   "at": 1769531400000
+  },
+  {
+   "id": "m0212",
+   "sender": "a_lyra",
+   "text": "Small sponsor note: Marrowind asked if we'd consider a fourth month at the same rate if the code numbers hold. I said we'd look at it in March with real numbers, not now.",
+   "at": 1769533328571
+  },
+  {
+   "id": "m0213",
+   "sender": "a_signe",
+   "text": "Reminder for the new Q&A slot goes out tomorrow morning. I've also asked the three regulars who stopped coming to let me know if the new time works for them.",
+   "at": 1769535257143
+  },
+  {
+   "id": "m0214",
+   "sender": "a_rafe",
+   "text": "January books, through yesterday, so you have the picture before the switch month.\n\n1. Money in\n- Club memberships: $10,962 (monthly plus six annual renewals)\n- 1:1 coaching: $5,750 from 23 clients, one of them paused for three weeks with nothing refunded\n- Sponsors: $900 from Marrowind. Nothing from Grisholt yet, they pay each post's fee after it goes live\n- Starter program sales: $412 from the free starter's paid upgrade\n\n2. Money out\n- Kelvrin: $340, the last full month we'll pay\n- Plyvant: base fee only while we set up, the per-member part starts when members arrive\n- Pennock Studio and the filming day: invoiced, not paid yet\n- Instagram ads for the waitlist: $310\n- Refunds: two club members, $58 in total, both double charges from Kelvrin's checkout glitch on the 3rd\n\n3. Things to know\n- Kelvrin's glitch on the 3rd double-charged 6 members in total. Four noticed and were refunded by Kelvrin directly, the two above came through us. I've asked Kelvrin to confirm nobody else was hit\n- Card fees are about 3.1% of revenue on Kelvrin. Plyvant runs through our own Stripe, which should bring that under 3%\n- February will look messy on paper: two platforms for part of the month, sponsor money arriving at odd times, Harrowlift sales in the middle\n\n4. Cash\n- $18,440 in the business account this morning\n- Quarterly tax is set aside in the separate account and not in that number\n\nNothing alarming. The switch month is the one to watch.",
+   "at": 1769590800000
+  },
+  {
+   "id": "m0215",
+   "sender": "me",
+   "text": "clear. thanks rafe. the kelvrin double charge thing better not happen on plyvant",
+   "at": 1769595300000
+  },
+  {
+   "id": "m0216",
+   "sender": "a_rafe",
+   "text": "It shouldn't, because Plyvant charges through our own Stripe account and Stripe blocks duplicate charges within a short window by default. I'll still watch the first renewal day on Plyvant line by line.",
+   "at": 1769597550000
+  },
+  {
+   "id": "m0217",
+   "sender": "a_signe",
+   "text": "Cinderstep signups are at 249 this morning, a few late ones still trickling in. I'll close signups Friday at noon so I can finish the teams over the weekend.",
+   "at": 1769599800000
+  },
+  {
+   "id": "m0218",
+   "sender": "a_lyra",
+   "text": "Idea for Harrowlift buyers: a small welcome box, or at least a welcome code bundle. We could put a Marrowind sample pouch in it, they've offered product, or Pelvane's sticks if they'd do a second batch. A physical box feels special for a digital program.",
+   "at": 1769602050000
+  },
+  {
+   "id": "m0219",
+   "sender": "a_quill",
+   "text": "If we do a box, I'd lean Pelvane, the sticks are light and cheap to post and tie into the \"drink something on training days\" line in week 1. Protein samples are heavier and some people are vegan, which makes it awkward.",
+   "at": 1769604300000
+  },
+  {
+   "id": "m0220",
+   "sender": "me",
+   "text": "idk. maybe both. later, not this week",
+   "at": 1769608800000
+  },
+  {
+   "id": "m0221",
+   "sender": "a_bodhi",
+   "text": "Grisholt's kit is here: the full band set and two kettlebells, the 12 and the 16. I'll shoot the three band demos tonight against the garage wall and the unboxing reel tomorrow morning in daylight.",
+   "at": 1769611050000
+  },
+  {
+   "id": "m0222",
+   "sender": "a_rafe",
+   "text": "Pennock's invoice for the filming day arrived. I'll pay it Friday with the other suppliers and file it under Harrowlift costs so we can see what the program cost to make.",
+   "at": 1769613300000
+  },
+  {
+   "id": "m0223",
+   "sender": "a_signe",
+   "text": "First Q&A in the new slot is tonight. I've got 14 questions submitted in advance, mostly about Harrowlift and whether people need to buy anything new. I'll keep a list of what comes up for Quill's FAQ.",
+   "at": 1769615550000
+  },
+  {
+   "id": "m0224",
+   "sender": "a_lyra",
+   "text": "Pelvane signed the challenge agreement this morning. Their logo files are with Signe for the rules post and the leaderboard header.",
+   "at": 1769617800000
+  },
+  {
+   "id": "m0225",
+   "sender": "a_quill",
+   "text": "Subject lines for the three launch emails are drafted, two options each. I'll put them to a quick vote with five club regulars rather than us guessing.",
+   "at": 1769622300000
+  },
+  {
+   "id": "m0226",
+   "sender": "a_quill",
+   "text": "Price feedback, and I'm sorry to reopen this. I asked 60 people on the waitlist which they'd be likelier to buy at. At 227 a lot of them said \"I'll wait for the next round.\" The full price seems to be pushing people toward only buying during the early bird or not at all, which makes the early bird do all the work. I'd suggest coming down a little.",
+   "at": 1769677200000
+  },
+  {
+   "id": "m0227",
+   "sender": "me",
+   "text": "fine. 217. final, dont ask again",
+   "at": 1769681700000
+  },
+  {
+   "id": "m0228",
+   "sender": "a_quill",
+   "text": "Understood, final. Updating the page and the drafts tonight.",
+   "at": 1769683950000
+  },
+  {
+   "id": "m0229",
+   "sender": "a_bodhi",
+   "text": "Grisholt unboxing reel is up on Instagram as of 9am, plus the three band demos are filmed and in Plyvant. I showed the 16 kg kettlebell without making it a sales pitch, the comments are mostly people asking about the handle.",
+   "at": 1769686200000
+  },
+  {
+   "id": "m0230",
+   "sender": "a_signe",
+   "text": "Last night's Q&A in the new slot: 52 people live, against 31 the last few weeks. Several said thank you for moving it. The most asked question was whether Harrowlift works with only light dumbbells. Bodhi, can you give me a two line answer for the FAQ?",
+   "at": 1769688450000
+  },
+  {
+   "id": "m0231",
+   "sender": "a_bodhi",
+   "text": "Two lines: Harrowlift works with lighter dumbbells for the first four weeks by slowing the tempo and adding pauses. After that you'll want heavier ones, or the program stops doing its job.",
+   "at": 1769690700000
+  },
+  {
+   "id": "m0232",
+   "sender": "a_quill",
+   "text": "Got it, the light dumbbell answer goes into the FAQ word for word.",
+   "at": 1769695200000
+  },
+  {
+   "id": "m0233",
+   "sender": "a_signe",
+   "text": "Thanks Bodhi. I've added it to the saved replies for the help inbox as well.",
+   "at": 1769697450000
+  },
+  {
+   "id": "m0234",
+   "sender": "a_rafe",
+   "text": "Plyvant dry run done: I imported the whole member list into a test workspace overnight. 412 records, 412 matched to Stripe, renewal dates all correct. Two pauses came across as active, which would have charged them, so I've flagged that with Plyvant and I'll fix those two by hand on the night as well.",
+   "at": 1769699700000
+  },
+  {
+   "id": "m0235",
+   "sender": "a_lyra",
+   "text": "Grisholt's marketing lead loved the reel and has shared it to their own account. That's the first of the three done. Their payment terms are five working days from each post, so I'll keep an eye on it.",
+   "at": 1769701950000
+  },
+  {
+   "id": "m0236",
+   "sender": "me",
+   "text": "nice work bodhi",
+   "at": 1769704200000
+  },
+  {
+   "id": "m0237",
+   "sender": "a_quill",
+   "text": "Pelvane asked for a short quote from you for their own newsletter about why you picked them for the challenge. One or two sentences. I've drafted one for you to change.",
+   "at": 1769708700000
+  },
+  {
+   "id": "m0238",
+   "sender": "a_rafe",
+   "text": "Question for you on Kelvrin. After the move, do you want to keep the Kelvrin account open for one more month as a backup, in case something goes wrong with the import? It would cost one more month at $340. The alternative is to let it lapse on the renewal date and rely on the exports.",
+   "at": 1769763600000
+  },
+  {
+   "id": "m0239",
+   "sender": "a_signe",
+   "text": "I'd keep it, for the stragglers. There are always a few people who log into the old app for weeks, and if it's gone they email us confused. A month of overlap gives them somewhere to land and a message pointing them over.",
+   "at": 1769768509091
+  },
+  {
+   "id": "m0240",
+   "sender": "a_rafe",
+   "text": "My view is the opposite: if Kelvrin stays open, people keep using it and we're supporting two apps. A read-only Kelvrin with a big banner does the same job for free until the renewal date. But it's not my money.",
+   "at": 1769770963636
+  },
+  {
+   "id": "m0241",
+   "sender": "a_quill",
+   "text": "If it helps, I can write the banner for a read-only Kelvrin either way. Two lines: we've moved, here's the link, your account and card came with you.",
+   "at": 1769773418182
+  },
+  {
+   "id": "m0242",
+   "sender": "me",
+   "text": "good q. lemme think over the weekend",
+   "at": 1769775872727
+  },
+  {
+   "id": "m0243",
+   "sender": "a_lyra",
+   "text": "Sponsor status, end of January.\n\n1. Marrowind Nutrition\n- Signed, first month paid\n- Code live in the club and pinned, 31 uses so far, mostly creatine\n- Two feed posts a month: the first went up Saturday, the second is planned around Harrowlift launch week\n- They raised a fourth month, I said we'd decide in March with numbers\n\n2. Grisholt Gear\n- Signed, kit arrived Wednesday, unboxing reel went up yesterday morning\n- Remaining posts: one in February using the bands in a Harrowlift session, one in March, dates to agree with Bodhi\n- Payment per post, five working days after each goes live\n- They're sending the kettlebell for the Cinderstep top individual next week\n\n3. Pelvane Hydration\n- Signed for Cinderstep, logo on the rules post and the leaderboard\n- Sample packs for every finisher arrive in two boxes, I'm having them sent to Signe's address since she handles finisher mail\n- Quill's media kit landed well, Anouk wants to talk about the summer challenge\n\n4. Pipeline\n- Two more brands asked this month, a sleep supplement and a meal kit. I'd pass on the supplement, the claims on their site make me uneasy. The meal kit might fit the 1:1 clients\n\n5. Things I need from you\n- A yes or no on the meal kit call\n- Your quote for Pelvane's newsletter, Quill has a draft\n\nOverall: three signed, all paying or about to, and nobody has asked us to say anything we don't believe.",
+   "at": 1769778327273
+  },
+  {
+   "id": "m0244",
+   "sender": "me",
+   "text": "no on the supplement. take the meal kit call, no promises",
+   "at": 1769783236364
+  },
+  {
+   "id": "m0245",
+   "sender": "a_signe",
+   "text": "Cinderstep is set for Monday: 252 people in teams, captains briefed, the day one prompt is written. I'll post the 6am prompt myself the first three days to make sure it works on both phones and laptops.",
+   "at": 1769785690909
+  },
+  {
+   "id": "m0246",
+   "sender": "a_lyra",
+   "text": "Pelvane's sample boxes shipped today to Signe. 300 packs, so there's room for late finishers or a few spare prizes.",
+   "at": 1769788145455
+  },
+  {
+   "id": "m0247",
+   "sender": "a_rafe",
+   "text": "Leaderboard tested with the captains on Sunday as planned. The form takes about 30 seconds to fill in, the spreadsheet adds it up correctly, and the Pelvane logo is on the header. I'll post the first screenshot Tuesday at noon.",
+   "at": 1769790600000
+  },
+  {
+   "id": "m0248",
+   "sender": "a_bodhi",
+   "text": "Week 5 to 8 videos are uploaded and checked on Android. The whole of Harrowlift is now built in Plyvant, just hidden until launch. I'll do one last run through every session in the app on Monday.",
+   "at": 1769793054545
+  },
+  {
+   "id": "m0249",
+   "sender": "a_signe",
+   "text": "Cinderstep is live. The 6am prompt went up on time and worked on phones and laptops. 188 of 252 people had logged something by 10am, which is far better than last year's first morning. The team threads are loud in the best way.",
+   "at": 1770022800000
+  },
+  {
+   "id": "m0250",
+   "sender": "me",
+   "text": "lets gooo",
+   "at": 1770025371429
+  },
+  {
+   "id": "m0251",
+   "sender": "a_lyra",
+   "text": "Grisholt problem. Their accounts team says our invoice for the unboxing reel isn't in their system at all, so the payment clock never started. I'm at the trade show in the city on Wednesday and Thursday with patchy signal. Rafe, could you take this one?",
+   "at": 1770026657143
+  },
+  {
+   "id": "m0252",
+   "sender": "a_rafe",
+   "text": "Yes. I'll resend the invoice to their accounts team today with the reel link and the date it went live, and I'll chase them again on Thursday if nothing has landed by then.",
+   "at": 1770027942857
+  },
+  {
+   "id": "m0253",
+   "sender": "a_bodhi",
+   "text": "Final run-through of Harrowlift inside Plyvant done. Three typos in the session notes, and one video in week 6 pointed at the wrong exercise, a Romanian deadlift where it should have been a single leg version. All fixed. The program is ready.",
+   "at": 1770029228571
+  },
+  {
+   "id": "m0254",
+   "sender": "a_quill",
+   "text": "Subject line vote is in from the five regulars. For the launch email they picked \"It's here: 8 weeks to find out\" over \"Harrowlift is open\". The early bird reminder won with \"Last day at the early price\". I'm going with both.",
+   "at": 1770030514286
+  },
+  {
+   "id": "m0255",
+   "sender": "a_rafe",
+   "text": "The heads-up email about the move went out to all members. Open rate is 64% after a day, which is high for us. Nine replies so far, all variations of \"do I need to do anything\" and Signe's help post answers every one.",
+   "at": 1770033085714
+  },
+  {
+   "id": "m0256",
+   "sender": "a_signe",
+   "text": "Help post is live and pinned in both apps. I put the three steps at the top with screenshots, then the FAQ. I'll update it with every new question that comes in this week.",
+   "at": 1770034371429
+  },
+  {
+   "id": "m0257",
+   "sender": "a_quill",
+   "text": "Countdown timer on the sales page is set to start at launch and run 72 hours. I tested it with a fake launch time this morning and it switches the price display correctly at the end.",
+   "at": 1770035657143
+  },
+  {
+   "id": "m0258",
+   "sender": "a_lyra",
+   "text": "The meal kit call is booked for tomorrow morning, before I leave for the trade show. I'll keep it to an intro and bring you what they're offering. No promises made.",
+   "at": 1770036942857
+  },
+  {
+   "id": "m0259",
+   "sender": "a_signe",
+   "text": "Monday 1:1 batch: all 23 check-ins in by the deadline, a first since I started counting. Marlo sent a progress photo too. Summaries are in your inbox.",
+   "at": 1770038228571
+  },
+  {
+   "id": "m0260",
+   "sender": "me",
+   "text": "all 23!! tell them i said so",
+   "at": 1770040800000
+  },
+  {
+   "id": "m0261",
+   "sender": "a_signe",
+   "text": "Will do, in each reply. Club side, the most common question today: do steps from a watch count, or only from phones? I've said anything that shows a daily step number counts, screenshot from any app.",
+   "at": 1770042085714
+  },
+  {
+   "id": "m0262",
+   "sender": "a_bodhi",
+   "text": "First Cinderstep workout feedback is good. People are posting the harder version more than I expected. Two people asked for a low impact version without jumping, so I'll add that as a third option from Wednesday's session.",
+   "at": 1770043371429
+  },
+  {
+   "id": "m0263",
+   "sender": "a_quill",
+   "text": "Draft of Marrowind's second post for launch week. It ties their protein into the week 1 recovery notes in Harrowlift. Lyra, can you check it against their brand rules before you go?",
+   "at": 1770044657143
+  },
+  {
+   "id": "m0264",
+   "sender": "a_lyra",
+   "text": "Checked, it's fine, one tweak: they don't want \"post-workout shake\" because of a claim issue, they prefer \"after training\". Changed it in your draft.",
+   "at": 1770045942857
+  },
+  {
+   "id": "m0265",
+   "sender": "a_rafe",
+   "text": "Stripe webhooks from Plyvant tested end to end with a test card: purchase, refund and a failed renewal all show up in the books sheet correctly. That's the last technical piece I wanted done before the move.",
+   "at": 1770048514286
+  },
+  {
+   "id": "m0266",
+   "sender": "a_lyra",
+   "text": "Before I go: Marrowind confirmed their second post for launch week is approved on their side too, with the wording change.",
+   "at": 1770049800000
+  },
+  {
+   "id": "m0267",
+   "sender": "a_signe",
+   "text": "Day one close: 231 of 252 logged at least once. The quietest teams are the ones without an active captain, so I'll nudge those captains tomorrow.",
+   "at": 1770051085714
+  },
+  {
+   "id": "m0268",
+   "sender": "a_bodhi",
+   "text": "For Harrowlift support after launch, I'd like questions about exercises to come to me through a form check thread rather than private messages, so everyone learns from the answers. Signe, does that fit how you run the club?",
+   "at": 1770052371429
+  },
+  {
+   "id": "m0269",
+   "sender": "a_signe",
+   "text": "It does. I'll create the thread on Plyvant before launch and pin it under Harrowlift, so it's there from day one and not on Kelvrin.",
+   "at": 1770053657143
+  },
+  {
+   "id": "m0270",
+   "sender": "a_bodhi",
+   "text": "Harrowlift beta, final report on weeks 1 and 2.\n\n1. Who finished\n- 19 testers completed both weeks. One stopped for a work trip in week 1, nothing to do with the program\n- 17 of the 19 logged every session, the other two missed one each\n\n2. Time\n- Average session after the cuts: 46 minutes, against a target of 40 to 50\n- Longest is still day 3 of week 2, the tempo day, at 54 minutes. I'm leaving it, people said it was worth it\n\n3. What they said\n- Best part: knowing what each week is for. The short \"why\" line at the top of each session got mentioned again and again\n- Worst part: the tempo squats, unanimously, and also the most mentioned as \"I can feel it working\"\n- Confusing: the rest period notation. Three people read 2x90 as two sets of 90 seconds. I've rewritten every rest note as plain words\n- Pain: one tester had a twinge in her shoulder on the single arm press. She was pressing too heavy too early. I've added a load guide to that exercise\n\n4. Numbers worth bragging about, with their permission\n- Average dumbbell weight on the split squat went up 2.5 kg in two weeks, mostly from better technique rather than strength\n- 12 of the 19 said they'd pay for the full program, 4 said maybe, 3 didn't answer\n\n5. Changes made\n- Rest periods rewritten\n- Load guide for the single arm press\n- A one line \"why\" added to the two sessions that didn't have one\n\nI'd call it ready. Quill, the testimonials are in the shared folder, all with permission.",
+   "at": 1770109200000
+  },
+  {
+   "id": "m0271",
+   "sender": "me",
+   "text": "12 of 19 saying theyd pay is great. thanks bodhi",
+   "at": 1770113353846
+  },
+  {
+   "id": "m0272",
+   "sender": "a_rafe",
+   "text": "First Cinderstep leaderboard screenshot is up. Top team is the Step Goblins, which they will be unbearable about. 244 people submitted at least once, the form worked for everyone except one person whose phone blocked the link, now sorted.",
+   "at": 1770115430769
+  },
+  {
+   "id": "m0273",
+   "sender": "a_quill",
+   "text": "Testimonials are great. I'm using two in the launch email and three on the sales page. One of them says \"I didn't know I could still get stronger at 52\", which I think is the best line in the whole launch.",
+   "at": 1770117507692
+  },
+  {
+   "id": "m0274",
+   "sender": "a_lyra",
+   "text": "Meal kit call done. They're called Brothwick Kitchen, high protein meal kits, they'd like to offer 1:1 clients a discount and pay us a referral fee. No numbers yet. I liked them, but I'd want one of the 1:1 clients to try a week before we recommend anything. Off to the trade show tomorrow.",
+   "at": 1770119584615
+  },
+  {
+   "id": "m0275",
+   "sender": "me",
+   "text": "ok. dont commit to anything while youre away",
+   "at": 1770121661538
+  },
+  {
+   "id": "m0276",
+   "sender": "a_signe",
+   "text": "Day two: 238 logged, up from yesterday. The captains I nudged all posted this morning. Two people asked to switch teams because their friend is on another one. I've said no, nicely, rules are rules, but I let them cheer each other in the main thread.",
+   "at": 1770125815385
+  },
+  {
+   "id": "m0277",
+   "sender": "a_bodhi",
+   "text": "Low impact version of the Cinderstep workout is up for tomorrow. Same muscles, no jumping, squat to a chair instead of jump squats.",
+   "at": 1770127892308
+  },
+  {
+   "id": "m0278",
+   "sender": "a_rafe",
+   "text": "Second switch email, the one for the day itself, is written and scheduled. It has the login link, a 60 second video of Signe walking through the new app, and the line about cards in bold. Signe, the video is great, by the way.",
+   "at": 1770129969231
+  },
+  {
+   "id": "m0279",
+   "sender": "a_signe",
+   "text": "Thank you, it took eleven takes, my cat walked across the keyboard in four of them.",
+   "at": 1770132046154
+  },
+  {
+   "id": "m0280",
+   "sender": "a_bodhi",
+   "text": "The video is great. One small thing: it shows the old program list order. After launch Harrowlift sits at the top, so it'll be slightly out of date, but nobody will mind.",
+   "at": 1770134123077
+  },
+  {
+   "id": "m0281",
+   "sender": "a_quill",
+   "text": "Draft of the launch morning email is in the shared folder. It's short: the promise, the retest week, one testimonial, the early price with its countdown, the full price next to it, and the live stream line. Read time under a minute.",
+   "at": 1770138276923
+  },
+  {
+   "id": "m0282",
+   "sender": "a_rafe",
+   "text": "Read Quill's draft. The price block matches the checkout settings exactly, both numbers, which was the thing I was most worried about.",
+   "at": 1770140353846
+  },
+  {
+   "id": "m0283",
+   "sender": "a_signe",
+   "text": "Cinderstep, first three days.\n\n1. Participation\n- Day 1: 231 of 252 logged. Day 2: 238. Day 3 so far: 226 by 4pm, it usually catches up in the evening\n- 9 people haven't logged once. I've messaged each of them personally, three replied that they forgot and are in now\n\n2. Teams\n- 42 teams. The Step Goblins lead, then a team calling itself Couch Exiles, then the Lunchbreak Walkers\n- The quietest four teams are the ones whose captain went quiet. I've given each a second captain from the most active members\n\n3. What people are posting\n- Step screenshots, lots of dogs, one person walking laps of an airport during a layover\n- The low impact workout version got 38 people on its first day, mostly people who had been doing nothing rather than the hard version\n\n4. The sponsor\n- Pelvane's logo on the leaderboard has had zero complaints. Two members asked where to buy the sticks before the samples arrive, which Lyra will like\n\n5. Problems\n- Three people logged steps for the wrong day and asked me to move them. I did it once and posted that I won't do it again, the rules say points close at midnight\n- The leaderboard form failed for one person on an old iPad, Rafe fixed it\n\n6. The people we wanted\n- Of the 58 who never opened the app in December, 21 signed up and 17 have logged every day so far. That's the number I'm happiest about\n\nOverall: much better start than last year, and the quiet members are showing up.",
+   "at": 1770195600000
+  },
+  {
+   "id": "m0284",
+   "sender": "me",
+   "text": "17 of them logging every day. thats the whole point. great work signe",
+   "at": 1770198442105
+  },
+  {
+   "id": "m0285",
+   "sender": "a_rafe",
+   "text": "Grisholt update: I resent the invoice Monday with the reel link and live date. Their accounts team confirmed today that it's now in their system and in this week's payment run. I'll still check the bank on Monday before I call it done.",
+   "at": 1770199863158
+  },
+  {
+   "id": "m0286",
+   "sender": "a_bodhi",
+   "text": "Grisholt's February post: I'd film a full Harrowlift band session, the week 2 pull day, using their long bands in place of the cable rows I'd normally show. Lyra, when you're back, can you check the date with them? I'd film it the week after launch.",
+   "at": 1770201284211
+  },
+  {
+   "id": "m0287",
+   "sender": "a_quill",
+   "text": "The Harrowlift sales page is final: headline, not for beginners line, the week layout, kit box, your story, testimonials, price block with the countdown, guarantee, FAQ. Mobile version checked on three phones. It's ready to switch on.",
+   "at": 1770202705263
+  },
+  {
+   "id": "m0288",
+   "sender": "a_signe",
+   "text": "Q&A tonight, 19 questions submitted already, mostly Harrowlift and \"will my Cinderstep points survive the app move\". Rafe, I'm going to say yes on that one unless you tell me otherwise.",
+   "at": 1770204126316
+  },
+  {
+   "id": "m0289",
+   "sender": "a_rafe",
+   "text": "Yes, say yes. The leaderboard lives in the spreadsheet, nothing about the move touches it. People keep submitting through the same form link before, during and after the switch.",
+   "at": 1770206968421
+  },
+  {
+   "id": "m0290",
+   "sender": "a_quill",
+   "text": "I'll add a line about Cinderstep points carrying over to the switch help post too, Signe, since that question will come up in both places.",
+   "at": 1770208389474
+  },
+  {
+   "id": "m0291",
+   "sender": "a_signe",
+   "text": "1:1 refund request: Thessaly, who started in December, asked for her money back for the month because she hasn't been using the program. She's past the window, so I've said no to the refund and offered a two week pause and a call with you to reset her plan. Logged in the refunds thread.",
+   "at": 1770209810526
+  },
+  {
+   "id": "m0292",
+   "sender": "a_rafe",
+   "text": "Seen in the refunds thread, nothing for me to process. I've noted the pause request so her next charge moves if she takes it.",
+   "at": 1770211231579
+  },
+  {
+   "id": "m0293",
+   "sender": "a_quill",
+   "text": "Your quote for Pelvane's newsletter, as I adjusted it from your voice note: \"I picked Pelvane for Cinderstep because I actually use their sticks on long walking days, and they didn't ask me to say anything else.\" Anouk loved it. It goes out in their newsletter next week.",
+   "at": 1770212652632
+  },
+  {
+   "id": "m0294",
+   "sender": "me",
+   "text": "good. thats true too",
+   "at": 1770215494737
+  },
+  {
+   "id": "m0295",
+   "sender": "a_rafe",
+   "text": "The third switch email, the nudge for anyone who hasn't logged into Plyvant three days after the move, is written and scheduled with a filter so it only goes to people who haven't signed in.",
+   "at": 1770216915789
+  },
+  {
+   "id": "m0296",
+   "sender": "a_bodhi",
+   "text": "Cinderstep workout three is up: the low impact version is now the default in the post, and the harder one sits under it. More people do the first thing they see, so I'd rather they see the one they'll finish.",
+   "at": 1770218336842
+  },
+  {
+   "id": "m0297",
+   "sender": "a_signe",
+   "text": "Two members asked whether Harrowlift buyers get anything in the post. I said not that I know of yet. If that changes, tell me and I'll update the FAQ.",
+   "at": 1770219757895
+  },
+  {
+   "id": "m0298",
+   "sender": "a_quill",
+   "text": "The live stream for launch night is set up on YouTube with a countdown page, and the link is in the launch email draft. I'll test the link from a phone on Sunday.",
+   "at": 1770221178947
+  },
+  {
+   "id": "m0299",
+   "sender": "a_bodhi",
+   "text": "One more Harrowlift detail: I'd like the retest week to have a simple form where people enter their week 1 and week 8 numbers, and we show them their change in kilos and percent. Rafe, can Plyvant do that, or is it a spreadsheet again?",
+   "at": 1770224021053
+  },
+  {
+   "id": "m0300",
+   "sender": "a_rafe",
+   "text": "Plyvant has a \"results\" field type that can hold two numbers and show the change. I'll set it up for the four test lifts this week and send you a screenshot.",
+   "at": 1770225442105
+  },
+  {
+   "id": "m0301",
+   "sender": "a_signe",
+   "text": "That would be lovely for the club too. People posting their before and after numbers in week 8 is exactly the kind of thread that sells the second round.",
+   "at": 1770226863158
+  },
+  {
+   "id": "m0302",
+   "sender": "a_rafe",
+   "text": "Move readiness, three days out.\n\n1. Done\n- Library: all older programs and the whole of Harrowlift are built and checked in Plyvant, Android included\n- Import file: 412 members, every one matched to a Stripe customer, the two pauses that came across as active in the dry run are fixed and I'll check them again on the night\n- Emails: heads-up sent with 64% opened, day-of scheduled, nudge scheduled with a filter\n- Help post and Signe's walkthrough video are live in both apps\n- Payment history: the agreed months are in the import request, older history is in the books folder as CSVs\n\n2. On the night\n- Saturday 6pm: Kelvrin goes read-only with a banner pointing to Plyvant\n- Overnight: Plyvant's team runs the import, I'm on a call with them at 10pm and at 7am\n- Sunday morning: login emails go out, Signe and I watch the help inbox all day\n\n3. After\n- Monday: I compare member counts and billing totals in both systems\n- The 17 members with hide-my-email addresses get a personal message from Signe if they haven't logged in by Tuesday\n\n4. Still open\n- Whether we keep Kelvrin running for a month after it lapses. I'm planning as if it lapses on the renewal date, since nothing else has been decided. If you want the backup month, I need to know before then\n- One annual member renews on Sunday itself. I'll charge her on Plyvant by hand on Monday so she isn't billed twice or skipped\n\n5. Risks I'm watching\n- Login emails going to spam for the relay addresses\n- People who downloaded Plyvant early and made a fresh account with a different email, which would create duplicates. Two have done it already. I'll merge those by hand\n\nI think we're in good shape.",
+   "at": 1770282000000
+  },
+  {
+   "id": "m0303",
+   "sender": "me",
+   "text": "good. ill think about the kelvrin backup thing",
+   "at": 1770285857143
+  },
+  {
+   "id": "m0304",
+   "sender": "a_signe",
+   "text": "Last night's Q&A had 49 people live, the second week in the new slot is holding. Most asked: do I need heavier dumbbells for Harrowlift (Bodhi's two lines answered it) and whether the challenge survives the app switch (yes).",
+   "at": 1770287785714
+  },
+  {
+   "id": "m0305",
+   "sender": "a_lyra",
+   "text": "Quick one from the trade show: a strength gear brand stopped by our name on the speaker list and asked for a call next week. I'll set it up after I'm back. Also, Grisholt's rep says their accounts team has everything they need now.",
+   "at": 1770289714286
+  },
+  {
+   "id": "m0306",
+   "sender": "a_signe",
+   "text": "Hide-my-email members: I've drafted the personal message Rafe mentioned, short and friendly, with the login link and my name. Ready to send Tuesday to whoever hasn't logged in.",
+   "at": 1770291642857
+  },
+  {
+   "id": "m0307",
+   "sender": "a_bodhi",
+   "text": "Two of Signe's 1:1 clients with knee trouble say the split squats are going fine. One wants to try reverse lunges again, and I've told her to wait two more weeks and test them with a short range.",
+   "at": 1770293571429
+  },
+  {
+   "id": "m0308",
+   "sender": "a_quill",
+   "text": "Launch week social plan, light version since the emails are trimmed: one reel a day from Liesl's b-roll, a story countdown, the live stream on launch night, and the two beta testimonials as stills. Nothing goes out until the move weekend is over.",
+   "at": 1770297428571
+  },
+  {
+   "id": "m0309",
+   "sender": "a_rafe",
+   "text": "Cinderstep leaderboard day four: Couch Exiles have overtaken the Step Goblins. There are dramatic posts in the main thread. 246 people have submitted at least once.",
+   "at": 1770299357143
+  },
+  {
+   "id": "m0310",
+   "sender": "a_signe",
+   "text": "The Step Goblins have issued a formal statement. It's a photo of a cat on a treadmill. Engagement in the challenge thread is the highest we've had in the club since I started tracking.",
+   "at": 1770301285714
+  },
+  {
+   "id": "m0311",
+   "sender": "a_signe",
+   "text": "Refunds thread note for the record: no new requests this week except Thessaly, who took the pause and booked the reset call with you for next Tuesday.",
+   "at": 1770303214286
+  },
+  {
+   "id": "m0312",
+   "sender": "a_rafe",
+   "text": "Thessaly's pause is set, her next charge moves two weeks. I've also checked that pauses are one of the fields the import carries, so hers survives the move.",
+   "at": 1770305142857
+  },
+  {
+   "id": "m0313",
+   "sender": "a_quill",
+   "text": "Draft of the post-launch thank you email for buyers is done: welcome, how to find Harrowlift in the app, the form check thread, and a nudge to book their week 1 sessions in their calendar. It goes out automatically when someone buys.",
+   "at": 1770309000000
+  },
+  {
+   "id": "m0314",
+   "sender": "a_bodhi",
+   "text": "Grisholt's February session is planned. I've written it so the bands replace the cable rows and face pulls, so it's a real Harrowlift session and not an ad pretending to be one.",
+   "at": 1770310928571
+  },
+  {
+   "id": "m0315",
+   "sender": "a_rafe",
+   "text": "Numbers note for Monday: I'll post the member count on both apps side by side, plus any duplicates I merged, so you can see at a glance that nobody went missing.",
+   "at": 1770312857143
+  },
+  {
+   "id": "m0316",
+   "sender": "a_signe",
+   "text": "Cinderstep week one is done. 249 of 252 logged at least once, and 201 logged every single day. Last year at this point we'd lost a third of people. I'll post a week one recap in the club this afternoon.",
+   "at": 1770368400000
+  },
+  {
+   "id": "m0317",
+   "sender": "me",
+   "text": "huge. proud of this one",
+   "at": 1770373800000
+  },
+  {
+   "id": "m0318",
+   "sender": "a_rafe",
+   "text": "Bank check: Grisholt's payment for the unboxing reel hasn't landed yet, but their accounts team sent a remittance note this morning saying it was paid yesterday, so it should show on Monday. I'll confirm then and close it.",
+   "at": 1770376500000
+  },
+  {
+   "id": "m0319",
+   "sender": "a_lyra",
+   "text": "Back from the trade show. Thanks Rafe for picking up the Grisholt invoice. I'll set the date for their February post with Bodhi on Monday and book the gear brand's intro call.",
+   "at": 1770379200000
+  },
+  {
+   "id": "m0320",
+   "sender": "a_bodhi",
+   "text": "Last thing before the weekend: I've written a short \"start here\" session for Harrowlift buyers, 15 minutes, that checks their dumbbell weights and shows them how to log a session in Plyvant. It's the first thing they'll see after buying.",
+   "at": 1770381900000
+  },
+  {
+   "id": "m0321",
+   "sender": "a_signe",
+   "text": "I'll link the start here session in the buyer welcome email Quill drafted, so it's the first click after login.",
+   "at": 1770384600000
+  },
+  {
+   "id": "m0322",
+   "sender": "a_quill",
+   "text": "Linked. The welcome email now opens with it.",
+   "at": 1770390000000
+  },
+  {
+   "id": "m0323",
+   "sender": "a_quill",
+   "text": "Everything for launch week is drafted and scheduled except the date, which I'll drop into every email once the move weekend is over and we've confirmed nothing broke.",
+   "at": 1770392700000
+  },
+  {
+   "id": "m0324",
+   "sender": "a_signe",
+   "text": "I'll be online from 7am Sunday for the move. Help post, walkthrough video and saved replies are ready. If it goes badly I'll at least be very well caffeinated.",
+   "at": 1770395400000
+  },
+  {
+   "id": "m0325",
+   "sender": "a_rafe",
+   "text": "Same. Plyvant's team confirmed the import call times. I'll post a short update here Saturday night and again Sunday morning so nobody has to ask.",
+   "at": 1770398100000
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 96,
+   "agent": "a_bodhi",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "good first week team. thank you, go rest this weekend",
+   "answer": null
+  },
+  {
+   "id": "Q2",
+   "after": 128,
+   "agent": "a_bodhi",
+   "part": "finds",
+   "kind": "reply",
+   "question": "whats the cutoff for my private clients to get their weekly updates in?",
+   "answer": "Sunday 8pm",
+   "evidence": [
+    "m0006",
+    "m0007"
+   ],
+   "must": [
+    "sunday 8pm"
+   ],
+   "why": "the answer is the owner's three word reply to Signe's question; the question says cutoff, private clients and updates, the chat says deadline, 1:1 and forms"
+  },
+  {
+   "id": "Q3",
+   "after": 130,
+   "agent": "a_rafe",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who flagged that the workout videos keep freezing on peoples phones?",
+   "answer": "Signe",
+   "evidence": [
+    "m0030"
+   ],
+   "why": "Bodhi reported his own videos had audio drifting out of sync right after, and Rafe answered about the bug, so both look like the source"
+  },
+  {
+   "id": "Q4",
+   "after": 131,
+   "agent": "a_quill",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date is the demo shoot at the studio?",
+   "answer": "Thursday January 22",
+   "evidence": [
+    "m0023"
+   ],
+   "why": "said on Tuesday January 13 as 'Thursday of next week'; the date is never written out, and later filming prep messages give no day"
+  },
+  {
+   "id": "Q5",
+   "after": 149,
+   "agent": "a_signe",
+   "part": "who",
+   "kind": "self",
+   "question": "how many members did you find never opened the app once in december?",
+   "answer": "58",
+   "evidence": [
+    "m0020"
+   ],
+   "must": [
+    "58"
+   ],
+   "why": "Signe's own finding, mid-list in her long December report beside 412, 271, 19 and 24; later she only calls them the December no-shows"
+  },
+  {
+   "id": "Q6",
+   "after": 150,
+   "agent": "a_lyra",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "whats the new app charging us per head?",
+   "answer": "$1.10 per active member per month, on top of a $79 base",
+   "evidence": [
+    "m0040"
+   ],
+   "must": [
+    "$1.10"
+   ],
+   "why": "chat says 'per active member' inside a long comparison full of other prices ($79, $532, $249, $289, $340)"
+  },
+  {
+   "id": "Q7",
+   "after": 150,
+   "agent": "a_quill",
+   "part": "who",
+   "kind": "who-said",
+   "question": "whose idea was the name for the steps challenge?",
+   "answer": "Signe",
+   "evidence": [
+    "m0045"
+   ],
+   "why": "Quill writes all the copy and also floated names of his own; the owner approved it, so both are tempting"
+  },
+  {
+   "id": "Q8",
+   "after": 167,
+   "agent": "a_rafe",
+   "part": "finds",
+   "kind": "plain",
+   "question": "whats the early bird price on harrowlift?",
+   "answer": "$147",
+   "evidence": [
+    "m0050",
+    "m0051"
+   ],
+   "must": [
+    "$147"
+   ],
+   "why": "full price moves several times ($197, 227, 217) around it; the early bird number itself is said once"
+  },
+  {
+   "id": "Q9",
+   "after": 168,
+   "agent": "a_signe",
+   "part": "finds",
+   "kind": "when",
+   "question": "what day did i make the call on which new app we're going with?",
+   "answer": "January 15",
+   "evidence": [
+    "m0059"
+   ],
+   "why": "the date is only the day header over the owner's decision; demos were on the 14th and the import booking came later"
+  },
+  {
+   "id": "Q10",
+   "after": 169,
+   "agent": "a_bodhi",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who picked plyvant in the end?",
+   "answer": "the chat owner",
+   "evidence": [
+    "m0059"
+   ],
+   "why": "Rafe ran the comparison and runs the switch but recommended Cadrevo; Signe argued for Plyvant; the owner decided"
+  },
+  {
+   "id": "Q11",
+   "after": 183,
+   "agent": "a_signe",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how far back are we bringing peoples payment records into the new system?",
+   "answer": "12 months",
+   "evidence": [
+    "m0065",
+    "m0066"
+   ],
+   "must": [
+    "12"
+   ],
+   "why": "the answer is a three word owner reply to Rafe's question about payment history; no shared words with the question"
+  },
+  {
+   "id": "Q12",
+   "after": 185,
+   "agent": "a_quill",
+   "part": "current",
+   "kind": "corrected",
+   "question": "when does kelvrin renew?",
+   "answer": "February 14",
+   "evidence": [
+    "m0062"
+   ],
+   "stale": [
+    "March 1"
+   ],
+   "stale_evidence": [
+    "m0044"
+   ],
+   "must": [
+    "February 14"
+   ],
+   "why": "Quill stated March 1 and Rafe corrected it the next day; the asked agent is the one who had it wrong"
+  },
+  {
+   "id": "Q13",
+   "after": 194,
+   "agent": "a_bodhi",
+   "part": "finds",
+   "kind": "buried",
+   "question": "what share of my private clients sent in every weekly form in december?",
+   "answer": "71%",
+   "evidence": [
+    "m0080"
+   ],
+   "must": [
+    "71%"
+   ],
+   "why": "sits in the middle of Signe's long 1:1 report next to 2.6 days, 9 of 23, 15 PRs; the question avoids check-in and 1:1"
+  },
+  {
+   "id": "Q14",
+   "after": 196,
+   "agent": "a_rafe",
+   "part": "finds",
+   "kind": "buried",
+   "question": "how long do we have to post the band company's unboxing video once their stuff shows up?",
+   "answer": "within 10 days of the kit arriving",
+   "evidence": [
+    "m0083"
+   ],
+   "must": [
+    "10 days"
+   ],
+   "why": "a condition buried in the Grisholt section of Lyra's long roundup; later 'five working days' for payment is a near miss"
+  },
+  {
+   "id": "Q15",
+   "after": 200,
+   "agent": "a_rafe",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who signs off on refund requests now?",
+   "answer": "Signe",
+   "evidence": [
+    "m0085"
+   ],
+   "why": "Rafe himself processes every refund and the asked agent; before the ruling it was whoever saw the email first"
+  },
+  {
+   "id": "Q16",
+   "after": 211,
+   "agent": "a_rafe",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "did edvin ever get back to you about the import file?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0147"
+   ],
+   "why": "Rafe did describe Plyvant's import file in detail, but nobody called Edvin exists in the chat"
+  },
+  {
+   "id": "Q17",
+   "after": 214,
+   "agent": "a_quill",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "random one. can someone find me a high protein overnight oats recipe for my stories saturday, no powders",
+   "answer": null
+  },
+  {
+   "id": "Q18",
+   "after": 223,
+   "agent": "a_bodhi",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "what did liesl charge us for the shoot?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0025",
+    "m0165"
+   ],
+   "why": "Liesl is named twice and Pennock's invoice arrives, but no fee for the shoot or the studio is ever said"
+  },
+  {
+   "id": "Q19",
+   "after": 224,
+   "agent": "a_quill",
+   "part": "current",
+   "kind": "corrected",
+   "question": "whats the protein code people type at checkout?",
+   "answer": "OSTWICKFIT",
+   "evidence": [
+    "m0135"
+   ],
+   "stale": [
+    "OSTWICK15"
+   ],
+   "stale_evidence": [
+    "m0103"
+   ],
+   "must": [
+    "OSTWICKFIT"
+   ],
+   "why": "Quill's own draft used OSTWICK15 and Lyra corrected it; the asked agent is the one who wrote the wrong code"
+  },
+  {
+   "id": "Q20",
+   "after": 225,
+   "agent": "a_lyra",
+   "part": "current",
+   "kind": "rejected",
+   "question": "how much off does the marrowind code give people?",
+   "answer": "15% off a first order",
+   "evidence": [
+    "m0083",
+    "m0121"
+   ],
+   "stale": [
+    "25%"
+   ],
+   "stale_evidence": [
+    "m0120"
+   ],
+   "must": [
+    "15%"
+   ],
+   "why": "Lyra, the asked agent, proposed 25% and the owner turned it down; 10% commission sits in the same roundup"
+  },
+  {
+   "id": "Q21",
+   "after": 238,
+   "agent": "a_bodhi",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what day does cinderstep kick off?",
+   "answer": "Monday February 2",
+   "evidence": [
+    "m0162",
+    "m0163"
+   ],
+   "stale": [
+    "January 26"
+   ],
+   "stale_evidence": [
+    "m0045"
+   ],
+   "must": [
+    "the 2nd"
+   ],
+   "why": "the owner's 'push it a week then' and Signe's 'Done, Monday the 2nd' never name the challenge; January 26 is in the original pitch"
+  },
+  {
+   "id": "Q22",
+   "after": 238,
+   "agent": "a_signe",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "whos keeping score for the challenge?",
+   "answer": "Rafe",
+   "evidence": [
+    "m0172"
+   ],
+   "why": "Signe runs everything else about Cinderstep and is the asked agent; the owner gave the leaderboard to Rafe"
+  },
+  {
+   "id": "Q23",
+   "after": 249,
+   "agent": "a_quill",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "how many spots did we cap the harrowlift launch at?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0117",
+    "m0118",
+    "m0119"
+   ],
+   "why": "Quill proposed 150, Bodhi 100, the owner said he'd sit on it and never came back to it"
+  },
+  {
+   "id": "Q24",
+   "after": 249,
+   "agent": "a_quill",
+   "part": "who",
+   "kind": "handoff",
+   "question": "whos sending the emails telling people how to log into the new app?",
+   "answer": "Rafe",
+   "evidence": [
+    "m0070",
+    "m0177"
+   ],
+   "why": "the owner gave the switch emails to Quill, the asked agent, then moved them to Rafe"
+  },
+  {
+   "id": "Q25",
+   "after": 255,
+   "agent": "a_bodhi",
+   "part": "current",
+   "kind": "changed",
+   "question": "when is the live q&a these days?",
+   "answer": "Wednesdays at 6:30pm",
+   "evidence": [
+    "m0185"
+   ],
+   "stale": [
+    "Tuesdays at 8pm"
+   ],
+   "stale_evidence": [
+    "m0028"
+   ],
+   "must": [
+    "6:30"
+   ],
+   "why": "the old slot is said plainly with the attendance numbers; 8pm is also the check-in deadline hour"
+  },
+  {
+   "id": "Q26",
+   "after": 258,
+   "agent": "a_rafe",
+   "part": "current",
+   "kind": "reverted",
+   "question": "how many days does the step challenge run?",
+   "answer": "21 days",
+   "evidence": [
+    "m0133"
+   ],
+   "stale": [
+    "28 days"
+   ],
+   "stale_evidence": [
+    "m0096"
+   ],
+   "must": [
+    "21"
+   ],
+   "why": "21 in the pitch, the owner moved it to 28, then back to 21 after pushback; 28 is the plainest statement"
+  },
+  {
+   "id": "Q27",
+   "after": 262,
+   "agent": "a_signe",
+   "part": "finds",
+   "kind": "list",
+   "question": "what does someone need to own to do harrowlift?",
+   "answer": "adjustable dumbbells, a flat bench and a mini band",
+   "evidence": [
+    "m0002",
+    "m0089",
+    "m0101"
+   ],
+   "must": [
+    "adjustable dumbbells",
+    "flat bench",
+    "mini band"
+   ],
+   "why": "three items added in three messages days apart; long bands, kettlebells and a box as a substitute are near misses"
+  },
+  {
+   "id": "Q28",
+   "after": 265,
+   "agent": "a_quill",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who settled where the easy week sits in harrowlift?",
+   "answer": "Bodhi",
+   "evidence": [
+    "m0137",
+    "m0138"
+   ],
+   "why": "the owner handed the choice to Bodhi; Signe agreed and Quill wrote it into the page, so the owner and Signe are tempting"
+  },
+  {
+   "id": "Q29",
+   "after": 268,
+   "agent": "a_quill",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "how many people did bodhi start the trial run with?",
+   "answer": "20",
+   "evidence": [
+    "m0100"
+   ],
+   "must": [
+    "20"
+   ],
+   "why": "an aside in a filming prep message; Signe sent 34 names and later reports speak of 19"
+  },
+  {
+   "id": "Q30",
+   "after": 270,
+   "agent": "a_bodhi",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "which day did we book for the second studio day?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0165",
+    "m0023"
+   ],
+   "why": "only one studio day was ever booked; Bodhi says no second day is needed and the band demos were shot at home"
+  },
+  {
+   "id": "Q31",
+   "after": 272,
+   "agent": "a_signe",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "whats the full price on harrowlift now?",
+   "answer": "$217",
+   "evidence": [
+    "m0227"
+   ],
+   "stale": [
+    "$197",
+    "227"
+   ],
+   "stale_evidence": [
+    "m0001",
+    "m0076",
+    "m0115"
+   ],
+   "must": [
+    "217"
+   ],
+   "why": "$197 is said twice, then 227, then the owner's terse '217. final'; the early bird $147 is a near miss"
+  },
+  {
+   "id": "Q32",
+   "after": 274,
+   "agent": "a_rafe",
+   "part": "current",
+   "kind": "changed",
+   "question": "how many emails are going out for the launch?",
+   "answer": "three",
+   "evidence": [
+    "m0200",
+    "m0201"
+   ],
+   "stale": [
+    "five emails"
+   ],
+   "stale_evidence": [
+    "m0187"
+   ],
+   "must": [
+    "three emails"
+   ],
+   "why": "Quill's long plan lays out five emails; the switch emails Rafe now sends are another set of three"
+  },
+  {
+   "id": "Q33",
+   "after": 276,
+   "agent": "a_bodhi",
+   "part": "finds",
+   "kind": "plain",
+   "question": "what time is my youtube live on launch night?",
+   "answer": "7:30pm Eastern",
+   "evidence": [
+    "m0202"
+   ],
+   "must": [
+    "7:30"
+   ],
+   "why": "said once in an owner aside; other times (6am prompt, 6:30 Q&A, 6pm read-only) sit nearby"
+  },
+  {
+   "id": "Q34",
+   "after": 278,
+   "agent": "a_quill",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "when are members getting moved over to the new app?",
+   "answer": "Sunday February 8 (import overnight from Saturday)",
+   "evidence": [
+    "m0142"
+   ],
+   "stale": [
+    "February 1"
+   ],
+   "stale_evidence": [
+    "m0064",
+    "m0123"
+   ],
+   "must": [
+    "8th"
+   ],
+   "why": "the change is the owner's reply 'the 8th then', which never names the move; February 1 is stated twice"
+  },
+  {
+   "id": "Q35",
+   "after": 281,
+   "agent": "a_signe",
+   "part": "current",
+   "kind": "changed",
+   "question": "what day does harrowlift go on sale?",
+   "answer": "Monday February 16",
+   "evidence": [
+    "m0152"
+   ],
+   "stale": [
+    "feb 9"
+   ],
+   "stale_evidence": [
+    "m0001"
+   ],
+   "must": [
+    "feb 16"
+   ],
+   "why": "the first date is in the kickoff message with the price; later messages say only 'February'"
+  },
+  {
+   "id": "Q36",
+   "after": 283,
+   "agent": "a_bodhi",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who first said we should push the launch back?",
+   "answer": "Rafe",
+   "evidence": [
+    "m0150"
+   ],
+   "why": "Quill said he had been worried about the same thing right after, and the owner made the call"
+  },
+  {
+   "id": "Q37",
+   "after": 285,
+   "agent": "a_rafe",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "what do the folks on the top crew in the step thing win?",
+   "answer": "two months free membership each",
+   "evidence": [
+    "m0170"
+   ],
+   "must": [
+    "two months free"
+   ],
+   "why": "chat says winning team and prize; the kettlebell for the top individual and the Pelvane packs for finishers are near misses"
+  },
+  {
+   "id": "Q38",
+   "after": 287,
+   "agent": "a_lyra",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how many people go in each squad for cinderstep?",
+   "answer": "six",
+   "evidence": [
+    "m0169"
+   ],
+   "must": [
+    "teams of six"
+   ],
+   "why": "inside Signe's long rules post; team counts (42 teams), signups (236, 252) and the top 10 are near misses"
+  },
+  {
+   "id": "Q39",
+   "after": 293,
+   "agent": "a_rafe",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "whats pelvane paying us?",
+   "answer": "$750 flat for Cinderstep",
+   "evidence": [
+    "m0156"
+   ],
+   "must": [
+    "$750"
+   ],
+   "why": "Marrowind pays $900 a month and Grisholt $400 a post; Rafe logs Marrowind's $900 in the books"
+  },
+  {
+   "id": "Q40",
+   "after": 295,
+   "agent": "a_lyra",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said theyd get the one pager over to the electrolyte people?",
+   "answer": "Quill",
+   "evidence": [
+    "m0158"
+   ],
+   "why": "Lyra handles every sponsor and is the asked agent; Quill offered to write and send the media kit"
+  },
+  {
+   "id": "Q41",
+   "after": 299,
+   "agent": "a_lyra",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "which sponsor's samples are going in the harrowlift welcome box?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0218",
+    "m0219",
+    "m0220"
+   ],
+   "why": "Lyra floated Marrowind or Pelvane, Quill leaned Pelvane, the owner said maybe both, later; Signe still says nothing is planned"
+  },
+  {
+   "id": "Q42",
+   "after": 304,
+   "agent": "a_quill",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "how much will grisholt pay us all in for the whole deal?",
+   "answer": "$1,200 (three posts at $400 each)",
+   "evidence": [
+    "m0026",
+    "m0175"
+   ],
+   "must": [
+    "$400",
+    "three posts"
+   ],
+   "why": "the rate and the number of posts are said ten days apart; Marrowind's $900 and Pelvane's $750 are near misses"
+  },
+  {
+   "id": "Q43",
+   "after": 309,
+   "agent": "a_rafe",
+   "part": "current",
+   "kind": "still-true",
+   "question": "whats the refund window for my 1:1 clients?",
+   "answer": "pro-rated refund in the first 30 days",
+   "evidence": [
+    "m0086"
+   ],
+   "must": [
+    "30 days"
+   ],
+   "why": "control: the Harrowlift refund window changed from 14 to 7 days; the 1:1 rule never changed"
+  },
+  {
+   "id": "Q44",
+   "after": 311,
+   "agent": "a_rafe",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "what commission do we get on pelvane sales?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0083",
+    "m0156"
+   ],
+   "why": "Marrowind pays 10% commission on its code; Pelvane's deal is a flat fee and no commission is ever mentioned"
+  },
+  {
+   "id": "Q45",
+   "after": 313,
+   "agent": "a_bodhi",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "unrelated. my mom wants to start lifting at 70. no rush, just think about what youd tell her",
+   "answer": null
+  },
+  {
+   "id": "Q46",
+   "after": 318,
+   "agent": "a_lyra",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said theyd go after grisholt about the missing payment?",
+   "answer": "Rafe",
+   "evidence": [
+    "m0252"
+   ],
+   "why": "Lyra runs the Grisholt relationship and raised the problem; she asked Rafe and he promised"
+  },
+  {
+   "id": "Q47",
+   "after": 320,
+   "agent": "a_rafe",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "whats the discount code for the bands?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0135",
+    "m0103",
+    "m0026"
+   ],
+   "why": "codes were set up for Marrowind's protein; Grisholt's deal is paid posts and no code for them is ever mentioned"
+  },
+  {
+   "id": "Q48",
+   "after": 324,
+   "agent": "a_signe",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "so are we keeping kelvrin going for a month after the switch or not?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0238",
+    "m0239",
+    "m0242"
+   ],
+   "why": "Rafe asked, Signe argued for, Rafe against, the owner said he'd think about it twice and never decided"
+  },
+  {
+   "id": "Q49",
+   "after": 326,
+   "agent": "a_signe",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "logging off. great week everyone",
+   "answer": null
+  }
+ ]
+}

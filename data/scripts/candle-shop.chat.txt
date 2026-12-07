@@ -1,0 +1,407 @@
+# group: Ember Lane candle shop
+# agents: Juno=orders and suppliers, Sage=paid ads, Kit=email and product copy, Bram=bookkeeping, Wren=customer replies
+== 2026-03-09
+me: morning all. big few weeks coming. spring line, the wax mess, mothers day, and i want the photos redone. one at a time
+[P1] me: spring line is called first thaw. my name, came to me in the shower, dont fight me on it
+Kit: First Thaw works. It sounds like the week the windows finally open. I have five scent names in draft from the samples Juno poured: Rain on Fig, Lilac Porch, Spearmint Fog, Clementine Peel and Peony Smoke. I'd launch four and hold one back, five splits attention on a small list.
+Juno: Supplier flag before we get into spring. Pallwick's new price sheet took effect March 1: soy wax went from $2.10 to $2.48 a pound. At the roughly 550 lb we go through a month that is about $209 more every month for the same wax, and their last two deliveries were late. I'd like to get quotes from other suppliers this week.
+me: do it. get 3 quotes
+Juno: Will do. I have Tarrow Soy, Bexmoor Naturals and Hollin & Daughters in mind. I'll ask each for price per pound, minimum order, lead time and a sample block so we can test burn before deciding anything.
+[P2] me: launch date for first thaw is thursday april 2. work back from that
+[P3] Kit: Working back from April 2: final scent list by this Friday, label art to Inkberry Print by next Tuesday, product pages drafted the week after. Tight but fine if the label proofs come back clean. I'll flag it the day anything slips.
+Sage: For ads I need two things for First Thaw: a spend number and creative. Right now prospecting on Instagram costs us $17.80 per first purchase, which is too high, and I think the old photos are part of it. The dark backgrounds get scrolled past.
+[P4] Wren: Inbox note while we're on money: shipping is the top complaint again. We charge a flat $5.95 on orders under the free shipping line, and I had 14 emails last week saying it felt steep for one candle. I'm answering them but I can't explain it away.
+Bram: That flat fee doesn't cover what we pay anymore. I'll have the February books closed by Thursday and I'll break out shipping separately so we can see how far under water each parcel is. My guess is it's worse than any of us think.
+[P5] me: sage $900 for spring launch ads. thats it
+Sage: Understood, I'll plan First Thaw inside that. I'd split it roughly two thirds Instagram and one third Google Shopping, and hold a little back for retargeting people who open the launch email. I'll share the full plan once the creative question is settled.
+me: wren keep a tally of the complaints, i want numbers not vibes
+Wren: On it. I'll tag every ticket by cause starting today (shipping cost, damage, late, scent not as expected) and count February's by hand so we have a baseline. Give me until early next week for the February numbers, there are a lot of tickets to reread.
+== 2026-03-10
+me: photos. the site looks like a cave. i want everything reshot before first thaw goes up
+Sage: Agree, and I can show why. The three ads using the white-table photo from last summer get a 1.9% click rate, the dark ones sit at 0.7%. Same copy, same audience. I priced an option: Marek, a freelancer who shoots in his apartment, is $600 for a day. He's fast and cheap and the ads only need clean product on light backgrounds.
+Kit: I'd rather use Ines at Lowlight Studio. Her day rate is $950 but she has the natural-light room and a stylist's kit, and she shot the Aldermoor catalog, which is the look we keep saying we want. The product pages need mood, not only clean cutouts. Marek's portfolio is all white-box shots.
+Sage: White-box shots are what convert on Shopping though. I'm not against Ines, I just don't want to pay for mood that never makes it into an ad.
+[P6] me: kit your call. its your words sitting next to these pictures
+[P7] Kit: Then I'm going with Ines. I've asked Lowlight to hold Tuesday March 24 for us, a full six hour day. Sage, send me the crops and backgrounds the ads need and I'll make sure they are on the shot list so you get your clean ones too.
+[P8] me: reshoot budget is $1,400 all in. props, studio, everything
+Kit: Noted. With Ines's day rate that leaves $450 for props and backdrops. I'll list what we need to buy versus what I can pull from the stockroom: linen, the old brass tray, dried stems. I'd guess we end up buying very little.
+Sage: Sending my list now: every 8 oz on plain white, every 8 oz on linen, one hand-holding shot per spring scent, and a group shot of all four for the launch carousel. Six crops in total, each in square and vertical.
+[P9] Juno: Quotes are in from all three wax suppliers. Laying it out so we can compare like for like.\n\n1. Tarrow Soy (Indiana)\n- $1.92 per lb, price held for six months\n- Minimum order 450 lb\n- 8 business days from PO to our door, they ship twice a week\n- Sample block looks clean, creamy top, no frosting on the test pour\n\n2. Bexmoor Naturals (Oregon)\n- $1.74 per lb, the cheapest of the three\n- Minimum order 1,000 lb\n- About 3 weeks door to door because it crosses the country by truck\n- Rep was upfront that winter batches can frost\n\n3. Hollin & Daughters (Georgia)\n- $2.05 per lb for a coconut-soy blend\n- Minimum order 2,000 lb, which is close to four months of wax for us\n- 12 business days\n- Lovely wax, but the minimum alone would be $4,100 out the door\n\nFor reference Pallwick is now $2.48 per lb with no minimum, and their last two loads took 15 and 17 days against a promised 7.\n\nMy read: Hollin is out on the minimum. It's between Tarrow and Bexmoor. Bexmoor wins on price, Tarrow wins on speed and on how little cash we have to park in wax. I'd hold the decision until the test burns are done, which should be Thursday.
+me: bexmoor is cheap
+Bram: It is. At 550 lb a month Bexmoor saves about $99 a month over Tarrow and about $407 over what Pallwick charges now. But a 1,000 lb minimum is nearly two months of wax paid up front, so it ties up cash. I'd want to see the test burns before I lean either way.
+Juno: Sample blocks from all three are on the way. I'll pour the same scent (Smoked Vanilla) in each plus a Pallwick control and burn them side by side so it's a fair test. Results take a few days because I let each one burn all the way down in four-hour sessions.
+Wren: Small one from the inbox: a customer asked whether we're "changing the recipe" because her last candle looked frosty on top. That was a Pallwick batch from January. If we do switch wax I'd like two lines I can send people who notice a difference.
+Kit: I'll write those once we know which wax. Something honest: same soy, new mill, burns a little longer if the tests say so.
+== 2026-03-11
+[P10] Juno: New inquiry worth a look. A buyer named Odette from Plum Hollow Gifts emailed asking about wholesale. They're a gift shop chain with 11 stores, mostly small coastal towns, and she found us through a customer who gifted her Sea Salt Pine. She's talking about an opening order of 96 units per store if the price works.
+me: whoa. ok what do they need from us
+Juno: A line sheet with wholesale prices, case packs and minimums, plus our terms. She also asked whether we can do a small counter display. I can handle the back and forth with her but I don't have a line sheet, we've never done wholesale.
+[P11] Kit: I'll build the line sheet and get it to Odette by Friday. I have the product photos and descriptions already, I just need the wholesale prices from Bram and the case pack sizes from Juno. Two pages should do it.
+Bram: Wholesale price needs some thought. Standard in gift is half of retail. I'll check what that leaves us per unit after wax, jar, wick, label and the carton before anyone quotes a number. I don't want us to agree a price that only works on paper.
+Juno: Case packs: I'd do 12 per carton for the 8 oz and 6 for the 12 oz. That's what our current cartons hold with dividers.
+[P12] Sage: Question for the First Thaw campaign setup. What's the most you're willing to pay to land one new customer from these ads? I need a number to set the bid cap, otherwise the platform will happily spend the whole budget on expensive clicks.
+[P13] me: $14
+Sage: Good, that's workable. Our current cost is above that, so I'll start with the warm audiences (past buyers, email openers) where it runs cheaper and only open up to cold audiences if we stay under the cap.
+Wren: Tally update as asked. Last week: 31 tickets in total. 14 about shipping cost, 6 damaged in transit, 5 "where is my order", 4 scent questions, 2 other. Six damaged in one week is a lot and it has been creeping up since January, mostly the 12 oz jars and mostly orders with two or more candles in one box. I'm going back through February by hand now.
+Juno: I'll look at how the two-packs are being boxed. We changed divider stock in January when Corrigan Box was out of the usual one, so that's my first suspect. I'll pull a few packed two-packs off the shelf and test them properly.
+Kit: Scent names update: I tested all five on a few past customers by email. Rain on Fig and Spearmint Fog got the most replies saying "I'd buy that from the name alone." Peony Smoke confused people, two asked if it smells like a campfire.
+[P14] Wren: Policy question. People keep emailing that the WELCOME10 code from the old signup popup doesn't work at checkout. It expired when we changed the popup in February. Do we still honor it when someone asks?
+[P15] me: yes thru end of april
+Wren: Got it, I'll apply it by hand when they ask and stop apologizing for it.
+== 2026-03-12
+[P16] Juno: Test burn results, first round. Same jar, same wick, same Smoked Vanilla load in every one. The 8 oz in Tarrow wax burned 46 hours. The Pallwick control went 41, Bexmoor 43, Hollin 44. Tarrow also had the flattest melt pool and no tunneling. Bexmoor frosted on top by day two, which is cosmetic but customers notice. The 12 oz jars are still burning, they take longer, so I'll report those separately.
+me: so tarrow burns longest and its 2nd cheapest
+Bram: Yes, and on cost it is closer than it looks. I ran both through the February books, numbers in my report below.
+[P17] Bram: February close, as promised. Headline numbers first, then the parts that matter for this month's decisions.\n\n1. Sales\n- Revenue $36,860 on 970 orders, average order $38\n- Returning customers were 41% of orders, up from 36% in January\n\n2. Costs that moved\n- Wax: $1,364 at the new Pallwick price, up from $1,155\n- Shipping labels: $9,312, or $9.60 an order. In December it was $7.90\n- Ads: $4,210\n- Card fees: $1,180\n\n3. What a candle costs us\n- The 8 oz costs $4.37 to make today (wax, jar, lid, wick, oil, label)\n- With Tarrow wax that comes to $4.11\n- With Bexmoor it would be $4.03, so the gap between the two is 8 cents a candle\n- The 12 oz is $6.52 today, I haven't re-run it yet\n\n4. Cash\n- $21,300 in the bank as of Friday\n- Sales tax for the quarter is set aside separately and is not in that number\n\nWhat I take from it: wax matters less than it feels like, shipping matters more. We lose about $3.65 on shipping for every order that pays the flat fee, and nothing we do on wax will make that back. I'd put the effort there first.
+me: ok thats clearer than i expected. shipping line is ugly
+Bram: It is the single worst line. I'm pulling every carrier invoice from January and February to see what changed, because our volume didn't. I'll post what I find tomorrow. If it's a billing mistake we can claim it back, if it's a rule change we need to adapt.
+[P18] Kit: Shoot prep. Ines sent her prop notes: she wants matte surfaces only, nothing glossy, and she'd like the candles unlit for the white shots and lit for the linen ones. She also mentioned she charges $75 per extra hour if we run past the six, so I'm trimming the shot list to fit one day. I'm drafting the list in order of what we can't launch without.
+[P19] Bram: On Plum Hollow pricing. I'd quote $12.50 on the 8 oz and $18 on the 12 oz. That is half of retail, and at today's cost of $4.37 it leaves $8.13 a unit on the 8 oz before freight. If the wax switch goes through, a bit more.
+me: do it. juno send those
+Juno: Sent to Odette just now with the case packs. I told her the line sheet with photos follows from Kit.
+[P20] Kit: Label art for First Thaw is nearly final. Inkberry Print needs files by Tuesday to hit our date. We're ordering 2,000 labels, 500 per scent for four scents, on cream stock with the copper foil line. The foil is what makes them feel like a gift.
+[P21] me: wren you own proofing the labels. you catch every typo in my emails
+Wren: Happily. Kit, send me the proofs as PDFs when Inkberry returns them and I'll check spelling, weights, the burn warning text and the barcode numbers against the product sheet. I'd rather find a mistake on a PDF than on a finished roll of stickers.
+Kit: Will do. And we still have five names for four slots. I'd cut Peony Smoke, the name confuses people and the scent is the heaviest of the five.
+Juno: I'd argue for cutting Clementine Peel instead. The citrus oil from Aldermoor is the most expensive of the five and it's been out of stock twice this winter. Peony Smoke uses oils we always have. It's a supply argument, not a taste one.
+me: let me smell them again tonight
+== 2026-03-13
+me: smelled all five again. peony smoke is out. kit was right, its too heavy for spring
+Kit: Good. Final four for First Thaw: Rain on Fig, Lilac Porch, Spearmint Fog, Clementine Peel. I'll lock the names with Inkberry and start the product page copy. Peony Smoke goes in the drawer for autumn, where it probably belonged all along.
+Juno: Fine by me. I'll put in a standing order with Aldermoor for the clementine oil today so we don't get caught out. I'm planning 150 jars per scent for the first pour. That's small enough to sell through and big enough to be worth the label run.
+Bram: For the wax decision, my position: Bexmoor. It is the cheapest per pound by a clear margin and the frosting is cosmetic. The minimum ties up cash once, after that it is just a bigger, less frequent order.
+Juno: My position: Tarrow. Longest burn in the test, no frosting, and I can reorder 450 lb at a time with wax here in under two weeks. With Bexmoor, one late truck and we have nothing to pour for First Thaw. I've lived that with Pallwick twice this winter.
+[P22] me: ok going with tarrow. juno place the first order
+Juno: Placing it. First order will be 600 lb, a little over a month of wax so we have a cushion for First Thaw. They need a credit application before the first PO, I'll send that today. Terms are net 30 once we're approved.
+Bram: Understood. I'll set Tarrow up as a vendor and plan for that first invoice.
+[P23] Bram: Shipping invoices, January and February, all 1,912 labels. Here is what changed.\n\n1. The box. Since the January carrier update, any parcel over a certain size is billed by its dimensions rather than its real weight. Our 8 x 8 x 6 box lands just over that line. A single 8 oz candle weighs 1.4 lb packed, but the carrier bills it as 3 lb. That alone adds about $1.15 to every single-candle parcel, and those are 58% of our orders.\n\n2. Rates. The published rate rise in January was about 5%, so on its own that explains maybe 40 cents of the jump.\n\n3. Surcharges. I found 23 parcels charged a residential surcharge twice, $212 in total. I've filed a dispute for those.\n\n4. Zones. No real change, our customers are where they were.\n\nSo of the $1.70 increase per order since December, roughly two thirds comes from the size of the box and not from the rates. A box one inch smaller on two sides would bring the single candle back under the line.\n\nSeparate point: heavier parcels (three candles and up) would be cheaper on UPS than USPS at our volume, by my rough math about $1.30 each. I'd move everything to UPS and negotiate one account.
+me: so the box is the problem??
+Juno: Partly, yes. I can add to that from my side: Corrigan Box put their prices up 9% in January too, so we pay more for the box itself and then more again to ship it. I'll get a quote on a 7 x 7 x 6 and check the 8 oz and 12 oz both still fit with dividers.
+[P24] me: juno your call on the carrier stuff. just tell me what you picked
+Kit: Line sheet is done and sent to Odette, a day early. Two pages: core line on the first, First Thaw as "coming in April" on the second, with the wholesale prices and case packs from Bram and Juno. She replied within the hour to say thanks.
+Wren: End of week count: 29 tickets, 6 of them damage again. I've started pulling the box contents for each damage ticket so Juno has something to work from on Monday. Shipping-cost complaints were 13, about the same as last week.
+== 2026-03-16
+[P25] Kit: Scheduling snag. Ines just emailed: Lowlight double-booked the natural-light room and she has a conflict on the 24th. She can offer later that same week or the Monday after. Sorry, I know the calendar is already tight.
+[P26] me: ok the 26th then
+Kit: Confirmed with Ines, we're locked. Same six hours, same room. It actually helps, it gives me a little longer to get props together and gives Juno time to pour clean display jars. I've also asked her to put the booking in writing this time.
+Juno: I'll pour a display set this week: two of each scent with perfect tops, no labels yet since the First Thaw labels won't be here. Kit, do you want the wicks pre-burned or never lit? I'll use the core jars and lids so they match what customers get.
+Kit: One of each per scent please. Ines wants unlit for white and lit for linen, and a wick that has never burned looks fake when it's lit for the first time on camera. Burn the lit ones for about an hour first so the melt pool looks natural.
+[P27] Bram: Planning the wax changeover in the books. Our Pallwick contract ends April 30, so I'm assuming we keep paying their monthly account fee through then, and I've budgeted one more small Pallwick order as a safety net.
+[P28] Juno: Small correction on that, I have the contract open. The term ends April 15, not the 30th. The later date is just when their final invoice would fall due. After the term ends it only continues if we sign a renewal, so there is nothing we have to cancel in a hurry.
+Bram: Thank you, fixed in my sheet. That drops one account fee from the plan.
+[P29] Juno: Related question for the boss: do you want me to tell Pallwick formally now that we're not renewing, or just let it run out? Telling them early is polite, but they may stop caring about anything we still need from them.
+[P30] me: hold off til the first tarrow batch pours ok. dont want to burn the bridge early
+Juno: Understood, I'll sit on it.
+[P31] Wren: February inbox report. I went through every ticket by hand so these are counts, not estimates.\n\nTotal: 142 tickets on 970 orders.\n\n1. Shipping cost, 49 tickets. Nearly all on single-candle orders. Typical line: "the shipping was a quarter of what the candle cost." Eleven of these people said they abandoned a second order because of it.\n\n2. Damage in transit, 37 tickets. That is 3.8% of February orders, up from about 2% in the autumn. 26 of the 37 were boxes with two or more candles, and 22 involved a 12 oz jar. Cracked glass far more often than dented lids.\n\n3. Where is my order, 28 tickets. Mostly the week of the ice storm, the carrier was slow everywhere.\n\n4. Scent or burn questions, 19 tickets. Tunneling on the first burn is the common one, which is usually the customer blowing it out too early. I have a saved reply that works.\n\n5. Everything else, 9 tickets: address changes, one wholesale ask, two people looking for a discontinued scent.\n\nWhat I'd ask for: a clear rule for damage claims so I'm not deciding case by case, and a better answer on shipping cost than "sorry." People are kind about it when a jar breaks, less kind when it happens twice.
+me: 37 broken. thats real money
+Bram: Roughly $1,300 for the month once you count the replacement candle, the second label and Wren's time. More than we overspent on wax.
+[P32] Bram: While I'm in the bank feeds: the chargeback from the customer who disputed the bulk order in January is still open. Side note, Stripe is holding a $640 reserve against it until it's resolved, so that money isn't in the cash number I gave on Thursday. I've sent them our tracking proof and the delivery photo.
+[P33] Juno: Odette replied on price. She likes the line but came back asking for $11 a unit on the 8 oz, says that's what she pays her other candle vendor. She also asked for net 60 payment terms and whether we'd consider making a scent only Plum Hollow carries.
+me: thinking. will answer tmrw
+== 2026-03-17
+[P34] me: on plum hollow. no on the price, it stays where we quoted. tell her nicely. terms and the exclusive thing we can talk about
+Juno: I'll tell her the price is firm and why: small batch, hand poured, and the retail margin still works for her at $25 on the shelf. On terms I'll loop in Bram. On the exclusive scent I'll say we're open to talking about it and leave it there for now.
+Bram: On terms I'd rather not go to net 60, that's two months of carrying their inventory. I'll come back with a counter once I've looked at what the first order ties up. We're a small shop and that kind of float adds up quickly.
+[P35] Juno: Found the breakage cause, I think. I pulled ten two-packs off the shelf and did drop tests from waist height. With the thin single-wall dividers we switched to in January, the jars touch each other on a corner drop and four of ten cracked. With the old double-wall dividers, zero of ten. Corrigan has the double-wall back in stock, I've ordered 500.
+Wren: That matches what I see: 26 of the 37 were multi-candle boxes. I'll keep counting so we can tell whether it actually drops once the new dividers are in. I'll also note the box type on each damage ticket from now on, since that turned out to matter.
+[P36] Juno: Carrier decision, since you left it with me. From Monday anything over 3 lb packed goes UPS Ground, everything else stays on USPS. I'm not moving everything like Bram suggested: under 3 lb USPS is still cheaper for us once the box is fixed, and one daily pickup for the heavy parcels is easy to manage. Bram, I'll need the bank details for the UPS account form.
+Bram: Fair, the numbers support a split. I'll fill in the billing side of the form today.
+[P37] Kit: Mother's Day plan, first pass. It falls on May 10 this year. I'd build it around a gift set, working name the Porch Light Set: two 8 oz candles of the customer's choice and a box of our long matches, in the kraft gift box, priced at $52. Alongside it a sitewide code, FORMOM, for 15% off everything except the set. Promo window April 24 to May 3 so orders arrive in time.
+me: like the set. like the name
+[P38] Sage: Mother's Day ads plan. Sharing the whole thing so you can cut what you don't like.\n\nBudget: I'm proposing $1,800 across the ten days of the promo plus four days of warm-up.\n\n1. Warm-up, April 20 to 23: $240. Short video of the gift box being packed, shown to past buyers and email subscribers. No offer yet, just "something is coming for Mom."\n\n2. Main push, April 24 to May 1: $1,200. Two ad sets on Instagram: one leading with the $52 set, one leading with the FORMOM code for people who want to pick a single candle. Google Shopping gets the set as its own product.\n\n3. Last call, May 2 and 3: $360. "Order by tonight for Mother's Day delivery" to everyone who visited the landing page and didn't buy.\n\nWhat I need from others:\n- Kit: three headlines per ad set and the last-call wording\n- Juno: a firm last ship date so I don't promise delivery we can't make\n- The new photos, ideally the set in its box on linen\n\nTarget: 130 orders from ads, which works out to about $13.85 an order. Last year we did 71 Mother's Day orders with no ads at all, so the bar isn't high.
+[P39] me: sage you own the mothers day landing page. kit just feeds you copy
+Sage: Good, I'll build it. Kit, I need a headline, three lines about the set and a short "why soy" block. I'll handle layout, the code banner and the tracking. If the page is mine I'd like to keep it short: one scroll on a phone, no more.
+[P40] Kit: You'll have copy by Thursday. I'll also take the gift notes: buyers type a message at checkout and we print it on a card that goes in the box. I'll design the card and write them out for each order during the promo.
+== 2026-03-18
+[P41] Kit: Juno, a small fix for the Plum Hollow notes. They have 9 stores, not 11. I went through the store locator on their site to write the line sheet intro and it still lists two airport kiosks that closed last year. Odette's own email signature gives the lower number too.
+[P42] Juno: Good catch, thanks, I counted off the store locator. It doesn't change the pilot though: Odette confirmed this morning they want to start in three stores, not the whole chain, and see how the candles sell before rolling out. The first one confirmed is Cedar Row, their busiest shop.
+me: 3 is fine. less risk for us too
+[P43] Juno: Wax update. Tarrow's credit check cleared yesterday so the PO for the 600 lb is officially in. They confirmed delivery to us on Friday of next week. I'll clear floor space by the melter and keep enough Pallwick on hand to cover pours until then.
+Bram: Noted, I'll expect their first invoice the week after. Net 30 from the ship date, so that one falls due in late April.
+Kit: First Thaw launch copy, where it stands. Everything below is draft until the labels are approved.\n\n1. Product pages (four)\n- Rain on Fig: "the first warm day, bottled." Green fig, wet stone, a little cedar.\n- Lilac Porch: soft, not perfumey. Lilac, fresh linen, a trace of honey.\n- Spearmint Fog: the bright one. Garden mint, green tea, lemon balm.\n- Clementine Peel: kitchen-table citrus. Clementine, neroli, a pinch of clove.\nEach page gets a 40 word description, three scent notes, burn time and a care line.\n\n2. Launch emails (three)\n- Teaser, five days before: one photo, the name, the date. No prices.\n- Launch morning: all four scents, the story behind the name, a button to shop.\n- Three days after: "which one are you?" with the top seller called out.\n\n3. Homepage\n- New banner and a short paragraph under it. I'm waiting on the reshoot for the image.\n\n4. Packaging insert\n- A small card in every First Thaw order thanking people and asking them to reply with their favorite. Wren, those replies will land in your inbox, sorry in advance.\n\nPricing on the pages: First Thaw 8 oz at $28, three dollars over the core line because of the foil labels and the pricier oils. Shout if that number is wrong. What I still need: final burn times from Juno and one good group photo.
+me: love the rain on fig line
+Sage: Kit, can I lift "the first warm day, bottled" for the launch ad headline? It's short enough for the square format.
+Kit: Take it. I'll write two alternates so you can test.
+Wren: Label proofs: Kit, Inkberry says first proofs come Friday. I've built a checklist so I check the same eleven things on every label: scent name, weight in oz and grams, burn time claim, warning text, batch code box, barcode, our address, and the four foil elements.
+Juno: For the burn time claim on the First Thaw labels, please use the cautious number from the old wax for now. I want to rerun the test with the First Thaw oils before we print anything higher, fragrance load changes it.
+Sage: Baseline for the record before anything changes: last 30 days, Instagram prospecting 1.1% click rate and $17.80 per purchase, retargeting $9.40 per purchase, Google Shopping $12.60. Shopping is carried almost entirely by the one white-table photo.
+?Q1
+?Q2
+== 2026-03-19
+[P44] Sage: Pushback on the Mother's Day code. 15% is forgettable, every candle shop runs that in May. I'd go to 20%. In last November's test the bigger offer got almost double the clicks and the extra orders more than covered the deeper cut. If I'm spending real money on ads I want an offer people stop for.
+[P45] Bram: I'd keep it where Kit had it. A deeper cut comes straight out of a margin that shipping is already eating. November was also a different animal, people buy for themselves then. I can model both if you give me a day.
+[P46] me: fine, 20% then. sage has a point about standing out
+Bram: Okay. I'll still run the model so we know what it costs us.
+[P47] Juno: Plum Hollow: second pilot store confirmed, Harbor Point. Odette says the last slot is between two shops and she'll know next week.
+[P48] Juno: She also gave me their date. The opening order has to be at their warehouse by April 10 so they can tag and distribute it before their spring floor reset. Working back, I need every jar poured and cured a few days before that.
+[P49] Juno: New box samples from Corrigan arrived, the 7 x 7 x 6. The 8 oz fits with room for padding, the 12 oz fits snugly. I'm testing two kinds of padding in them: crinkle paper fill, which is cheap but messy, and honeycomb wrap, which looks nicer and costs about 11 cents more a box.
+me: which protects better
+Juno: Too early to say. I'm doing the same waist-height drop test on both this week and next.
+Bram: On the flat shipping fee: even with the smaller box we'll be about $2.60 short on every paid-shipping order. I'd raise the fee by a dollar. Most shops our size charge between $6 and $8 now. We would still sit at the low end.
+Wren: From the inbox side I'd rather see a one dollar rise with a sentence explaining it than keep getting "why is shipping so much" on a fee that doesn't even cover our cost. People accept a fair reason. Silence is what annoys them.
+[P50] me: ok raise flat shipping to $6.95 starting monday. kit write the sentence
+Kit: Sentence for the cart and the FAQ: "Shipping is a flat fee that covers part of what carriers charge us. We pay the rest." Wren, use the same wording in replies so it's consistent. Short on purpose, nobody reads a paragraph in a cart.
+Sage: I'll update the shipping line in the Shopping feed Monday morning so the ads don't show the old fee and get disapproved for a mismatch.
+?Q3
+?Q4
+== 2026-03-20
+Wren: First Thaw label proofs are in from Inkberry and I've been through all four. Three problems. Clementine is spelled "Clementine Peal" on the front. The Spearmint Fog weight says 227 g on the front but 226 g on the base label. And the foil line sits 2 mm too low on Lilac Porch so it clips the bottom of the p. Rain on Fig is clean.
+Kit: Ugh, the Peal one is mine, it's in my source file. Fixing all three and sending them back within the hour.
+[P51] Juno: Bad news from Inkberry on timing. The copper foil stock is on backorder at their supplier. Even with the fixed files today they can't promise labels before the end of the month, and I need three days after labels land to label, box and count inventory.
+[P52] Kit: Then April 2 is at risk. I'd rather move the launch a week than ship First Thaw with plain labels. My proposal: push to April 9. That keeps it on a Thursday, which is our best email day, and gives Juno her three days with margin.
+[P53] me: ugh. ok april 9
+Sage: Moving the campaign dates now. Nothing was scheduled yet, so no harm done. The teaser ad shifts with Kit's teaser email.
+Bram: Mother's Day offer, modelled both ways as promised. I used last year's 71 orders as the floor and Sage's target of 130 orders from ads as the stretch.\n\nAssumptions\n- Average Mother's Day basket before any code: $44\n- Cost of goods on that basket: $9.80\n- Shipping we absorb: about $3 per order after Monday's fee change\n- Card fees: 3%\n\nAt the smaller code\n- We keep about $23.50 per order after goods, shipping, fees and the discount\n- 200 orders would leave roughly $4,700 before ad spend\n\nAt the bigger code\n- We keep about $21.30 per order\n- To make the same $4,700 we'd need 221 orders, so the bigger offer has to bring in 21 extra orders just to break even with the smaller one\n\nThen ad spend comes off either number. And one thing the model can't show: the gift set is excluded from the code, so anyone choosing between the set and two single candles will do the math and may skip the set.\n\nMy view hasn't changed, but it is closer than I expected. If Sage is confident the bigger offer brings in more than 21 extra orders, it pays. If the lift is smaller, we gave margin away for nothing.
+me: hm. let me sit with that over the weekend
+Juno: Week wrap from me: Tarrow PO in, double-wall dividers arrive Tuesday, new box samples in testing, UPS account form submitted, display jars for the shoot poured and curing. Next week is mostly pouring for Plum Hollow.
+Wren: Week wrap: 27 tickets, down from 29. Damage was 5. The new shipping wording is loaded in my saved replies and ready for Monday.
+Sage: Week wrap: First Thaw campaign built in draft, Mother's Day plan waiting on the final offer, landing page wireframe done.
+?Q5
+?Q6
+?Q7
+== 2026-03-23
+[P54] me: launch date again. the 9th is when we're packing the plum hollow pallet, cant do both. make it tuesday april 7
+Kit: Tuesday works, the list opens almost as well on Tuesdays as on Thursdays. The teaser email moves up to match and I'll tell Inkberry the labels have even less slack now. I'll rework the countdown in the copy so nothing still says Thursday.
+Juno: That's tight for labels but doable if they land when Inkberry now says. I'll pre-box everything unlabelled so the only job left is sticking and scanning. The helpers can do about 400 jars a day once the labels are on the bench.
+[P55] me: also mothers day. read brams model twice. back to 15%. the set is the hero not the code
+Sage: Okay. I'll rewrite the code ad set around the gift angle instead of the discount, the number won't carry it on its own.
+Bram: Thank you. I'll lock that in the forecast.
+[P56] Juno: Plum Hollow's last pilot store is Old Mill. Brightwater was on Odette's first list but the manager there is mid-renovation, so it's out for now. Odette will send the PO this week. So the pilot list is final.
+Juno: Production plan for the next three weeks, since everything now lands on top of everything else.\n\nWhat has to be poured\n1. Plum Hollow opening order: core scents, 8 oz only, for the pilot shops\n2. First Thaw: 150 jars of each of the four scents, 600 in total\n3. Mother's Day: stock for the Porch Light Set. I'm assuming 120 sets, so 240 extra 8 oz jars across the six most popular scents\n4. Normal weekly sales, about 240 jars a week\n\nCapacity\n- The melter does 90 lb a day, which is about 190 jars of 8 oz\n- Cure time is 5 days before a jar can be boxed, and I like 7 for First Thaw because the lighter oils need longer\n\nOrder of work\n- This week: Plum Hollow jars first, they have the hardest deadline. Display jars for the shoot are already curing.\n- Next week: First Thaw, all four scents, as soon as the Tarrow wax is on the floor.\n- Week after: Mother's Day stock and catching up on core.\n\nRisks\n- Labels: First Thaw can't be finished until Inkberry delivers\n- Wax: I have about 210 lb of Pallwick left, enough for Plum Hollow but not for First Thaw\n- Jars: Glasswright has confirmed 1,400 jars for Thursday, lids are coming separately\n\nI'll post a short status every other day so nobody has to ask.
+me: thats a lot of pouring
+Juno: It is. I've asked the two weekend helpers for extra days through mid April. If the Tarrow wax arrives on schedule we're fine, if it slips I pour the Plum Hollow order from the Pallwick I have left. Either way that order goes out on time.
+[P57] Juno: One more for Plum Hollow: their order ships as a single pallet, which is new for us. I've asked Larkmoor Freight for a quote from our door to their warehouse with a liftgate at our end, since we have no dock. Nothing back yet.
+Wren: Monday inbox: the new shipping fee went live this morning. Three people noticed so far. Two said nothing more after I sent Kit's sentence, one said "fair enough." No angry ones yet, which is better than I feared for a price rise.
+Sage: Shopping feed is updated with the new fee as well. No disapprovals.
+[P58] Bram: Plum Hollow terms are settled. They asked for net 60, I countered, and we landed on net 45 from the delivery date with a 2% late fee after that. Their accounts person was easy to deal with. I'll invoice the day the pallet is signed for.
+me: good
+?Q8
+?Q9
+== 2026-03-24
+Kit: Final shot list for Ines: 22 product shots on white, 12 on linen with lit wicks, 4 hands-holding, 2 group shots, and the Porch Light Set in its box three ways. 43 setups in six hours is brisk. Ines says it's fine as long as nothing needs restyling.
+Sage: Please keep the white ones first in the running order. If the day runs long I can live without a linen shot, I can't live without the Shopping images. Those feed every ad we run, the linen ones are a bonus for me.
+Kit: Already ordered that way. White first, then linen, then hands, groups last.
+[P59] Bram: On the set price. Two 8 oz candles bought separately are $50 and ship free at that total. At $52 the set costs more than buying the two singles, and the matches and box don't read as worth the difference. I think the price fights the offer.
+Kit: I priced it up because the box and matches cost us about $3.10. But I take the point, a gift set that costs more than its parts feels off.
+[P60] me: make the set $48. it should feel like a deal
+Kit: Done, updating the copy. At that price I'll say "save on two" rather than quote a percent.
+Sage: Updating the ad drafts and the Shopping product for the set.
+Bram: While we're on Mother's Day: cash will be tight in the last week of April. The Tarrow invoice, the Plum Hollow production costs and the reshoot all land before any Plum Hollow money arrives. I'd trim wherever we can for three weeks.
+Sage: If that's aimed at my plan, I can trim the warm-up phase and shorten last call. I'd protect the main push.
+[P61] me: fine. sage bring it down to $1,500
+Sage: Will do. Warm-up drops to two days and last call loses a day. I'll rebuild it in the campaign doc.
+[P62] me: and wren take the gift notes over from kit. you write to customers all day, kit has the launch
+Wren: Glad to. Kit, send me the card template and the tone you had in mind and I'll take it from there.
+Kit: Sending now. Thank you, that was the thing I was most likely to drop.
+?Q10
+?Q11
+?Q12
+== 2026-03-25
+[P63] Wren: Damage claims rule, for approval, so I can stop deciding case by case. Proposed: the customer sends a photo within 14 days of delivery, we ship a replacement free, and they don't need to send anything back. One replacement per order without questions. A second claim on the same order comes to me for a closer look.
+[P64] me: approved
+Wren: Thank you. I'll add it to the FAQ and my saved replies today.
+[P65] me: juno take the weekly shipping cost sheet over from bram. you see the labels every day anyway
+Bram: Happy to hand it over. Juno, it's the tab called "labels by week" in the books. I pull the carrier export every Friday, paste it in and the averages fill themselves. I'll walk you through it once. It takes about ten minutes a week.
+Juno: Got it, I'll take it from this Friday. I'll add a column for which box size each parcel went in so we can see whether the new box is working.
+[P66] Juno: Odette asked again about a scent only Plum Hollow would carry. She suggested something plum-forward for autumn, to match their name. She isn't making it a condition of the order. I think she likes the idea of having something the other gift shops can't get.
+[P67] me: maybe. not now. park it til we see how the pilot sells
+Juno: I'll tell her we'll revisit after the pilot.
+[P68] Kit: Mother's Day question for the group: gift wrap. Three options. Free wrap on every set, wrap as a $4 add-on at checkout, or no wrap and let the kraft box do the work. Free wrap is lovely and slow, each one takes Juno's helpers about three minutes.
+Juno: At 120 sets that's six hours of wrapping in the busiest week. I'd lean add-on, then only people who want it get it.
+Sage: Free wrap is a stronger line in an ad than "wrap available." But I hear the labor point.
+[P69] me: let me think about wrap
+[P70] Juno: Packed a mock Porch Light Set to check the gift box against the new shipper. It doesn't fit the 7 x 7, the gift box needs the old 8 x 8 x 6. Packed with both candles, the matches and padding it weighs 3.4 lb on the scale. So the sets will use up the old box stock, which is handy, I have about 300 of those left.
+Bram: Good use for the old boxes. I'll leave them on the books at cost rather than write them off.
+Juno: UPS account is live as of Monday and the first heavy parcels went out without trouble. The driver scans at the door, so I get tracking numbers into the order system an hour earlier than I did before. Small thing, but customers get their shipping email sooner.
+Sage: First Thaw teaser plan with the new date: one short video ad to past buyers and email openers, starting when Kit's teaser email goes out. Tiny spend, it's only there so the launch-day ad isn't the first time they hear the name.
+Kit: Product pages for all four scents are drafted. I'm holding them until Juno gives me burn times and Ines gives me photos. Wren, would you read them cold when you have ten minutes? You'll hear what a customer hears.
+Wren: Send them over. I'll read them tonight when the inbox is quiet.
+?Q13
+?Q14
+?Q15
+== 2026-03-26
+Kit: At Lowlight. Lights are up and Ines is on the first white-background set. Phone goes in the bag now, I'll report tonight. If anything urgent comes up for copy, Wren has my drafts folder. Back online around six.
+Sage: Kit, if you get a spare minute, a few seconds of vertical video of the set being styled would be gold for stories. Shaky phone footage is fine, it reads as real. Hands in frame, candles being moved around, that sort of thing.
+Juno: Status as promised. Plum Hollow jars: all poured as of last night, curing on racks 1 to 4. Glasswright delivered the jars this morning, lids come tomorrow from their other warehouse. Double-wall dividers are in and have been in use since Tuesday.
+Wren: Gift notes question for when Kit is back: the template has room for about 30 words. If a customer writes more at checkout, do I trim it or go to a second card? I'd rather go to a second card than edit someone's message to their mother.
+Bram: Second card, I'd say, the card stock is pennies. I'll note it as a packaging cost if it becomes common.
+Juno: First days of the carrier split, early read: 41 parcels went UPS since Monday, no pickups missed. The driver comes at 3:30, so the cutoff for heavy parcels to leave the same day is now 3:00. The packers have adjusted without complaint.
+Sage: Mother's Day landing page is at first draft: hero, set block, code banner, a strip for the last ship date (blank until Juno gives me one) and the FAQ. I'll share a preview link once the new photos are in, the placeholders make it look worse than it is.
+Juno: On the last ship date for Mother's Day delivery: I want to see a week or two of real transit times on the new carrier split before I commit to one. I'll give you a date once I trust the numbers. A wrong promise there would hurt more than a cautious one.
+Wren: Read all four First Thaw pages last night. They're lovely. Two notes: Lilac Porch says "not perfumey" and the word perfumey made me think of perfume, which is the opposite of what you want. And Spearmint Fog doesn't say whether it's sweet, which is the first thing people ask me about mint.
+Kit: Shoot day report from Lowlight. Short version: we got everything on the list and Ines finished inside the six hours, so no overtime.\n\nWhat we shot\n1. All 22 product shots on white. Sage, these are sharp and evenly lit, exactly the Shopping look.\n2. The 12 linen shots with lit wicks. The pre-burned wicks Juno sent made all the difference, the flames sit low and steady.\n3. Hands holding each First Thaw scent. We used the blank display jars with a printed paper mock of the label taped on, and Ines will clean the edges in editing.\n4. Two group shots of the four spring scents, one on linen and one on the brass tray with dried stems.\n5. The Porch Light Set three ways: closed box, open box from above, and being handed across a table.\n\nWhat went sideways\n- The marble slab I brought photographed cold and blue. Ines swapped it for a plaster board she had and it looked much better, so there is no marble in the final set.\n- Clementine Peel's display jar had a hairline crack we only saw under the lights. We turned it and shot around it.\n\nWhat happens next\n- Ines sends a contact sheet of everything on Monday\n- We pick our selects by Wednesday\n- Edited files follow in batches, the white-background ones first because Sage needs them soonest\n\nSpend so far is inside the budget with a little left over. I'll post the final tally when Lowlight's invoice arrives.
+me: amazing. cant wait to see them
+Sage: White ones first is music to my ears. Thank you both.
+?Q16
+== 2026-03-27
+Juno: Tarrow update, not great but not a crisis. The pallet was due today. The freight carrier called at 8: it missed a transfer at their hub and will now deliver Monday morning. Tarrow's rep apologized and is waiving the delivery charge. First Thaw pours move from Monday to Tuesday.
+me: ok. does that hurt the launch
+Juno: No, as long as labels land when Inkberry says. Cure time is the constraint, and Tuesday pours are boxable in time. It does eat the margin I had.
+Juno: First shipping sheet under my name. This week: 236 parcels, average label cost $8.71. Small sample, but 88 single-candle orders went out in the 7 x 7 box and those averaged $7.34. The old box on the same kind of order was $8.49 this week.
+Bram: That is exactly the gap I expected. Once the old box stock is kept for the gift sets only, the average should settle near $8. I'll update the forecast. Nice to see a prediction hold up for once, and thank you for adding the box column.
+Wren: Week wrap. 24 tickets. Damage: 3, and all three shipped before the divider change. Shipping-cost complaints: 6, down from 14 two weeks ago, even with the higher fee. The one-sentence explanation is doing more than I expected.
+Kit: Back at my desk. Inkberry confirmed the corrected proofs are approved for print, Wren signed off on round two yesterday. They're printing over the weekend. I've asked them to send tracking the moment the rolls leave the building.
+Wren: Confirming: round two was clean on all eleven checks for all four labels. I kept the marked-up PDFs in case anything prints differently from the proof. I also checked the batch code box is big enough for Juno's stamp, since that was tight on the core labels.
+Juno: Plum Hollow's PO arrived from Odette and it matches what we discussed, core scents only. She attached their routing guide: cartons labelled by store, one pallet, delivery appointment required. Nothing in it we can't do.
+Bram: Cash note for the week. Bank balance is $19,870 after pay for the helpers and the Glasswright jars. Next week's larger items are the Lowlight invoice and the first half of the Inkberry bill. Both are expected and planned for.
+Sage: Week wrap. First Thaw teaser ad is built and waiting for one real photo. Spend this week was only the always-on retargeting, $174, at $9.10 per purchase. The landing page has copy from Kit in every block now, and I'm only missing photos.
+?Q17
+== 2026-03-30
+Juno: Tarrow pallet is here. 600 lb in 12 cases, signed for at 9:40. Bags are clean and dry and the lot numbers are logged. I'm running a small test pour this afternoon to check the pour temperature before the big First Thaw batches tomorrow.
+Kit: Ines sent the contact sheet: 312 frames. I've gone through once and starred 61. Sage, the white-background set is in the shared folder under "white", please star your own picks by tomorrow so we can send selects on Wednesday.
+Sage: Looking now. First impression: these look like a different shop. The 8 oz on white with the lid leaning against it is my hero image for Shopping.
+Wren: A customer emailed asking if she can preorder "the fig one" she saw mentioned on our insert card. Do we take preorders for First Thaw, or do I tell her to watch her inbox? She's the third person to ask this week.
+Kit: Watch the inbox, please. The teaser email goes out this week and I'd rather everyone gets the same starting line.
+Bram: Lowlight's invoice came in at the day rate with no overtime, plus a small charge for the plaster board they supplied. With the props Kit bought, the reshoot total is $1,318. I've paid it. Ines was quick and I'd like to stay on her good side for the next shoot.
+me: under budget. love that
+Juno: Test pour with Tarrow went well. It wants to be poured cooler than Pallwick, around 135 F instead of 150, or the tops sink. Glad I checked before pouring 600 jars. It also grips the glass better, fewer wet spots.
+[P71] Juno: On the 12 oz burn test, I owe an update: the first 12 oz round had to be scrapped. I'd used the 8 oz wick by mistake and the flame drowned. A fresh set is on the shelf with the right wick, and I'll log the numbers when it finishes.
+Sage: The rebuilt Mother's Day campaign is in the doc. Warm-up is two days, main push untouched, last call is the final day only. I also changed the code ad set to lead with "the gift she'll actually burn" rather than the percent.
+Kit: Like that line. Slightly jealous I didn't write it.
+Wren: Gift notes: the template is set up, 30 words per card, second card if longer. I did ten test notes in my hand style on the tablet and they print well. I'll need the order export each morning during the promo.
+Juno: I'll add the gift message column to the morning pick list export so it reaches you without anyone having to ask.
+== 2026-03-31
+Juno: First Thaw pour day. Rain on Fig and Spearmint Fog are done, 150 each. Lilac Porch and Clementine Peel go this afternoon. The Tarrow wax is behaving at the cooler pour temperature, tops are flat. The helpers are wicking the next 300 jars.
+Kit: Inkberry update: the labels shipped last night and tracking says tomorrow by noon.
+Sage: Photo test results. Ines let us use two unedited frames early, so I ran them against the old photos for five days on the same audience with the same copy.\n\nSetup\n- Audience: people similar to our past buyers, Instagram feed only\n- Spend: $40 per ad, four ads, so $160 in total from the always-on budget\n- Copy and headline identical on all four\n\nResults\n1. Old dark photo, Smoked Vanilla: 0.7% click rate, 2 purchases\n2. Old dark photo, Sea Salt Pine: 0.8% click rate, 1 purchase\n3. New white-background frame, Smoked Vanilla: 2.1% click rate, 6 purchases\n4. New linen frame with lit wick, Sea Salt Pine: 1.6% click rate, 5 purchases\n\nSo the new frames roughly tripled the click rate, and the cost per purchase went from about $27 on the old photos to about $7 on the new ones. Small numbers, I wouldn't bet the house on eleven purchases, but the direction is not subtle.\n\nWhat I'm doing with it\n- Every always-on ad switches to new photos as soon as Ines delivers edited files\n- First Thaw launches with new photos only\n- The linen shots go to past buyers and the white ones to cold audiences, since that's how they split in the test\n\nKit, you were right about the linen. It did better with warm audiences than I expected.
+me: wow ok. so the old photos were costing us
+Bram: At that click rate the cost per order on prospecting drops a long way. I'd like to see a full week before I put it in the forecast, but it is a good sign. If it holds, the ad money we already spend simply goes further, which is the cheapest kind of improvement.
+Kit: Selects are chosen: 44 frames between Sage and me, sent to Ines. She'll edit the white-background ones first as agreed.
+Wren: The FAQ is updated for three things: the damage rule, the new shipping wording, and a line about the wax ("same soy wax, new mill, longer burn"). Kit, I borrowed your phrasing from the wax note. Three fewer things to type out by hand.
+Kit: That's what it's for.
+Juno: All four First Thaw scents are poured, 600 jars on the racks. Now it's a waiting game on cure and labels.
+Bram: Tarrow's first invoice arrived and matches the PO to the cent. Scheduled for payment on its due date, not before.
+Sage: Question for Juno: how many Sunday Morning Sets can I safely sell before I should stop the ads? I don't want to sell 200 if we have boxes for 120.
+Juno: 120 gift boxes on hand and another 100 on order from Corrigan that should land mid April. I'd cap the ads at 200 sets, and I'll tell you if the second batch slips. The matches are not a constraint, we have cases of them from the winter order.
+?Q18
+?Q19
+?Q20
+== 2026-04-01
+Kit: The labels are here. Four rolls, and the copper foil looks even better than the proof. Wren, can you compare a printed label from each roll against your marked-up PDFs before Juno starts sticking? One last look can't hurt.
+Wren: Checked all four against round two. Everything matches: spelling, weights, and the barcodes scan. The foil line on Lilac Porch clears the p now. Juno, you're good to go. I also stuck one of each on a spare jar to check the wrap, and the seam lands at the back where it should.
+Juno: Labelling starts this afternoon with both helpers. 600 jars should take a day and a half.
+Bram: March close, preliminary. A few late card settlements may move things by small amounts.\n\n1. Sales\n- Revenue $39,440 on 1,021 orders, average order $38.60\n- Returning customers 43% of orders\n\n2. Shipping\n- Labels cost $9,190 for the month, or $9.00 an order, against $9.60 in February\n- The last ten days, with the smaller box and the carrier split both live, ran at $8.52\n- Shipping fees collected from customers rose after the fee change, as expected\n\n3. Damage\n- 29 replacement shipments, down from 37. Almost all in the first half of the month\n\n4. One-off costs in March\n- Reshoot: $1,318 all in\n- First Tarrow order: $1,152\n- Double-wall dividers and new box samples: $264\n- Extra helper hours for the Plum Hollow and First Thaw pours: $580\n\n5. Cash\n- $18,940 in the bank today\n- Owed to us: nothing yet, Plum Hollow gets invoiced on delivery\n- Owed by us in April: Tarrow, the label printer, Glasswright, and the second box order\n\nWhat I take from it: the shipping fixes are working and they are worth more than the wax saving, as I thought. March will show a thin profit even with the one-off costs. April depends on how First Thaw sells in its first week and on Plum Hollow paying when they said they would.
+me: so we're ok
+Bram: We are okay, not comfortable. The tight spot is the last two weeks of April, before Plum Hollow pays. I'd avoid any new spending commitments until their first payment lands. After that the picture improves quickly.
+Sage: Understood on my side. First Thaw and Mother's Day are both inside what's already agreed, I'm not asking for more.
+[P72] Juno: Padding test, still running: after 20 drops each, crinkle paper has 1 cracked jar and honeycomb wrap has 0. That's not enough to call it. I'll do another 20 each next week with 12 oz jars, which are the ones that break.
+Wren: For what it's worth, two customers this month mentioned the paper fill "got everywhere." Nobody has mentioned the honeycomb because nobody has seen it yet. If the test ends up close, the unboxing matters too, people photograph these.
+Kit: Teaser email is scheduled for tomorrow morning: one photo (the group shot on linen, Ines sent that edit early), the name, the date, nothing else.
+Sage: Teaser ad goes live at the same hour to the same people. I'll cap it low, it's only there to warm the list.
+Juno: Small supplier note: Aldermoor's clementine oil came in on the standing order, two days early for once. We're covered for a second pour of Clementine Peel if it sells through. I've kept the standing order running through June.
+?Q21
+?Q22
+?Q23
+?Q24
+== 2026-04-02
+Kit: Teaser email is out. 4,870 sent. I'll post open numbers this afternoon.
+Wren: March inbox report, same method as last month: every ticket read and tagged by hand.\n\nTotal: 118 tickets on 1,021 orders, down from 142.\n\n1. Shipping cost, 31 tickets (was 49). Most came before the fee change. Since the new wording went live I've had 9, and only 2 of those wrote back a second time.\n\n2. Damage in transit, 29 tickets (was 37). 24 of the 29 shipped before the double-wall dividers went in. Of the 5 since, 4 were single 12 oz jars with a cracked base, which dividers don't help. That looks like a padding question, not a divider one.\n\n3. Where is my order, 21 tickets. Normal for the volume.\n\n4. Scent and burn questions, 22 tickets. A new one this month: three people asked whether we changed something because a recent candle "looks creamier." Those were early Tarrow test jars that went out in the last week. Nobody was unhappy, they were curious.\n\n5. Wholesale and press, 6 tickets. Two more shops asking about carrying us, I've passed both to Juno.\n\n6. Everything else, 9 tickets.\n\nThe damage rule is working for me: 11 claims handled under it so far, average time to resolution under a day, and no one has abused it. The old signup code keeps coming up too, 14 requests this month, all applied by hand.
+me: two more shops asking? nice
+Juno: I've replied to both with the line sheet. One is a single plant shop, the other a two-store home goods place. I told them we're mid-pilot with another retailer and can talk properly in May. Neither sounded in a hurry.
+Juno: On Wren's 12 oz point: agreed, a cracked base on a single jar is a padding problem. That's why the next round of the padding test is 12 oz only.
+Kit: Teaser numbers at 3 pm: 52% opened and 61 replies, most asking "when?", which is the point. Rain on Fig got the most mentions by name.
+Sage: Teaser ad: $22 spent, 1,900 people reached, cheap as expected. I saved the audience of people who watched more than half, that becomes a warm audience on launch day. That list is small, but it's the people most likely to buy on the first morning.
+Juno: Labelling is done on Rain on Fig and Spearmint Fog. The other two finish tomorrow morning, then I count everything into stock so the site can't oversell. The foil labels need a firmer press than the core ones, so it's slower going than I planned.
+Bram: Small win: the carrier credited the double-billed residential surcharges I disputed, all 23 parcels.
+Kit: First edited batch from Ines landed: all 22 white-background shots, in the shared folder. Sage, they're yours.
+Sage: Swapping them into Shopping and the always-on ads tonight.
+Wren: Customer reply of the week, from the teaser: "I don't know what First Thaw smells like but I already want to open a window."
+?Q25
+?Q26
+?Q27
+?Q28
+== 2026-04-03
+Juno: All 600 First Thaw jars are labelled, boxed and counted into stock, 150 per scent. They finish curing over the weekend.
+Juno: Tarrow wax after the first full week of pouring. Notes for whoever reads this later, including me.\n\nWhat went well\n- All 600 First Thaw jars were poured from one lot, so the four scents will look the same on the shelf\n- Tops are flat and creamy with no frosting so far, including the jars from the first test pour a week ago\n- It holds fragrance well. The cold throw on Spearmint Fog is the strongest we've had on any mint\n\nWhat I had to change\n- Pour temperature is lower than we were used to, around 135 F. Poured hot, the tops sink in the middle\n- It sets faster, so I pour in batches of 40 jars rather than 60 or the last ones go on lumpy\n- The melter needs cleaning between the two waxes. I ran the last of the Pallwick through first and scraped down before loading Tarrow\n\nWhat I still don't know\n- Burn time with the First Thaw oils. The 8 oz retest with Rain on Fig is on the shelf now, and the label claim stays at the cautious number until it's done\n- How it behaves in summer heat in a delivery truck. Tarrow's rep says it has a slightly higher melt point than what we had, which should help\n\nStock check: 388 lb of Tarrow left after the First Thaw pours. At normal pace plus Mother's Day stock that lasts until about the third week of April, so I'll reorder the week after next.
+Bram: Useful, thank you. I'll pencil a second Tarrow order into the cash plan for that week.
+[P73] Kit: Mother's Day emails, full sequence. Sage, the dates line up with your rebuilt campaign.\n\n1. April 21, a Tuesday: "For the person who lit the first candle you remember." Story-led, introduces the Porch Light Set with the new box photo. No code in this one.\n\n2. April 24, promo opens: short and practical. The set, the FORMOM code for everything else, and how gift notes work (type your message at checkout, we print it on a card in the box).\n\n3. April 28: gift guide by type of mom. "The gardener" gets Spearmint Fog, "the one who says she doesn't want anything" gets the set. Light on words, heavy on the new photos.\n\n4. May 1: last weekend reminder, with the last ship date in the subject line once Juno confirms it.\n\n5. May 3, final morning: plain text, three lines, from you. Those always do best.\n\nSegments\n- Past gift buyers (anyone who has shipped to a second address) get all five\n- Everyone else gets 1, 2 and 5 so we don't wear the list out right after First Thaw\n\nOpen questions on my side\n- Gift wrap: the emails read fine with or without it, but I need to know before email 2 is final\n- Whether First Thaw scents can go in the set. I've written it as "any two 8 oz candles" for now.\n\nDrafts for 1 and 2 are in the folder for anyone who wants to read them.
+me: first thaw scents in the set is fine. good plan
+Sage: Landing page preview is ready for anyone who wants a look. Still using two placeholder images until the set photos arrive from Ines.
+Wren: Week wrap. 22 tickets, the lowest since I started counting. Damage: 2. I also answered 61 teaser replies, which don't count as tickets but did take a morning. The divider and box changes are showing up in the numbers now, not only in my impression.
+Juno: Shipping sheet, week two: 251 parcels, average label cost $8.44. Singles in the small box averaged $7.31. The heavy parcels on UPS averaged $10.90 against $12.35 for the same weights on USPS last month.
+Bram: Cash note: $18,310 in the bank after paying Lowlight and the helpers. Nothing unusual. Next week I'll be watching the launch more than the bank.
+Sage: Week wrap. Always-on ads are fully on new photos as of last night. Too early for numbers, but the Shopping click rate doubled in the first day.
+?Q29
+?Q30
+?Q31
+?Q32
+== 2026-04-06
+me: launch eve. what can still go wrong
+Juno: From my side, nothing I can see. Stock is counted in: 150 of each First Thaw scent, minus the 2 of each I pulled for Kit's photos and Wren's reference shelf. Boxes, dividers and inserts are staged by the packing bench. Both helpers are in at 8.
+Kit: Product pages are loaded and hidden, all four, with the edited photos. The launch email is scheduled for 7 am. I've read it eleven times and Wren has read it twice. The subject line is "First Thaw is here." Nothing clever, the name does the work.
+Wren: Found one thing on the second read: the care line said "trim the wick to 1/4 inch" on three pages and "5 mm" on the fourth. Kit fixed it. I also have saved replies ready for the four questions I expect: what does it smell like, is it the same wax, when will it ship, can I put it in the gift set.
+Sage: Campaign is loaded and set to start at 7:05, five minutes after the email, so the first clicks come from the warm list. Three ad sets: past buyers, teaser watchers, and one cold audience with the white-background shots. The bid cap is set where we agreed.
+Bram: I've set up a simple sheet to track tomorrow by the hour: orders, revenue, ad spend. I'll post totals at noon and at end of day, not in between, so nobody stares at it. Launch days make people do silly things with refresh buttons.
+Juno: Plum Hollow status while everyone's here: all jars are cured and boxed by store, and the pallet gets built Thursday. Larkmoor Freight came back with a quote of $164 including the liftgate. Fine by me unless anyone objects.
+me: book it
+Juno: Booked.
+Kit: Ines delivered the second edited batch, the linen and hands shots. The Porch Light Set photos are in the last batch, due later this week.
+Sage: That's fine for Mother's Day timing. I only need the set photos by the time the landing page goes public.
+Wren: One heads-up for tomorrow: First Thaw orders that include core candles may tip over the weight line for the other carrier. Juno, do the packers know to weigh mixed orders? I'd hate for the first day to produce a batch of underpaid labels.
+Juno: They do. There's a scale at the bench and a strip of red tape on the dial.
+?Q33
+?Q34
+?Q35
+?Q36
+== 2026-04-07
+Kit: First Thaw is live. The launch email went at 7:00 to 4,870 people and the pages were unhidden two minutes before. First order came in at 7:03, a Rain on Fig and a Lilac Porch. Fitting, those are my two favorites.
+Sage: Ads have been running since 7:05, all three audiences approved without edits. I'm watching the first hour and then leaving it alone until noon.
+Wren: First reply at 7:04, one word: "FINALLY." The inbox is busy but friendly. The most common question so far is whether Spearmint Fog is sweet. Kit's page answers that now, thankfully. I'm answering everything within the hour.
+Bram: Noon numbers: 88 orders, $3,910 in revenue, ad spend $104. The average order is running at $44, well above normal, because people are buying two scents at a time. Refunds and cancellations so far: none.
+me: !!!
+Juno: Packing bench is keeping up. 61 parcels left with the morning pickup and the rest go at 3:30. Mixed orders with core candles are being weighed, and 9 so far crossed the line and went on the brown truck.
+Kit: Rain on Fig is running away with it, 71 units by noon. Clementine Peel is the slow one at 24. I'll lead tomorrow's social post with Clementine to give it a push. Lilac Porch and Spearmint Fog are close together in the middle.
+Sage: Midday read: past buyers are converting cheaply, the teaser audience is close behind, and the cold audience is expensive so far. I'm not touching anything until tomorrow, day one always looks strange.
+Wren: One real issue: two customers typed gift messages at checkout thinking gift notes were live already. The field is showing in the cart. I've written both notes by hand so they aren't disappointed. Sage or Kit, should that field be hidden until the promo?
+Sage: My fault, I switched it on to test the landing page. Hiding it now.
+Juno: Stock at 4 pm: Rain on Fig 51 left, Spearmint Fog 84, Lilac Porch 97, Clementine Peel 118. Rain on Fig won't last the week at this rate. I can pour another 150 tomorrow, but they need their cure time before they ship.
+me: pour it
+Bram: End of day: 171 orders, $7,540 in revenue, ad spend $236. By a distance our best day. The previous best was the Saturday before Christmas at $5,240.
+Kit: I'll write a "back soon" line for Rain on Fig tonight in case it sells out before the second pour is ready. Better to say so on the page than have Wren explain it forty times. I'll keep it short and friendly.
+?Q37
+?Q38
+?Q39
+?Q40
+== 2026-04-08
+Sage: First Thaw ads, first 24 hours. Short version: it worked, and it stayed under the cap.\n\nSpend and orders\n- Spent $236 of the launch budget on day one\n- 27 orders I can tie directly to ads, so $8.74 per order\n- Another 144 orders came from the email and direct visits, which is the list doing its job\n\nBy audience\n1. Past buyers: $70 spent, 13 orders. Cheapest by far, as usual.\n2. Teaser watchers: $64 spent, 9 orders. This audience didn't exist a week ago, so the teaser paid for itself.\n3. Cold audience, white-background photos: $102 spent, 5 orders. That's about $20 each, over the cap on its own, so I've lowered its daily spend and will give it three more days before I judge it.\n\nBy creative\n- The group shot on linen had the best click rate with warm audiences\n- The single Rain on Fig on white did best cold\n- The hands shot underperformed everywhere, which surprised me\n\nWhat I'm changing today\n- Moving $15 a day from cold to teaser watchers while that audience is fresh\n- Pausing the hands creative\n- Adding Rain on Fig as its own Shopping product, since it's a third of search clicks already\n\nAt this pace the launch budget lasts through the weekend and a few days beyond, which is what I planned for.
+me: nice. keep going
+Juno: Second pour of Rain on Fig is done, 150 jars from the same Tarrow lot. They'll be ready to ship the middle of next week. Stock this morning: 19 left of the first batch. The helpers stayed late to get it wicked and poured in one go.
+Kit: Then it sells out today. The "back soon" line is ready, and I've added a notify-me button so we collect emails instead of losing them.
+Wren: Inbox, day two: 34 messages. 12 are love notes, 9 are "is it sweet / is it strong" questions, 6 order changes, 4 asking to add First Thaw to an order already placed, 3 other. No damage reports yet, but almost nothing has been delivered.
+Bram: Two-day total: 268 orders, $12,190. Day two is running at a bit over half of day one, which is a normal shape for a launch.
+Juno: Plum Hollow prep: all cartons are packed and labelled by store. Pallet build is tomorrow morning. Kit, I need the display cards by 10.
+Kit: Printed last night, they're on your bench. One bundle per store, with the scent descriptions on the back.
+[P74] Juno: Padding test, second round, 12 oz jars only, 20 drops each again. Crinkle paper 2 cracked, honeycomb 1. Still close. The honeycomb takes my helpers about twice as long to wrap, which matters as much as the extra cents.
+[P75] me: keep testing, no rush on that one
+Sage: The Mother's Day landing page now has the real set photos, Ines sent the last batch this morning. It's ready for a read whenever someone has ten minutes. Not public until the promo opens. Phone layout first, please.
+Wren: Read it. One thing: the FAQ on the landing page says replacements for damage need the item returned. That's the old rule. Sage, I've sent you the current wording. Everything else reads well, and the set photo at the top is the best picture on the whole site.
+Sage: Fixed, thank you. I'd copied the FAQ from last year's page.
+?Q41
+?Q42
+?Q43
+?Q44
+== 2026-04-09
+Juno: Plum Hollow pallet is built, wrapped and waiting for the truck. Details for the record.\n\nWhat's on it\n- Core scents only, 8 oz, in cartons of 12 with double-wall dividers\n- Every carton labelled with the store name and their PO number, per the routing guide\n- A packing list in a pouch on two sides of the pallet, plus one inside carton 1\n- Kit's display cards, one bundle per store, taped inside the lid of each store's first carton\n\nChecks done\n1. Every carton opened and counted by me, then recounted by a helper. No shorts.\n2. Batch codes logged per carton, so if a store reports a problem we know which pour it was.\n3. All jars are from the last Pallwick pours and fully cured, so the stores get a consistent first batch. Reorders will be Tarrow wax.\n4. Pallet weight is 318 lb on our scale, under what I quoted Larkmoor.\n\nPickup and delivery\n- Larkmoor Freight picks up today between 1 and 4\n- Their warehouse has a delivery appointment for tomorrow morning\n- I'll get a signed proof of delivery and pass it straight to Bram for the invoice\n\nOne thing to flag for later: their routing guide charges vendors a fee for cartons that arrive without the store label. I've photographed every carton face in case there's ever a dispute.
+Bram: The Plum Hollow invoice is drafted and waiting. It goes out the moment I have the signed proof of delivery, and the clock on their terms starts that day. I've double-checked the PO number and the store breakdown against Juno's packing list so nothing bounces back.
+Juno: Larkmoor picked up at 2:10. The driver had a liftgate as booked. The pallet is on its way.
+me: big moment. first wholesale order out the door
+Kit: The "which one are you?" email is drafted for tomorrow. Rain on Fig gets the top-seller callout with an honest note that the next batch ships next week. I'd rather tell people than hide the page. Honest sells.
+Sage: Ads, day three: I've paused the cold audience on Rain on Fig since we can't ship it yet and moved that spend to Lilac Porch, which has stock and a good click rate on the linen shot. No point paying for clicks on something that can't ship.
+Wren: First deliveries are landing. Four people have written to say the box smelled good before they opened it. One asked if the foil on the label is real copper. It is not, and I said so. No damage reports from the first wave so far.
+Bram: Three-day total: 334 orders, $15,120.
+Juno: Stock: Rain on Fig sold out yesterday at 2 pm, with 43 people on the notify list so far. Spearmint Fog 41 left, Lilac Porch 58, Clementine Peel 96. I'll pour a second Spearmint Fog on Monday. Core stock is fine.
+Kit: Clementine is the one I worry about. The social post helped a little. I'll feature it in the Mother's Day gift guide as "the kitchen one," which suits it. Citrus is a harder sell in a name than in a room, people need to smell it.
+?Q45
+?Q46
+?Q47
+?Q48
+== 2026-04-10
+Juno: Plum Hollow pallet delivered and signed for at 8:50 this morning, a clean signature with no damage noted. Proof of delivery is with Bram. Odette emailed a thumbs up and says the stores will have it on shelves next week.
+Bram: Invoice sent to their accounts person four minutes later.
+Bram: Launch week in numbers, Tuesday through Thursday night. Friday isn't closed yet.\n\n1. Orders and revenue\n- 334 orders, $15,120 in revenue, average order $45.27\n- A normal three days for us is about 100 orders and $3,800, so this was more than triple\n\n2. First Thaw units\n- Rain on Fig 148, sold out Wednesday afternoon\n- Spearmint Fog 107\n- Lilac Porch 90\n- Clementine Peel 52\n- 397 units in total, plus 126 core candles that rode along in the same orders\n\n3. What it cost\n- Ads: $431 over the three days\n- Shipping we absorbed: $2.38 an order on average, better than plan because two-candle orders mostly cleared the free shipping line and went out in one small box\n- Extra helper hours: $310\n\n4. Margin\n- After goods, shipping, card fees, ads and the extra hours, the three days left about $8,300\n- That covers the reshoot, the first Tarrow order and the label run with room to spare\n\n5. Cash\n- $24,150 in the bank this morning\n- Plum Hollow was invoiced today\n\nTwo cautions. A launch borrows from the weeks after it, so I expect next week to be quieter than normal. And Rain on Fig being out of stock for a week will cost us some orders we won't see. But this is the first month in a while where the big decisions all pointed the same way.
+me: reading that twice. thank you bram
+Wren: Week wrap. 71 messages, most of them happy. Real tickets: 19. Damage: 1, a single 12 oz with a cracked base again. Nine people asked when Rain on Fig is back and I pointed them all to the notify button.
+Kit: Week wrap. Launch email opened by 58% of the list, the best we've had. The "which one are you?" email went this morning. Next up is Mother's Day email 1, which I'll polish Monday with the real set photos.
+Sage: Week wrap. First Thaw ads are at $9.20 per order overall, with the cold audience improving since I cut its spend. Mother's Day landing page is done bar the last ship date. Always-on ads with the new photos are running about a third cheaper per order than a month ago.
+Juno: Week wrap. Shipping sheet, week three: 512 parcels, average label cost $8.05, the launch pushed volume and two-candle boxes pulled the average down. Next week: second Spearmint Fog pour, Mother's Day stock, and a Tarrow reorder.
+?Q49

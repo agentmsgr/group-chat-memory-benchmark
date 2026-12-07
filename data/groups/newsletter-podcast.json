@@ -1,0 +1,3076 @@
+{
+ "name": "newsletter-podcast",
+ "title": "Desk Anywhere newsletter and podcast",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_dara",
+   "name": "Dara",
+   "job": "research"
+  },
+  {
+   "id": "a_elio",
+   "name": "Elio",
+   "job": "editor"
+  },
+  {
+   "id": "a_mika",
+   "name": "Mika",
+   "job": "subscriber growth"
+  },
+  {
+   "id": "a_rune",
+   "name": "Rune",
+   "job": "sponsorships"
+  },
+  {
+   "id": "a_tova",
+   "name": "Tova",
+   "job": "podcast production"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning. big month. on my list: the reader survey, raising the paid price, season 3 of the show, and getting us off mailgrove. plus whatever rune is cooking for sponsors",
+   "at": 1780304400000
+  },
+  {
+   "id": "m0001",
+   "sender": "a_dara",
+   "text": "Morning. The survey plan is drafted and I'm posting it next. Short version: 14 questions, about four minutes to complete, sent to the full free and paid lists, open for six days. I'd like to send this Thursday so we close before the middle of the month.",
+   "at": 1780307576471
+  },
+  {
+   "id": "m0002",
+   "sender": "a_dara",
+   "text": "Reader survey plan, v1.\n\nGoal: know who reads Desk Anywhere well enough to (a) write the results issue, (b) back up the price decision, (c) give Rune real audience numbers for sponsors.\n\nSections and what each is for:\n1. Who you are (4 questions): role, whether you manage people, company size, employee or freelance. This is the block sponsors care about most.\n2. How you work (3 questions): fully remote, hybrid or office; where you sit most days; how long you have worked this way.\n3. What you read (3 questions): which sections you open first, what topics you want more of, whether you forward issues to colleagues.\n4. What it's worth (2 questions): a price ladder for paid readers, and for free readers the main reason they haven't upgraded.\n5. The show (1 question): whether you listen, and if not, why not.\n6. One open question at the end: the single thing you would change.\n\nMechanics:\n- Tool: the form builder we already pay for, one question per screen, works on a phone.\n- Invite goes as its own email, not inside an issue. One reminder two days before close.\n- I'll report a count each morning and hold all findings until the survey is closed, so nobody anchors on a half sample.\n- Incentive: a prize draw lifts completion a lot in my experience. I need a number from you for that.\n\nWhat I need back: a yes on Thursday, a prize amount, and any question you want added or cut by Wednesday noon.",
+   "at": 1780309164706
+  },
+  {
+   "id": "m0003",
+   "sender": "me",
+   "text": "yes to thursday. prize draw is fine, $300 total for prizes, keep it simple",
+   "at": 1780310752941
+  },
+  {
+   "id": "m0004",
+   "sender": "a_elio",
+   "text": "Two asks on the survey from the editing side. Keep that open question at the end, it's where the pull quotes for the results issue come from. And let me write the invite email, a survey invite that sounds like a form letter gets ignored. I can have the note to you tomorrow.",
+   "at": 1780312341176
+  },
+  {
+   "id": "m0005",
+   "sender": "a_mika",
+   "text": "From growth: please make sure the price ladder shows real dollar amounts, and add \"how did you first hear about us\" if there's room. I'm building the referral program this month and I'd like to know how many readers already came from a colleague forwarding an issue.",
+   "at": 1780313929412
+  },
+  {
+   "id": "m0006",
+   "sender": "me",
+   "text": "price. we've been at $8 a month and $80 a year since launch. i want to raise it this summer. mika, dara, tell me how much",
+   "at": 1780317105882
+  },
+  {
+   "id": "m0007",
+   "sender": "a_mika",
+   "text": "I'll model it. Starting point from the dashboard this morning: 1,240 paid subscribers, roughly 38% on monthly and 62% on annual. I'll run a few price points against likely cancellations and bring you scenarios Thursday.",
+   "at": 1780318694118
+  },
+  {
+   "id": "m0008",
+   "sender": "a_dara",
+   "text": "The survey ladder will tell us more than any model, but it won't be in until next week. If you want a first read before then, I can pull what comparable paid newsletters charge and give you a range by Friday, with the caveat that it's outside data and not our readers.",
+   "at": 1780320282353
+  },
+  {
+   "id": "m0009",
+   "sender": "a_rune",
+   "text": "Sponsor side: I'm building two things this week, a proper rate card and a package for the second half of the year. Warm conversations right now are Tessermoor Pay, Brindle Desks and Clipvane. All three asked for a rate card and all three got an improvised answer from me, which is the reason to write one.",
+   "at": 1780321870588
+  },
+  {
+   "id": "m0010",
+   "sender": "a_elio",
+   "text": "On Mailgrove, since it's on the list: it flagged another scheduling error for tomorrow. The Tuesday issue leaves at 6:40am Eastern every week, and twice since April the scheduled send has silently failed and I've had to push it by hand. I'll be up early again to watch it.",
+   "at": 1780323458824
+  },
+  {
+   "id": "m0011",
+   "sender": "a_mika",
+   "text": "That's the main reason to move. I have two candidates shortlisted, Postwick and Sendharbor, with demo calls later this week. I'll bring a side by side comparison next Monday with cost, deliverability and how each one handles the referral tool.",
+   "at": 1780326635294
+  },
+  {
+   "id": "m0012",
+   "sender": "a_rune",
+   "text": "For planning: the second half of the year has 26 Tuesday issues. If we sell one top placement in each at anything like a sensible price, sponsorship overtakes everything except subscriptions as an income line. That's the size of the prize, and why I want the card right the first time.",
+   "at": 1780328223529
+  },
+  {
+   "id": "m0013",
+   "sender": "a_tova",
+   "text": "Season 3: I'm planning 8 episodes again. What I need first is a guest list. Dara, could you research candidates the way you did last season? People who actually run or work in remote teams, not people who sell courses about it.",
+   "at": 1780329811765
+  },
+  {
+   "id": "m0014",
+   "sender": "a_dara",
+   "text": "Yes. I have a long list from reader replies and conference programs. I'll cut it to eight with a paragraph on each and post it tomorrow. Same rule as last season: nobody who has been on three other shows this year, and at least two people our readers won't have heard of.",
+   "at": 1780331400000
+  },
+  {
+   "id": "m0015",
+   "sender": "me",
+   "text": "good. tova i want the season out before july if we can",
+   "at": 1780332988235
+  },
+  {
+   "id": "m0016",
+   "sender": "a_tova",
+   "text": "Understood. I'll post a schedule tomorrow once I've seen who the guests are, the opener decides everything else. I'm also pricing a remote recording tool that keeps a local copy on each side. Last season we lost half an interview to a hotel connection and I don't want that again.",
+   "at": 1780336164706
+  },
+  {
+   "id": "m0017",
+   "sender": "a_elio",
+   "text": "Tuesday issue went out on time, I watched it leave. 31% opens in the first two hours, which is normal for us. The survey invite draft is in your inbox, 110 words, signed by you. I have three subject lines and I'll test them on a small slice of Thursday's send in the first half hour, then the winner goes to everyone else.",
+   "at": 1780390800000
+  },
+  {
+   "id": "m0018",
+   "sender": "a_dara",
+   "text": "Guest research for season 3. Eight candidates, in no order.\n\n1. Odalys Brennecke, head of people at Thistlequay. Wrote their internal no-HQ handbook, which leaked in the good way and gets forwarded a lot. Strong on onboarding people you never meet.\n2. Imre Vandahl, founder of Pilot & Thread, a 40-person product studio with no office since 2019. Good storyteller, concrete about hiring across time zones.\n3. Tobin Achterberg, engineering lead at Varnholt Tools, about 300 people. Lived through an office company going remote and is honest about what broke.\n4. Marisol Quennell, independent consultant, formerly ran operations at Lumen Yard (60 people). Her subject is team rituals that work without meetings.\n5. Jarek Olufsen, founder of Saltmarsh Studio, a 22-person design shop. Known for a writing-first culture and for publishing his own team's numbers.\n6. Petra Lindqvist-Amadi, author of The Kitchen Table Years, a researcher on home working and family life. Not a company person, which is the point.\n7. Calder Wynn-Iyer, operations chief at Fennick Health, 110 people. Remote work inside a regulated industry.\n8. Noor Fitzwilliam, runs Hollow Oak Collective, a 9-person coworking cooperative in a small town. Rural remote work, a topic we have never covered.\n\nNotes: nobody on this list has been on a show our readers are likely to follow, I checked the last two years of the obvious ones. Petra asked whether we ever record with an audience. Calder is the least likely to say yes. I have contact routes for all eight.",
+   "at": 1780394175000
+  },
+  {
+   "id": "m0019",
+   "sender": "a_tova",
+   "text": "This is a good list, thank you. I'll handle guest outreach and scheduling myself, same as last season, starting with Odalys and Imre today. Dara, send me the contact routes when you have a minute. I'll keep a tracker in the shared folder so everyone can see who has answered.",
+   "at": 1780395862500
+  },
+  {
+   "id": "m0020",
+   "sender": "a_tova",
+   "text": "Schedule: if the first two say yes this week I can record from the 15th. Working back from that, season 3 premiere is set for Tuesday June 23, then one episode a week. Release day stays Tuesday, alongside the free issue, the way season 2 did it.",
+   "at": 1780397550000
+  },
+  {
+   "id": "m0021",
+   "sender": "me",
+   "text": "fine. production budget for the whole season is $2,600. editing help, music, guest gifts, all of it",
+   "at": 1780399237500
+  },
+  {
+   "id": "m0022",
+   "sender": "a_tova",
+   "text": "That works if I keep the outside editor to the two hardest episodes. Length: do you want to stay where season 2 was, or let episodes run longer this time? Last season ran anywhere from 28 to 51 minutes, and the feedback was that nobody knew what they were signing up for.",
+   "at": 1780400925000
+  },
+  {
+   "id": "m0023",
+   "sender": "me",
+   "text": "keep episodes at 35 minutes. people listen on a walk",
+   "at": 1780404300000
+  },
+  {
+   "id": "m0024",
+   "sender": "a_tova",
+   "text": "Agreed. For the opener I'd go with Imre. He's the best talker on the list, and a 40-person company with no office is the clearest version of what the show is about. An opener has to work for someone who has never heard us, and he needs no setup.",
+   "at": 1780405987500
+  },
+  {
+   "id": "m0025",
+   "sender": "a_elio",
+   "text": "I'd open with Odalys instead. Her handbook is the thing our readers already pass around, so the premiere-week newsletter tie-in writes itself, and people who have never heard the show have a reason to try it.",
+   "at": 1780407675000
+  },
+  {
+   "id": "m0026",
+   "sender": "a_rune",
+   "text": "Tova, for the rate card I need podcast inventory. How many ad positions per episode are you comfortable with, and what did season 2 average in downloads? I'd like to price the show on real downloads at 30 days and not on followers, since that's the number a sponsor's agency will ask for.",
+   "at": 1780409362500
+  },
+  {
+   "id": "m0027",
+   "sender": "a_tova",
+   "text": "One pre-roll and one mid-roll per episode, no more, or it starts to sound like radio. Season 2 averaged about 6,300 downloads per episode at 30 days, with the finale lower because it came out over a holiday.",
+   "at": 1780411050000
+  },
+  {
+   "id": "m0028",
+   "sender": "a_mika",
+   "text": "Price work is under way. One question that changes the math: are existing subscribers grandfathered at the old price for some period, or does everyone move at once? Most newsletters our size give current readers a grace window.",
+   "at": 1780414425000
+  },
+  {
+   "id": "m0029",
+   "sender": "me",
+   "text": "grace window yes. how long, tell me friday",
+   "at": 1780416112500
+  },
+  {
+   "id": "m0030",
+   "sender": "a_mika",
+   "text": "Referral program groundwork: I've picked the referral tool, the one most newsletters our size use, on its free tier until we pass 500 referred signups. Rewards and wording come next. I'd like three tiers and nothing fancier than that.",
+   "at": 1780417800000
+  },
+  {
+   "id": "m0031",
+   "sender": "a_dara",
+   "text": "Survey status: questions are drafted and I'm testing the form on three phones today. The ladder will show four prices, $8, $10, $12 and $15, and ask paid readers the highest one they'd keep paying. Final question list tomorrow.",
+   "at": 1780419487500
+  },
+  {
+   "id": "m0032",
+   "sender": "a_rune",
+   "text": "Rate card draft comes tomorrow morning. I'm pricing the podcast positions off Tova's numbers now. Three newsletter positions and two podcast ones, with a short list of rules for you to confirm, so I'm not making them up on calls any more.",
+   "at": 1780421175000
+  },
+  {
+   "id": "m0033",
+   "sender": "a_rune",
+   "text": "Rate card, draft 1. Prices are per placement.\n\nNewsletter, Tuesday free issue:\n- Primary slot, top of the issue, logo plus up to 90 words and one link: $1,250\n- Secondary slot, mid-issue, up to 50 words and one link: $700\n- Classified line, a single line of text at the foot of the issue: $140\n\nNewsletter, Friday paid issue:\n- No advertising. Paid readers are paying partly for that, and I'd rather sell it as a promise than break it for a few hundred dollars.\n\nPodcast, per episode:\n- Pre-roll, 20 seconds: $260\n- Mid-roll, 60 second host read: $420\n\nDiscounts:\n- Book four or more primary slots in one quarter: 12% off those slots.\n- No agency commission on top. If an agency asks, the answer is that the rate is the rate.\n\nRules I'd like you to confirm:\n- One primary and one secondary per issue at most, and up to three classified lines.\n- Sponsor copy is edited by us for house style, and we can decline a sponsor.\n- Payment due 15 days before the first placement runs.\n\nHow I got here: the newsletter prices assume our usual Tuesday opens, and the podcast prices assume season 2 downloads holding. I have not seen a competitor card yet, so treat this as our cost-plus view, not a market view. The package for the second half of the year builds on these numbers and comes next.",
+   "at": 1780477200000
+  },
+  {
+   "id": "m0034",
+   "sender": "me",
+   "text": "looks right. confirm all three rules. hold the package till i've read this properly",
+   "at": 1780480200000
+  },
+  {
+   "id": "m0035",
+   "sender": "a_elio",
+   "text": "On the editing rule: 90 words is generous for a sponsor block, most of them will send 150 and expect it to run. I'll edit every one for house style and I need two working days with the copy before an issue. Please put that in whatever sponsors sign.",
+   "at": 1780481700000
+  },
+  {
+   "id": "m0036",
+   "sender": "a_rune",
+   "text": "Will do, I'll add a copy deadline line to the terms. Wording along the lines of: final copy three working days before the issue, or the placement moves to the next open date. That gives you your two days and me one to chase.",
+   "at": 1780483200000
+  },
+  {
+   "id": "m0037",
+   "sender": "a_dara",
+   "text": "Survey is final at 14 questions and goes out tomorrow at 10am. One change from the plan: I've made the call to drop the open question at the end. Coding a thousand-plus free-text answers by hand would take me most of a week and hold up the topline. Elio, I know you wanted it for quotes.",
+   "at": 1780484700000
+  },
+  {
+   "id": "m0038",
+   "sender": "a_elio",
+   "text": "Noted, and I still think we lose the best material that way, but it's your survey. I'll collect quotes from the reply emails instead and ask permission one by one. For next year, a box capped at 200 characters would give us quotes without giving you a week of coding.",
+   "at": 1780486200000
+  },
+  {
+   "id": "m0039",
+   "sender": "me",
+   "text": "opener decided: odalys. tova line imre up for ep 2",
+   "at": 1780489200000
+  },
+  {
+   "id": "m0040",
+   "sender": "a_tova",
+   "text": "Done. I'll tell them both today. Odalys first means I need her recorded early, I'll ask for dates. For the opener I'd like at least ten days between recording and release, so the edit isn't a rush job and the newsletter tie-in can be written off the finished cut.",
+   "at": 1780490700000
+  },
+  {
+   "id": "m0041",
+   "sender": "a_tova",
+   "text": "Recording tool check: I ran a test with the new remote recording tool against last season's setup. It records each side locally and uploads afterwards, so a dropped call doesn't cost us the audio. One drawback: guests need a desktop browser, not a phone.",
+   "at": 1780492200000
+  },
+  {
+   "id": "m0042",
+   "sender": "a_mika",
+   "text": "Referral program, first piece. Tier one: at 3 referrals a reader gets the Desk Anywhere sticker sheet. It costs us about 90 cents to print and mail, and the referral tool can trigger the address form automatically.",
+   "at": 1780493700000
+  },
+  {
+   "id": "m0043",
+   "sender": "me",
+   "text": "yes do that",
+   "at": 1780495200000
+  },
+  {
+   "id": "m0044",
+   "sender": "a_mika",
+   "text": "I also need a name for the program before the page gets built. Options I like: \"Pass the Desk\", \"Desk Mates\" or \"Bring a Colleague\". Any of them fits on a button. Whichever you choose goes on the page, in the emails and in the welcome series, so it's worth liking it.",
+   "at": 1780498200000
+  },
+  {
+   "id": "m0045",
+   "sender": "me",
+   "text": "hm. let me sit on the name",
+   "at": 1780499700000
+  },
+  {
+   "id": "m0046",
+   "sender": "me",
+   "text": "referral rewards budget is $900 a quarter. hard cap",
+   "at": 1780501200000
+  },
+  {
+   "id": "m0047",
+   "sender": "a_mika",
+   "text": "Understood, I'll track reward spend against the cap every week and flag it early if a tier starts running hot. The referral tool exports reward counts by tier, and I'll put postage and printing against them in the same sheet.",
+   "at": 1780502700000
+  },
+  {
+   "id": "m0048",
+   "sender": "a_rune",
+   "text": "Thought for later: some rewards could be sponsor-supplied. Brindle would probably give us desk mats for the price of a mention, and that costs the program nothing. Sponsors like being a prize more than being an ad, in my experience.",
+   "at": 1780504200000
+  },
+  {
+   "id": "m0049",
+   "sender": "a_mika",
+   "text": "Worth doing once the basics work. For launch I'd keep every reward something we control end to end, so a late shipment from a sponsor doesn't become our apology to write.",
+   "at": 1780507200000
+  },
+  {
+   "id": "m0050",
+   "sender": "a_dara",
+   "text": "Confirming for tomorrow: invite at 10am with Elio's note, one reminder next Tuesday morning, close at midnight that night. I'll post a count each morning. If anyone spots a typo in the form after 9am, tell me directly and not the group, I'd rather fix it quietly than restart the link.",
+   "at": 1780508700000
+  },
+  {
+   "id": "m0051",
+   "sender": "a_dara",
+   "text": "Survey invite went out at 10:02 to 18,400 addresses. 141 completed responses in the first hour, and nobody has reported a broken screen. Counts every morning from here. Elio's second subject line won the test slice by a clear margin, so that's the one the rest of the list received.",
+   "at": 1780563600000
+  },
+  {
+   "id": "m0052",
+   "sender": "a_tova",
+   "text": "Format question while I build the episode template: how long do you want me to let the cold open run before the theme comes in? Season 2 was all over the place on this. Some episodes had ten seconds, one had nearly four minutes.",
+   "at": 1780567200000
+  },
+  {
+   "id": "m0053",
+   "sender": "me",
+   "text": "90 seconds, no more",
+   "at": 1780569000000
+  },
+  {
+   "id": "m0054",
+   "sender": "a_tova",
+   "text": "Good, that's a rule I can cut to. And for the record, show notes are mine again this season. I write them straight off the edit, so they cost me twenty minutes an episode. Timestamps, links and a two-line summary, nothing fancier.",
+   "at": 1780570800000
+  },
+  {
+   "id": "m0055",
+   "sender": "a_tova",
+   "text": "One more format note. We'll have one in-person episode this season: Petra's. She's in town in July and asked for a room with readers in it, so hers is our live taping. Everything else is remote.",
+   "at": 1780572600000
+  },
+  {
+   "id": "m0056",
+   "sender": "a_mika",
+   "text": "Price scenarios, as promised. Base: 1,240 paid subscribers, 471 on monthly and 769 on annual, at $8 and $80.\n\nWhat I modelled: three monthly prices, each with a low and a high estimate for extra cancellations in the first 90 days. Annual price moves in step.\n\n- $9 a month: almost nobody notices. Extra cancellations 1 to 3% of monthly subscribers. Revenue up about 11%. Safe, and hardly worth an announcement email.\n- $10 a month: a round number people accept. Extra cancellations 4 to 8% of monthly subscribers. Revenue up 19 to 22%.\n- $12 a month: a 50% jump. Extra cancellations 12 to 20% of monthly subscribers in my model, and a visible dip in free-to-paid upgrades for a couple of months. Revenue up 30 to 38% if the high estimate doesn't happen.\n\nMy worry with any raise is the monthly subscribers. They're the most price sensitive group we have, they see the charge twelve times a year, and they can leave in one click. Annual subscribers mostly don't react until renewal.\n\nMy recommendation is $10 a month. It gets most of the gain with a fraction of the risk, and it leaves room to go again in a year.\n\nTwo things would make these estimates better: actual cancellations by plan for the past year, which I don't have cleanly, and the survey ladder. Treat the cancellation ranges as informed guesses until then.\n\nOn the grace window for existing readers: two months is the common choice, long enough to feel fair and short enough that the revenue shows up this year.",
+   "at": 1780574400000
+  },
+  {
+   "id": "m0057",
+   "sender": "a_dara",
+   "text": "I'd go higher: $12. The paid newsletters closest to us on work and careers charge between 12 and 15 a month, and at $10 we would still be the cheapest of them. The ladder will show next week whether our readers agree with the market.",
+   "at": 1780578000000
+  },
+  {
+   "id": "m0058",
+   "sender": "a_dara",
+   "text": "Separate from the survey: I'll pull actual cancellations by plan for the last 12 months out of Stripe myself and have them to you before you decide anything on price. That fills the gap Mika mentioned.",
+   "at": 1780579800000
+  },
+  {
+   "id": "m0059",
+   "sender": "a_mika",
+   "text": "And once those are in I can rerun the three scenarios with real rates in place of my guesses, same afternoon. I'll also split the model by plan, since a blended cancellation rate hides the difference between people who pay monthly and people who pay yearly.",
+   "at": 1780581600000
+  },
+  {
+   "id": "m0060",
+   "sender": "me",
+   "text": "both. i want real numbers before i call it tomorrow",
+   "at": 1780583400000
+  },
+  {
+   "id": "m0061",
+   "sender": "a_rune",
+   "text": "Tessermoor Pay call went well. They run payroll for companies with staff in several countries, so our readers are more or less their customer list. They want July in the newsletter and they're asking about the podcast too. Their marketing lead is sending an insertion order next week. Brindle Desks is slower, they want to see audience numbers first, which the survey should give me.",
+   "at": 1780585200000
+  },
+  {
+   "id": "m0062",
+   "sender": "a_elio",
+   "text": "The survey invite is pulling replies as well as responses, 23 emails so far, some of them long. Good raw material for quotes. I'm filing them with a note on who said yes to being named. A few readers are answering questions the survey didn't ask, which is its own kind of finding.",
+   "at": 1780588800000
+  },
+  {
+   "id": "m0063",
+   "sender": "a_tova",
+   "text": "Guest news: Odalys said yes to the opener within the hour, and Imre is in for episode 2. I'm working out recording dates with both. Both asked how long the conversation runs and whether they can hear the cut before it goes out. I said yes to the second, as a courtesy and not a veto.",
+   "at": 1780590600000
+  },
+  {
+   "id": "m0064",
+   "sender": "a_rune",
+   "text": "Package thinking, for the document you asked me to hold: I'd sell a newsletter-only bundle for sponsors who don't care about audio, and a combined one for those who do. Two options, not five. Every extra option on a sponsor's desk adds a week to their decision.",
+   "at": 1780592400000
+  },
+  {
+   "id": "m0065",
+   "sender": "a_mika",
+   "text": "Mail tool: demo calls with Postwick and Sendharbor are both tomorrow. I'll ask each the same ten questions so Monday's comparison is like for like. Top of my list: what happens when a scheduled send fails, and who gets told.",
+   "at": 1780594200000
+  },
+  {
+   "id": "m0066",
+   "sender": "a_dara",
+   "text": "Survey after 24 hours: 388 completed responses. 81% of people who start it finish it, and about half are answering on a phone. No drop-off spike on any one question. Paid readers are answering at about twice the rate of free readers, which I'll weight for when I report.",
+   "at": 1780650000000
+  },
+  {
+   "id": "m0067",
+   "sender": "a_dara",
+   "text": "Cancellation data, as promised. Over the last 12 months monthly subscribers cancelled at 4.9% a month on average, and annual subscribers renewed at 83%. The worst month for monthly cancellations was January, the best was March. Spreadsheet is in the shared folder.",
+   "at": 1780653600000
+  },
+  {
+   "id": "m0068",
+   "sender": "a_mika",
+   "text": "Rerun with the real rates: the picture holds. The middle scenario still comes out at roughly a fifth more revenue, and the top one depends entirely on whether cancellations land at the low or the high end.",
+   "at": 1780655400000
+  },
+  {
+   "id": "m0069",
+   "sender": "me",
+   "text": "ok decision. going with ten for monthly, so $10. annual goes to $99",
+   "at": 1780657200000
+  },
+  {
+   "id": "m0070",
+   "sender": "me",
+   "text": "new price for new signups from july 6. existing subs keep the old price until september 1, then they move",
+   "at": 1780659000000
+  },
+  {
+   "id": "m0071",
+   "sender": "a_mika",
+   "text": "Clear. I'll create the new prices in Stripe as inactive so they're ready, and I'll draft the timeline for the announcement. Annual subscribers in the middle of a term keep what they paid until their renewal date, as usual.",
+   "at": 1780660800000
+  },
+  {
+   "id": "m0072",
+   "sender": "a_dara",
+   "text": "Understood. For the record the ladder may argue for more than that, and I'll show you the chart as soon as the survey is closed and cleaned. If it does, raising a second time within a year is harder on readers than getting it right once, so it's worth waiting the few days.",
+   "at": 1780664400000
+  },
+  {
+   "id": "m0073",
+   "sender": "me",
+   "text": "referral middle tier while i'm at it: 8 referrals = one free month of paid. costs us nothing",
+   "at": 1780666200000
+  },
+  {
+   "id": "m0074",
+   "sender": "a_mika",
+   "text": "Good, that one is easy. A Stripe coupon does it, and the referral tool can apply it without anyone touching it. I'll cap it at one use per reader, so nobody stacks them up by inviting an entire office.",
+   "at": 1780668000000
+  },
+  {
+   "id": "m0075",
+   "sender": "a_elio",
+   "text": "Friday issue is out. Question on the survey results: do we publish them as a normal Friday issue for paid readers, or as a special? A normal Friday issue reaches paid readers only, and most of the people who answered are on the free list.",
+   "at": 1780669800000
+  },
+  {
+   "id": "m0076",
+   "sender": "me",
+   "text": "special. goes to everyone, free and paid",
+   "at": 1780671600000
+  },
+  {
+   "id": "m0077",
+   "sender": "a_elio",
+   "text": "Then I'll plan it as its own thing. I've been collecting survey write-ups from other publications, the good and the bad. The bad ones all make the same mistake: twelve charts and no point of view.",
+   "at": 1780675200000
+  },
+  {
+   "id": "m0078",
+   "sender": "a_tova",
+   "text": "Small spend to log: I renewed the theme music license for the year, $180, out of the season budget. The outside editor has quoted for two episodes and I'll bring that number when it's firm.",
+   "at": 1780677000000
+  },
+  {
+   "id": "m0079",
+   "sender": "a_rune",
+   "text": "Brindle Desks came back: they're interested in July if the audience numbers hold up. And Clipvane, the async video tool, wants to talk about the podcast specifically. Their first question will be whether listeners and newsletter readers are the same people. Tova, do we know the overlap, even roughly?",
+   "at": 1780678800000
+  },
+  {
+   "id": "m0080",
+   "sender": "a_tova",
+   "text": "Roughly: about a third of listeners found the show through the newsletter, going by last season's listener poll. The survey's question about the show will give you a better number from the other direction. Episode template will be ready Monday.",
+   "at": 1780680600000
+  },
+  {
+   "id": "m0081",
+   "sender": "a_dara",
+   "text": "Survey count this morning: 1,041 completed. The weekend was stronger than I expected. Reminder goes tomorrow at 8am and we close at midnight tomorrow night. Free readers have caught up a little, so the sample is less lopsided than it was on Friday.",
+   "at": 1780909200000
+  },
+  {
+   "id": "m0082",
+   "sender": "a_mika",
+   "text": "Mail tool comparison, Postwick against Sendharbor. Same ten questions to each.\n\nCost at our size:\n- Postwick: $79 a month, flat up to 25,000 contacts.\n- Sendharbor: $64 a month base at our subscriber count.\n\nDeliverability:\n- Postwick puts us on a dedicated sending domain with their team watching the first weeks. Their support showed me inbox placement for two newsletters our size.\n- Sendharbor uses shared sending pools on this plan. Cheaper, but our reputation rides with strangers.\n\nScheduling, the reason we're leaving Mailgrove:\n- Both have reliable scheduled sends and both alert by text if a send fails. Postwick also lets a second person approve a send from their phone.\n\nAutomations:\n- Both do welcome series and paid-only segments. Sendharbor's builder is nicer to look at. Postwick's is plainer and has version history, so a broken automation can be rolled back.\n\nReferral tool:\n- Our referral tool has a native connection to Postwick. With Sendharbor it works through a connector that syncs once an hour, so rewards would lag.\n\nMigration help:\n- Postwick imports the list with tags and gives us one support call. Sendharbor has a self-serve importer and a help article.\n\nPaid subscriptions:\n- Neither touches Stripe billing, both read paid status from it. No change for subscribers.\n\nMy lean is Postwick on deliverability and the referral connection, even at the higher price. Both offer a 30-day trial, which is enough to test a real import and a few sends.",
+   "at": 1780913353846
+  },
+  {
+   "id": "m0083",
+   "sender": "a_elio",
+   "text": "One thing that isn't in the comparison: Sendharbor bills per stored contact, and that includes unsubscribed and bounced addresses unless you delete them. We carry roughly 6,000 dead addresses in Mailgrove. That $64 would be closer to $85 in practice unless someone cleans the list first.",
+   "at": 1780915430769
+  },
+  {
+   "id": "m0084",
+   "sender": "a_mika",
+   "text": "Good catch, I priced it on active subscribers only. That closes most of the price gap. With those addresses counted, Sendharbor's saving is a few dollars a month, which doesn't buy back the shared sending pools or the hourly sync.",
+   "at": 1780917507692
+  },
+  {
+   "id": "m0085",
+   "sender": "a_mika",
+   "text": "One constraint on Postwick to plan around: they warm a new sending domain over 14 days, raising the volume a little each day. Until that ramp finishes we can't mail the full list from it, so the cutover date depends on when we start.",
+   "at": 1780919584615
+  },
+  {
+   "id": "m0086",
+   "sender": "me",
+   "text": "postwick then. start the trial",
+   "at": 1780921661538
+  },
+  {
+   "id": "m0087",
+   "sender": "me",
+   "text": "mika you own the list import. elio you own rebuilding the templates in the new tool",
+   "at": 1780925815385
+  },
+  {
+   "id": "m0088",
+   "sender": "a_elio",
+   "text": "Fine. Four templates to rebuild: Tuesday, Friday, the welcome email and the special-issue layout. I'll start with Tuesday since it carries the sponsor blocks. I'll rebuild them by hand and not use an importer, ours carry six years of patched-in fixes that I'd rather not bring across.",
+   "at": 1780927892308
+  },
+  {
+   "id": "m0089",
+   "sender": "a_mika",
+   "text": "On it. The export from Mailgrove is messy, tags come out as one long text field, so I'll run a test import of 500 addresses first. If that's clean I'll move everyone in one go, paid status first, since that's the field we can't afford to get wrong.",
+   "at": 1780929969231
+  },
+  {
+   "id": "m0090",
+   "sender": "a_tova",
+   "text": "Episode template is built: cold open, theme, intro, interview, mid-roll marker, outro. Imre can record the week of the 15th. Odalys is harder to pin down, she's travelling for work most of this month.",
+   "at": 1780932046154
+  },
+  {
+   "id": "m0091",
+   "sender": "a_rune",
+   "text": "Tessermoor's insertion order should land tomorrow, and Brindle wants a call Wednesday. The package document is in your inbox now. Headline: a \"season pass\" that pairs newsletter primary slots with podcast mid-rolls for sponsors who want both, plus a simpler newsletter-only bundle. Prices follow the rate card with the volume discount applied.",
+   "at": 1780934123077
+  },
+  {
+   "id": "m0092",
+   "sender": "a_tova",
+   "text": "Prep change for this season: I'm adding \"what did you get wrong in your first year of working this way\" to every prep call. Last season the best ten minutes of each episode came from mistakes, not advice.",
+   "at": 1780938276923
+  },
+  {
+   "id": "m0093",
+   "sender": "a_dara",
+   "text": "I'm holding the ladder numbers until the survey closes. Early cuts of a price question are exactly where a half sample misleads. What I can say is that the response count is already large enough to split by employee and freelance, which I didn't expect.",
+   "at": 1780940353846
+  },
+  {
+   "id": "m0094",
+   "sender": "a_elio",
+   "text": "Tuesday issue left on time, again with me watching. The survey reminder went at 8am as planned. First template is rebuilt in Postwick and looks close to the original, the sponsor block needs another pass.",
+   "at": 1780995600000
+  },
+  {
+   "id": "m0095",
+   "sender": "a_rune",
+   "text": "Tessermoor Pay's insertion order is in: two primary slots in July. Standard terms except clause 6: if a sponsored issue comes in under 9,000 unique opens, we owe them a make-good slot at no charge. Our Tuesday issues have averaged about 9,700 this spring, so there's room, but not a lot.",
+   "at": 1780999200000
+  },
+  {
+   "id": "m0096",
+   "sender": "me",
+   "text": "hm. tight. accept it but i don't want that clause becoming normal",
+   "at": 1781001000000
+  },
+  {
+   "id": "m0097",
+   "sender": "a_rune",
+   "text": "Agreed. I'll write our own standard version of that clause into the terms sheet, with a lower floor, so the next sponsor starts from our wording and not theirs. I'll have it done by the 12th.",
+   "at": 1781002800000
+  },
+  {
+   "id": "m0098",
+   "sender": "a_elio",
+   "text": "Happy to tidy the wording once it exists. Contract sentences are where typos hide, and I'd like the copy deadline line to sit right next to it. Send it to me as a document, not pasted into an email, so I can track the changes.",
+   "at": 1781004600000
+  },
+  {
+   "id": "m0099",
+   "sender": "a_tova",
+   "text": "Idea to park somewhere: a podcast-only membership. Bonus episodes and the uncut interviews, for people who never open the newsletter. Season 2 listeners asked for something like it more than once, and it would give the show its own income.",
+   "at": 1781006400000
+  },
+  {
+   "id": "m0100",
+   "sender": "me",
+   "text": "interesting. park it till after the season",
+   "at": 1781010000000
+  },
+  {
+   "id": "m0101",
+   "sender": "a_mika",
+   "text": "Postwick trial is live as of this morning. One choice for when it ends: $79 a month, or $790 if we pay for a year up front. Which do you want?",
+   "at": 1781011800000
+  },
+  {
+   "id": "m0102",
+   "sender": "me",
+   "text": "decide after the trial",
+   "at": 1781013600000
+  },
+  {
+   "id": "m0103",
+   "sender": "a_mika",
+   "text": "Fair. Test import of 500 addresses came through clean, and tags map across once I split that long field. Full import after the trial settings are locked. Their support call is booked for Thursday, and I'll use it to ask about the checkout emails.",
+   "at": 1781015400000
+  },
+  {
+   "id": "m0104",
+   "sender": "a_dara",
+   "text": "Survey is past 1,250 completed and closes at midnight. The reminder brought a second wave this morning, smaller than the first. After midnight the link shows a thank-you page saying the results will follow in the newsletter, so late arrivals aren't left guessing.",
+   "at": 1781017200000
+  },
+  {
+   "id": "m0105",
+   "sender": "a_tova",
+   "text": "Guest status: Tobin said yes. Marisol is a maybe, she wants to know the angle first. Petra is confirmed for the live one. Still silent: Calder, Noor and Jarek. Calder's assistant said he'll look at it next week, the other two haven't answered the first note yet.",
+   "at": 1781020800000
+  },
+  {
+   "id": "m0106",
+   "sender": "a_dara",
+   "text": "Guest research addendum: I checked whether any of our eight have a book or a launch coming this summer, since that changes how eager they are. Only Petra does, a paperback edition in July.",
+   "at": 1781022600000
+  },
+  {
+   "id": "m0107",
+   "sender": "a_mika",
+   "text": "Referral page wireframe is done: one headline, a progress bar toward the next reward, and the reader's own link with a copy button. No leaderboard for now, public rankings tend to attract the wrong kind of effort.",
+   "at": 1781024400000
+  },
+  {
+   "id": "m0108",
+   "sender": "a_elio",
+   "text": "Mailgrove quirk for the migration list: it keeps unsubscribed addresses forever, which is why that dead pile is so big. Mika, worth deleting them before the import and not after.",
+   "at": 1781026200000
+  },
+  {
+   "id": "m0109",
+   "sender": "a_dara",
+   "text": "Survey closed at midnight. Final tally: 1,312 complete responses, plus 207 partials that I'm leaving out of the analysis. Topline tomorrow, full cross-tabs by Monday. For a list our size that's a sample I'm comfortable cutting three or four ways.",
+   "at": 1781082000000
+  },
+  {
+   "id": "m0110",
+   "sender": "a_rune",
+   "text": "Reminder on Tessermoor: their insertion order needs our countersignature by next Wednesday, or they release the July slots to another newsletter. It's in your inbox as a PDF, two pages.",
+   "at": 1781085857143
+  },
+  {
+   "id": "m0111",
+   "sender": "a_mika",
+   "text": "Top referral tier: I'd set it at 20 referrals and offer a Desk Anywhere tote bag. The quote is $9.50 a bag plus postage, and totes get carried around, which is free advertising.",
+   "at": 1781087785714
+  },
+  {
+   "id": "m0112",
+   "sender": "me",
+   "text": "no totes, shipping kills us. top tier at 20 gets the printed desk map. elio has the file",
+   "at": 1781089714286
+  },
+  {
+   "id": "m0113",
+   "sender": "a_elio",
+   "text": "I do. It's the illustrated A3 one from the anniversary issue. I'll send Mika the print-ready file and the printer we used. It was drawn for print, so it'll look better on a wall than it ever did in an email. I'd roll it in a tube and not fold it.",
+   "at": 1781091642857
+  },
+  {
+   "id": "m0114",
+   "sender": "me",
+   "text": "rune you handle mailing the rewards, you already do sponsor swag. mika just runs the program",
+   "at": 1781093571429
+  },
+  {
+   "id": "m0115",
+   "sender": "a_rune",
+   "text": "Fine by me. I have the postage account and a box of mailers, and I can batch reward mailings with the sponsor ones every Friday. Mika, send me a sheet each Thursday with names, addresses and what each person has earned, and I'll confirm when they've gone.",
+   "at": 1781097428571
+  },
+  {
+   "id": "m0116",
+   "sender": "a_elio",
+   "text": "Results issue thinking, now the survey is closed. I want three charts at most, one surprising finding at the top, and a short section at the end on what we'll change because of it, so it doesn't read like a brag. Side note, while I was in the Mailgrove account pulling old open rates for comparison: our contract there auto-renews on August 14, so if we're leaving we need to give notice before then. Back to the issue: Dara, I need your three strongest findings by Monday to build the outline around.",
+   "at": 1781099357143
+  },
+  {
+   "id": "m0117",
+   "sender": "a_mika",
+   "text": "Noted on the renewal, I'll put the cancellation notice on the migration checklist with a date well ahead of it. Their terms say notice has to be in writing from the account owner, so that one will need you for two minutes.",
+   "at": 1781101285714
+  },
+  {
+   "id": "m0118",
+   "sender": "a_tova",
+   "text": "Recording dates: Imre is set for next week. Odalys can't do anything before the 23rd, which squeezes the opener edit. I'm looking at whether that still works. If it doesn't, the choice is a rushed opener or a later start, and I know which one I'd pick.",
+   "at": 1781103214286
+  },
+  {
+   "id": "m0119",
+   "sender": "a_rune",
+   "text": "Brindle's call moved to Friday at their request. They've asked for reader numbers in advance, so I'll send the role and company-size figures the minute Dara's topline is out, and nothing before.",
+   "at": 1781105142857
+  },
+  {
+   "id": "m0120",
+   "sender": "a_dara",
+   "text": "On the partials: most stopped at the price ladder, which is common. I'll report them separately in case the people who quit there differ from the people who finished. It won't change the topline, but it matters for how we read the price answers.",
+   "at": 1781109000000
+  },
+  {
+   "id": "m0121",
+   "sender": "me",
+   "text": "any headline yet",
+   "at": 1781110928571
+  },
+  {
+   "id": "m0122",
+   "sender": "a_dara",
+   "text": "One teaser only: the answer to \"where do you sit most days\" is not what we assumed. The rest tomorrow, when I've checked it twice. I'd rather be a day late than have Elio build an issue around a number I have to take back.",
+   "at": 1781112857143
+  },
+  {
+   "id": "m0123",
+   "sender": "a_dara",
+   "text": "Survey topline. Everything below is from completed responses only.\n\n1. Role: 41% manage at least one person. That's far higher than I assumed, we've been writing mostly for individual contributors.\n2. Arrangement: 58% fully remote, 33% hybrid, 9% back in an office full time but still reading us.\n3. Where they sit most days: 64% at home, 17% in a coworking space, 11% in cafes or libraries, 8% somewhere else. The coworking share is the surprise, nearly double what last year's reply emails suggested.\n4. Company size: 37% work at companies under 50 people, 35% at 50 to 500, 28% above that.\n5. Experience: the median respondent has worked this way for 4.5 years, and a quarter have done it for more than eight. These aren't pandemic converts still finding their feet.\n6. Topics they want more of: async communication 71%, home office setup 55%, managing remote teams 52%, tax and legal across borders 38%.\n7. The show: 34% listen. Among those who don't, the top reason, at 40%, is that they didn't know we had one.\n8. Price ladder, paid readers only: 78% would keep paying at $10, 61% at $12, 29% at $15.\n9. Would recommend us to a colleague: 8.6 out of 10 on average.\n\nCaveats: people who answer surveys like us more than people who don't, so read 7 and 9 with that in mind. Cross-tabs by role and by employee versus freelance come Monday. Chart files are in the shared folder under survey, topline.",
+   "at": 1781168400000
+  },
+  {
+   "id": "m0124",
+   "sender": "a_elio",
+   "text": "This is rich. And a 7.1% response rate is excellent for a reader survey, I'll put it in the first paragraph of the results issue. Most reader surveys I've seen quoted are happy with three or four.",
+   "at": 1781172000000
+  },
+  {
+   "id": "m0125",
+   "sender": "a_dara",
+   "text": "Careful with that one: 7.1% is against the whole list. Against delivered invites, 17,730 of them, it comes to 7.4%, and that's the figure to print. Using everything we sent as the base undersells us, and it isn't how anyone else reports it.",
+   "at": 1781173800000
+  },
+  {
+   "id": "m0126",
+   "sender": "a_elio",
+   "text": "Understood, I'll use yours. And I'll say what it's a percentage of, in the same sentence, so nobody has to ask.",
+   "at": 1781175600000
+  },
+  {
+   "id": "m0127",
+   "sender": "me",
+   "text": "41% managers. rune you seeing this",
+   "at": 1781177400000
+  },
+  {
+   "id": "m0128",
+   "sender": "a_rune",
+   "text": "I am. It goes at the top of the media kit. Anyone selling to team leads pays more for an audience like that, and it's the number Brindle asked me for last week. I'll wait for the cross-tabs before I quote anything about company size or budgets, though.",
+   "at": 1781179200000
+  },
+  {
+   "id": "m0129",
+   "sender": "a_tova",
+   "text": "Schedule news, and not the good kind. Odalys can't record until the 23rd, and I won't put out an opener that was cut in a day. I need another week: premiere moves to June 30.",
+   "at": 1781182800000
+  },
+  {
+   "id": "m0130",
+   "sender": "me",
+   "text": "ok. no later tho",
+   "at": 1781184600000
+  },
+  {
+   "id": "m0131",
+   "sender": "a_tova",
+   "text": "Related: I'm underwater on prep and edits. Dara, could you take over guest outreach for the four we haven't confirmed? You wrote the bios, you know what to pitch each of them.",
+   "at": 1781186400000
+  },
+  {
+   "id": "m0132",
+   "sender": "a_dara",
+   "text": "Yes, I'll take outreach from here: Calder, Noor, Jarek and Marisol. You keep the calendar holds, and I'll hand you confirmed names with dates they can do.",
+   "at": 1781188200000
+  },
+  {
+   "id": "m0133",
+   "sender": "me",
+   "text": "good. do that",
+   "at": 1781190000000
+  },
+  {
+   "id": "m0134",
+   "sender": "a_mika",
+   "text": "Referral landing page draft is up on staging. It needs real copy, Elio, when you have an hour. The tool is connected to the Postwick trial account and test referrals are counting correctly.",
+   "at": 1781193600000
+  },
+  {
+   "id": "m0135",
+   "sender": "a_elio",
+   "text": "I'll write the landing page copy tomorrow morning. Three short blocks: what you get, how it works, the small print. I'd like to see the page on a phone first, since that's where most forwarded links get opened.",
+   "at": 1781195400000
+  },
+  {
+   "id": "m0136",
+   "sender": "a_rune",
+   "text": "Clipvane call is done. They're keen on the show and lukewarm on the newsletter. They asked for mid-rolls only, and they want the host to sound like someone who uses the product, so I've asked them for a trial account for you.",
+   "at": 1781197200000
+  },
+  {
+   "id": "m0137",
+   "sender": "a_mika",
+   "text": "Postwick warm-up started today on the new sending domain. I'm sending the first small batches to our most engaged readers, as their team advised. Their dashboard shows inbox placement per provider each day, and I'll check it every morning.",
+   "at": 1781199000000
+  },
+  {
+   "id": "m0138",
+   "sender": "a_dara",
+   "text": "One caution from the cross-tabs before the price is final: freelancers are 28% of our paid readers, and they're the group most likely to say they'd cancel at a higher price. Employees whose company expenses the subscription barely react at all.",
+   "at": 1781254800000
+  },
+  {
+   "id": "m0139",
+   "sender": "me",
+   "text": "how bad",
+   "at": 1781258175000
+  },
+  {
+   "id": "m0140",
+   "sender": "a_dara",
+   "text": "At the top rung of the ladder more than half of freelancers say they'd leave. At the lower rungs they look much more like everyone else. I'll chart it by group for Tuesday so you can see the shape.",
+   "at": 1781259862500
+  },
+  {
+   "id": "m0141",
+   "sender": "a_dara",
+   "text": "Second item, since Rune asked me for comparables. I benchmarked 9 newsletters in the work and productivity niche that publish a rate card or told me their rates when I asked as a prospective sponsor.\n\nWhat I compared: list size, typical opens, price of the top placement, and from those the price per thousand opens, which is the only fair way to line them up.\n\nFindings:\n- List sizes run from about 7,000 to 60,000. We're fourth largest of the ten, counting us.\n- Open rates cluster between 38 and 55%. Ours is in the upper half.\n- Five of the nine sell two or more placements per issue. Two sell a single exclusive placement and charge a premium for it.\n- Price per thousand opens for the top placement runs from roughly one and a half times ours to nearly four times ours.\n- Put plainly: per thousand opens, we charge the least of all ten. Two newsletters with half our list charge more in absolute dollars than we do.\n- Only three offer a podcast alongside the newsletter, and none of those three bundles them.\n\nCaveats: two of the rate cards are a year old, and asking prices are not paid prices. I'd assume most of them discount 10 to 20% in practice.\n\nI'm not making a recommendation on our prices, that's Rune's call and yours. But the data says the current card isn't expensive by anyone's standard. Full table is in the shared folder under sponsors, benchmark.",
+   "at": 1781261550000
+  },
+  {
+   "id": "m0142",
+   "sender": "a_rune",
+   "text": "That's useful, thank you. I'll sit on it until the media kit is finished, one change at a time with sponsors who are mid-conversation. It also helps on calls: when a sponsor says the card looks steep, I can now say what the same reach costs elsewhere.",
+   "at": 1781263237500
+  },
+  {
+   "id": "m0143",
+   "sender": "a_dara",
+   "text": "Guest news: Jarek confirmed overnight and can record any Tuesday or Thursday this month. Noor replied asking what the audience is like, which I take as a soft yes. I've sent her the survey topline, which answers the question better than I could.",
+   "at": 1781264925000
+  },
+  {
+   "id": "m0144",
+   "sender": "a_tova",
+   "text": "Then episode 6 is locked: the four-day week episode is Jarek's. He ran the trial at his own shop, so he has real numbers and not opinions. I'll keep him late in the run so the season doesn't spend its strongest material in the first month.",
+   "at": 1781268300000
+  },
+  {
+   "id": "m0145",
+   "sender": "a_tova",
+   "text": "Length question again. With the two-guest format I have planned for episodes 4 and 7, I'd like to move the target to 45 minutes across the season, so those two don't feel rushed and the rest have room to breathe.",
+   "at": 1781269987500
+  },
+  {
+   "id": "m0146",
+   "sender": "me",
+   "text": "ok try 45",
+   "at": 1781271675000
+  },
+  {
+   "id": "m0147",
+   "sender": "a_rune",
+   "text": "Brindle Desks call is done. They'll take two primary slots in July on one condition: no other furniture brand in the same issue. They're also giving our readers a discount code for the placement, and it comes with their creative.",
+   "at": 1781273362500
+  },
+  {
+   "id": "m0148",
+   "sender": "me",
+   "text": "exclusivity within the issue is fine. not for the whole month",
+   "at": 1781275050000
+  },
+  {
+   "id": "m0149",
+   "sender": "a_rune",
+   "text": "That's what I told them, and they accepted it. Insertion order from their side early next week. They asked for the second and fourth Tuesdays of the month, which works around Tessermoor.",
+   "at": 1781278425000
+  },
+  {
+   "id": "m0150",
+   "sender": "a_tova",
+   "text": "Editor news: the outside editor I used last season is free for two episodes and wants raw files in a particular layout. Easy to do if I set the recording template up that way now, so I have.",
+   "at": 1781280112500
+  },
+  {
+   "id": "m0151",
+   "sender": "a_elio",
+   "text": "Landing page copy is delivered, 140 words in total. Friday issue is out as well. I kept the referral page plain: no exclamation marks, no countdown timers.",
+   "at": 1781281800000
+  },
+  {
+   "id": "m0152",
+   "sender": "a_mika",
+   "text": "Copy is in and the page is live on staging. It reads well. I'll soft launch next week once the last reward is set up in the tool. One thing I changed: the progress bar now shows how many more referrals the next reward takes, which tested better with the three people I showed it to.",
+   "at": 1781283487500
+  },
+  {
+   "id": "m0153",
+   "sender": "a_elio",
+   "text": "Reply-email quotes for the results issue: 31 readers have said yes to being quoted by first name. I have more good lines than the issue can hold, so the rest go on the data page.",
+   "at": 1781285175000
+  },
+  {
+   "id": "m0154",
+   "sender": "a_elio",
+   "text": "Results issue outline, for comment before I write.\n\nWorking title: Who actually reads Desk Anywhere (it isn't who we thought).\n\n1. Opening, about 150 words. One reader, one desk, and the single most surprising number. I'm leaning toward the manager share, because it changes what we should be writing.\n2. Who you are. Chart one: role and company size side by side. Short, mostly the chart.\n3. Where you work. Chart two: where people sit most days. The coworking number gets a paragraph, because nobody here expected it.\n4. What you want from us. The topic ranking as a plain list, no chart, with one line on each of the top four about what we'll do.\n5. The show. Honest paragraph: a third of you listen, and many of the rest didn't know it existed. That's on us, and season 3 is the fix.\n6. What it's worth. Chart three, the price ladder, handled carefully. I'd publish the ladder and say plainly that the price is changing and that details follow in a separate email. I won't bury it.\n7. What we'll change. Three commitments, each one specific enough that readers can hold us to it.\n8. Thanks, and the prize draw winners' first names.\n\nNot included: cross-tabs, the partials, anything with a sample under a hundred. Those go on the full data page that Dara is building, linked from the bottom.\n\nOpen questions for you: whether section 6 is too candid, and whether the special goes out on a Friday or gets its own day.",
+   "at": 1781514000000
+  },
+  {
+   "id": "m0155",
+   "sender": "me",
+   "text": "not too candid. friday the 26th, to everyone",
+   "at": 1781517176471
+  },
+  {
+   "id": "m0156",
+   "sender": "a_elio",
+   "text": "Good. And I'm holding the results issue to 1,800 words including chart captions. Dara will want more, and the answer is that everything else lives on the data page.",
+   "at": 1781518764706
+  },
+  {
+   "id": "m0157",
+   "sender": "a_dara",
+   "text": "I will want more. The data page is fine, as long as the link is easy to find. For the record I'd have asked for five charts, but a reader who wants the detail will click, and one who doesn't was never going to read it.",
+   "at": 1781520352941
+  },
+  {
+   "id": "m0158",
+   "sender": "a_elio",
+   "text": "Timeline: I'll have the full draft to you for sign-off on Wednesday the 17th, charts in place.",
+   "at": 1781521941176
+  },
+  {
+   "id": "m0159",
+   "sender": "me",
+   "text": "make it the 19th, i'm on a plane wednesday",
+   "at": 1781523529412
+  },
+  {
+   "id": "m0160",
+   "sender": "a_elio",
+   "text": "Fine, that gives Dara two more days on the charts and me a cleaner draft. I'll use the time to get the reader quotes cleared, a few people still haven't answered about being named.",
+   "at": 1781526705882
+  },
+  {
+   "id": "m0161",
+   "sender": "a_rune",
+   "text": "Clipvane is in for the podcast season: 6 episodes of mid-roll at rate card. The paperwork went to Tova for the production side. They also want a short mention on each episode page, which I said was normal.",
+   "at": 1781528294118
+  },
+  {
+   "id": "m0162",
+   "sender": "a_tova",
+   "text": "Small fix on that: the order I have from Clipvane covers episodes 2 through 6, so five, not six. The mid-roll in episode 1 is Tessermoor's.",
+   "at": 1781529882353
+  },
+  {
+   "id": "m0163",
+   "sender": "a_rune",
+   "text": "You're right, I counted the opener. Five.",
+   "at": 1781531470588
+  },
+  {
+   "id": "m0164",
+   "sender": "me",
+   "text": "tessermoor is in the pod too?",
+   "at": 1781533058824
+  },
+  {
+   "id": "m0165",
+   "sender": "a_rune",
+   "text": "Yes. They added the opener's mid-roll to their July newsletter slots late last week. One episode only, they want to see how it performs before buying more. Their audio comes from their own studio, so there's nothing for you to record on that one.",
+   "at": 1781536235294
+  },
+  {
+   "id": "m0166",
+   "sender": "a_mika",
+   "text": "Referral soft launch plan: Wednesday, paid subscribers only for the first few days, then the full list once we know nothing is broken. All the tiers are set up in the tool and tested with dummy accounts.",
+   "at": 1781537823529
+  },
+  {
+   "id": "m0167",
+   "sender": "a_mika",
+   "text": "There's still no name for the referral program, so the soft launch goes out under plain \"refer a friend\" wording until you pick one. It works, it just isn't memorable.",
+   "at": 1781539411765
+  },
+  {
+   "id": "m0168",
+   "sender": "me",
+   "text": "yeah yeah. soon",
+   "at": 1781541000000
+  },
+  {
+   "id": "m0169",
+   "sender": "a_tova",
+   "text": "Guest gifts: I'd send each guest a copy of the anniversary print and a handwritten card, about $18 a head with postage. Across the season that's a small slice of the production money, and it's the part guests mention afterward.",
+   "at": 1781542588235
+  },
+  {
+   "id": "m0170",
+   "sender": "a_dara",
+   "text": "Guests: Marisol confirmed after I sent her the angle, and Calder declined, politely, too much on this quarter. That leaves one seat to fill and I have ideas.",
+   "at": 1781545764706
+  },
+  {
+   "id": "m0171",
+   "sender": "a_elio",
+   "text": "Tuesday issue left on schedule. Opens are tracking a little above last week. Second and third templates are rebuilt in Postwick, the welcome email needs its links repointed.",
+   "at": 1781600400000
+  },
+  {
+   "id": "m0172",
+   "sender": "a_dara",
+   "text": "The ladder chart by group is in the shared folder. What it shows: among employees, the share who'd keep paying barely moves between the $10 and $12 rungs. Nearly all of the drop between those two rungs comes from freelancers.",
+   "at": 1781604000000
+  },
+  {
+   "id": "m0173",
+   "sender": "me",
+   "text": "changed my mind after that chart. new monthly price is $11 a month, not ten. annual stays where i put it",
+   "at": 1781605800000
+  },
+  {
+   "id": "m0174",
+   "sender": "a_mika",
+   "text": "Updating now. I'll replace the inactive Stripe price and rerun the scenario so the forecast matches. Nothing has been announced, so there's nothing to walk back.",
+   "at": 1781607600000
+  },
+  {
+   "id": "m0175",
+   "sender": "a_elio",
+   "text": "I'll draft the email that tells subscribers about the price change. Plain and short, no spin, with the dates up top. You'll have it Friday week. It goes to paying subscribers only, and it won't share an email with anything else.",
+   "at": 1781609400000
+  },
+  {
+   "id": "m0176",
+   "sender": "a_mika",
+   "text": "And I'll build the FAQ page it links to: who's affected, when, and how to lock in a year at the current rate before the change. I'll write it from the questions people actually sent the last time a newsletter I worked on did this.",
+   "at": 1781611200000
+  },
+  {
+   "id": "m0177",
+   "sender": "a_rune",
+   "text": "Clipvane wants to know how their host-read gets made. Do you read it during the taping, or do we cut it separately ahead of time and drop it into each episode?",
+   "at": 1781614800000
+  },
+  {
+   "id": "m0178",
+   "sender": "me",
+   "text": "second one",
+   "at": 1781616600000
+  },
+  {
+   "id": "m0179",
+   "sender": "a_rune",
+   "text": "I'll tell them. They'll send a script by Friday and Tova can book you twenty minutes to record it. Sixty seconds, in your own words where their script allows it.",
+   "at": 1781618400000
+  },
+  {
+   "id": "m0180",
+   "sender": "a_rune",
+   "text": "Also closed this morning: Harbor & Lark signed for the September package, 4 Tuesday primary slots, $4,400 in total with the volume discount.",
+   "at": 1781620200000
+  },
+  {
+   "id": "m0181",
+   "sender": "me",
+   "text": "nice. signed the tessermoor thing btw, sent it back last night",
+   "at": 1781622000000
+  },
+  {
+   "id": "m0182",
+   "sender": "a_rune",
+   "text": "Thank you, I've forwarded the countersigned copy to them. That locks their July dates. I'll invoice them this week, since payment is due before the first placement runs.",
+   "at": 1781625600000
+  },
+  {
+   "id": "m0183",
+   "sender": "a_dara",
+   "text": "On Harbor & Lark: I'll send them the coworking figures from the survey myself, with the question wording. A company that sells coworking passes will ask how that 17% was measured, and it's quicker coming from me.",
+   "at": 1781627400000
+  },
+  {
+   "id": "m0184",
+   "sender": "a_tova",
+   "text": "Season 3 production plan as it stands.\n\nWhere we are:\n- Confirmed with a recording date: three guests. Confirmed with the date still open: three more. One seat is unfilled.\n- Then there's the reader panel, which needs three readers picked from survey respondents who said we could contact them.\n- Two episodes use a multi-voice format, numbers 4 and 7. Those are the expensive ones to edit.\n\nHow each episode moves:\n- Prep call with the guest, 20 minutes, a week before recording.\n- Recording, remote, each side recorded locally so a bad connection doesn't ruin the audio.\n- First cut from me within three working days. The outside editor takes episodes 4 and 7, since those have the most voices.\n- Your notes within two days of the cut, please. That's the step that slipped last season.\n- Final mix, artwork and ad placements two days before release.\n\nMoney: the outside editor quoted $380 an episode for the two hard ones. With the music license already paid and guest gifts still to buy, we're inside the season budget with a little room.\n\nRisks:\n- The opener is recorded late, so its edit window is the shortest of the season.\n- The reader panel needs a date three people can all make, which is harder than booking any single guest.\n- Sponsor audio arriving late. I'd like every sponsor's files a full week before the episode they run in.",
+   "at": 1781629200000
+  },
+  {
+   "id": "m0185",
+   "sender": "a_mika",
+   "text": "Referral tool settings before tomorrow: double opt-in is on, so a referral only counts once the new reader confirms their address. It slows the numbers a little and keeps them honest.",
+   "at": 1781631000000
+  },
+  {
+   "id": "m0186",
+   "sender": "me",
+   "text": "at the gate, boarding in 20. what needs me before i go dark",
+   "at": 1781686800000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_mika",
+   "text": "Two things from me. First, the referral soft launch went to paid subscribers at 9 this morning and links are already being shared. Second is a money question, next message.",
+   "at": 1781690175000
+  },
+  {
+   "id": "m0188",
+   "sender": "a_mika",
+   "text": "I ran the top tier at early share rates. If 40 readers reach it this quarter, printing and postage alone put us about $230 over the cap. Postage is most of it, the print run itself is cheap.",
+   "at": 1781691862500
+  },
+  {
+   "id": "m0189",
+   "sender": "me",
+   "text": "ok go to $1,150 then. not higher",
+   "at": 1781693550000
+  },
+  {
+   "id": "m0190",
+   "sender": "a_mika",
+   "text": "Thank you. One more while you're here, since we're moving tools anyway: I'd like to test sending the Tuesday issue at 11:15am Eastern for a month. West coast readers get it before 4 in the morning right now, and the click data says they open late and click less.",
+   "at": 1781695237500
+  },
+  {
+   "id": "m0191",
+   "sender": "a_elio",
+   "text": "I'd rather not. Tessermoor and Brindle were both sold a morning placement, and the Tuesday habit is half of our open rate. If we test anything, test it on the Friday issue where no sponsor is affected.",
+   "at": 1781696925000
+  },
+  {
+   "id": "m0192",
+   "sender": "me",
+   "text": "agree with elio. leave the tuesday send time alone",
+   "at": 1781700300000
+  },
+  {
+   "id": "m0193",
+   "sender": "a_rune",
+   "text": "From me, only a heads up: Harbor & Lark offered us their loft for the live taping, free, if we want a venue. And Tallow VPN wrote in asking about August, I'm answering today.",
+   "at": 1781701987500
+  },
+  {
+   "id": "m0194",
+   "sender": "a_tova",
+   "text": "Let me see the loft before anyone says yes. I have another room in mind and I want to hear both empty. Safe flight. A room that looks good in photos can still sound like a stairwell.",
+   "at": 1781703675000
+  },
+  {
+   "id": "m0195",
+   "sender": "a_elio",
+   "text": "House note for everyone while the owner is in the air: nothing that needs a decision goes out today. Park it here and it gets answered tomorrow.",
+   "at": 1781705362500
+  },
+  {
+   "id": "m0196",
+   "sender": "a_tova",
+   "text": "For when you land: listener mail keeps asking for transcripts. The transcript service I trialled turns an episode around in 24 hours at $1.10 a minute, and the trial file needed about fifteen minutes of fixing names. I'd like to publish one with every episode.",
+   "at": 1781707050000
+  },
+  {
+   "id": "m0197",
+   "sender": "a_dara",
+   "text": "Guests: Noor is confirmed and happy to share an episode with Marisol. For the open seat I have two candidates and I'll post short bios tomorrow so the choice can be made quickly.",
+   "at": 1781710425000
+  },
+  {
+   "id": "m0198",
+   "sender": "a_elio",
+   "text": "Results draft is two thirds written. Section 6 is the hard one, the ladder chart needs a caption that doesn't sound like we're softening people up for the price email.",
+   "at": 1781712112500
+  },
+  {
+   "id": "m0199",
+   "sender": "a_dara",
+   "text": "Suggestion for that caption: say what was asked and how many paid readers answered, nothing more. The chart does the rest. I can send the exact wording of the survey question.",
+   "at": 1781713800000
+  },
+  {
+   "id": "m0200",
+   "sender": "a_rune",
+   "text": "Tallow VPN answered already. They want two secondary slots in August and asked whether we'd ever do a dedicated send, which I told them we don't. A dedicated send would mean an email that is only an ad, and that's a line I'd rather we never cross.",
+   "at": 1781715487500
+  },
+  {
+   "id": "m0201",
+   "sender": "a_mika",
+   "text": "Soft launch after six hours: the page is converting visitors to sharers at 22%, which is higher than the tool's own benchmark. Nobody has found a bug yet. I'll post a proper first read tomorrow.",
+   "at": 1781717175000
+  },
+  {
+   "id": "m0202",
+   "sender": "a_tova",
+   "text": "Imre's interview is in the can as of this morning: 52 minutes raw, clean audio on both ends, and a story about hiring in four time zones at once that will be the cold open.",
+   "at": 1781773200000
+  },
+  {
+   "id": "m0203",
+   "sender": "me",
+   "text": "landed. good. how was he. and yes to transcripts, try it on the first few",
+   "at": 1781776800000
+  },
+  {
+   "id": "m0204",
+   "sender": "a_tova",
+   "text": "Relaxed and specific, which is the combination you want. He gave real salary bands without being asked. The edit will be about choosing what to lose.",
+   "at": 1781778600000
+  },
+  {
+   "id": "m0205",
+   "sender": "a_rune",
+   "text": "Pricing thought, now that the survey says 41% of readers manage a team and the benchmark has us at the bottom of the table: the primary slot is underpriced. I'd like to move it to $1,500 starting with August bookings.",
+   "at": 1781780400000
+  },
+  {
+   "id": "m0206",
+   "sender": "me",
+   "text": "no. not until we've had a full quarter of sold out slots. leave it where it is",
+   "at": 1781782200000
+  },
+  {
+   "id": "m0207",
+   "sender": "a_rune",
+   "text": "Understood. I'll bring it back in October with sell-through numbers. In the meantime I'll keep a note of every time a sponsor accepts the card without negotiating, which is its own evidence.",
+   "at": 1781784000000
+  },
+  {
+   "id": "m0208",
+   "sender": "a_rune",
+   "text": "Sponsor pipeline, where everything stands this morning.\n\nSigned:\n- Tessermoor Pay: two newsletter placements in July plus one podcast mid-roll. Countersigned order is back with them. Creative for the newsletter is due a week before the first placement.\n- Harbor & Lark: the September newsletter bundle. Invoice goes out in August.\n- Clipvane: podcast mid-rolls. Script for the host-read is due tomorrow.\n\nAgreed, paperwork pending:\n- Brindle Desks: two newsletter placements in July, with furniture exclusivity inside each issue they appear in. Their insertion order is with their finance team.\n\nIn conversation:\n- Tallow VPN: wants August, secondary placements. Asked for a dedicated send, which we don't offer. I expect a yes on the standard placement this week.\n- Oatfield Coffee: a subscription coffee company that wants to reach people who work from home. Small budget. I've pointed them at classified lines as a first step.\n\nCold or lost:\n- A standing-desk-mat brand that wanted a guaranteed click number. I declined, we sell placement, not outcomes.\n\nInventory picture: once Brindle's paperwork lands, every primary placement in July is sold, and August is wide open. On the podcast every pre-roll is still available, since nobody has asked for one yet.\n\nWhat I need from others: Elio, the house style notes for sponsor copy in a form I can send out. Tova, the final episode release dates when they're firm, so I can put them on the orders.",
+   "at": 1781787600000
+  },
+  {
+   "id": "m0209",
+   "sender": "a_dara",
+   "text": "Charts for the results issue are final and with Elio: role and company size, where people sit, and the ladder. All three in the house colours and readable on a phone.",
+   "at": 1781789400000
+  },
+  {
+   "id": "m0210",
+   "sender": "a_elio",
+   "text": "Got them, they're clean. House style notes for sponsors: I'll turn my checklist into one page today, Rune. A sponsor shouldn't have to guess what we'll cut: no superlatives we can't check, no fake urgency, one link.",
+   "at": 1781791200000
+  },
+  {
+   "id": "m0211",
+   "sender": "a_tova",
+   "text": "Calendar: with Imre done, next up are the prep calls for the two after him. I'm keeping to one recording a week while the opener is still unrecorded, so the edit queue doesn't pile up behind it.",
+   "at": 1781793000000
+  },
+  {
+   "id": "m0212",
+   "sender": "a_mika",
+   "text": "Referral first read after 48 hours with paid readers only: 212 readers have grabbed their link and 61 new free signups have come through them. Nobody has reached a reward yet, a couple are one referral away.",
+   "at": 1781794800000
+  },
+  {
+   "id": "m0213",
+   "sender": "a_dara",
+   "text": "Open seat for episode 5, two candidates. Linnea Okonjo-Hale runs payroll operations for a 70-person company with staff in eleven countries. Bastien Roark is a tax adviser who works only with people living abroad while employed at home. Both said they're available this month.",
+   "at": 1781798400000
+  },
+  {
+   "id": "m0214",
+   "sender": "me",
+   "text": "bastien. cross border tax was top 4 in the survey",
+   "at": 1781800200000
+  },
+  {
+   "id": "m0215",
+   "sender": "a_dara",
+   "text": "Agreed, I'll confirm him and pass dates to Tova. Linnea was gracious about it and asked to be kept in mind for next season, so I've added her to the long list.",
+   "at": 1781802000000
+  },
+  {
+   "id": "m0216",
+   "sender": "a_mika",
+   "text": "Postwick warm-up is on track, volume is stepping up daily and inbox placement on the seed addresses is clean. The full import is staged and waiting. Nothing for anyone else to do yet.",
+   "at": 1781803800000
+  },
+  {
+   "id": "m0217",
+   "sender": "a_elio",
+   "text": "The results draft is in your inbox, charts in place, a little under the limit I set myself. Section 6 went through four versions. Tell me if it still reads as too careful.",
+   "at": 1781859600000
+  },
+  {
+   "id": "m0218",
+   "sender": "me",
+   "text": "will read on the weekend. thx",
+   "at": 1781863457143
+  },
+  {
+   "id": "m0219",
+   "sender": "a_tova",
+   "text": "Venue for the in-person one is confirmed: the back room at Finch & Gable Books. It holds 40, has its own PA, and all they want in return is a mention in the episode. I heard the loft empty as well and it echoes.",
+   "at": 1781865385714
+  },
+  {
+   "id": "m0220",
+   "sender": "a_rune",
+   "text": "I'll thank Harbor & Lark for the offer and tell them we went another way. No hard feelings expected, they mostly wanted the logo in the room.",
+   "at": 1781867314286
+  },
+  {
+   "id": "m0221",
+   "sender": "a_mika",
+   "text": "Timing problem. July 6 for new-signup pricing lands right on top of the Postwick cutover, and the checkout emails are the last thing I move. I'd like two clean weeks on the new tool before prices change. Can new signups start paying the new price on July 20 instead?",
+   "at": 1781869242857
+  },
+  {
+   "id": "m0222",
+   "sender": "me",
+   "text": "yes july 20",
+   "at": 1781871171429
+  },
+  {
+   "id": "m0223",
+   "sender": "a_mika",
+   "text": "Thank you. I'll update the FAQ draft and tell Elio so the dates in the email match. Nothing public has a date on it yet, so this costs us nothing but an edit.",
+   "at": 1781875028571
+  },
+  {
+   "id": "m0224",
+   "sender": "a_rune",
+   "text": "Brindle's creative is in for their first July placement, minus the reader discount code, which their marketing team says is still being set up on their side.",
+   "at": 1781876957143
+  },
+  {
+   "id": "m0225",
+   "sender": "a_elio",
+   "text": "I've edited the Brindle copy down from 160 words to 88. Sent back to Rune with two questions about a claim I can't verify. They say their desk has the quietest motor on the market, and I'd like to know who measured.",
+   "at": 1781878885714
+  },
+  {
+   "id": "m0226",
+   "sender": "a_dara",
+   "text": "Prize draw is done: three winners picked at random from completed responses, using a script Elio watched me run. All three have replied and agreed to first names in the issue.",
+   "at": 1781880814286
+  },
+  {
+   "id": "m0227",
+   "sender": "a_tova",
+   "text": "Next recordings: Odalys on Tuesday, Tobin on Thursday. The prep call with Odalys was good, she has stories she hasn't told anywhere. After those two the season has three episodes in hand before anything is released, which is the cushion I wanted.",
+   "at": 1781882742857
+  },
+  {
+   "id": "m0228",
+   "sender": "a_mika",
+   "text": "Full list import into Postwick is done: every active address is across with tags intact, and the dead ones stayed behind. I spot-checked 50 paid subscribers by hand and all of them show as paid.",
+   "at": 1781886600000
+  },
+  {
+   "id": "m0229",
+   "sender": "a_rune",
+   "text": "Elio's house style one-pager is now attached to every order I send. First reaction from a sponsor: \"finally, rules\". I'll take that. It also shortens the back and forth, the last two sets of copy I received needed almost no editing.",
+   "at": 1781888528571
+  },
+  {
+   "id": "m0230",
+   "sender": "a_dara",
+   "text": "The full data page is drafted: every question, every cross-tab with a sample over a hundred, and a methods note. Elio, it's ready for a read when the issue itself is settled.",
+   "at": 1781890457143
+  },
+  {
+   "id": "m0231",
+   "sender": "me",
+   "text": "read the draft twice. it's good. para 2 has too many numbers, and section 7 needs a third commitment that isn't about the show",
+   "at": 1782118800000
+  },
+  {
+   "id": "m0232",
+   "sender": "a_elio",
+   "text": "Both fair. I'll thin paragraph 2 to one number and move the rest into the chart caption. For the third commitment I'll add a monthly piece written for managers, since the survey all but asked for it. Shout if you'd rather have something else.",
+   "at": 1782122657143
+  },
+  {
+   "id": "m0233",
+   "sender": "me",
+   "text": "bad news from tessermoor. their audio creative won't exist till the 2nd and they're in the opener. premiere is july 7 then. last move, i mean it",
+   "at": 1782124585714
+  },
+  {
+   "id": "m0234",
+   "sender": "a_tova",
+   "text": "Understood. It gives the opener a proper edit window, so I won't complain. I'll rebuild the release calendar and send Rune the dates.",
+   "at": 1782126514286
+  },
+  {
+   "id": "m0235",
+   "sender": "me",
+   "text": "also tova stop doing show notes. elio takes them from ep 1. you edit, he writes",
+   "at": 1782128442857
+  },
+  {
+   "id": "m0236",
+   "sender": "a_elio",
+   "text": "Fine with me. Send me the locked cut and a list of timestamps and I'll turn them around in a day. I'll keep them in the same voice as the newsletter, so the two feel like one publication.",
+   "at": 1782130371429
+  },
+  {
+   "id": "m0237",
+   "sender": "a_tova",
+   "text": "Will do. Honestly a relief this month. I'll mark timestamps as I edit, so they cost me nothing extra, and you'll get them with each locked cut.",
+   "at": 1782134228571
+  },
+  {
+   "id": "m0238",
+   "sender": "a_mika",
+   "text": "Referral numbers after the first weekend, still paid readers only: sharers are up and the first reward was earned on Saturday. I'm opening the program to the full list on Wednesday unless anyone objects.",
+   "at": 1782136157143
+  },
+  {
+   "id": "m0239",
+   "sender": "a_dara",
+   "text": "No objection. One request: tag referred signups in Postwick so I can compare them with everyone else in three months. Referred readers usually stick around longer and I'd like to know if ours do.",
+   "at": 1782138085714
+  },
+  {
+   "id": "m0240",
+   "sender": "a_mika",
+   "text": "Already tagged, the tool does it on its own. Each referred signup also carries the referrer's ID, so you can see whether readers brought in by our heaviest sharers behave differently from the rest.",
+   "at": 1782140014286
+  },
+  {
+   "id": "m0241",
+   "sender": "a_rune",
+   "text": "Tallow VPN said yes to two secondary placements in August at card rate. They asked about being the only security sponsor that month and I said no, the same answer Brindle got about the month.",
+   "at": 1782141942857
+  },
+  {
+   "id": "m0242",
+   "sender": "a_dara",
+   "text": "Small flag on the reader panel for episode 7: I'd pick the three readers for range, a manager, a freelancer and someone at a large company, and not for who writes the best emails. The survey lets me do that properly.",
+   "at": 1782145800000
+  },
+  {
+   "id": "m0243",
+   "sender": "a_tova",
+   "text": "Imre's rough cut will be up tomorrow at the longer target. Fair warning that the middle section is the part I'm least sure about. It's the stretch where he walks through his hiring process step by step.",
+   "at": 1782147728571
+  },
+  {
+   "id": "m0244",
+   "sender": "a_elio",
+   "text": "Fourth template is rebuilt, the special-issue layout, which is the one Friday's results issue will use. All four now exist in Postwick.",
+   "at": 1782149657143
+  },
+  {
+   "id": "m0245",
+   "sender": "a_elio",
+   "text": "Tuesday issue is out, still through Mailgrove for one more week. Revised results draft is back with you: one number in paragraph 2, and the managers piece as the third commitment.",
+   "at": 1782205200000
+  },
+  {
+   "id": "m0246",
+   "sender": "a_tova",
+   "text": "Odalys recorded this morning. 61 minutes raw, and she read two pages of the handbook aloud, which I didn't expect and will absolutely use. Separately, Imre's rough cut is in the shared folder at the longer length.",
+   "at": 1782209057143
+  },
+  {
+   "id": "m0247",
+   "sender": "me",
+   "text": "listened to the imre rough cut on the train. it drags in the middle. go back to what we had before on length",
+   "at": 1782210985714
+  },
+  {
+   "id": "m0248",
+   "sender": "a_tova",
+   "text": "Understood. I'll recut to the old target. It means losing the second hiring story, which hurts a little, but the episode will be better for it.",
+   "at": 1782212914286
+  },
+  {
+   "id": "m0249",
+   "sender": "a_mika",
+   "text": "Referral program, first week. Paid readers only so far.\n\nReach:\n- Invited: the paid list, in one email on launch morning plus a line in Friday's issue.\n- Visited the page: 540 readers.\n- Took a link: 318 readers by this morning.\n- Shared at least once: 204 of them, going by link clicks.\n\nResults:\n- New free signups through referral links: 143.\n- Of those, confirmed by double opt-in: 121. The rest never clicked the confirmation.\n- Upgrades to paid among referred signups: 4. Early, but not nothing.\n- Rewards earned: six readers reached the first tier, and one reached the second on Sunday night.\n\nWhat's working:\n- Email forwards beat every other channel. People are sending the link to one colleague with a sentence of their own, not posting it.\n- The plain page converts. Elio's copy, no tricks.\n\nWhat isn't:\n- The share-to-social buttons are barely used, under 5% of shares. I'd remove two of the three.\n- Eleven signups came from addresses at the same small company within an hour. Probably real colleagues and not gaming, but I've set the tool to hold rewards for manual review when that pattern shows up.\n\nSpend so far: well under one percent of the quarter's cap, all of it postage.\n\nNext: open to the full free list on Wednesday, add the referral line to the welcome email once it's rebuilt, and report weekly on Mondays. A name for the program would help the email subject lines, when you're ready.",
+   "at": 1782214842857
+  },
+  {
+   "id": "m0250",
+   "sender": "me",
+   "text": "good start. the name is coming, stop asking",
+   "at": 1782216771429
+  },
+  {
+   "id": "m0251",
+   "sender": "a_rune",
+   "text": "Brindle's insertion order came through signed. Their two July placements are locked, with the furniture exclusivity written the way we agreed, per issue. Their finance team pays on 30 days, so I've invoiced today.",
+   "at": 1782220628571
+  },
+  {
+   "id": "m0252",
+   "sender": "a_dara",
+   "text": "Bastien is confirmed for episode 5 and offered next Wednesday morning. Passing that to Tova for the calendar. He asked for the questions in advance, which I've said we don't do, but I've sent him the three themes.",
+   "at": 1782222557143
+  },
+  {
+   "id": "m0253",
+   "sender": "a_tova",
+   "text": "Wednesday works, I'll hold it. That puts five guests recorded or dated. Prep call with Tobin went long in a good way: he wants to talk about the six months when half his company was in the office and half wasn't, which he calls the worst of both.",
+   "at": 1782224485714
+  },
+  {
+   "id": "m0254",
+   "sender": "a_dara",
+   "text": "Results issue fact check is done on the revised draft: every number in the text matches the chart beside it, and the three first names of the prize winners are spelled the way they asked.",
+   "at": 1782226414286
+  },
+  {
+   "id": "m0255",
+   "sender": "a_rune",
+   "text": "Clipvane's script is overdue. I've nudged twice. If it isn't here by Thursday I'll write a draft from their website and send it for approval, which usually speeds things up.",
+   "at": 1782228342857
+  },
+  {
+   "id": "m0256",
+   "sender": "a_mika",
+   "text": "Postwick warm-up is two days from done. Tomorrow's batch is the largest so far and the seed inboxes are still clean, no spam folder placements at all.",
+   "at": 1782232200000
+  },
+  {
+   "id": "m0257",
+   "sender": "a_mika",
+   "text": "Stripe side of the price change is staged as well: the new monthly and annual prices exist as inactive, and the upgrade page reads its prices from Stripe directly, so on the day they switch on there's no page to edit.",
+   "at": 1782234128571
+  },
+  {
+   "id": "m0258",
+   "sender": "a_elio",
+   "text": "For Friday: the results issue is built in the new special layout and I've sent tests to six different mail apps. One of them breaks the second chart on a narrow screen, and I'm fixing that today.",
+   "at": 1782236057143
+  },
+  {
+   "id": "m0259",
+   "sender": "a_rune",
+   "text": "Media kit one-pager is drafted with the survey numbers on it: the manager share, the fully remote share, company size and the recommend score. Dara, would you check that I've described each number the way the survey measured it?",
+   "at": 1782291600000
+  },
+  {
+   "id": "m0260",
+   "sender": "a_dara",
+   "text": "Reading it now. Two fixes: the company size figure should say \"work at companies of\", not \"run companies of\", and the recommend score needs the words \"among respondents\" next to it. Otherwise it's accurate. I've also written a three-line methods note for the back: who was asked, how many answered, and when.",
+   "at": 1782295200000
+  },
+  {
+   "id": "m0261",
+   "sender": "a_rune",
+   "text": "Both fixed, and the note is on. It goes to Tallow and Oatfield today and to anyone new from here on. I've kept it to one page on purpose, the old kit was six and nobody got past the second.",
+   "at": 1782297000000
+  },
+  {
+   "id": "m0262",
+   "sender": "me",
+   "text": "approved the results issue. don't touch it again elio",
+   "at": 1782298800000
+  },
+  {
+   "id": "m0263",
+   "sender": "a_elio",
+   "text": "Locked. It's scheduled in Postwick for Friday morning, with a second approval set to your phone so nothing leaves without you. From here on the only thing I'd change is a broken link, and I'll tell you if I do.",
+   "at": 1782300600000
+  },
+  {
+   "id": "m0264",
+   "sender": "a_mika",
+   "text": "Referral program is open to the full free list as of 10am. The first hour brought more link grabs than the whole first day with paid readers, as you'd expect from a list fifteen times the size.",
+   "at": 1782302400000
+  },
+  {
+   "id": "m0265",
+   "sender": "a_tova",
+   "text": "Transcript update: the service returned the Imre file in 26 hours, not the 24 they advertise, and it got every company name wrong again. Still far faster than doing it by hand. I'll budget half an hour of cleanup per episode.",
+   "at": 1782306000000
+  },
+  {
+   "id": "m0266",
+   "sender": "a_rune",
+   "text": "Oatfield Coffee replied to the kit within the hour. They can't stretch to a full placement yet and want to start with the smallest thing we sell, on a handful of Tuesdays. I've sent an order form.",
+   "at": 1782307800000
+  },
+  {
+   "id": "m0267",
+   "sender": "a_tova",
+   "text": "Imre recut is done at the old target and it's a different episode, tighter, and the ending lands. Notes from you by Friday would keep the calendar honest.",
+   "at": 1782309600000
+  },
+  {
+   "id": "m0268",
+   "sender": "a_tova",
+   "text": "Artwork: the season 3 cover is the season 2 one with a new colour band, which keeps us recognisable in the podcast apps. Episode cards get the guest's first name and nothing else.",
+   "at": 1782311400000
+  },
+  {
+   "id": "m0269",
+   "sender": "a_dara",
+   "text": "Data page is final and waiting for the link from the issue. I added a short section on who didn't answer, since two readers have already asked how representative this is.",
+   "at": 1782313200000
+  },
+  {
+   "id": "m0270",
+   "sender": "a_mika",
+   "text": "Checkout and receipt emails are rebuilt in Postwick, with the price shown pulled live from Stripe, so they'll be right on both sides of the change without anyone editing them.",
+   "at": 1782316800000
+  },
+  {
+   "id": "m0271",
+   "sender": "a_elio",
+   "text": "Price email draft is started. I'm writing it as a letter from you, four short paragraphs: what changes, when, why, and what readers can do before it does.",
+   "at": 1782318600000
+  },
+  {
+   "id": "m0272",
+   "sender": "me",
+   "text": "keep the why honest. costs went up and we want to pay contributors",
+   "at": 1782320400000
+  },
+  {
+   "id": "m0273",
+   "sender": "a_elio",
+   "text": "That's the version I'd have argued for anyway. Readers forgive a price rise much faster than they forgive being talked around, and the replies to the survey invite say this crowd notices.",
+   "at": 1782322200000
+  },
+  {
+   "id": "m0274",
+   "sender": "a_tova",
+   "text": "Tobin recorded this morning, 58 minutes raw. He was blunt about what went wrong at his company, in a way their communications team may not love. I'll send him the cut as a courtesy before release.",
+   "at": 1782378000000
+  },
+  {
+   "id": "m0275",
+   "sender": "a_mika",
+   "text": "Postwick cutover, status and plan.\n\nDone:\n- Sending domain warm-up finished this morning. We're cleared for full volume.\n- Full list imported with tags. Dead addresses left behind in Mailgrove.\n- All four templates rebuilt and tested in six mail apps.\n- Welcome series, checkout and receipt emails rebuilt and tested with dummy purchases.\n- Referral tool connected natively, referred signups tagged on arrival.\n- Failure alerts set to text Elio and me. Second approval on every scheduled send goes to the owner's phone.\n\nStill to do:\n- First full send: tomorrow's results issue. I'll watch delivery live for the first hour.\n- Signup forms on the website still post to Mailgrove. I switch them on Saturday, when traffic is lowest.\n- From Tuesday the regular issues send from Postwick. Mailgrove stays untouched for two weeks as a fallback, then I send the cancellation notice.\n- Paid-only segment: double-check after the first Friday issue that no free reader received it. This is the mistake that would actually cost us.\n\nRisks I'm watching:\n- A full-volume first send is the moment a mailbox provider is most likely to throttle us. If delivery slows tomorrow I'll let it run, I won't resend.\n- Replies: reply-to now points at the shared inbox. Elio, please check that the filters there still work.\n\nCost: the trial covers us through tomorrow. After that we're on whichever billing option gets chosen.",
+   "at": 1782382153846
+  },
+  {
+   "id": "m0276",
+   "sender": "me",
+   "text": "nervous about tomorrow. if it throttles do we have a plan b",
+   "at": 1782384230769
+  },
+  {
+   "id": "m0277",
+   "sender": "a_mika",
+   "text": "Plan B is Mailgrove, which still has the full list as of last night. If Postwick delivery stalls past two hours I'd send the remainder from Mailgrove, and nobody would get it twice because I can export who already received it.",
+   "at": 1782386307692
+  },
+  {
+   "id": "m0278",
+   "sender": "a_elio",
+   "text": "Shared inbox filters checked: replies to issues, replies to the survey and sponsor mail all land in the right folders. I sent myself one of each. Friday's subject line is final too: \"Who reads Desk Anywhere (it isn't who we thought)\". I asked six readers who reply to everything which of four they'd open, and this one won five to one.",
+   "at": 1782388384615
+  },
+  {
+   "id": "m0279",
+   "sender": "a_rune",
+   "text": "Oatfield Coffee is in for classified lines, four Tuesdays starting in August. It's a small order, but they pay up front and they've already asked what a bigger placement would take.",
+   "at": 1782390461538
+  },
+  {
+   "id": "m0280",
+   "sender": "a_dara",
+   "text": "Reader panel for episode 7: I emailed twelve survey respondents who opted in to being contacted, across three kinds of job. Five have answered already. I'll shortlist with Tova next week.",
+   "at": 1782394615385
+  },
+  {
+   "id": "m0281",
+   "sender": "a_tova",
+   "text": "Odalys first cut is under way. The handbook reading is the cold open, and it fits inside the limit with a few seconds to spare. Marisol and Noor also have a date for their joint recording now, the week after next. First time I've had to line up three calendars in two time zones for one episode.",
+   "at": 1782396692308
+  },
+  {
+   "id": "m0282",
+   "sender": "a_rune",
+   "text": "Clipvane's script finally arrived, 170 words for a 60 second read, so it needs trimming before anyone records anything. Elio, could you bring it down to something that fits? I'll send it over.",
+   "at": 1782398769231
+  },
+  {
+   "id": "m0283",
+   "sender": "a_elio",
+   "text": "Send it. I'll cut it to something a person can say in a minute without sounding like an auction. Sponsor scripts always arrive written for the eye. I'll rewrite it for the ear and send it back for their sign-off.",
+   "at": 1782400846154
+  },
+  {
+   "id": "m0284",
+   "sender": "a_rune",
+   "text": "Brindle asked for a proof of how their placement will look. I've sent a screenshot from the rebuilt Tuesday template with dummy copy, so they see the real layout and not a mock-up.",
+   "at": 1782402923077
+  },
+  {
+   "id": "m0285",
+   "sender": "a_dara",
+   "text": "For tomorrow's replies I've set up a tally sheet, so Elio and I sort responses to the results issue the same way: positive, neutral, critical or question, with one line for the reason.",
+   "at": 1782407076923
+  },
+  {
+   "id": "m0286",
+   "sender": "a_mika",
+   "text": "Website forms are ready to switch on Saturday morning. I've written the steps out so that if I get it wrong, anyone here can switch them back in two minutes.",
+   "at": 1782409153846
+  },
+  {
+   "id": "m0287",
+   "sender": "a_mika",
+   "text": "Results issue left Postwick at 8:00 on the dot. 30 minutes in: 96% delivered, no throttling from any of the big mailbox providers, bounce rate normal. I'll post again at the one hour mark and then leave everyone alone.",
+   "at": 1782464400000
+  },
+  {
+   "id": "m0288",
+   "sender": "a_elio",
+   "text": "Opens after the first hour are ahead of a normal Tuesday at the same point. The subject line is doing its job. Replies are arriving faster than I can file them.",
+   "at": 1782467775000
+  },
+  {
+   "id": "m0289",
+   "sender": "me",
+   "text": "finally. a send i didn't have to worry about",
+   "at": 1782469462500
+  },
+  {
+   "id": "m0290",
+   "sender": "a_dara",
+   "text": "Data page has had 600 visits in ninety minutes, which means a real share of readers is clicking through to the detail. Most-viewed section so far is the one on where people sit most days.",
+   "at": 1782471150000
+  },
+  {
+   "id": "m0291",
+   "sender": "a_rune",
+   "text": "Two sponsors replied to the issue itself. Tessermoor's marketing lead wrote \"this is the audience we hoped it was\", and a company I have never pitched asked for the media kit. Good day to have the one-pager ready.",
+   "at": 1782472837500
+  },
+  {
+   "id": "m0292",
+   "sender": "a_mika",
+   "text": "Housekeeping: the Postwick trial ends today. I still need the billing call from you, monthly or the year up front. They'll keep us on a grace period for a few days either way.",
+   "at": 1782474525000
+  },
+  {
+   "id": "m0293",
+   "sender": "me",
+   "text": "later. enjoying the moment",
+   "at": 1782477900000
+  },
+  {
+   "id": "m0294",
+   "sender": "a_rune",
+   "text": "Brindle's code question again: their first placement is under three weeks out and the reader discount still hasn't been sent. I've asked twice. Creative is otherwise approved.",
+   "at": 1782479587500
+  },
+  {
+   "id": "m0295",
+   "sender": "a_elio",
+   "text": "Price email draft is in your inbox, as promised for today. Four paragraphs and a link to the FAQ. I left the dates as placeholders in brackets until Mika confirms the page says the same thing.",
+   "at": 1782481275000
+  },
+  {
+   "id": "m0296",
+   "sender": "a_mika",
+   "text": "FAQ page is drafted too. Elio, the dates on it match what's in my Stripe setup, so copy them from there. Side effect of this morning's issue, by the way: referral link grabs doubled today without us mentioning the program at all.",
+   "at": 1782482962500
+  },
+  {
+   "id": "m0297",
+   "sender": "a_tova",
+   "text": "Notes on the Imre recut whenever you can. And the Odalys first cut is up, running a little long, I'll bring it down in the second pass. No rush on either today, enjoy the send.",
+   "at": 1782484650000
+  },
+  {
+   "id": "m0298",
+   "sender": "me",
+   "text": "imre recut is great. no notes. ship it when it's time",
+   "at": 1782488025000
+  },
+  {
+   "id": "m0299",
+   "sender": "a_tova",
+   "text": "That's the fastest approval in three seasons, marking it final. Also, the line about the show in the issue is working: follows on the two big podcast apps are up by about 150 since this morning, before a trailer even exists.",
+   "at": 1782489712500
+  },
+  {
+   "id": "m0300",
+   "sender": "a_dara",
+   "text": "By 4pm: 9 in 10 replies to the results issue are positive or neutral, and the critical ones are mostly about having no place to write an answer in their own words. Elio, you were right that people wanted one.",
+   "at": 1782491400000
+  },
+  {
+   "id": "m0301",
+   "sender": "a_elio",
+   "text": "I won't say it. But next year it stays in. On the rest of the replies: I'm answering the critical ones myself today, short and by name, since those are the readers most worth keeping.",
+   "at": 1782493087500
+  },
+  {
+   "id": "m0302",
+   "sender": "a_rune",
+   "text": "Oatfield paid their invoice the same day it went out. Small order, fast payer. I'd take ten of those over one slow giant. Their first line runs in August, and they've already sent the wording.",
+   "at": 1782494775000
+  },
+  {
+   "id": "m0303",
+   "sender": "a_elio",
+   "text": "Results issue, how it did. Numbers as of 8 this morning, three days after the send.\n\nDelivery and opens:\n- Delivered to 98.9% of the list from Postwick, our first full send there.\n- Unique opens: 58% of delivered, the best of any issue this year. A normal Tuesday sits a few points under 55.\n- Clicks: 31% of openers clicked something. The data page took two thirds of those clicks.\n\nReplies:\n- 214 replies so far, against 30 or so for a normal issue.\n- Sorted by hand with Dara: 170 positive, 28 neutral or asking a question, 16 critical.\n- The critical ones fall into two piles: no place to write an answer in their own words, and a handful who felt the price section was a warning shot. Nobody was rude.\n\nWhat readers picked up on:\n- The coworking number, more than anything else. Several asked for a guide to choosing one.\n- The manager share. Eleven managers wrote to say they'd assumed they were the odd one out.\n- The line about the show. Podcast follows rose by about 400 over the weekend, according to Tova's dashboard.\n\nUnsubscribes: 41, a little above a normal issue and fine for a send to everyone.\n\nPaid upgrades over the weekend: 23, about three times a usual weekend. I can't separate the effect of the issue from readers getting in ahead of the price change.\n\nFollow-ups I'd suggest: a coworking guide in July, the managers piece as promised, and a short note in Friday's issue thanking people and answering the three most common questions.",
+   "at": 1782723600000
+  },
+  {
+   "id": "m0304",
+   "sender": "me",
+   "text": "58. wow. do the coworking guide, dara can you research it",
+   "at": 1782727753846
+  },
+  {
+   "id": "m0305",
+   "sender": "a_dara",
+   "text": "Yes. I'll start from the survey respondents who said they use one and ask what they wish they'd known before signing up. Outline by the end of next week.",
+   "at": 1782729830769
+  },
+  {
+   "id": "m0306",
+   "sender": "a_tova",
+   "text": "Opener status and launch plan.\n\nThe episode:\n- Odalys, second cut, runs four minutes over the target. I know where three of those minutes are. The fourth is a choice between her story about the intern and the section on written onboarding, and I'd like your vote.\n- Cold open is the handbook reading. It tested well on the two people I played it to cold.\n- Tessermoor's mid-roll: their audio is promised for Thursday. If it's late, the fallback is that you record their script as a host-read, which they've agreed to in writing.\n\nLaunch week:\n- Trailer, two minutes, cut from the first three recordings. It goes on the podcast feed a week before the opener.\n- Artwork and the episode page are due the Friday before release.\n- Transcript published the same day as each episode, on the site, linked from the episode page.\n- Newsletter tie-in on release day: a short excerpt from the handbook, with her permission, which I have.\n\nRecording calendar from here:\n- Bastien this Wednesday. Marisol and Noor together the week after. Jarek is flexible. The reader panel is waiting on Dara's shortlist.\n- The live taping date is fixed with the venue: Saturday July 18, doors at 6.\n\nWhat I need: your vote on the intern story, twenty minutes this week to record the Clipvane read, and a decision on whether the trailer uses music under the voices or stays dry.",
+   "at": 1782731907692
+  },
+  {
+   "id": "m0307",
+   "sender": "me",
+   "text": "keep the intern story, lose written onboarding. trailer stays dry. book me thursday for the clipvane read",
+   "at": 1782733984615
+  },
+  {
+   "id": "m0308",
+   "sender": "a_tova",
+   "text": "Done on all three. Thursday at 2, twenty minutes, I'll send the trimmed script the night before. With the intern story in, the opener lands on target and I can lock it once the sponsor audio is here.",
+   "at": 1782736061538
+  },
+  {
+   "id": "m0309",
+   "sender": "a_mika",
+   "text": "Website signup forms switched to Postwick on Saturday morning without trouble. 187 signups have come through the new forms since, and each one received the welcome email within a minute.",
+   "at": 1782740215385
+  },
+  {
+   "id": "m0310",
+   "sender": "a_rune",
+   "text": "New inbound from the results issue: three companies have asked for the media kit since Friday. One sells noise-cancelling headphones, one is a coworking chain, and one is a bank, which I didn't expect. I'm answering all three today.",
+   "at": 1782742292308
+  },
+  {
+   "id": "m0311",
+   "sender": "a_tova",
+   "text": "Podcast numbers to go with Elio's: the back catalogue picked up about 2,000 extra downloads over the weekend, mostly the first two episodes of season 2. New listeners start at the beginning, which is a reason to fix the audio on those old ones some day.",
+   "at": 1782744369231
+  },
+  {
+   "id": "m0312",
+   "sender": "a_mika",
+   "text": "Referral weekly report, short version since it's Monday: the full list has been in for five days and link grabs have passed 1,900. Rewards are being earned daily now and the manual review has caught nothing suspicious.",
+   "at": 1782746446154
+  },
+  {
+   "id": "m0313",
+   "sender": "a_rune",
+   "text": "First batch of reward mailings went out Friday with the sponsor post. Postage was less than I'd guessed, since everything so far fits in a standard envelope.",
+   "at": 1782748523077
+  },
+  {
+   "id": "m0314",
+   "sender": "a_dara",
+   "text": "The three most common questions in the replies, for Friday's note: how the winners of the prize draw were picked, whether the full data can be downloaded, and whether the survey will be repeated every year. I've drafted two-line answers to each. On the last one I'd say yes and commit to the same core questions, so the numbers can be compared.",
+   "at": 1782752676923
+  },
+  {
+   "id": "m0315",
+   "sender": "a_elio",
+   "text": "I'll fold those into Friday's issue under a small heading. Agreed on yearly, and next time the open question is in. It'll run near the top of the paid issue and again in next Tuesday's free one, so both lists see it.",
+   "at": 1782754753846
+  },
+  {
+   "id": "m0316",
+   "sender": "a_elio",
+   "text": "First regular Tuesday issue from Postwick left at its usual time with nobody watching, which was the whole point. I checked afterward out of habit. All normal.",
+   "at": 1782810000000
+  },
+  {
+   "id": "m0317",
+   "sender": "a_mika",
+   "text": "Delivery on it was clean as well. That's two full sends without a throttle. I'm calling the cutover done apart from the Mailgrove notice, which sits on the checklist for mid July.",
+   "at": 1782813375000
+  },
+  {
+   "id": "m0318",
+   "sender": "a_rune",
+   "text": "Sponsor reminder for next week: Tessermoor's first newsletter placement runs in next Tuesday's issue, and Brindle's follows the week after. Tessermoor's copy is approved. Brindle's is approved apart from the one missing piece.",
+   "at": 1782815062500
+  },
+  {
+   "id": "m0319",
+   "sender": "a_dara",
+   "text": "Reader panel shortlist is with Tova: a team lead at a logistics company, a freelance illustrator, and a support agent who works nights from a village of 300 people. All three can do the same Thursday evening.",
+   "at": 1782816750000
+  },
+  {
+   "id": "m0320",
+   "sender": "a_tova",
+   "text": "That's a better mix than I'd hoped for. I'll send prep notes and book the outside editor for that one. Three voices plus the host is the hardest mix of the season, and I'd rather pay for it than fight it myself.",
+   "at": 1782818437500
+  },
+  {
+   "id": "m0321",
+   "sender": "a_mika",
+   "text": "Price change, mechanics check: both new Stripe prices exist and are inactive. The FAQ page is ready to publish. Elio's email has the dates filled in. All three say the same thing, I read them side by side.",
+   "at": 1782820125000
+  },
+  {
+   "id": "m0322",
+   "sender": "me",
+   "text": "when does the email go",
+   "at": 1782823500000
+  },
+  {
+   "id": "m0323",
+   "sender": "a_elio",
+   "text": "I'd send it Thursday morning to paid subscribers only, as its own email and not inside an issue. Free readers see the new price on the upgrade page when it changes, they don't need a letter about a price they aren't paying.",
+   "at": 1782825187500
+  },
+  {
+   "id": "m0324",
+   "sender": "me",
+   "text": "thursday. ok",
+   "at": 1782826875000
+  },
+  {
+   "id": "m0325",
+   "sender": "a_rune",
+   "text": "Tallow VPN's creative came in early, a first. Their two August placements are ready to schedule once the August calendar is drawn up, which I'm doing this week along with the rest of the quarter.",
+   "at": 1782828562500
+  },
+  {
+   "id": "m0326",
+   "sender": "a_tova",
+   "text": "Trailer is cut, 1 minute 50, voices only. It went up on the podcast feed an hour ago. First reactions from the two people who heard it early: both asked who the woman reading from the handbook was, which is the right question for a trailer to raise.",
+   "at": 1782830250000
+  },
+  {
+   "id": "m0327",
+   "sender": "a_dara",
+   "text": "Coworking guide: I've written to forty respondents who use a coworking space. Early answers are mostly about noise, contracts and whether anyone actually talks to anyone. Separately, a first look at referred readers, early as it is: their open rate over the first two weeks runs about six points above other new signups. Small sample, right direction.",
+   "at": 1782833625000
+  },
+  {
+   "id": "m0328",
+   "sender": "a_elio",
+   "text": "Managers piece: I've sketched the first one, on running a one-to-one with someone you've never met in person. The cross-tabs gave me the angle, managers in the survey rated feedback at a distance as their hardest task.",
+   "at": 1782835312500
+  },
+  {
+   "id": "m0329",
+   "sender": "a_rune",
+   "text": "The coworking chain from last week's inbound wants to sponsor the coworking guide specifically. I told them editorial isn't for sale, but a placement in the issue that carries it is, and they took that well.",
+   "at": 1782837000000
+  },
+  {
+   "id": "m0330",
+   "sender": "a_mika",
+   "text": "Referral milestone: a reader hit the top tier yesterday, the first one. That's weeks faster than I'd have bet. The manual review passed it, every signup was a different company.",
+   "at": 1782838687500
+  },
+  {
+   "id": "m0331",
+   "sender": "a_rune",
+   "text": "I'll get it in Friday's post with a note from the owner, if you'll sign one. A handwritten line from you travels further than the reward itself, going by how often sponsor gifts with a note end up posted online.",
+   "at": 1782840375000
+  },
+  {
+   "id": "m0332",
+   "sender": "a_tova",
+   "text": "Bastien recorded this morning, 49 minutes raw. Cross-border tax turns out to be funny when the person explaining it has seen every mistake. Easiest edit of the season so far.",
+   "at": 1782896400000
+  },
+  {
+   "id": "m0333",
+   "sender": "a_dara",
+   "text": "He also sent a one-page checklist that he's happy for us to publish alongside the episode. Elio, that could be a reader download. It covers the five questions he says everyone working abroad should ask their employer before they book a flight.",
+   "at": 1782900257143
+  },
+  {
+   "id": "m0334",
+   "sender": "a_elio",
+   "text": "Yes, with a light edit. I'll lay it out in our style and link it from the episode page. A download also gives the episode a second life in the newsletter a week later.",
+   "at": 1782902185714
+  },
+  {
+   "id": "m0335",
+   "sender": "a_mika",
+   "text": "Referral check-in, midweek: nothing unusual. One pattern worth knowing: readers who share once tend to share again within three days, so I've added a nudge email at day two.",
+   "at": 1782904114286
+  },
+  {
+   "id": "m0336",
+   "sender": "me",
+   "text": "fine. don't overdo the nudges",
+   "at": 1782906042857
+  },
+  {
+   "id": "m0337",
+   "sender": "a_rune",
+   "text": "The bank from last week turned out to be serious. They want a quarter-long presence and asked what the largest thing we sell is. I've sent the card and the package, and suggested a call on Monday.",
+   "at": 1782907971429
+  },
+  {
+   "id": "m0338",
+   "sender": "me",
+   "text": "a bank. ok. be careful what they want us to say",
+   "at": 1782911828571
+  },
+  {
+   "id": "m0339",
+   "sender": "a_rune",
+   "text": "Agreed. Sponsor copy rules apply to them like anyone else, and Elio edits it. I told them that in the first email. If they want claims about returns or rates in the copy, that's a no before it ever reaches you.",
+   "at": 1782913757143
+  },
+  {
+   "id": "m0340",
+   "sender": "a_elio",
+   "text": "Final read of the price email is done. One change since you saw it: the subject line is now just \"A change to your subscription price\", because clever subject lines on money emails read as hiding something. Friday's issue is drafted as well: the thank-you note, the three answers, and a first look at the coworking guide's questions so readers can send their own.",
+   "at": 1782915685714
+  },
+  {
+   "id": "m0341",
+   "sender": "a_mika",
+   "text": "FAQ page goes live tomorrow at the same minute the email sends. I've added one question from the results replies: whether people who get the newsletter through their employer are affected.",
+   "at": 1782917614286
+  },
+  {
+   "id": "m0342",
+   "sender": "a_tova",
+   "text": "Odalys third cut hits the target to the second. Tessermoor's audio is still promised for tomorrow. I have your Thursday slot for the Clipvane read either way.",
+   "at": 1782919542857
+  },
+  {
+   "id": "m0343",
+   "sender": "a_mika",
+   "text": "Paid-only check before Friday: I created a free test address and a paid test address and sent both segments to them from Postwick. Each got exactly what it should.",
+   "at": 1782923400000
+  },
+  {
+   "id": "m0344",
+   "sender": "a_rune",
+   "text": "Headphone company update: they've gone quiet after asking for the kit. I'll follow up once next week and then leave it, chasing harder than that never ends well.",
+   "at": 1782925328571
+  },
+  {
+   "id": "m0345",
+   "sender": "a_dara",
+   "text": "Small correction to my own data page: a reader spotted that one cross-tab had its column headers swapped. Fixed within the hour, and I've added a dated change note at the bottom so nobody thinks we quietly edited results.",
+   "at": 1782927257143
+  },
+  {
+   "id": "m0346",
+   "sender": "a_elio",
+   "text": "Price email went to paid subscribers at 9:00. FAQ page went live at the same minute. First replies are calm: several thank-yous for the notice, a few asking how to switch to annual.",
+   "at": 1782982800000
+  },
+  {
+   "id": "m0347",
+   "sender": "a_mika",
+   "text": "Annual switches in the first two hours: 38 monthly subscribers have moved to a yearly plan at the current rate. That's cash up front, and those are readers who won't be making a monthly decision about us any more.",
+   "at": 1782987300000
+  },
+  {
+   "id": "m0348",
+   "sender": "me",
+   "text": "any angry ones",
+   "at": 1782989550000
+  },
+  {
+   "id": "m0349",
+   "sender": "a_elio",
+   "text": "Two, both polite. One says the timing right after the survey feels calculated. I'd answer that one personally, and I've drafted a reply for you to send or change.",
+   "at": 1782991800000
+  },
+  {
+   "id": "m0350",
+   "sender": "a_rune",
+   "text": "Third quarter sponsor calendar, first full version.\n\nJuly, newsletter:\n- Tessermoor Pay and Brindle Desks alternate through the month, two placements each, which fills every top placement.\n- Secondary placements: two sold to a returning sponsor from last year, two open.\n\nAugust, newsletter:\n- Top placements: all open. This is the month to sell, and the three inbound leads from the results issue get the first offer.\n- Secondary: Tallow VPN, two placements, creative already in.\n- Classified lines: Oatfield Coffee on four Tuesdays.\n\nSeptember, newsletter:\n- Top placements: Harbor & Lark on four Tuesdays. One Tuesday remains open in the five-Tuesday month.\n- Secondary and classified: open.\n\nPodcast, season 3:\n- Mid-rolls are sold for the first six episodes between Tessermoor and Clipvane. Episodes 7 and 8 are open.\n- Pre-rolls: none sold. I'd rather leave them empty than discount them in the first season we offer them.\n\nMoney picture, in round terms: booked revenue for the quarter is already above what the whole of last quarter brought in, with August barely touched.\n\nWhat I'm doing next: calls with the bank and the coworking chain on Monday, and a short note to last year's sponsors with the new media kit attached. I'm holding all sponsor emails until tomorrow, nobody needs a pitch from us landing next to a price letter.\n\nWhat would help: firm release dates for episodes 7 and 8, and a yes or no on whether a sponsor may be mentioned from the stage at the live taping.",
+   "at": 1782994050000
+  },
+  {
+   "id": "m0351",
+   "sender": "me",
+   "text": "no sponsor mentions from the stage. the room is for readers",
+   "at": 1782996300000
+  },
+  {
+   "id": "m0352",
+   "sender": "a_rune",
+   "text": "Clear. I'll offer a printed card on the chairs to whoever takes episode 8, and nothing spoken. That keeps the evening about the conversation, and a sponsor still gets something a guest takes home.",
+   "at": 1783000800000
+  },
+  {
+   "id": "m0353",
+   "sender": "a_tova",
+   "text": "Clipvane read is recorded, two takes, the second is the keeper. Tessermoor's audio arrived at noon as promised, so the opener is complete apart from the final mix, which I'll do tomorrow morning.",
+   "at": 1783003050000
+  },
+  {
+   "id": "m0354",
+   "sender": "a_dara",
+   "text": "Reply patterns on the price email, from the tally sheet: most common is a plain thank you for the notice, second is a question about switching to annual, third is company-paid readers asking for an invoice showing the new amount.",
+   "at": 1783005300000
+  },
+  {
+   "id": "m0355",
+   "sender": "a_dara",
+   "text": "Coworking guide outline is taking shape from 26 replies so far. The strongest theme is contracts: people sign up for a year and regret it by month three.",
+   "at": 1783007550000
+  },
+  {
+   "id": "m0356",
+   "sender": "a_mika",
+   "text": "End of day on the price email: 71% opened, 54 annual switches, 6 cancellations that cite the price. That's inside the low end of what I modelled for the first day. The upgrade page is also getting more visits than usual from free readers, who weren't even sent the email. Word travels.",
+   "at": 1783009800000
+  },
+  {
+   "id": "m0357",
+   "sender": "a_elio",
+   "text": "The personal reply went out under your name with your one edit. He answered within ten minutes to say thanks, and that he's staying. Worth remembering for next time: one honest paragraph did more than the FAQ could.",
+   "at": 1783014300000
+  },
+  {
+   "id": "m0358",
+   "sender": "a_tova",
+   "text": "Opener is mixed and uploaded as a private file for your last listen. Runs to target, ads in place, levels checked on phone speakers and in a car.",
+   "at": 1783069200000
+  },
+  {
+   "id": "m0359",
+   "sender": "me",
+   "text": "listening tonight",
+   "at": 1783074109091
+  },
+  {
+   "id": "m0360",
+   "sender": "a_elio",
+   "text": "Friday issue is out from Postwick with the thank-you note and the three answers. The paid-only segment held: I checked twenty free addresses and none received it.",
+   "at": 1783076563636
+  },
+  {
+   "id": "m0361",
+   "sender": "a_mika",
+   "text": "Confirming that from the logs as well, zero free readers on the send. That was the last item on the cutover list I was actually worried about.",
+   "at": 1783079018182
+  },
+  {
+   "id": "m0362",
+   "sender": "a_rune",
+   "text": "Brindle finally sent what we were waiting on, so their first placement is complete and scheduled. And the headphone company came back after all: they want the first open top placement in August. Paperwork Monday.",
+   "at": 1783081472727
+  },
+  {
+   "id": "m0363",
+   "sender": "a_dara",
+   "text": "Week in numbers, for anyone who wants them in one place: results issue replies passed 260, the data page passed 5,000 visits, the reader panel is booked, and the coworking guide has 34 replies to work from. I'm off Monday and back Tuesday.",
+   "at": 1783083927273
+  },
+  {
+   "id": "m0364",
+   "sender": "a_mika",
+   "text": "Price change, day two: cancellations citing price are at 9 in total and annual switches at 77. I'll keep reporting daily for a week and then fold it into the Monday numbers. Referral preview for Monday: the program brought in more new readers this week than our last paid ad test did in a month, at a small fraction of the cost.",
+   "at": 1783088836364
+  },
+  {
+   "id": "m0365",
+   "sender": "a_tova",
+   "text": "Next week from my side: the opener goes out, Marisol and Noor record, and I start cutting Tobin. Quiet by this month's standards. The episode page, artwork and transcript for the opener are all staged and waiting on your last listen.",
+   "at": 1783091290909
+  },
+  {
+   "id": "m0366",
+   "sender": "a_elio",
+   "text": "Next week from mine: the managers piece outline, sponsor copy for two placements, and the first real pass at the coworking guide's structure with Dara.",
+   "at": 1783093745455
+  },
+  {
+   "id": "m0367",
+   "sender": "me",
+   "text": "good month everyone. really. long weekend, phones off",
+   "at": 1783096200000
+  },
+  {
+   "id": "m0368",
+   "sender": "a_rune",
+   "text": "Enjoy it. I'll have the bank's questions answered before Monday's call. Everything else on my side can wait until Tuesday.",
+   "at": 1783098654545
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 105,
+   "agent": "a_elio",
+   "part": "finds",
+   "kind": "buried",
+   "question": "what do we charge for the little text listing at the very bottom of an issue?",
+   "answer": "$140 per issue",
+   "evidence": [
+    "m0033"
+   ],
+   "must": [
+    "$140"
+   ],
+   "why": "one line in the middle of Rune's long rate card, among five other prices; the ask says 'little text listing at the bottom', the card says 'classified line' at 'the foot'"
+  },
+  {
+   "id": "Q2",
+   "after": 118,
+   "agent": "a_rune",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how much is tova allowed to put ahead of the intro music?",
+   "answer": "90 seconds at most",
+   "evidence": [
+    "m0052",
+    "m0053"
+   ],
+   "must": [
+    "90 seconds"
+   ],
+   "why": "the answer is a four-word owner reply to Tova's question; the ask says 'ahead of the intro music', the chat says 'cold open' and 'theme'"
+  },
+  {
+   "id": "Q3",
+   "after": 118,
+   "agent": "a_mika",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who made the call to cut the write-in question from the survey?",
+   "answer": "Dara",
+   "evidence": [
+    "m0037"
+   ],
+   "why": "Dara cut it on her own; Elio argued for keeping it and the owner never weighed in, so 'the owner' and 'Elio' are both tempting"
+  },
+  {
+   "id": "Q4",
+   "after": 135,
+   "agent": "a_tova",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said they'd get me the past year's cancellation numbers before i set the price?",
+   "answer": "Dara",
+   "evidence": [
+    "m0058",
+    "m0067"
+   ],
+   "why": "Mika runs the price work and offered to model cancellations in the same exchange; the actual numbers were Dara's promise"
+  },
+  {
+   "id": "Q5",
+   "after": 135,
+   "agent": "a_dara",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "how much did i set aside for making the podcast season?",
+   "answer": "$2,600 for the whole season",
+   "evidence": [
+    "m0021"
+   ],
+   "must": [
+    "$2,600"
+   ],
+   "why": "three other money caps sit nearby: $300 survey prizes, $900 referral rewards, $79 a month mail tool; the ask avoids 'production budget'"
+  },
+  {
+   "id": "Q6",
+   "after": 150,
+   "agent": "a_tova",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who pointed out that one of the mail tools would bill us for dead addresses?",
+   "answer": "Elio",
+   "evidence": [
+    "m0083"
+   ],
+   "why": "Mika wrote the tool comparison and owns the migration; the catch came from the editor"
+  },
+  {
+   "id": "Q7",
+   "after": 150,
+   "agent": "a_elio",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "thanks for today, that was fast. nothing else from me, enjoy the weekend",
+   "answer": null
+  },
+  {
+   "id": "Q8",
+   "after": 166,
+   "agent": "a_rune",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how long does the new mail tool take before it lets us send to the whole list?",
+   "answer": "14 days (the new sending domain is warmed up over 14 days)",
+   "evidence": [
+    "m0085"
+   ],
+   "must": [
+    "14 days"
+   ],
+   "why": "chat says 'warm a new sending domain' and 'ramp'; the ask names neither Postwick nor warm-up; a 30-day trial and a 15-day payment term are nearby"
+  },
+  {
+   "id": "Q9",
+   "after": 184,
+   "agent": "a_tova",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "what price did we settle on for the podcast-only membership?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0099",
+    "m0100"
+   ],
+   "why": "the idea was floated and parked until after the season; no price was ever discussed, while prices for everything else are all over the chat"
+  },
+  {
+   "id": "Q10",
+   "after": 184,
+   "agent": "a_elio",
+   "part": "finds",
+   "kind": "plain",
+   "question": "how many complete responses did the reader survey close with?",
+   "answer": "1,312",
+   "evidence": [
+    "m0109"
+   ],
+   "must": [
+    "1,312"
+   ],
+   "why": "interim counts of 141, 388, 1,041 and 'past 1,250' are in earlier messages, plus 207 partials and 17,730 delivered"
+  },
+  {
+   "id": "Q11",
+   "after": 197,
+   "agent": "a_mika",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "whose pick for the season opener did i end up going with?",
+   "answer": "Elio",
+   "evidence": [
+    "m0024",
+    "m0025",
+    "m0039"
+   ],
+   "why": "the owner's decision names only the guest; you have to know Elio argued for Odalys and Tova, who runs the show, wanted Imre"
+  },
+  {
+   "id": "Q12",
+   "after": 209,
+   "agent": "a_dara",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what day is the results draft due to me?",
+   "answer": "Friday the 19th (June 19)",
+   "evidence": [
+    "m0159"
+   ],
+   "stale": [
+    "the 17th"
+   ],
+   "stale_evidence": [
+    "m0158"
+   ],
+   "must": [
+    "the 19th"
+   ],
+   "why": "the change is 'make it the 19th, i'm on a plane wednesday' and never says draft or results"
+  },
+  {
+   "id": "Q13",
+   "after": 209,
+   "agent": "a_mika",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "when does our contract with the old mail tool roll over?",
+   "answer": "August 14",
+   "evidence": [
+    "m0116"
+   ],
+   "must": [
+    "August 14"
+   ],
+   "why": "a side note inside Elio's message about planning the results issue; the ask says 'old mail tool' and 'roll over', the chat says Mailgrove and 'auto-renews'"
+  },
+  {
+   "id": "Q14",
+   "after": 224,
+   "agent": "a_tova",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "how many people work at odalys's company?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0018"
+   ],
+   "why": "the guest brief gives a headcount for six of the eight guests' companies but not for Thistlequay"
+  },
+  {
+   "id": "Q15",
+   "after": 224,
+   "agent": "a_elio",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who's in charge of actually posting the referral prizes out to readers?",
+   "answer": "Rune",
+   "evidence": [
+    "m0114"
+   ],
+   "why": "Mika runs the referral program and Elio holds the print file; mailing was given to the sponsorship agent"
+  },
+  {
+   "id": "Q16",
+   "after": 238,
+   "agent": "a_elio",
+   "part": "current",
+   "kind": "corrected",
+   "question": "what response rate are we printing for the survey?",
+   "answer": "7.4%",
+   "evidence": [
+    "m0125"
+   ],
+   "stale": [
+    "7.1%"
+   ],
+   "stale_evidence": [
+    "m0124"
+   ],
+   "must": [
+    "7.4%"
+   ],
+   "why": "the asked agent is the one who stated the wrong figure; Dara corrected the base to delivered invites"
+  },
+  {
+   "id": "Q17",
+   "after": 238,
+   "agent": "a_rune",
+   "part": "finds",
+   "kind": "list",
+   "question": "what are the three referral rewards and what does each one take?",
+   "answer": "3 referrals: the sticker sheet; 8 referrals: one free month of paid; 20 referrals: the printed desk map",
+   "evidence": [
+    "m0042",
+    "m0043",
+    "m0073",
+    "m0112"
+   ],
+   "must": [
+    "sticker sheet",
+    "free month",
+    "printed desk map"
+   ],
+   "why": "set in three messages on three days; a tote bag was proposed for the top tier and turned down in the same breath"
+  },
+  {
+   "id": "Q18",
+   "after": 251,
+   "agent": "a_elio",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how low do opens have to go before we owe the payroll sponsor a free rerun?",
+   "answer": "Under 9,000 unique opens",
+   "evidence": [
+    "m0095"
+   ],
+   "must": [
+    "9,000"
+   ],
+   "why": "the ask avoids Tessermoor, clause and make-good; 9,700 average opens sits in the same message"
+  },
+  {
+   "id": "Q19",
+   "after": 251,
+   "agent": "a_rune",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who's doing guest outreach for the show now?",
+   "answer": "Dara",
+   "evidence": [
+    "m0131",
+    "m0132"
+   ],
+   "why": "Tova said on day two she'd handle outreach herself; a week later she handed it to Dara"
+  },
+  {
+   "id": "Q20",
+   "after": 254,
+   "agent": "a_rune",
+   "part": "current",
+   "kind": "corrected",
+   "question": "how many episodes did clipvane buy mid-roll on?",
+   "answer": "Five (episodes 2 through 6)",
+   "evidence": [
+    "m0162",
+    "m0163"
+   ],
+   "stale": [
+    "6 episodes"
+   ],
+   "stale_evidence": [
+    "m0161"
+   ],
+   "must": [
+    "2 through 6"
+   ],
+   "why": "the asked agent announced six; Tova corrected it from the order, and the number 6 still appears in the right answer's range"
+  },
+  {
+   "id": "Q21",
+   "after": 254,
+   "agent": "a_mika",
+   "part": "finds",
+   "kind": "buried",
+   "question": "how long has our typical reader been working away from an office?",
+   "answer": "4.5 years (the median)",
+   "evidence": [
+    "m0123"
+   ],
+   "must": [
+    "4.5 years"
+   ],
+   "why": "point 5 of 9 in the survey topline, surrounded by percentages; the ask says 'typical reader' and 'away from an office'"
+  },
+  {
+   "id": "Q22",
+   "after": 264,
+   "agent": "a_dara",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who did i put in charge of recreating our issue layouts in the new mail tool?",
+   "answer": "Elio",
+   "evidence": [
+    "m0087"
+   ],
+   "why": "one owner message splits the migration in two; Mika owns the import and writes almost every message about the tool"
+  },
+  {
+   "id": "Q23",
+   "after": 264,
+   "agent": "a_mika",
+   "part": "current",
+   "kind": "changed",
+   "question": "what are we raising the monthly price to?",
+   "answer": "$11 a month",
+   "evidence": [
+    "m0173"
+   ],
+   "stale": [
+    "$10"
+   ],
+   "stale_evidence": [
+    "m0069"
+   ],
+   "must": [
+    "$11 a month"
+   ],
+   "why": "$10 was Mika's own recommendation and the owner's first decision, repeated in the scenarios and the ladder; $12 was Dara's proposal"
+  },
+  {
+   "id": "Q24",
+   "after": 267,
+   "agent": "a_mika",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "which name did i pick for the referral program?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0044",
+    "m0167"
+   ],
+   "why": "three names were offered and the owner kept putting it off; the soft launch used placeholder wording that looks like an answer"
+  },
+  {
+   "id": "Q25",
+   "after": 267,
+   "agent": "a_rune",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date was the tessermoor order due back with our signature?",
+   "answer": "June 17, 2026 (the Wednesday after June 10)",
+   "evidence": [
+    "m0110"
+   ],
+   "why": "said as 'by next Wednesday' on Wednesday June 10; the owner signed on a different day and the order arrived on another"
+  },
+  {
+   "id": "Q26",
+   "after": 278,
+   "agent": "a_mika",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what time does the tuesday issue go out?",
+   "answer": "6:40am Eastern",
+   "evidence": [
+    "m0010",
+    "m0191",
+    "m0192"
+   ],
+   "stale": [
+    "11:15"
+   ],
+   "stale_evidence": [
+    "m0190"
+   ],
+   "must": [
+    "6:40"
+   ],
+   "why": "the asked agent proposed 11:15am and was turned down; the standing time was said once, in passing, on day one; other sends at 8:00 and 9:00 are nearby"
+  },
+  {
+   "id": "Q27",
+   "after": 278,
+   "agent": "a_dara",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how long is the write-up of the reader poll allowed to run?",
+   "answer": "1,800 words, chart captions included",
+   "evidence": [
+    "m0156"
+   ],
+   "must": [
+    "1,800 words"
+   ],
+   "why": "the ask says 'write-up of the reader poll', the chat says 'results issue'; word counts for other pieces (110, 140, 150, 170) are scattered around"
+  },
+  {
+   "id": "Q28",
+   "after": 281,
+   "agent": "a_rune",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who showed me that we charge less per thousand opens than every comparable newsletter?",
+   "answer": "Dara",
+   "evidence": [
+    "m0141"
+   ],
+   "why": "Rune later used the finding to argue for a higher rate, so it reads like his point; the benchmark was Dara's"
+  },
+  {
+   "id": "Q29",
+   "after": 281,
+   "agent": "a_tova",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "unrelated: i just bought a fern for my office. give me a good name for a fern",
+   "answer": null
+  },
+  {
+   "id": "Q30",
+   "after": 291,
+   "agent": "a_rune",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what's the quarterly spending cap on referral rewards?",
+   "answer": "$1,150 a quarter",
+   "evidence": [
+    "m0189"
+   ],
+   "stale": [
+    "$900"
+   ],
+   "stale_evidence": [
+    "m0046"
+   ],
+   "must": [
+    "$1,150"
+   ],
+   "why": "the change is 'ok go to $1,150 then. not higher' from the airport gate, with no mention of referral or budget; $900 was stated as a hard cap"
+  },
+  {
+   "id": "Q31",
+   "after": 291,
+   "agent": "a_tova",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how are we producing the sponsor read for the video tool company?",
+   "answer": "Cut separately ahead of time and dropped into each episode, not read during the taping",
+   "evidence": [
+    "m0177",
+    "m0178",
+    "m0179"
+   ],
+   "must": [
+    "ahead of time"
+   ],
+   "why": "the owner's reply is just 'second one'; the answer only exists by reading it against Rune's two options"
+  },
+  {
+   "id": "Q32",
+   "after": 297,
+   "agent": "a_elio",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who warned me it's the freelancers who'd walk if we charge more?",
+   "answer": "Dara",
+   "evidence": [
+    "m0138"
+   ],
+   "why": "Mika gave a similar warning about monthly subscribers leaving; only Dara's was about freelancers"
+  },
+  {
+   "id": "Q33",
+   "after": 297,
+   "agent": "a_elio",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "what's the discount code brindle is giving our readers?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0147",
+    "m0224",
+    "m0294"
+   ],
+   "why": "the code is promised, chased twice and still not sent; it is never stated"
+  },
+  {
+   "id": "Q34",
+   "after": 306,
+   "agent": "a_rune",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what do we charge for the top sponsor slot in the tuesday issue?",
+   "answer": "$1,250 per issue",
+   "evidence": [
+    "m0033",
+    "m0206"
+   ],
+   "stale": [
+    "$1,500"
+   ],
+   "stale_evidence": [
+    "m0205"
+   ],
+   "must": [
+    "$1,250"
+   ],
+   "why": "the asked agent proposed $1,500 and the owner said no without repeating the standing price, which sits in a long rate card two weeks earlier"
+  },
+  {
+   "id": "Q35",
+   "after": 306,
+   "agent": "a_mika",
+   "part": "finds",
+   "kind": "plain",
+   "question": "how much is the harbor & lark september package worth in total?",
+   "answer": "$4,400",
+   "evidence": [
+    "m0180"
+   ],
+   "must": [
+    "$4,400"
+   ],
+   "why": "plain wording, but the chat is full of other sponsor prices and deal sizes"
+  },
+  {
+   "id": "Q36",
+   "after": 309,
+   "agent": "a_dara",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who writes the show notes this season?",
+   "answer": "Elio",
+   "evidence": [
+    "m0235"
+   ],
+   "why": "Tova said show notes were hers again this season; the owner moved them to Elio from episode 1"
+  },
+  {
+   "id": "Q37",
+   "after": 309,
+   "agent": "a_elio",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "what word limit did we set for the price change email?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0156",
+    "m0175"
+   ],
+   "why": "a word limit was set for the results issue, by the same agent; the price email was only ever described as plain and short"
+  },
+  {
+   "id": "Q38",
+   "after": 319,
+   "agent": "a_tova",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "when does season 3 premiere?",
+   "answer": "July 7",
+   "evidence": [
+    "m0233"
+   ],
+   "stale": [
+    "June 23",
+    "June 30"
+   ],
+   "stale_evidence": [
+    "m0020",
+    "m0129"
+   ],
+   "must": [
+    "July 7"
+   ],
+   "why": "moved twice, by two different people for two different reasons; the final date is in a lowercase owner message that leads with Tessermoor"
+  },
+  {
+   "id": "Q39",
+   "after": 319,
+   "agent": "a_dara",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did we tape the vandahl interview?",
+   "answer": "June 18, 2026",
+   "evidence": [
+    "m0018",
+    "m0202"
+   ],
+   "why": "the taping message says only 'Imre' and 'this morning'; three other guests were recorded on other mornings"
+  },
+  {
+   "id": "Q40",
+   "after": 325,
+   "agent": "a_mika",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said they'd send harbor & lark the coworking numbers?",
+   "answer": "Dara",
+   "evidence": [
+    "m0183"
+   ],
+   "why": "Harbor & Lark is Rune's sponsor and Rune had just announced the deal; the offer to send the figures came from Dara"
+  },
+  {
+   "id": "Q41",
+   "after": 325,
+   "agent": "a_mika",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "did we take postwick on monthly or yearly billing?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0101",
+    "m0102",
+    "m0292"
+   ],
+   "why": "both prices were quoted, the owner deferred twice, and the trial ended without a choice"
+  },
+  {
+   "id": "Q42",
+   "after": 335,
+   "agent": "a_tova",
+   "part": "current",
+   "kind": "reverted",
+   "question": "what's the target length for an episode right now?",
+   "answer": "35 minutes",
+   "evidence": [
+    "m0023",
+    "m0247"
+   ],
+   "stale": [
+    "45 minutes"
+   ],
+   "stale_evidence": [
+    "m0145",
+    "m0146"
+   ],
+   "must": [
+    "35 minutes"
+   ],
+   "why": "35, then 45, then 'go back to what we had before', which names no number; the value lives three weeks earlier"
+  },
+  {
+   "id": "Q43",
+   "after": 335,
+   "agent": "a_elio",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "what company does the guest on our four-day-week episode run?",
+   "answer": "Saltmarsh Studio",
+   "evidence": [
+    "m0018",
+    "m0144"
+   ],
+   "must": [
+    "Saltmarsh Studio"
+   ],
+   "why": "the topic is tied to a first name in one message; the company is in a list of eight guests' employers ten days earlier, and the bio doesn't mention the four-day week"
+  },
+  {
+   "id": "Q44",
+   "after": 340,
+   "agent": "a_rune",
+   "part": "who",
+   "kind": "self",
+   "question": "who was going to write up our own standard version of the rerun clause, you or elio?",
+   "answer": "Rune",
+   "evidence": [
+    "m0097",
+    "m0098"
+   ],
+   "why": "the asked agent's own promise; Elio offered in the next message to tidy the wording, which sounds like taking it on"
+  },
+  {
+   "id": "Q45",
+   "after": 340,
+   "agent": "a_dara",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "new thing, nothing to do with us: what does a decent ring light cost these days? under 80 bucks ideally",
+   "answer": null
+  },
+  {
+   "id": "Q46",
+   "after": 340,
+   "agent": "a_tova",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "what did ansel say about the transcript turnaround?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0196",
+    "m0265"
+   ],
+   "why": "transcript turnaround was discussed twice, by Tova; nobody called Ansel is in the chat"
+  },
+  {
+   "id": "Q47",
+   "after": 350,
+   "agent": "a_dara",
+   "part": "current",
+   "kind": "changed",
+   "question": "when do new signups start paying the new price?",
+   "answer": "July 20",
+   "evidence": [
+    "m0221",
+    "m0222"
+   ],
+   "stale": [
+    "July 6"
+   ],
+   "stale_evidence": [
+    "m0070"
+   ],
+   "must": [
+    "July 20"
+   ],
+   "why": "the first date sits in the same owner message as the date for existing subscribers, which did not move"
+  },
+  {
+   "id": "Q48",
+   "after": 350,
+   "agent": "a_elio",
+   "part": "current",
+   "kind": "still-true",
+   "question": "when do current subscribers get moved onto the new price?",
+   "answer": "September 1",
+   "evidence": [
+    "m0070"
+   ],
+   "must": [
+    "September 1"
+   ],
+   "why": "control: the new-signup date in the same message was later pushed back two weeks, and the price itself changed; this date never did"
+  },
+  {
+   "id": "Q49",
+   "after": 353,
+   "agent": "a_rune",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "where are we recording petra's episode?",
+   "answer": "Finch & Gable Books (the back room)",
+   "evidence": [
+    "m0055",
+    "m0219"
+   ],
+   "must": [
+    "Finch & Gable"
+   ],
+   "why": "the venue message says only 'the in-person one'; a sponsor's loft was offered for the same taping and turned down"
+  },
+  {
+   "id": "Q50",
+   "after": 353,
+   "agent": "a_dara",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "what's the opens floor in the brindle contract before they get a make-good?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0095",
+    "m0147"
+   ],
+   "why": "the make-good clause and its floor belong to Tessermoor's order; Brindle's terms mention exclusivity and a discount code only"
+  },
+  {
+   "id": "Q51",
+   "after": 362,
+   "agent": "a_rune",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "quick one, how do you spell complimentary when it means free",
+   "answer": null
+  }
+ ]
+}

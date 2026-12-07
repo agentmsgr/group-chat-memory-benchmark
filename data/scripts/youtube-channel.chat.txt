@@ -1,0 +1,437 @@
+# group: Kettle Hush channel team
+# agents: Lune=scripts, Cass=titles and thumbnails, Fern=sponsors, Hugo=editing notes and schedule, Nell=comments and community
+== 2026-05-04
+me: morning. big month. the beginner espresso series is 5 parts, first three are already shot. plus a sponsor thing, memberships, a 50k giveaway, moving the upload days, maybe mugs. lets go one by one
+Lune: Morning. I have full scripts for parts 1 to 3 from the shoot, and outlines for 4 and 5. Working title for the series is still First Shots. Part 1 is gear, 2 is grind, 3 is pulling the shot, 4 is milk, 5 is fixing sour and bitter. Want me to tighten 1 to 3 against the footage first, or finish 4 and 5 so you can shoot them?
+[P1] me: finish 4 and 5 first, shooting 4 on saturday. and nothing in this series runs past 12 minutes. beginners bail on long videos
+Lune: Understood. Part 1 as scripted reads at about 10:40 at your pace. Part 2 is the risk, because the grind section sprawls. I'll mark optional cuts in every script so Hugo has options in the edit. They'll be marked in grey in the doc.
+Hugo: Noted on length. The part 1 rough cut is at 13:05, so it needs roughly two minutes out. Separate point: we still upload Tuesdays and Fridays at 3pm Eastern, and I think that slot is hurting us. I'd like to pull the audience data before the series starts, not after it.
+Lune: I'd back that. If the series is the best thing we put out this year, it should go out on the best days we can find.
+Hugo: I'll have the data read by tomorrow morning. Ninety days back, by weekday and by hour, with our own uploads marked, so we can see what the slot did to each video.
+[P2] Fern: Sponsor news. Ostrel, the grinder maker, sent a written offer on Friday: $2,400 for three sponsored videos inside the espresso series, plus one Marlow grinder for you to use on camera. Their contact is Mirela. They want an answer this week. I think the number is fair for our size, but the contract has a few clauses I want to read slowly before you say yes. Summary to follow once I've been through it twice.
+Nell: Community side: we're at 48,612 subscribers this morning, up 410 on the week. At this pace we cross 50k around the third week of May. If you want a giveaway tied to 50k, I'd start planning now so it isn't thrown together. Also, people keep asking in the comments for a way to support the channel, which is the membership question.
+[P3] me: yes to both. giveaway first. whatever we spend on extras and shipping stays under $120
+[P4] Nell: Got it, a $120 ceiling on extras and shipping for the giveaway. I'll draft the mechanics this week: what the prize is, who can enter, how long it runs. If Ostrel would put up a grinder as the prize, that solves the biggest cost.
+Fern: I'll ask Mirela about a prize unit as part of the contract talk. Better to get it written in than to ask for it as a favour later.
+[P5] Cass: For part 1 I've been playing with opening lines for the title card and the first five seconds. My favourite: "Your first espresso will be bad. That's the point." It tells them failing is normal, and it reads well as on-screen text too.
+Lune: I had a different opener in the script: "Don't buy another piece of gear until you've watched this." It promises to save them money, which is the top reason beginners click. Happy to test either.
+[P6] me: the first one. the gear line sounds like every other channel
+Lune: Fair. I'll rewrite the first thirty seconds so the script picks up from that line. It changes the tone of the whole intro, in a good way: less sales pitch, more permission to be bad at this. New draft tonight.
+me: also mugs, people keep asking. fern can you look at who could make us a decent mug. not print on demand junk
+Fern: Yes. I'll pull two or three makers with minimums and unit prices this week. I'll keep it light until the Ostrel paper is done, since that one has the deadline.
+Cass: If mugs happen I'd like to do the artwork. I already have the wordmark in vector, and the small drip icon from the channel banner would sit nicely on ceramic.
+Nell: A mug would also make a good thank-you alongside the giveaway, if they exist in time. No pressure, just noting it.
+Hugo: Cut notes for part 1 will be in the doc by 8 tonight. I'll mark each cut as "safe" or "hurts", so you can see what we'd lose with each one.
+== 2026-05-05
+Hugo: Audience data, last 90 days, pulled this morning. Long one, sorry.\n1. When they watch: our viewers are most active Wednesday through Sunday. Tuesday is our weakest weekday by a clear margin, about 18% below the weekly average. Friday is fine for activity, but first-day views on Friday uploads are our lowest. More on that below.\n2. Time of day: 61% of watch time comes from North America, 14% from the UK and Ireland, and the rest is spread thin. Activity climbs from mid morning Eastern and peaks in the early evening. Our 3pm Eastern slot lands after the morning browse and before the evening one, so the video is hours old by the time most people open the app.\n3. First 24 hours: Tuesday uploads average 2,180 views on day one, Friday uploads 1,890. The two times we posted off schedule on a weekend (the kettle video and the water video) did 3,010 and 2,760.\n4. Returning viewers: 44% of views come from people who watched us in the last month. They are the ones a fixed schedule matters to, so whatever we pick, we should hold it for at least six weeks before judging it.\n5. My read: two uploads a week is still right. The days are wrong. Wednesday plus a weekend day looks strongest. Thursday plus Sunday is the runner up.\nI can go either way on the weekend day. Do you want to choose, or should I?
+[P7] Lune: One thing from my script research that bears on this: Crema Diaries, the channel closest to ours in topic, posts on Tuesdays and Fridays in the afternoon, the same days as us and within an hour of our slot. Every beginner espresso video we put out on those days sits next to theirs in the feed, and they have four times our subscribers. Moving days would get us out from under that.
+Hugo: That fits the Friday numbers. I had the dip but not the reason. It also explains why our espresso videos do worse on Fridays than the kettle and water ones do, which had puzzled me for a while. Good find.
+[P8] me: huh didnt know that. hugo you pick the days. i trust the data more than my gut
+[P9] Hugo: Then I'm calling it: Wednesdays and Saturdays, starting next week, so part 1 of the series is the first Wednesday upload on May 13. I'll announce nothing until you've seen Nell's draft of the community post.
+[P10] Hugo: For the hour I'd go 9am Eastern on both days. It catches the morning browse on the east coast and lunch in the UK. Shout if you disagree, otherwise I'll build the calendar around it.
+Nell: I'll draft the schedule change post and a pinned comment for this Friday's video. One line each: the new days, why, and that the espresso series kicks it off. I'll leave the hour out of the post, so we can tune it later without announcing twice.
+[P11] Lune: On titles for the series: I'd number them in a fixed pattern, so people can tell at a glance that it's a course and where they are in it. Something like "Espresso Lesson 1: The Gear You Actually Need to Get Started", then Lesson 2, and so on.
+Cass: I'd argue against numbers. Numbered videos get fewer cold clicks, because a new viewer who lands on part 3 assumes they've missed too much. I'd give each one a standalone curiosity title, like "Your Grinder Matters More Than Your Machine", and carry the series through the thumbnail look instead.
+[P12] me: numbered. it's a course, i want it to look like one. cass keep the look consistent tho
+Cass: Fair. I'll build the thumbnail system around the lesson number then: big numeral, one object, two or three words. First concepts tomorrow.
+[P13] Nell: Membership, first pass. I'd keep it to a single level to start, priced at $4.99 a month. Perks I'd consider: seeing videos early, a monthly live Q&A, a members' Discord, a printable recipe sheet each month, and maybe a discount on merch if the mugs happen. I'd rather launch with three perks you can keep up than six you can't.
+Cass: On the membership, YouTube will ask for badge art and a few custom emoji at some point. Not urgent. I'll put it on my list for after the thumbnails.
+Fern: Mug makers, first look. Two worth talking to: Hobb Lane Ceramics, a small pottery that does custom glazed runs, and Stonefinch Print, which prints on stock mugs to order. Hobb Lane looks like the quality option and Stonefinch the no-risk option. I've emailed both for numbers.
+Fern: And on Ostrel: I've read the contract once. Nothing alarming, a few things to discuss. Full summary tomorrow morning, once I've checked two clauses against Mirela's emails.
+Hugo: Cut notes for part 1 are in the doc. Biggest saving: the gear table walkthrough runs 3:20, and half of it repeats what's already on screen. Trimming that and the second false start gets us to about 11:10.
+Lune: Agreed on the gear table. I wrote it long because I was nervous about leaving things out. The on-screen list does that job.
+Hugo: I'll make the cut tonight then, unless I hear otherwise. I'll keep the long version on the drive as well, in case the trimmed table reads as rushed once the on-screen list is in place. Both versions will be labelled.
+== 2026-05-06
+[P14] Fern: Ostrel contract, plain summary. Please read to the end before you answer.\n1. What they buy: three sponsored segments inside the espresso series, each between a minute and a minute and a half, in the parts we choose. I suggested parts 2, 4 and 5, since part 2 is the grind episode and the Marlow belongs there.\n2. Money: the fee as offered, half invoiced on signing, the other half within 30 days of the third sponsored video going live.\n3. Review: they want to see each cut 5 business days before it publishes, and they get one round of comments on the sponsored segment only, not the rest of the video.\n4. Talking points: three required (stepless adjustment, low retention, the price), and you're free to say what you don't like. I got that last part confirmed in writing.\n5. Exclusivity: no other grinder brand in a paid spot on the channel until 60 days after the last sponsored video. Other gear like scales, kettles and beans is not restricted.\n6. Product: one Marlow for you to keep. I asked for a second unit as a giveaway prize and Mirela said yes in principle, to be added as a line in the contract.\n7. Disclosure: paid promotion box ticked and a spoken line in each segment. Standard.\nThe ones to think about are 3 and 5. Point 3 squeezes Hugo's edit calendar, and point 5 means saying no to any other grinder maker until late summer. I'd sign if you're comfortable with both.
+[P15] Hugo: On point 3: 5 business days before publish means a locked cut a full week ahead of every sponsored upload. I can do it for part 2, because that one is already shot. Parts 4 and 5 will be tight but possible, if the shoots happen on the days we planned.
+me: fine with 5. if hugo can live with 3 then tell them yes, and get the giveaway unit written in
+Fern: Will do. I'll send our yes today and ask for an amended copy with the prize unit as its own line. I'll also ask for the spec sheet and their talking points document, so Lune can write from their wording.
+[P16] Lune: Part 2 script update: I've written the sponsored segment around the Marlow's 64mm flat burrs, since burr size is the one spec beginners have heard of and it makes a clean on-screen graphic. The draft is in the doc under "P2 sponsor beat".
+Cass: Thumbnail system, first concepts are up. Three directions: A is a big numeral with a single object (portafilter, grinder, cup), B is your face reacting to a shot with the numeral small, C is all text on a flat colour. I think A is the one. It reads at phone size and it makes the five look like a set.
+Hugo: A from me as well. B will be hard to keep consistent across five, the reaction faces from the shoot aren't all usable.
+Cass: Good, going with A unless the boss objects. Next choice is the accent colour for the numeral and the title bar. I'm testing three options against the kitchen footage, one cool and two warm. I'll have a recommendation by Friday, once I've seen them at small sizes.
+[P17] me: A yes. and whatever accent colour you land on, the mug gets the same one. one colour for the whole brand
+Cass: Agreed. That makes the mug feel like part of the channel instead of an add-on. It also means the mug will sit well in the background of future videos without me having to plan around it. One less thing to design around.
+[P18] Fern: Lune, careful with the burr line in the part 2 script. The spec sheet Mirela sent says the Marlow has 58mm conical burrs. The 64mm flat set is on the Marlow Pro, which is not the unit they're sending. If we put the wrong number on screen in a paid segment, they'll ask for a re-edit.
+Lune: Good catch, thank you. I pulled that from a retailer listing that must have mixed up the two models. Fixing the script and the graphic note now.
+[P19] Nell: Membership maths at $4.99: after YouTube's share we'd keep about $3.49 per member each month. If 1% of subscribers joined, that would be roughly 490 members. I wouldn't plan on 1%. Most channels our size see a third of that in the first two months.
+Nell: On perks, here's how I'd rank them by effort for you. Early viewing costs nothing. A recipe sheet is an hour of writing. A live Q&A is an hour of yours once a month. A Discord is daily moderation, forever.
+[P20] me: no discord. i'm not moderating another place. the rest sounds ok, will confirm
+Nell: Understood, dropping it from the plan. For what it's worth, I think that's right for a channel with one person on camera. If members want a place to talk, the comments under members-only posts do most of that job without anyone being on duty.
+Hugo: Part 1 is down to 11:08 with the gear table trimmed. The part 2 rough cut lands tomorrow. Part 3 is still a stack of clips, and I'll start on it once part 2 has had its first pass. Nothing in part 1 needs a reshoot.
+Lune: Part 4 script is half written. I'm building it around the sound of the milk, since that is what beginners can't get from a written guide.
+Fern: Sent our yes to Ostrel. Mirela replied within the hour: the amended copy goes to their legal person, and she'll send a signable version early next week.
+== 2026-05-07
+[P21] Fern: Numbers from both mug makers. Hobb Lane Ceramics: minimum order is 96 mugs, 10 oz, glazed in one colour of our choice with a one-colour print, about three weeks from approved artwork. Stonefinch Print: no minimum, they print on stock mugs one at a time, $11.80 each, shipped in four days. Hobb Lane is far cheaper per mug, but we'd carry the stock. Honest note: between the Ostrel amendment and the invoice paperwork, I'm slow on this.
+[P22] me: hobb lane. stonefinch is the junk i meant. hugo take the mug vendor stuff off fern, she's got the contract. you run schedules anyway
+[P23] Hugo: Got it. I'll take Hobb Lane from here: quote, samples, lead times. Fern, forward me the thread and I'll introduce myself.
+Fern: Forwarded. Thanks Hugo. For the record, their first email says they fire in batches twice a month, which is where the three weeks comes from.
+[P24] me: nell on the membership, 4.99 feels greedy for what it is. make it 3.99
+Nell: Done, the plan is updated. It also keeps us at the low end of what channels our size charge, which is where I'd rather be for a first try.
+[P25] Nell: Giveaway mechanics, first draft. Prize: the Ostrel grinder, if Fern gets it in writing. One winner. Entry: comment on the giveaway video and fill in a short form, so we have a way to reach them. Open to the US and Canada only to start, since shipping and rules get harder past that. I'd run it for about a week. I'll collect the winner's address myself and get the prize sent out.
+[P26] Fern: Before any of that goes public, I'll check the giveaway rules against YouTube's contest policy. There are a couple of things they don't allow, and I'd rather find them now than after the video is up.
+Nell: Yes please. I only know the basics, like not making a subscription the price of entry. I'll keep the mechanics as a draft until you've been through them, and I won't mention a giveaway anywhere public before then.
+Lune: Part 4 script is done for Saturday's shoot. It runs 10:50 on paper: stretching the milk, texturing, the pour, then the three most common mistakes. The Ostrel segment sits after the first successful pour, so it doesn't interrupt the hard part. The shot list will be in the doc by 6 tonight.
+Cass: Part 1 thumbnail drafts are in two versions for testing: A has the numeral with the full gear spread, B has the numeral with just the portafilter. Same bar text on both. Hugo, can the upload be set to test both?
+Hugo: Yes, I'll switch on the A/B test when I schedule it. YouTube splits the impressions between the two and reports which one earned more watch time, so we should let it run a full day before anyone reads anything into it.
+Hugo: Part 2 rough cut is in at 12:40. It needs about a minute out. The grind size comparison is great footage, but it runs long. I'll propose trims in the doc.
+Lune: If it helps, the middle comparison (medium against medium-fine) is the one I'd lose. The difference barely shows on camera, and the script doesn't lean on it.
+Hugo: That's the one I had marked. Cutting it saves 48 seconds, and I'll take the rest from the pauses while the grinder runs. I'll leave the fine against coarse comparison whole, because that is the one viewers will try at home.
+Nell: Friday's video gets the schedule change pinned comment. Draft: "From next week we're moving to Wednesdays and Saturdays. First up, a five part espresso course for complete beginners." Short on purpose.
+Cass: One note for artwork timing on the mugs: I'd want a few days with Hobb Lane's print guide before anything is approved. Ceramic print has rules that paper doesn't.
+Hugo: I'll ask them for the guide in my first email, along with the file format they want for artwork and whether they need the wordmark as outlines. Better to have all of that before you draw anything to size.
+== 2026-05-08
+Cass: Thumbnail and title package for parts 1 to 3, ready for your eyes. Long, because I want you to see the reasoning.\n1. Layout: numeral top left at about a third of the frame height, one object centred right, title bar along the bottom with two or three words. The numeral is the anchor, so someone who liked Lesson 1 can spot Lesson 2 in a crowded feed without reading.\n2. Objects: Lesson 1 is the full gear spread or the portafilter (testing both), Lesson 2 is the grinder with grounds mid fall, Lesson 3 is the shot pouring into a glass. I've pulled stills from your footage for all three, so nothing needs a reshoot.\n3. Words on the bar: "What you need", "Dial it in", "Pull the shot". Short enough to read at phone size, and they echo the full titles without repeating them.\n4. Type: the same heavy sans we use on the channel banner, numeral in the accent colour, bar text in off white.\n5. Faces: none on these. Your face thumbnails do well on the opinion videos, but for a course the object reads as more useful.\n6. Titles in the numbered pattern, trimmed so they don't cut off on most phones. I still need to test the narrowest screens.\nWhat I need from you: a yes on the three stills, and tell me if "Dial it in" is too insider for a beginner. My fallback is "Fix your grind".
+me: yes on stills. dial it in is fine, they'll learn the phrase in the video
+[P27] Cass: Accent colour is settled after the small-size tests: burnt orange, hex C8551B. It holds up against the steel and wood in the kitchen, and the cool option went muddy on the darker stills. Applying it to all five numerals now.
+[P28] Hugo: Part 1 is final at 11:06 and uploaded as a private draft, with both of Cass's thumbnails attached for testing. I exported it with the new preset, which, side note, took the render down from 41 minutes to 26 minutes on the same machine. Part 2 trims are next, then I'm on the phone with Hobb Lane at 2.
+[P29] Hugo: Back from the Hobb Lane call. Their quote: at 150 units it's $5.10 a mug, glazed and printed, boxed in cases of 12. Lead time is three weeks from artwork approval, and samples take about a week if we pay for them. They were friendly, and they clearly do this a lot.
+[P30] me: do 150 for the first run. and we sell them at $18
+Hugo: Noted on both. I'll ask for samples before we commit to the full run, and I'll start a merch sheet today, so the cost per mug, the packing and the price all sit in one place. I'll share the link when it has real numbers in it.
+Nell: Perks check, so I can write the membership page. From the list, which are in: early viewing, the monthly live Q&A, the monthly recipe sheet?
+[P31] me: all three. 48 hours early on the videos. lune the recipe sheet is yours, every month. one page one drink
+Lune: Happy to. I'll draft the first one around a simple iced latte, so it lands with summer. Ingredients, steps, and one thing that usually goes wrong, in the same voice as the lessons. I'll make the drink twice before it goes anywhere.
+[P32] Fern: A second sponsor knocked this morning: Tumbrel Beans, a coffee subscription. They're offering $600 for one integration, a 45 second mention in any video before the end of June. No contract yet, just an email.
+me: park it until the series is out. dont want two sponsors in the same run
+Fern: Parked. I'll tell them we're interested and will come back after the series. I'll also ask what kind of mention they have in mind, so we know what we'd be saying yes or no to when the time comes. No promise either way.
+Nell: The schedule change comment is pinned under today's video. 64 likes in the first hour and nobody upset, which is the main thing.
+Lune: Shot list for tomorrow's part 4 shoot is final. One request: please do the milk stretch twice, once with the camera on the jug and once on your face. The sound is the lesson, and I want both angles to cut between.
+Cass: I've started the Lesson 4 and 5 thumbnails, so the set is finished before the first one goes out. Lesson 4 is the jug mid pour.
+Hugo: Part 2 is trimmed to 11:48. I've sent that version to Ostrel today, ahead of the signature, so their review days are covered before it goes out on the 16th.
+Fern: Mirela says the signable copy is with her legal person and should reach us Monday or Tuesday. She has Hugo's cut and will pass it to their product team.
+?Q1
+== 2026-05-11
+me: back. shot part 4 saturday, milk went everywhere but its good footage
+Lune: Part 4 and 5 scripts, where they stand after the weekend shoot. Sorry for the length.\nPart 4, milk:\n- Shot as scripted, with two changes you made on the day: you did the paper towel trick for wand position before the first stretch, and you skipped the latte art outro. I've rewritten the ending around the "three mistakes" recap instead, which is stronger anyway.\n- The sponsored segment sits after the first clean pour. It runs 75 seconds on paper.\n- One pickup needed: the line about milk temperature was fluffed twice. A voiceover over the thermometer close-up will cover it.\nPart 5, sour and bitter:\n- Structure: taste first, then cause, then fix. Three shots pulled on camera: one sour, one bitter, one right. The viewer learns to name what they taste before we touch the grinder.\n- This is the episode where the grinder does the most work on screen, so the sponsored segment can be short and sit inside the fix section.\n- Open question: do you want a "cheat card" graphic at the end (sour means grind finer, bitter means grind coarser)? It would make a good screenshot and a good pinned comment.\n- Draft length is 11:30 on paper, so there is little slack. If the tasting runs long on the day, the first thing to cut is the water temperature tangent.\nI need a yes or no on the cheat card, and a shoot date for part 5, so I can lock the script the day before.
+me: yes cheat card. shooting 5 on the 21st
+[P33] Hugo: A thought while I'm in the part 4 footage: parts 4 and 5 could be merged into one longer finale. Milk and troubleshooting share a lot of setup, and one fewer upload would loosen the Ostrel review calendar a lot.
+[P34] me: no. i said five on camera in part 1. five it is
+Hugo: Fair enough, five it stays. I'll make the calendar work. It mostly means the part 4 pickup has to be recorded this week, not next, and that I start the part 4 edit before part 3 is out. It's tight, but it works.
+[P35] Fern: From Mirela this morning: the code for our viewers is POUR15, good for 15% off the Marlow through the end of June. It goes in the description, and you say it once in each sponsored segment. She also sent a tracked link for the description. Both are in the sponsor doc.
+Lune: Thanks. I'll drop the code into all three sponsored segments and keep the wording identical each time, so it sticks.
+[P36] Fern: Shipping on your Marlow: it left their warehouse on Friday and should reach you Wednesday, signature needed. Mirela also mentioned in passing that they're bringing out a sage green colourway in September, and asked us to keep that quiet for now, so nothing about it on camera. The prize unit will ship separately, once the giveaway has a winner.
+[P37] Nell: Membership page draft is in the doc. For the live Q&A I've pencilled 4pm Pacific on the third Saturday of each month, which would make the first one June 20. Tell me if that slot is wrong for you.
+[P38] Nell: I'd also like a firm launch date to write toward. I'm proposing the membership goes live June 1, after the series has finished and the giveaway has brought new people in.
+[P39] me: june 1 works
+Nell: Giveaway timing: I'd open it the Monday after we cross 50k and close it on May 31, so it wraps up before the membership launch and the two don't compete for attention.
+Fern: May 31 works with the contract. Ostrel only asks that the prize draw happens while the series is still recent.
+Cass: All five thumbnails are built in the accent colour. Lesson 4 uses the milk jug mid pour, Lesson 5 uses two cups side by side with a tick and a cross. Both test variants for Lesson 1 are attached to Hugo's draft.
+Hugo: Schedule for this week under the new days: Lesson 1 on Wednesday, Lesson 2 on Saturday. Friday's old slot stays empty. Part 2 is locked at 11:48 and has been with Ostrel since Friday. I'll confirm each upload here the day before it goes.
+Nell: The schedule change post went out an hour ago. 212 likes and 38 comments so far, nearly all positive. A few people are asking what time, and I've said mornings in the US.
+Lune: Part 3 script is tightened against the footage. I cut the pre-infusion aside. It was accurate, but it's a second-month topic. On paper it now runs 10:15.
+Hugo: Good. The part 3 rough cut was 11:30 with that aside in, so we're comfortable. I'll lock it once Lune's tightened script and the cut agree line for line, and then it can sit until its Wednesday. No sponsor review on that one.
+== 2026-05-12
+[P40] Fern: Signed copy came back from Ostrel this morning, so we're official as of today. The giveaway unit is in as its own line. I'm sending the invoice for the first half this afternoon.
+Hugo: Lesson 1 is scheduled for tomorrow morning, with the thumbnail test switched on. The end screen points to the series playlist. The description has chapter markers and the gear list with no affiliate links, as you asked.
+Cass: Small thing on Lesson 1: the title as uploaded was cutting off on narrow phones by a few words. I've shortened it to "Espresso Lesson 1: What You Actually Need". Same meaning, and it fits everywhere I tested. Lessons 2 to 5 already fit.
+Lune: That reads better anyway. I'll match the wording in the first line of the description, and check that the other four titles don't promise anything their scripts don't deliver. I'll flag anything that needs a second look.
+[P41] Nell: Giveaway question from the schedule post comments: a lot of UK viewers are asking whether they'll be able to enter. They're our second biggest group after the US. Right now the draft shuts them out.
+[P42] me: fine add the uk
+Nell: Added. I'll flag the shipping cost to Fern, since that changes what the prize costs us to send. I'll also update the draft rules and the blanks in Lune's script notes.
+[P43] Fern: On the giveaway and YouTube's contest policy, first findings from my read. We can't require people to subscribe or like as a condition of entry, we need written rules linked from the video, and we have to say plainly that YouTube isn't a sponsor of it. Nell's draft already passes the first one. I'll write the rules page.
+Nell: Thank you. I'll link the rules page from the pinned comment and the description, and I'll use your three points as the opening lines of the announcement post, so nobody can say they weren't told. That was quick work.
+?Q2
+Hugo: Hobb Lane sent their sample form. Four sample mugs in our glaze colour with a test print, $64 including postage, about a week to arrive. I can order today, and I'd ask for two in each finish they offer, so you can compare them in the hand.
+Cass: Mug artwork, first pass, is in the merch folder: wordmark on one side, the drip icon small on the other, both in off white on the glaze. I kept it quiet on purpose. It should look like a mug you'd buy anyway.
+me: yes quiet is right. order the samples
+Lune: For the giveaway announcement, do you want a full video, or a short segment at the top of a regular upload? A segment is less work and gets more eyes. A full video is easier to link to from the rules.
+me: full video, short. 2 min
+Lune: Okay. I'll draft a two minute script once Nell has the final mechanics. I'm thinking thirty seconds of thank-you, a minute on the prize and how to enter, and thirty seconds pointing people at the lessons.
+Hugo: Samples ordered. Hobb Lane says they'll post them Thursday. They asked for the artwork as a vector file for the test print, so I've sent Cass's first pass with a note that it isn't final. They were fine with that.
+Fern: The invoice for the first half is with Ostrel. Their paperwork says they pay within 14 days of receiving one.
+Nell: Subscriber count at close of day: 48,990. Tomorrow's upload should carry us past 49k.
+?Q3
+== 2026-05-13
+Hugo: Lesson 1 is live as of this morning. First hour: 640 views, 71 likes, and the click rate on impressions is 5.6% blended across both thumbnails. That's our best first hour since the kettle video. Both thumbnails are being served.
+Nell: Comments are coming in fast, 54 in the first hour. The mood is very good. Two people are already asking when Lesson 2 lands, and I've told them Saturday.
+?Q4
+Nell: One pattern in the early comments: several west coast viewers say the video was up before they were awake, and they only found it at lunch. For the US west coast, our slot is 6 in the morning.
+[P44] me: hm. ok try noon eastern starting saturday, see if it's better
+[P45] Hugo: Can do. Saturday's Lesson 2 moves to noon Eastern as a test. I'll compare first hour and first day against today's numbers, keeping in mind that it's a different weekday.
+[P46] Nell: Two things I still need for the membership page. The Q&A slot I pencilled, 4pm Pacific, is that all right? And do you want members named in the video credits?
+[P47] me: push it to 11am, afternoons are dead for me. no credits, too fiddly
+Nell: Both noted, and the page is updated. I've also taken the credits line out of the draft perks list, so nobody is promised something we'd have to walk back. The page now shows the three perks you approved and nothing else.
+Fern: Ostrel approved the Lesson 2 cut with one comment: they'd like the price said out loud and not only shown on screen. Lune, can you add half a line? It can go in voiceover, so there's no reshoot. That was their only note.
+Lune: Yes, adding it now: one sentence after the retention demo. Hugo, the new line is in the doc and needs about four seconds.
+Hugo: I'll record it into the gap after the grounds weigh-in. We're still inside the length limit after the add.
+?Q5
+[P48] Hugo: A mug pricing thought, before the price gets fixed anywhere public. At $18, once you take off the unit cost, a padded mailer, help with postage and the payment fee, we'd clear about four dollars a mug. One breakage in ten wipes that out.
+[P49] me: ok $22 then
+Hugo: Updated in the merch sheet. I've kept the earlier figure greyed out in the row underneath, so we can see how the margin moves if it changes again. Hobb Lane haven't asked what we'll charge, and I haven't told them.
+Cass: Thumbnail test for Lesson 1 after four hours: A (full gear spread) is at 6.3%, B (portafilter only) is at 4.6%. It's early, but A is pulling ahead. I'll call it at 24 hours.
+Lune: Interesting. I'd have bet on the single object, since that's the rule everywhere else on the channel. It makes me want to rewrite the first line of the description, so the full kit is named there too.
+Cass: So would I. Beginners seem to want to see everything they'll need in one glance. It may not hold for the later lessons, where the subject is a single action, so I'm keeping both kinds of variant in the tests.
+Fern: Your Marlow was signed for at 2:10 this afternoon, according to Mirela's tracking. She'd love a photo of it on the counter when you have a moment, for their own team, not for posting. No rush on the photo.
+Nell: Subscriber count just passed 49,000. 49,034 as I type. Lesson 1 alone accounts for most of today's gain, and Monday's schedule post is still picking up comments from people who only just noticed the change.
+?Q6
+== 2026-05-14
+[P50] Nell: Lesson 1 numbers for the morning post: it did 4,300 views in its first 24 hours, which would make it our best opening day of the year. I'd like to say that in the community post, if you're happy with it.
+[P51] Hugo: Small fix before that goes out. 4,300 is where it stands right now, about 31 hours in. At the 24 hour mark it was 2,870. That's still our second best opening day of the year, behind the kettle video, so the post should say that.
+Nell: Thanks, corrected. I was reading the live counter, not the day one figure. The post now says second best opening day of the year, and I've added a line thanking people for the comments. It goes out at lunchtime.
+[P52] Nell: What people said under Lesson 1, first day. I read all 291 comments, and here's the shape of it.\n1. Mood: about nine in ten positive. The words that come up most are "finally", "clear" and "not intimidating". Several people said it's the first espresso video that didn't make them feel poor.\n2. The opener landed. Eleven people quoted the first line back at us.\n3. Most asked question, by a distance: whether a hand grinder is good enough to start with, or whether they need an electric one. I counted it 37 times in different wordings. That is a gift for Lesson 2, and I'd answer it in the pinned comment there too.\n4. Second most asked: which machine you're using. I've answered with the model, and added that the series works with any machine that has a real portafilter.\n5. Complaints: a handful said the gear table went by too fast to read, the opposite of what we feared. Two said the music was loud under the voice in the middle section.\n6. Requests: decaf, a budget setup under a fixed price, and a version of the series for moka pots. I'm logging these in the ideas sheet.\n7. Trolls: three, all hidden, none worth your time.\nSuggested actions: Hugo checks the music level in the middle of Lesson 2 before it goes out, Lune considers one line in Lesson 2 that answers the grinder question directly, and I pin a short answer under Lesson 1 today.
+me: good stuff. do all three
+?Q7
+[P53] Hugo: Retention on Lesson 1 backs up part of that and argues with part of it. Viewers are leaving during the gear rundown: we hold 78% to the 2:50 mark, then lose almost a third of the remaining audience by 4:10, right through the table. After that the curve is flat to the end. So it's too fast for some to read and too long for most to sit through. For Lesson 2 I've kept the gear recap to twenty seconds.
+Lune: I can answer the grinder question in Lesson 2 with one honest line in voiceover: what you grind with matters less than grinding fresh and being able to adjust in small steps. It doesn't undercut the sponsor, because small steps are exactly the Marlow's pitch.
+Fern: I'm fine with that line. It's also true, which helps. I'll mention it to Mirela so it isn't a surprise.
+Lune: On Nell's point 6, the moka pot request is interesting. I'd file it as a single video, not a series. There isn't five episodes of technique in a moka pot.
+Cass: Lesson 1 thumbnail test is final at 24 hours: A at 6.1%, B at 4.4%. A is now the only thumbnail. I'm taking the lesson for the rest of the set: show more of the gear, not less.
+Hugo: Lesson 2 has the new voiceover lines in, the music under the middle section is down 4 dB, and the final length is 11:52. It's scheduled for Saturday at the test hour. Ostrel has signed off on the final.
+Fern: Mirela confirmed the sign-off in writing, and says the team there liked that you named a thing you'd change about the Marlow. The first invoice was paid this morning, by the way.
+?Q8
+Nell: Pinned under Lesson 1: a three line answer to the grinder question and a note that Lesson 2 is Saturday. 49,410 subscribers now.
+Lune: Giveaway announcement script, first draft, is in the doc. It's 1:50 on paper. I've left the dates and the country list as blanks until Nell and Fern finish the rules.
+Nell: The rules are close. I'm waiting on one answer from Fern about who ships the prize, because the rules have to say who contacts the winner and which details we'll ask them for. Everything else in them is written.
+Fern: I've asked Mirela whether their warehouse can send it straight to the winner. Answer expected next week, she's travelling.
+Hugo: Hobb Lane posted the samples today. Tracking says a week. They've packed two of each finish as asked, and added a card with care instructions, which they say goes out with every order. I'll forward the tracking link.
+Cass: While we wait for the samples, I'm drawing a second mug layout as a spare. No rush on it. It keeps the wordmark and changes what sits on the back, so the two would look like a pair on a shelf. Only a sketch for now.
+?Q9
+== 2026-05-15
+Hugo: First look at the new upload days, with all the usual warnings about one data point.\n1. Lesson 1, Wednesday morning: first hour 640 views, day one as I reported yesterday, and 5,950 views at the 48 hour mark. Our last four Tuesday uploads averaged 2,180 on day one, so Wednesday beat the old slot by roughly a third.\n2. Where the views came from: browse 46%, subscriptions feed 31%, search 9%, the rest suggested and external. The subscriptions share is the interesting one, since it's normally around 22%. The schedule post and the morning hour both feed that.\n3. Geography: the UK share of day one views was 17%, up from the usual 14%. A morning Eastern upload is early afternoon for them.\n4. West coast: Nell's comment pattern is real. Views from Pacific time zone viewers in the first three hours were lower than their usual share, then caught up by the evening. Saturday's test at the later hour will tell us whether we lose more in the east than we gain in the west.\n5. Subscribers: plus 388 on Wednesday alone, against a normal upload day of about 140.\n6. Caveat: it's the first part of a course people asked for. Some of this is the series, not the day.\nI'll repeat this after Lesson 2 and again after Lesson 3, and by then we'll have a Wednesday against a Wednesday.
+[P54] Fern: Ostrel came back with a proposal I want to put in front of you, not answer myself. Now that they've seen Lesson 1, they'd like to make the giveaway bigger: they'd amend the deal to $1,900 plus two extra Marlows, so three prizes in total, in place of the fee as signed. Mirela framed it as more value for your audience.
+[P55] me: no. it stays 2,400 and they can keep the extra grinders. one prize is plenty
+Fern: Agreed, and I'd have advised the same. I'll decline politely and keep the contract as signed. I'll thank them for the thought too, since the offer was friendly and we'll want that goodwill later. The reply goes out this afternoon.
+?Q10
+[P56] Fern: One useful thing did come out of that call. Ostrel has a distributor in Australia, so they can deliver a prize there at no cost to us. I'd add Australia to the countries that can enter, unless you object. Germany and the rest of the EU they'd rather skip this time, because of the paperwork.
+[P57] me: fine add it
+[P58] Nell: With more countries on the list, our $120 ceiling for giveaway extras and shipping looks too small. If we end up posting a grinder overseas ourselves, tracked and insured, that alone could be most of it, before the thank-you cards and the packaging.
+[P59] me: bump it to $275 then. overseas shipping wont be cheap
+Nell: Thank you. That covers the worst case, with room for the cards. I'll keep a running total in the giveaway sheet, so you can see what has gone out at any point.
+?Q11
+[P60] Nell: A membership question while I'm here: do you want members to get a discount on the mugs? Ten percent is the usual figure. It's a perk that costs nothing until someone buys.
+[P61] me: maybe. ask me again when mugs actually exist
+Nell: Will do. I'll leave it off the membership page for now, and I'll note it in the plan as open, so it doesn't get promised by accident in a reply to a comment.
+Cass: Lesson 2 thumbnail variants for tomorrow's test: A is the grinder with grounds mid fall, B is a close crop of the adjustment collar with a hand on it. Same bar text on both.
+[P62] Lune: Part 5 script is at second draft, with the cheat card written in. I've also drafted June's recipe sheet, the iced latte, one page. It's in the members folder for whenever the page goes up.
+Hugo: Lesson 3 is locked at 10:22 for Wednesday. It isn't a sponsored one, so there's no review step. That makes it the first of the series to be finished five days ahead, which I'd like to become normal. Small win.
+Cass: I checked the cheat card against the thumbnail style. It can use the same type and the same accent, so it'll look like part of the set when people screenshot it.
+Lune: Good. I've kept it to eight words, so it survives a small screen. The same eight words go in the pinned comment and at the very end of the description, so anyone who remembers half of it can find the rest.
+me: kettle just died mid pour btw. rip. 6 years
+?Q12
+== 2026-05-18
+Hugo: Weekend recap. Lesson 2 went out Saturday at the test hour. First hour 498 views, day one 2,340. Both are below Lesson 1. I don't want to call it yet: Saturdays behave differently from Wednesdays, and part twos always open lower than part ones. A proper comparison comes after Wednesday's upload.
+[P63] Nell: We crossed 50,000 on Saturday night, and it's 50,027 this morning. The giveaway opens a week from today, and the announcement video goes up the same morning. Lune's script is waiting on two blanks from me, which I'll fill today.
+me: 50k!! took 4 years
+Lune: Congratulations. I've added one line to the announcement script about the four years. It would be strange not to mention it.
+?Q13
+[P64] Cass: Lesson 2 thumbnail test, final at 24 hours: A (grinder with grounds mid fall) got 5.2%, B (hand on the adjustment collar) got 7.3%. B is now the only thumbnail. A hand in the frame seems to matter. I'll try one on Lesson 4.
+[P65] Fern: First numbers from the Ostrel segment in Lesson 2, from their dashboard and ours, 48 hours in.\n1. Clicks on the tracked link in the description: 412. Mirela says anything over 250 in two days is strong for a channel our size.\n2. Code uses at checkout: 19 orders so far. She shared that as a courtesy, it isn't something the contract obliges them to report, so I've thanked her and asked whether we can have it weekly.\n3. Segment retention: Hugo's graph shows we kept 91% of viewers through the 80 second segment. Sponsored segments on our older videos lost between a fifth and a quarter. Placing it after the payoff instead of before it is doing the work.\n4. Comments about the sponsor: Nell counted 23 mentions, 20 neutral or positive, 3 of the "sellout" kind. Two people asked whether the Marlow works for filter coffee as well, and I've sent Nell the answer.\n5. Open item: the tracked link is set up as an affiliate link on their side, but what we'd earn per sale is still to be confirmed. Mirela says their finance person sets it and she'll come back to me. Until I have it in writing, I'm treating it as zero.\n6. Their mood: very happy. She asked, lightly, whether we'd consider a longer arrangement after the series. I said we'd talk once all three videos are out.\nNothing needed from you today. I'll update after Lesson 4.
+Nell: On Fern's point 4, the two filter coffee questions are answered and hearted. One of the three "sellout" comments got a long and kind reply from another viewer, so I left it visible. Nothing else under that video needs attention today.
+[P66] Hugo: On the Ostrel review window, now that the calendar is real. Lesson 4 goes out Saturday, and the pickup voiceover was only recorded last night, so a locked cut 5 business days ahead was never possible for this one. I sent Ostrel what I had on Friday and told Mirela why. Fern, could you ask whether they'd shorten it for the last two?
+Fern: Yes, I'll ask today. Given how the first one went, I think she'll be flexible. I'll pitch it as a change for the last two videos only, so it doesn't sound like we're reopening the contract. More when she answers.
+[P67] Lune: Part 5 timeline from my side: I'll have the final script with you by Wednesday evening, and I'll get the sour and bitter tasting section down to under three minutes, so the whole thing has slack on the shoot day. The cheat card text will be in the same doc.
+[P68] Hugo: Mugs: Hobb Lane sent the price breaks I asked for. At 300 the unit price drops to $4.35, and they'd store the second half of the stock at their place for two months. I'd suggest going to 300 for the first run. The saving per mug is real, and the series is bringing in new people.
+[P69] me: no. 150. i'm not sitting on boxes of mugs in my hallway
+Hugo: Understood, the first run stays as planned. Samples are due Thursday. I'll tell Hobb Lane we're not taking the price break this time, and ask whether the same break would apply to a reorder later. I'll report back when they answer.
+[P70] Fern: Mirela came back already on Hugo's ask. She'll take 72 hours, on the condition that the talking points in the segment haven't changed from the approved script. That applies to Lessons 4 and 5.
+Hugo: That helps a lot, thank you both. It means the Lesson 4 cut I sent on Friday is already inside the terms. And for Lesson 5 I can take the footage on the shoot day and still have a full day for the edit before it has to be with them.
+?Q14
+Nell: The announcement script blanks are filled. The rules page is drafted from Fern's notes and linked in the doc. Cass, could I get a thumbnail for the announcement video that doesn't look like a lesson? Plain is fine.
+Cass: Yes. I'll drop the numeral and use the grinder on a plain background, so nobody mistakes it for part six.
+Lune: Lesson 4 voiceover pickup is in the doc as recorded. The milk temperature line now reads cleanly, and it covers the thermometer close-up with a second to spare.
+Hugo: It's in the cut. Lesson 4 sits at 11:34 with it. I've also brought the steam wand audio up a touch in the stretch section, since Lune's script leans on the sound and it was getting lost under the room tone.
+== 2026-05-19
+[P71] Cass: Mug artwork, round two, plus what I learned from Hobb Lane's print guide. Bear with the length.\n1. Print area: they can print a band about 7 cm tall around the body, in one ink colour. Fine detail under half a millimetre fills in during firing, so I've thickened the drip icon and opened up the counters in the wordmark.\n2. Layout options: (a) wordmark on one side, icon on the other, which is what you approved last week; (b) wordmark only, small, near the base, very quiet; (c) the cheat card from Lesson 5 on the back, "sour, grind finer, bitter, grind coarser", as a functional joke. I'd make (a) the main mug and keep (c) in the drawer as a second design, if the first run sells.\n3. Ink: off white on the glaze, as before. A dark ink looked heavy in the mockups.\n4. Finish: Hobb Lane offers the glaze in matte or glossy. Matte looks more expensive and photographs beautifully, but it shows marks from spoons and can stain with coffee over time. Glossy is easier to live with, and it's what most people expect from a mug. Hugo says glossy is also slightly cheaper per unit. My eye says matte, my head says glossy.\n5. Inside: they can leave the inside in a plain cream glaze for no extra cost, which makes the coffee look better in photos. I'd take that.\n6. Handle and shape: their standard 10 oz shape is good, slightly tapered. No change needed.\nI need a decision on the finish before Hugo can place the full order, and a yes or no on the cream inside.
+[P72] me: yes cream inside. on the finish i want to hold both samples first, will decide when they're here
+Hugo: That works with Hobb Lane's timing. They don't need the finish until we place the full order, and the artwork is the same file for both, so nothing else is held up by it. So there's time to live with the samples.
+[P73] Hugo: An idea for after Lesson 5: an experiment with Shorts. I could cut three vertical clips from the series, one tip each, and see whether they bring in subscribers who then watch the long videos. It would cost me about half a day.
+[P74] me: not now. after the series, ask me again in june
+?Q15
+[P75] Nell: For choosing the giveaway winner, which do you prefer: I draw the name live on a stream so everyone can watch it happen, or I run a random picker privately and we post a screen recording of it afterwards?
+[P76] me: screen recording. not doing a stream for a 10 second draw. also run the giveaway till june 5 not may 31, gives the last lesson a full week of people finding it
+Nell: Both done. I'll capture the whole picker run in one take, so nobody can say it was edited. And it now closes June 5: the rules page and the announcement script have the new date. That overlaps the membership launch by a few days, so I'll keep the two posts apart.
+Fern: Rules page is final from my side. It names the eligible countries, says no purchase or subscription is needed, says YouTube isn't involved, and explains how the winner is contacted and how long they have to answer, which is seven days.
+Lune: Lesson 3 goes out tomorrow. I rewatched the final cut against the script, and one on-screen number was wrong: the yield said 36 ml where you say 36 grams out loud. Hugo, could you fix the graphic? Everything else matched.
+Hugo: Fixed and re-exported. Good eye. I've added "check every on-screen unit against the spoken line" to the edit checklist, since it's exactly the kind of slip a tired editor makes. The corrected file has replaced the old one in the scheduler.
+?Q16
+Cass: Announcement thumbnail is done: the grinder on a plain background, with "50K" and "thank you" in the bar. No numeral.
+Nell: Lesson 2 comments, short version: 203 so far, the pinned grinder answer has 88 likes, and the most common new question is how often to clean the burrs. Lune, that might be a line for Lesson 5. No rush on it.
+Lune: I'll put a cleaning line in Lesson 5. It fits the troubleshooting theme, since stale grounds in the burrs are one of the quieter causes of a bitter cup. One sentence, near the end, so it doesn't crowd the fix section.
+Fern: Ostrel has asked for nothing further on Lesson 2. Mirela's only note this week was a thank-you for the pinned comment under Lesson 1, which she'd noticed sends people on to Lesson 2. I've saved her email in the sponsor doc.
+Hugo: Lesson 4 is exported and with Ostrel as of this afternoon, which meets the new terms for Saturday. Final length will be 11:34 unless they ask for something, and both of Cass's thumbnail variants are attached to the draft.
+Nell: 50,410 subscribers. The 50k post has more comments than any community post we've made. A lot of people are saying how they found the channel, and the kettle video comes up more than anything else. It's a nice thread to read.
+Cass: The spare mug layout is finished and filed. It only matters if the first run sells. I've saved both layouts at Hobb Lane's print size, so either can go to them without rework. The file names say which is which.
+== 2026-05-20
+Hugo: Lesson 3 is live. First hour 610 views, close to Lesson 1's first hour and well above Lesson 2's. Same weekday and same hour as Lesson 1, so this is the cleanest comparison we have. Likes and comments are tracking the same way.
+Hugo: Which brings me to Saturday's test. Putting the two Wednesdays next to the one Saturday: Lesson 2 at the later hour had a first hour 22% under the Wednesday average, and it never made the gap back on day one. The eastern and UK morning viewers we lost outnumber the west coast viewers we gained by about three to one. I'd end the test.
+[P77] me: ok back to 9am eastern from this saturday on. west coast can find it at lunch
+Hugo: Done. Lesson 4 is rescheduled, and I've set that as the default for both days, so it doesn't drift again.
+[P78] me: and on mugs, 22 is steep for a mug from a guy on youtube. make it $20
+Hugo: Changed in the merch sheet. The margin is still healthy at that price, even after a mailer and a contribution to postage. I'll leave the breakage allowance where it was. Nothing else in the sheet moves.
+Fern: Answer from Ostrel on the prize: their own warehouse will ship it straight to the winner in any of the eligible countries, tracked, at their cost. They just need a name, an address and a phone number from us, once the winner has confirmed.
+[P79] me: then fern you handle getting the prize to the winner start to finish, since its their warehouse. nell just announces
+[P80] Fern: Will do. I'll take the winner's details from the form, pass them to Mirela and chase the tracking number.
+Nell: Works for me. I'll stick to the draw, the announcement and the comments. The rules page already says the winner is contacted by email first, so nothing public needs to change because of this. One less job for me that week.
+?Q17
+Lune: Part 5 final script is in the doc, a few hours ahead of what I promised. Notes, so you can read it fast.\n1. Length: 10:55 on paper. The tasting section is 2:40, down from 4:10, by pulling the three shots back to back and tasting them in one pass, instead of pull, taste, talk, three times over.\n2. Order: sour shot, bitter shot, good shot. I moved the good one last, so the episode ends on the win. Each gets one sentence of what you taste and one of why.\n3. The fix section is the heart: two changes only, grind and dose. I cut ratio and temperature completely. A beginner with two knobs will get there, one with five will give up.\n4. Sponsored segment: one minute, inside the fix section, where you change the grind by a small step and show the difference in the cup. All three talking points are covered and nothing differs from the approved wording, so the shorter review applies.\n5. Burr cleaning: one line near the end, as Nell's commenters asked. Brush weekly, deep clean monthly.\n6. Cheat card: full screen for four seconds at the end, and I've written a version for the pinned comment.\n7. Series outro: thirty seconds. You said five on camera in part 1, so the outro says "that's five", thanks them, and points at the playlist. I left a blank line where you may want to mention the giveaway, since it'll be open by then.\nPickups I'd plan for on the 21st: the dose line (it has a number in it) and the outro, twice, once with the giveaway mention and once without.
+Lune: The shot list for tomorrow is in the doc too, in shooting order instead of script order, so you only dial the grinder back once.
+Cass: Lesson 4 thumbnail variants are ready: A is the jug mid pour, B is the same shot with your hand on the jug handle, following what we learned on Lesson 2.
+Nell: Lesson 3 comments, first three hours: 118, and very warm. The line people are quoting is "if it tastes bad, change one thing". There are several first-ever espresso photos in the replies. I've hearted them all.
+me: thats the stuff
+Fern: Mirela says she'll have comments on the Lesson 4 cut by tomorrow lunchtime at the latest. She also asked for a still from the milk pour for their own newsletter, which the contract allows as long as they credit the channel.
+Hugo: Housekeeping: the old Friday slot is fully cleared from the scheduler, and the series playlist has Lessons 1 to 3 in order.
+Nell: 50,640 subscribers this afternoon. About a third of today's new ones came from the Lesson 3 end screen, according to the page that shows where subscribers clicked, so the playlist card is earning its place.
+== 2026-05-21
+Hugo: Mug samples reached your door this morning, according to the tracking. Four mugs, two in each finish. When you've had a coffee out of both, tell me what you think of the weight and the handle as well as the glaze.
+me: got them. really nice, heavier than i expected in a good way. shooting part 5 this afternoon so quiet from me after lunch
+Cass: When you get a minute, could you send me a photo of each one next to the window? I want to see how the off white print sits on the real glaze. Mockups always lie a little.
+?Q18
+[P81] Nell: Membership launch plan, so everyone can see the moving parts. Longer than usual.\n1. The page: written and waiting. It lists the price, the perks you approved and a short note from you on why it exists. No tiers, no badge ladder to climb, one level.\n2. Perks and how they get delivered: early viewing is a scheduling job, so Hugo sets each video to members first and public later. The recipe sheet is monthly, and the first one is already in the folder. The live Q&A is you, once a month, and I'll collect questions in a members post the week before, so you're never facing a silent chat.\n3. Launch day: a ninety second segment at the top of that week's first video, a community post, and a pinned comment on the five lessons. I don't want a separate launch video. It would be our lowest viewed upload of the month.\n4. Expectations: channels our size usually convert between 0.2% and 0.5% of subscribers in the first two months. For us that's 100 to 250 members. I'd call 120 by the end of July a good result.\n5. What members will ask for that we've said no to or haven't settled: a chat server (no), names in the credits (no), a merch discount (not settled, waiting on the mugs).\n6. Risks: the giveaway now closes a few days after launch, so for those days we're asking the audience for two things at once. I'll keep the giveaway reminders in the comments and the membership message in the video, so they don't sit in the same place.\n7. First Q&A: on the date already pencilled, with a reminder post three days before.\nOne question for you: do you want founding members, meaning anyone who joins in the first month, to get anything extra? A named thank-you in one video is the cheap option.
+me: no founding thing. keep it simple
+[P82] Fern: Tumbrel Beans followed up. They've seen the series numbers and they're keen to book their mention for the second half of June. They asked whether we'd want a contract or just an email agreement. I haven't answered.
+[P83] me: still parked. tell them i'll decide after lesson 5 is out, not before
+Fern: I'll say exactly that, in those words. I'll also ask them to hold the paperwork question until then. There's no point choosing between a contract and an email for a booking that doesn't exist yet. It goes out today.
+?Q19
+Fern: Ostrel approved the Lesson 4 cut with no changes. That's the second of three done on their side. Mirela's only remark was that the placement after the first clean pour felt natural, which is Lune's doing.
+Hugo: Lesson 4 is final at 11:34 and scheduled for Saturday. The thumbnail test is on, with Cass's two variants.
+Lune: While the boss is shooting: I've started on what follows the series. Two scripts are close. One is the budget setup video people keep asking for, which I have as an outline. The other is "five things I'd tell myself before buying a machine", a full script from March that we never shot.
+Hugo: Good, because the calendar after Lesson 5 is empty. I'll raise it properly in tomorrow's report. If one of those two can be shot next week, the new days carry on without a gap. Two would be better still.
+?Q20
+Nell: Lesson 3 at 24 hours: 244 comments. The top request is still a budget setup video. I've added it to the ideas sheet with a count.
+Hugo: Lesson 3 day one was 2,790 views, just under Lesson 1. For a part three that's unusually strong. Most series have lost a third of the audience by then.
+Cass: Got the window photos, thank you. The print is crisp on both finishes, and slightly brighter on the darker-looking one. No artwork changes needed from what I can see.
+?Q21
+Nell: Entry form for the giveaway is built and tested on phone and desktop. Fern, could you give it a final read before it goes live?
+Fern: Read it. One change: the form asked for a full postal address at entry, which we don't need until someone has won. I've cut it to name, email and country. Less data to look after.
+Nell: Better, thank you. A shorter form should help with completion too. On my phone test the old version took almost two minutes because of the address fields, and the new one takes about twenty seconds from start to finish.
+== 2026-05-22
+Hugo: Second schedule report. Three uploads on the new days now, so this is firmer than last week's.\n1. Day one views: Lesson 1 as corrected last week, Lesson 2 at 2,340, Lesson 3 at 2,790. The old schedule averaged 2,180 on Tuesdays and 1,890 on Fridays over the last two months. Every new-day upload has beaten both old averages.\n2. Saturday against Wednesday: with only one Saturday, and that one at the test hour, I can't yet say whether Saturday is a weaker day or whether the hour did the damage. Tomorrow's upload at the restored hour answers that.\n3. Subscriptions feed share: 31%, 27% and 30% across the three, up from the usual 22%. People are learning when to expect us.\n4. Returning viewers: 58% of Lesson 3's day one audience had watched Lesson 1 or 2. That is the number I'd watch for a course. It says people are following along in order.\n5. Watch time per viewer: 6:40 on average for Lesson 3, against 5:10 on our last five videos outside the series.\n6. Drop-off points: the big dip in Lesson 1 hasn't repeated. Lessons 2 and 3 both hold above 60% to the halfway point.\n7. One worry: the three weeks after the series ends. A schedule is only as good as what fills it. We have the announcement video, then nothing scripted for the two uploads after Lesson 5.\nMy ask: can we get two videos from outside the series into script next week, so the new days don't open on a gap?
+me: yes. budget one first then the march one. also part 5 is shot, went smooth, one pickup. cards are on the desk hugo
+Hugo: Ingesting now. Rough cut tonight, and it goes to Ostrel first thing tomorrow, so they have their full window before Wednesday.
+Lune: I can have the budget video in full draft by Tuesday. It leans on Lessons 1 and 2, so it will link back to both.
+Cass: For the two videos after the series I'll go back to face thumbnails, so the feed shows the course is finished and normal service is back. Numerals stay reserved for lessons.
+?Q22
+Nell: Giveaway checklist: announcement video scheduled, rules page live but unlinked until the day, entry form final, pinned comments written for all five lessons. Nothing is waiting on anyone. I'll do one last click-through on the morning itself.
+Fern: Mirela asked when Lesson 5 publishes, so their social team can post alongside it. I've told her Wednesday and that Hugo will send the link once it's scheduled.
+Hugo: Will do. She'll have the link tomorrow, with the cut. I'll send it as an unlisted upload, not a file, so their team sees it exactly as viewers will, captions and end screen included. Fern, I'll copy you in.
+?Q23
+Hugo: Hobb Lane asked when to expect the order. I've told them we're waiting on one decision and that the artwork file is ready. They can hold our place in their June firing schedule until the end of next week.
+[P84] Hugo: They also sent a draft invoice, so there are no surprises: the mugs at the unit price, the cases, and freight to you. Freight is $58. I'll leave it unsigned until the finish is chosen.
+?Q24
+Fern: The second invoice to Ostrel is drafted and dated for the day Lesson 5 goes live, so it can go out the minute the third sponsored video is up.
+Lune: Giveaway announcement script is final with Nell's dates in. Two minutes on the nose. Hugo, the raw for it is in the same folder as part 5. It was shot at the end of yesterday's session. The clip names start with 50k.
+Hugo: Found it. I'll cut it after the part 5 rough. It looks like a single take with one false start, so it should be an hour's work, most of it choosing which of the three thank-yous to keep. You'll have it to watch tomorrow.
+?Q25
+Nell: A question for Lune from the Lesson 3 comments: someone asked whether the "change one thing" rule applies to milk too. It might make a nice line for the pinned comment under Lesson 4. No hurry, it only needs to be there by the weekend.
+Lune: It does. I'll write two sentences for the pin tonight: change one thing, and for milk, change the depth of the wand before anything else. That's the fix for most of the problems in that lesson. Short and practical.
+Cass: Announcement thumbnail is attached to the draft upload.
+?Q26
+Nell: 50,910 subscribers. The Lesson 3 comments are still the busiest of the three, and the question I'm seeing most this week is how hard to tamp. I've been answering with the line from the lesson and a timestamp, which seems to satisfy people.
+me: thanks all. see you monday
+== 2026-05-25
+Nell: The announcement video and the giveaway are both live as of this morning. 1,140 views and 310 form entries in the first two hours. The comments are a wall of congratulations on 50k. No problems with the form so far.
+Hugo: Lesson 4 weekend numbers: first hour 655, day one 2,910. That's our best day one of the series, and on a Saturday. So the day was never the problem.
+?Q27
+me: ha. good. so that's settled
+Cass: Lesson 4 thumbnail test, final: A (jug mid pour) 5.8%, B (hand on the jug) 6.9%. Hands win again. I'm adding one to the second cup on Lesson 5.
+Fern: Ostrel approved the Lesson 5 cut over the weekend with one note: they asked us to keep the code on screen a little longer. Hugo has it.
+Hugo: Extended by a second and a half. Lesson 5 is final at 11:21 and scheduled for Wednesday. The cheat card holds for four seconds at the end, as scripted, and the thumbnail test is set up with both of Cass's variants.
+?Q28
+Lune: The budget setup script is at full draft, a day early. Working title: "Espresso at Home for Less Than You Think". It links back to Lessons 1 and 2 four times, which should feed the playlist. It's in the doc under "after the course".
+Nell: Giveaway questions so far, so you know what people are confused about: can they enter twice (no), do they have to be subscribed (no), and when the winner is announced (within a week of closing). All three are in the rules, and I've pinned a short version.
+Fern: A viewer from Germany emailed the business address asking why they can't enter. I've replied with the honest reason, prize shipping and local rules, and said we hope to widen it next time. They took it well and said they'd watch anyway.
+?Q29
+Cass: Budget video thumbnail idea: your face, a slightly pained look, and a receipt. Bar text "It's cheaper". I'll mock up two versions.
+me: lol yes
+?Q30
+Hugo: For the calendar: Wednesday is Lesson 5 and Saturday is open. If the budget video is shot by Thursday, I can turn it around for Saturday. If not, we skip one slot and it goes the following Wednesday. Your call.
+me: i'll shoot budget on wednesday. saturday is on
+Hugo: Then Saturday is on. I'll block Thursday and Friday for the edit.
+?Q31
+Lune: I'll trim the budget script tonight, so the shoot is short. It has six gear prices in it, and I'll recheck every one on Wednesday morning.
+Fern: Mirela asked whether we'd be open to a call next week about what comes after the series. No detail yet. I've said yes to a call and nothing else.
+Cass: Both budget thumbnails are in the folder: receipt in hand, or receipt taped to the machine. I prefer the taped one. It's funnier at small size.
+?Q32
+Nell: End of day one: 3,870 views on the announcement, 1,204 entries, and 512 new subscribers. 51,480 now.
+== 2026-05-26
+Nell: Giveaway and community status after the first full day. Long, but it's the whole picture.\n1. Entries: 1,204 at midnight, 1,690 as of an hour ago. About two thirds came in through the announcement video, the rest through the pinned comments on the lessons.\n2. Where entrants are: I can only see what people typed in the country box. The US is the largest group, as expected. A few dozen entries are from places that aren't eligible. I'm not deleting them. I'll filter at the draw, and the rules cover it.\n3. Duplicates: 41 people entered more than once. The form keeps the first entry only, and I've said so in the pinned comment without scolding anyone.\n4. Comment load: 600 new comments across the channel yesterday, about four times a normal day. I've answered every question that had a real answer and hearted the rest. Nothing nasty beyond the usual two or three.\n5. A theme worth your attention: people are asking whether the lessons will stay free once the membership exists. I've said yes, always. You may want to say that yourself on camera at some point. It matters to them.\n6. A small problem: one account is replying to entrants pretending to be us and asking them to message a "claims agent". I've reported it, hidden the replies, and added a line to the pinned comment that we will never ask for payment or message first. Fern, is that wording all right against the rules page?\n7. Subscriber count: 51,760.\nWhat I need: a quick yes from Fern on the scam warning, and from you, whether you want to mention the giveaway in the Lesson 5 outro. Lune left both versions in the edit.
+Fern: The wording is fine and consistent with the rules page. I'd add "the winner is contacted by email from the channel's business address only", so people know what real contact looks like. Otherwise I'd leave it exactly as it is.
+Nell: Added, thank you. The pinned comment now has three parts: how to enter, what we will never ask anyone for, and how the real winner hears from us. I've copied the same lines into the description of the announcement video, for the people who never open the comments.
+?Q33
+me: use the outro with the giveaway mention. and yes i'll say the free thing on camera in the budget video
+Hugo: Swapped in. Lesson 5's length is unchanged, because the two outro takes were within a second of each other. The end screen now sits over the last line, with the playlist on the left and the announcement video on the right.
+Lune: I've written the "lessons stay free" line into the budget script, right after the intro. Two sentences, no hedging.
+?Q34
+Lune: Also for tomorrow's shoot: two of the six gear prices had changed since my outline, so the numbers in the doc are today's. I'd still say "at the time of filming" once.
+Cass: The taped-receipt thumbnail is the pick, unless anyone objects. I've made the receipt total readable at phone size.
+Fern: The Ostrel call is pencilled for Thursday next week. I'll send you three questions to think about beforehand. Nothing to prepare.
+?Q35
+Hugo: Hobb Lane checked in again, politely. Their hold on the June firing runs to Friday. I've said they'll hear from us by then, one way or the other.
+[P85] me: i know i know. both mugs are on my desk. i keep picking up a different one
+Nell: A viewer sent a lovely long email about learning espresso with their dad through the series. I've put it in the "keep" folder. It might be worth reading on a bad day.
+?Q36
+me: send it to me now actually
+Nell: Sent, subject line "for a bad day". I've also written back to thank them, and asked whether we could quote two lines of it, without their name, in a community post some time. If they say no, it stays in the folder, and that's fine too.
+Hugo: The announcement video passed 6,000 views. For a two minute thank-you, that's far above what I expected.
+?Q37
+Cass: The membership badge art is drawn, since YouTube asks for it: the drip icon in four fill levels for loyalty badges, empty to full. Small, but it'll make people smile.
+Nell: Those are lovely. I'll upload them with the page. YouTube also offers custom emoji for members, but that's optional at our size, so I'd leave it until someone asks for them.
+Lune: Description for Lesson 5 is written: chapters, the cheat card as text, the sponsor lines and the playlist link.
+?Q38
+== 2026-05-27
+Hugo: Lesson 5 is live. The series is complete: five uploads in fifteen days. First hour 702 views, the best of the five.
+me: done. cant believe it
+?Q39
+Nell: The comments are lovely. A lot of "I watched all five", and a surprising number of photos of sour-face reactions. The cheat card is being screenshotted, and three people have asked for it as a poster.
+Cass: A poster is easy to make if you ever want one. I'd offer it as a free download before I'd sell it. Printing and posting paper is a different kind of job from mugs, and not one I'd take on this summer.
+Fern: The second Ostrel invoice went out ten minutes after the video did. All three sponsored videos are now delivered.
+?Q40
+me: shooting the budget video in an hour. hugo cards by 4
+Hugo: I'll be ready. The afternoon is clear, and I'll use the same ingest settings as the lessons, so the budget footage matches the series without a separate colour pass. If the cards reach me by 4, you'll have a rough cut around the middle of tomorrow.
+Lune: With the series out, I've started a short doc called "what the course taught us": which script choices paid off and which didn't. It's mostly for me, but it will shape the March script before we shoot it.
+?Q41
+Nell: Giveaway: 2,480 entries. The fake account is gone, YouTube removed it overnight. I've left the warning line in the pinned comment anyway, since these accounts tend to come back under a new name. Nothing else to report on it today.
+Fern: Mirela sent congratulations on finishing the series, and a first figure: code uses across the three videos stand at 61 orders. She'll send a proper summary on Friday.
+Cass: Lesson 5 thumbnail test at four hours: A (two cups) 5.9%, B (two cups with your hand reaching for the wrong one) 7.0%.
+?Q42
+Lune: The hand effect is consistent enough that I'll start writing a hand action into every thumbnail-worthy shot on the shot lists.
+Hugo: Cards received. The budget video footage looks clean: 38 minutes of raw for what should be a nine minute video. Rough cut tomorrow midday.
+Lune: I watched the raw with the script open. You improvised a good line about the scale being the cheapest upgrade. I've added it to the description as a quote.
+?Q43
+Nell: Membership page had its final proofread today. Hugo, the members-first setting is tested on an unlisted video and it works: members saw it, a logged-out browser didn't.
+Hugo: Confirmed from my side too. I'll apply it from the first video after launch. The scheduler lets me set both times in one go, so there's no risk of forgetting to open a video up to everyone. I've written the steps into the upload checklist as well.
+Nell: 52,300 subscribers tonight. Lesson 5 has 361 comments already, which is more than Lesson 1 had at the same point. The most liked one says they pulled a sour shot on purpose, just to taste the difference.
+?Q44
+me: night all
+== 2026-05-28
+[P86] Fern: Sponsor side, end of series summary, and what is on the table next. Long one.\n1. Ostrel delivery: three segments delivered in Lessons 2, 4 and 5, all approved, the last two under the shorter review terms. No re-edits were requested beyond the two small notes you saw.\n2. Money: first half received on the 14th. Second invoice sent yesterday, due under the terms in the contract. I'll confirm when it lands.\n3. Results they've shared: 61 orders with our code by yesterday afternoon, and Mirela says the tracked link has had a little over 2,050 clicks in total. Lesson 2 drove most of it, which makes sense, since it's the grind episode and has been up longest. Still nothing in writing on what the link pays us per sale.\n4. Giveaway unit: reserved in their warehouse under our name.\n5. What they want next: a call next week. Reading between the lines, they'd like a longer arrangement, something like a mention a month through the autumn. I have committed to nothing. If you're interested, I'd want a higher fee per segment than this deal worked out to, since we now have numbers.\n6. The restriction on other grinder makers runs from yesterday, as Lesson 5 was the last sponsored video. Two other grinder brands have emailed since the series started. I've told both, politely, that we can't talk until the period ends, and that I'll write to them then.\n7. Tumbrel Beans: still waiting on your decision, as agreed. Beans aren't affected by the Ostrel clause.\n8. Other inbound this month: a scale maker called Varrow asked for our rates, and a milk jug brand sent a one-line email. I've replied to Varrow with a holding note and ignored the jug one until they write a real message.\nDecisions I need, none urgent: whether you want the Ostrel call to be exploratory or whether you already know you'd like to continue, and a yes or no on Tumbrel.
+[P87] me: exploratory. and tumbrel, i'll answer next week when i've slept
+Fern: Understood on both. I'll treat the Ostrel call as listening only, and bring back whatever they propose in writing before anything goes further. I'll also tell Tumbrel they'll hear from us next week, so the follow-up emails stop in the meantime.
+?Q45
+Hugo: Budget video rough cut is in at 10:05. It wants a minute out, mostly from the middle, where you compare two tampers that look identical on camera.
+me: cut the tamper bit to 20 sec
+Hugo: Will do. That gets us to about 9:10, and it loses nothing the script needs. I'll keep one side-by-side frame of the two tampers, since the fact that they look the same is the joke. The new export will be in the folder tonight.
+?Q46
+Cass: Lesson 5 thumbnail test, final: A 5.7%, B 7.1%. B stays.
+Nell: Giveaway is at 3,010 entries. The rate is slowing, as expected after day three. I'll post one reminder on Monday and one on the last day, no more.
+Lune: The March script is refreshed. I've rewritten two of the five points, so they don't repeat what the lessons already covered. It's ready for you to read whenever.
+?Q47
+Nell: Membership launch segment: Lune, could I have a ninety second script for the top of that week's first video? Tone: plain, no hard sell, and the lessons-stay-free line again.
+Lune: Yes. Draft by Monday. I'll write it so it can run as voiceover on top of footage of the recipe sheet and the badges, which saves you a separate piece to camera. I'll leave the price to the on-screen text and keep it out of the spoken line, in case it ever changes.
+Cass: I've made a simple banner for the membership page using the badge drips. It's in the members folder with the badges.
+[P88] me: ok mug finish. still going back and forth honestly. both are good
+Hugo: No pressure from me until tomorrow's deadline with Hobb Lane. If it helps, I can ask them to extend the hold by a week.
+me: ask them
+Hugo: Asked, and they've agreed to hold our place until June 5. After that, the next firing they could fit us into is in July, so that date is a real one. I'll remind you on the Wednesday before. There's no charge for the extra week.
+?Q48
+Fern: Second Ostrel invoice is acknowledged by their finance team. No payment date given yet beyond the contract terms.
+Nell: 52,610 subscribers. For the record, that's the fastest two thousand we've ever added, eight days. The two thousand before that took about five weeks.
+== 2026-05-29
+Hugo: Series wrap, numbers as of this morning. Last long one from me this month.\n1. Views to date: Lesson 1 at 21,400, Lesson 2 at 14,900, Lesson 3 at 11,200, Lesson 4 at 8,300, Lesson 5 at 4,950 after two days. The fall from one lesson to the next is gentler than any series benchmark I can find. Normally part two keeps half of part one's audience, and ours kept about 70%.\n2. Playlist: 3,900 sessions started from the playlist page, and the average session watches 2.6 lessons. People are bingeing it, which was the point of the numerals.\n3. Subscribers: we started the month at 48,612 and stand at 52,840. About 2,300 of the gain traces to the five lessons, about 1,100 to the announcement video, and the rest is normal drift.\n4. Schedule: all five new-slot uploads beat both old-slot averages on day one. Returning viewer share on upload day has gone from 44% to 57%. I consider the move a success, and I'd stop calling it a test.\n5. Edit lessons: shorter gear sections, sponsor after the payoff, voiceover pickups over reshoots. I've written these into the edit checklist.\n6. What went wrong: the music level in Lesson 1, the yield graphic in Lesson 3 that Lune caught, and the review calendar for Lesson 4, which only worked because the sponsor was flexible.\n7. Next four slots: budget video tomorrow, the March script next Wednesday if it's shot by Monday, then two open slots. Lune and I will bring you a list of six candidates on Monday.\nThat's the month. It was a good one.
+me: it was. thank you all, seriously
+Nell: From the community side, one number to add: 4,910 comments across the five lessons and the announcement, and I answered or hearted every one that wasn't spam. The tone of the comments has changed too. People are answering each other's questions now.
+Lune: From the script side: the two choices that paid off most were the opener and cutting each fix down to one or two knobs. I'm keeping both habits for everything that follows.
+Cass: From the thumbnail side: more of the gear in frame, and a hand wherever a hand makes sense. Four tests, and the hand won all three times we tried it.
+Fern: From the sponsor side: a first deal that was paid on time, approved without drama and has them asking for more. I'd call that as good as it gets.
+?Q49
+Hugo: Budget video is final at 9:12 and scheduled for tomorrow. The thumbnail is Cass's taped receipt. No test this time, since there's only one version attached.
+Cass: I can add the second version in two minutes if you want a test on it. The in-hand receipt is already drawn.
+Hugo: Yes please, attach it and I'll switch the test on.
+Nell: Giveaway is at 3,420 entries with a week to go.
+Lune: The list of six candidate videos for the open slots is in the doc for Monday. Hugo has added a day-one estimate next to each.
+me: will read it over the weekend
+Fern: Nothing further from Tumbrel or Ostrel today. Quiet inbox.
+Nell: 52,840 subscribers, matching Hugo's count.
+Cass: Second budget thumbnail is attached.
+Hugo: Test is on. See everyone Monday.
+me: have a good weekend all

@@ -1,0 +1,2981 @@
+{
+ "name": "indie-game",
+ "title": "Owlpenny Games, Brindlewisp demo and Kickstarter",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_thane",
+   "name": "Thane",
+   "job": "demo build and bug list"
+  },
+  {
+   "id": "a_calla",
+   "name": "Calla",
+   "job": "store page and trailer"
+  },
+  {
+   "id": "a_indra",
+   "name": "Indra",
+   "job": "crowdfunding campaign"
+  },
+  {
+   "id": "a_arlo",
+   "name": "Arlo",
+   "job": "contracts budget and festival logistics"
+  },
+  {
+   "id": "a_yuki",
+   "name": "Yuki",
+   "job": "press and streamer outreach"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning all. 26 days to thornquay. demo, steam page, trailer, kickstarter, music, press. all at once so lets be organized about it",
+   "at": 1780304400000
+  },
+  {
+   "id": "m0001",
+   "sender": "me",
+   "text": "demo scope. starts at the cliff path, ends at the saltmarsh bell. 25 min tops for someone whos never seen it, festival people wont stand there longer than that",
+   "at": 1780307576471
+  },
+  {
+   "id": "m0002",
+   "sender": "a_thane",
+   "text": "Got it. That's chapters 1 and 2 of the current build. My own run through that stretch took 19 minutes last week, but I know every answer, so a stranger will be slower. I'll put together a full bug pass tomorrow so we know exactly what stands between this build and something we can hand to people we've never met.",
+   "at": 1780309164706
+  },
+  {
+   "id": "m0003",
+   "sender": "a_arlo",
+   "text": "Festival side is moving. The booth fee is paid, $1,200, which gets us a 3 by 3 metre space, a table, power and two festival PCs with monitors. The hall map with booth numbers comes out Wednesday. I've also started one budget sheet with every cost for the next five weeks in it, so we always know what's been spent and what's only been promised.",
+   "at": 1780310752941
+  },
+  {
+   "id": "m0004",
+   "sender": "a_indra",
+   "text": "Kickstarter plan, first draft. Numbers are rough until we have real quotes.\n\n1. Goal: $38,000. That covers the composer, the art book and pin run, Kickstarter's cut and the payment fees, and about five months of you working on the full game without other income. I'd rather set a goal we clear in the first week than a big one we scrape past on the last day. Campaigns that fund early get pushed by the platform's own discovery pages.\n\n2. Launch: Tuesday July 7. That gives us a week and a half after Thornquay to turn festival players into followers of the prelaunch page. Tuesday is the usual pick: the first two days carry most of the money, and a weekday start lets press cover it.\n\n3. Prelaunch page: I'd like it live by the festival so every demo player sees a \"notify me on launch\" button next to the wishlist link. Prelaunch followers are the best predictor we have of day one.\n\n4. Tiers and length: tiers on Thursday, campaign length I'll bring to you separately.\n\n5. What I need from others: Calla, a cut of the trailer for the campaign page; Thane, a stable build we can offer as a backer demo; Arlo, the composer cost once it's known; Yuki, a press list to send the launch announcement to.",
+   "at": 1780312341176
+  },
+  {
+   "id": "m0005",
+   "sender": "a_indra",
+   "text": "Tiers by Thursday. I'll bring three or four, with prices, what each one costs us to fulfil, and what similar campaigns charged, so you can see where we sit.",
+   "at": 1780313929412
+  },
+  {
+   "id": "m0006",
+   "sender": "a_calla",
+   "text": "Store page status: the Steam page exists but it's still hidden. To go public it needs capsule images in four sizes, at least five screenshots, a short and a long description, and a trailer is strongly recommended though not required. I'd like the page public well before the festival so people who play the demo have somewhere to wishlist. I'm aiming for the middle of the month.",
+   "at": 1780317105882
+  },
+  {
+   "id": "m0007",
+   "sender": "me",
+   "text": "page has to be public before thornquay. no point otherwise",
+   "at": 1780318694118
+  },
+  {
+   "id": "m0008",
+   "sender": "a_yuki",
+   "text": "Press side: I've started from the old contact list you gave me. It has 212 names, but a lot of them are dead addresses or people who moved on. I'm cleaning it this week and sorting it into three groups: outlets that cover small narrative games, streamers and YouTubers, and press who will physically be at Thornquay. Plan on Thursday.",
+   "at": 1780320282353
+  },
+  {
+   "id": "m0009",
+   "sender": "a_arlo",
+   "text": "One more from my side: music. You said you want a real composer instead of the stock tracks. I've written to Leif at Cobblewave Audio, the one whose reel you sent me. He replied within the hour and wants to know the number of tracks, the deadline, and who keeps the soundtrack rights.",
+   "at": 1780321870588
+  },
+  {
+   "id": "m0010",
+   "sender": "me",
+   "text": "12 tracks give or take. festival needs 2 or 3 of them done. rights idk whats normal",
+   "at": 1780323458824
+  },
+  {
+   "id": "m0011",
+   "sender": "a_arlo",
+   "text": "Usually the composer keeps the right to sell the soundtrack album, and the studio gets a permanent license to use the music in the game and anything that markets it. Some studios buy everything outright, but that costs a lot more. I'll ask him to quote the usual setup first and we can talk about the rest once we see a number.",
+   "at": 1780326635294
+  },
+  {
+   "id": "m0012",
+   "sender": "a_thane",
+   "text": "Small housekeeping: the current build is 0.8.1. From now on I'll number every build we hand to anyone outside this chat and log it, so when a bug comes back from a tester or a writer we know which version they had.",
+   "at": 1780328223529
+  },
+  {
+   "id": "m0013",
+   "sender": "a_indra",
+   "text": "For the tiers I need two answers from you. Is a physical art book in the plan at all, and are you open to a pin or a plush? Physical rewards make a campaign look fuller, but they cost money, they cost time, and shipping is exactly where small campaigns lose their margin.",
+   "at": 1780329811765
+  },
+  {
+   "id": "m0014",
+   "sender": "me",
+   "text": "art book yes. pin yes. plush maybe, top tier only. price it out",
+   "at": 1780331400000
+  },
+  {
+   "id": "m0015",
+   "sender": "a_calla",
+   "text": "Noted on the trailer as well. I'll write a trailer plan next week once I've gone through the footage folder. There are about 40 clips in there from the last six months, most of them from builds with the old water shader, so a lot will need recapturing on the current build.",
+   "at": 1780332988235
+  },
+  {
+   "id": "m0016",
+   "sender": "a_yuki",
+   "text": "One opinion before Thursday: festival press is where I'd put the most effort. A writer who plays the demo in person and has a good time writes something warmer than one who gets a key in an inbox with 300 other keys.",
+   "at": 1780336164706
+  },
+  {
+   "id": "m0017",
+   "sender": "a_thane",
+   "text": "Bug pass on build 0.8.1, everything from the cliff path to the end of chapter 2.\n\nTotals: 47 open bugs, 9 of them blockers, meaning a crash, lost progress or a softlock.\n\nBlockers a first-time player can hit:\n1. Bug 212: opening the map while the lantern is lit crashes the game, about one time in five.\n2. Bug 219: controller button remapping doesn't save. Restart the game and you're back on the defaults.\n3. Bug 224: the camera sticks inside the rope bridge railing if you walk backwards onto the bridge.\n4. Bug 231: audio crackles on the cliff path with some sound cards, loud enough that someone at a booth would think the build is broken.\n\nBlockers you'd need bad luck for:\n5. Bug 198: quitting during the tide cutscene corrupts the save.\n6. Bugs 207 to 210: four softlocks in chapter 3, which is outside the demo, so I'll wall chapter 3 off behind the demo's end screen instead of fixing them now.\n\nHandheld: on the Steam Deck it runs between 38 and 55 frames a second depending on how much fog is on screen. I'm capping it at 40 fps so it feels steady and the battery lasts a full session, and I'll drop the fog density one step on that device only. Nobody at a booth notices fog density, everybody notices stutter.\n\nThe other 38 are small: typos, a texture seam on the boathouse roof, the dog's tail clipping through the fence, two tooltips showing in German.\n\nPlan: I want the four blockers a stranger can hit fixed by Friday June 12, then the rest by priority until we lock.",
+   "at": 1780390800000
+  },
+  {
+   "id": "m0018",
+   "sender": "me",
+   "text": "the dog tail one stays, its charming",
+   "at": 1780393800000
+  },
+  {
+   "id": "m0019",
+   "sender": "a_thane",
+   "text": "Noted, the dog keeps its tail. I've put 212 at the top since it's the only one that crashes outright. My guess is the map reads the lantern's light texture while it's being redrawn. I'll know by tomorrow whether that's it.",
+   "at": 1780395300000
+  },
+  {
+   "id": "m0020",
+   "sender": "a_arlo",
+   "text": "Leif's quote is in: $7,200 for 12 tracks over eight weeks, two of them ready for the festival. He keeps the soundtrack album rights, we get a permanent license for the game and anything that markets it. Half up front, half on delivery. It's in the normal range for someone with his credits, but it's well above the $5,000 I had pencilled in for music.",
+   "at": 1780396800000
+  },
+  {
+   "id": "m0021",
+   "sender": "a_indra",
+   "text": "For context, the campaign goal has $5,500 for music in it. If music lands above that, the difference comes out of your runway months, not out of the rewards, because reward costs are fixed per backer no matter what we pay for music.",
+   "at": 1780398300000
+  },
+  {
+   "id": "m0022",
+   "sender": "a_calla",
+   "text": "Capsule art: the current header is a screenshot with the logo on top. Steam's guidelines push against that, and it reads badly in the small slots. I have two artists in mind whose portfolios fit the painted look of the game. I'll come back with prices and dates tomorrow.",
+   "at": 1780399800000
+  },
+  {
+   "id": "m0023",
+   "sender": "a_yuki",
+   "text": "List cleanup, halfway: of the 212 old contacts I've checked 120. 34 bounced, 19 moved to outlets that don't cover games at all, and 9 have gone quiet for over a year. The rest look alive. I'm also adding people who wrote about similar games in the last six months, since that's a better signal than an old list.",
+   "at": 1780402800000
+  },
+  {
+   "id": "m0024",
+   "sender": "a_arlo",
+   "text": "Travel: the train to Thornquay is just under three hours. Return tickets are $96 if I book this week, closer to $150 if we wait. I'd book now for Thursday the 25th out and Monday the 29th back, so you have the evening before doors to set up and a morning to recover.",
+   "at": 1780404300000
+  },
+  {
+   "id": "m0025",
+   "sender": "a_arlo",
+   "text": "I've gone ahead and booked them, since the fare only goes up from here. Seat reservations included, and I took the flexible fare for $8 more in case anything moves. Tickets are in the shared folder.",
+   "at": 1780405800000
+  },
+  {
+   "id": "m0026",
+   "sender": "a_indra",
+   "text": "Art book question: 64 or 96 pages? Printers price by signature, so it's one of those two, and the jump between them is roughly $2 a copy at our quantities.",
+   "at": 1780407300000
+  },
+  {
+   "id": "m0027",
+   "sender": "me",
+   "text": "64. its a kickstarter not a coffee table",
+   "at": 1780408800000
+  },
+  {
+   "id": "m0028",
+   "sender": "a_indra",
+   "text": "64 it is. I'll ask printers for quotes on 64 pages, softcover with flaps, 500 copies as the base quantity and a price for 1,000 in case the campaign does well.",
+   "at": 1780411800000
+  },
+  {
+   "id": "m0029",
+   "sender": "a_thane",
+   "text": "Build 0.8.2 will go up tonight with the map crash fix if my guess holds. I'm also adding a small on-screen build number in the corner of the title screen so anyone filing a bug can just read it off.",
+   "at": 1780413300000
+  },
+  {
+   "id": "m0030",
+   "sender": "a_arlo",
+   "text": "Exhibitor paperwork from the festival came in today: a form for the booth sign, a form for power, and a request for proof of public liability insurance. The sign and power forms are done. Insurance I'm pricing, a one-off policy for three event days is usually cheap.",
+   "at": 1780414800000
+  },
+  {
+   "id": "m0031",
+   "sender": "a_calla",
+   "text": "Going through the footage folder now. Of the 40 clips, 11 are usable as they are, 17 need recapturing because of the old water, and 12 are from areas we've since cut. Not as bad as I feared.",
+   "at": 1780416300000
+  },
+  {
+   "id": "m0032",
+   "sender": "a_indra",
+   "text": "I've started the prelaunch page on Kickstarter so the link exists before we need it. It only needs a title, one image and a short line, and Kickstarter reviews it in a day or two. I'll hold it unpublished until Pell's capsule art is final so the first thing people see is the real art.",
+   "at": 1780417800000
+  },
+  {
+   "id": "m0033",
+   "sender": "a_yuki",
+   "text": "Quick check, are you comfortable with me writing to press as \"the Owlpenny team\" rather than as you? Some writers prefer to hear from the developer directly. I'd draft and you'd send, or I'd send and sign with your studio name.",
+   "at": 1780420800000
+  },
+  {
+   "id": "m0034",
+   "sender": "me",
+   "text": "send as owlpenny. ill jump in when someone wants me",
+   "at": 1780422300000
+  },
+  {
+   "id": "m0035",
+   "sender": "a_calla",
+   "text": "Two quotes for the capsule set. Pell can do all four capsule sizes plus the library hero for $450, six days from brief to final, with two rounds of changes. The other artist is $900 and booked until the 20th, which is too late for a page going public mid-month. Pell's painted style also matches the game better, the soft edges and that green and gold palette.",
+   "at": 1780477200000
+  },
+  {
+   "id": "m0036",
+   "sender": "me",
+   "text": "pell. go",
+   "at": 1780479900000
+  },
+  {
+   "id": "m0037",
+   "sender": "a_calla",
+   "text": "Brief goes to Pell this afternoon. I'm sending the key moments to paint from: the lantern held up on the cliff path, the moth, and the saltmarsh at dusk. I'll ask for a rough sketch by Friday so we catch any wrong direction early.",
+   "at": 1780481250000
+  },
+  {
+   "id": "m0038",
+   "sender": "a_arlo",
+   "text": "Hall map is out. We're booth B14, in the second row from the main entrance and two stands down from the food court. Good foot traffic, though it'll be loud at lunch. I've asked the organisers whether we can face the aisle so the screens can be seen from the walkway.",
+   "at": 1780482600000
+  },
+  {
+   "id": "m0039",
+   "sender": "me",
+   "text": "loud is fine. headphones on the stations",
+   "at": 1780483950000
+  },
+  {
+   "id": "m0040",
+   "sender": "a_arlo",
+   "text": "I'll add over-ear headphones for each station and spare ear cushions to the list. Festival PCs come with cheap earbuds, which nobody wants to put in their ears after 200 strangers.",
+   "at": 1780485300000
+  },
+  {
+   "id": "m0041",
+   "sender": "me",
+   "text": "calla do the press kit too while youre in the art. logos, screenshots, fact sheet, whatever writers need",
+   "at": 1780488000000
+  },
+  {
+   "id": "m0042",
+   "sender": "a_calla",
+   "text": "Will do. Press kit: logo in light and dark, ten screenshots, the key art, a fact sheet with platforms and dates, and a couple of short gifs. I'll put it in a shared folder and make a simple page Yuki can link in every email.",
+   "at": 1780489350000
+  },
+  {
+   "id": "m0043",
+   "sender": "me",
+   "text": "arlo offer leif 6k for the 12. if he says no we talk again",
+   "at": 1780490700000
+  },
+  {
+   "id": "m0044",
+   "sender": "a_arlo",
+   "text": "I'll offer $6,000 for the same 12 tracks and the same rights setup, and I'll tell him we're flexible on the payment schedule if that helps. A composer early in a project usually cares more about getting paid on time than about the last few hundred dollars.",
+   "at": 1780492050000
+  },
+  {
+   "id": "m0045",
+   "sender": "a_thane",
+   "text": "Proposed calendar for the build: blocker fixes through June 12, polish and small bugs the week after, lock on Friday June 19, then nothing goes in except crash fixes. That gives us a full week of testing only the exact build that goes to the festival.",
+   "at": 1780493400000
+  },
+  {
+   "id": "m0046",
+   "sender": "a_thane",
+   "text": "The map crash was what I thought. 0.8.2 pauses the lantern's light update whenever the map is open, and I opened the map 200 times in a row with the lantern lit without a crash. Moving on to the remap bug.",
+   "at": 1780496100000
+  },
+  {
+   "id": "m0047",
+   "sender": "a_yuki",
+   "text": "Thane, a request when you have a minute: could the title screen show a short line like \"festival demo, things may change\"? Writers then know not to judge the final game on a placeholder texture, and it saves me explaining it in every email.",
+   "at": 1780497450000
+  },
+  {
+   "id": "m0048",
+   "sender": "a_thane",
+   "text": "Easy, I'll add it in 0.8.3. Small text under the logo, and it comes out again for any public version later.",
+   "at": 1780498800000
+  },
+  {
+   "id": "m0049",
+   "sender": "a_indra",
+   "text": "Asked three printers for art book quotes and two pin makers. Most quotes take three to five working days. In the meantime I'm drafting the tier text so it's ready the moment prices land.",
+   "at": 1780500150000
+  },
+  {
+   "id": "m0050",
+   "sender": "a_yuki",
+   "text": "Down to 64 live contacts from the 212. I'll show the split tomorrow in the plan, along with the three streamers I think fit the game best.",
+   "at": 1780501500000
+  },
+  {
+   "id": "m0051",
+   "sender": "a_indra",
+   "text": "Kickstarter's own review of the full project comes later and it's stricter: they check the reward descriptions, the risks section, and that physical rewards have a believable plan for making and shipping them. I'll make sure the page passes before we get near launch week, it can take three working days.",
+   "at": 1780504200000
+  },
+  {
+   "id": "m0052",
+   "sender": "a_calla",
+   "text": "One store page question while I'm in there: the short description is capped at 300 characters. Right now it opens with \"A narrative puzzle adventure about a lantern keeper\". I'd like to open with what you do instead of what it is, something like \"Carry a lantern through a drowned coast and...\" Thoughts?",
+   "at": 1780505550000
+  },
+  {
+   "id": "m0053",
+   "sender": "me",
+   "text": "yes open with what you do. lantern first",
+   "at": 1780506900000
+  },
+  {
+   "id": "m0054",
+   "sender": "a_calla",
+   "text": "Rewriting it that way. I'll put three versions in the doc tonight and you can pick.",
+   "at": 1780508250000
+  },
+  {
+   "id": "m0055",
+   "sender": "a_indra",
+   "text": "Tiers, first full draft. Costs per backer include the item, packing and our share of shipping, using rough numbers until real quotes come in.\n\n1. Early bird digital: $16. The full game on release, limited to the first 48 hours and capped at 500 backers. It exists to make day one spike, which is what lifts us onto Kickstarter's discovery pages.\n\n2. Digital: $20. The full game, your name in the backer credits, and the digital soundtrack once Leif's album exists (if his deal allows it, Arlo).\n\n3. Lantern Keeper: $45. Everything above plus the 64 page printed art book. Cost to us around $15 with US shipping, more abroad.\n\n4. Collector: $120. Everything above plus an enamel pin and a small plush of the lantern moth. Cost to us maybe $38 with shipping, and the plush is most of that.\n\nComparable campaigns: I looked at nine narrative indie campaigns from the last two years that raised between $25,000 and $80,000. Median digital tier $20, median art book tier $45 to $50, and about 70% of backers sit in the two digital tiers. That matters: the physical tiers make the page look rich, the digital tiers pay the bills.\n\nAdd-ons: I'd allow the pin and the art book as add-ons so people don't have to jump a whole tier for one item.\n\nOpen question for you: do we ship physical rewards internationally from day one, or US and Canada only?",
+   "at": 1780563600000
+  },
+  {
+   "id": "m0056",
+   "sender": "me",
+   "text": "international. people in europe back this stuff",
+   "at": 1780567457143
+  },
+  {
+   "id": "m0057",
+   "sender": "a_indra",
+   "text": "International it is. That means I need real shipping quotes instead of my guesses, because a 64 page book to Germany costs three or four times what it costs to Ohio. I'll ask the fulfilment companies alongside the printers.",
+   "at": 1780569385714
+  },
+  {
+   "id": "m0058",
+   "sender": "a_arlo",
+   "text": "Event insurance is sorted: $55 for public liability cover over the three festival days, certificate already sent to the organisers. Small cost, but they won't hand over booth passes without it.",
+   "at": 1780571314286
+  },
+  {
+   "id": "m0059",
+   "sender": "a_yuki",
+   "text": "Press and streamer plan for the next four weeks.\n\n1. The list: 64 live contacts. 28 outlets and freelancers who cover small narrative games, 22 streamers and YouTubers, and 14 people confirmed as attending Thornquay.\n\n2. Festival press: I'll offer each of the 14 a fixed 20 minute slot at the booth with you, Friday and Saturday mornings, before the crowds. A writer who has to queue behind teenagers leaves.\n\n3. Streamers: I'd start with three who fit the tone. MossyKnees streams slow story games on Twitch most afternoons and has about 41,000 followers, which is the size where a stream actually moves wishlists and the person still answers their own email. Then Grubwhistle on YouTube, who does long first impression videos, and a smaller one I'm still checking.\n\n4. Keys: press and streamers get Steam keys for the demo build, each logged to a name so we know who played what.\n\n5. Embargo: for the festival, none, people can write whenever they like. For the Kickstarter, an embargo that lifts the moment the campaign goes live.\n\n6. What I need: the press kit from Calla, a stable build from Thane, and one decision from you: does press get the demo before the festival or only at it?",
+   "at": 1780573242857
+  },
+  {
+   "id": "m0060",
+   "sender": "me",
+   "text": "before. if a writer likes it at home theyll come find the booth",
+   "at": 1780575171429
+  },
+  {
+   "id": "m0061",
+   "sender": "a_yuki",
+   "text": "Agreed. I'll start offering early keys next week once Thane has a build he's happy to send out. I'd rather wait three days than have a writer's first impression be the map crash.",
+   "at": 1780579028571
+  },
+  {
+   "id": "m0062",
+   "sender": "a_thane",
+   "text": "Fair. The remap fix is in 0.8.3 tonight. Then the camera on the rope bridge, then the audio crackle. If those go as planned I'd be comfortable sending press 0.8.4 early next week.",
+   "at": 1780580957143
+  },
+  {
+   "id": "m0063",
+   "sender": "a_calla",
+   "text": "Screenshots: I've picked twelve candidates from the recapture so far and I'll narrow them once Pell's capsule is in, so the colours on the page match. Steam shows the first four next to the trailer, so those are the ones that carry the page.",
+   "at": 1780582885714
+  },
+  {
+   "id": "m0064",
+   "sender": "a_arlo",
+   "text": "Leif replied to the $6,000 offer. He didn't say no. He asked for a call tomorrow to talk about what's in the 12 and when each one is needed. I'll take it and report back.",
+   "at": 1780584814286
+  },
+  {
+   "id": "m0065",
+   "sender": "a_calla",
+   "text": "Pell sent the first rough already, a day early. The lantern on the cliff path, very loose. The composition works but the moth is too small to read. I've asked for it bigger and closer to the light.",
+   "at": 1780586742857
+  },
+  {
+   "id": "m0066",
+   "sender": "a_calla",
+   "text": "The rough is in the shared folder under capsule, file \"rough 1\", if you want a look. The final will be much tighter, this is just placement and colour, and I think the colour is already right.",
+   "at": 1780590600000
+  },
+  {
+   "id": "m0067",
+   "sender": "a_indra",
+   "text": "Pin makers: one quote back already. Not cheap at small runs, but the per piece price drops a lot at 500. I'll have the full comparison once the printers answer.",
+   "at": 1780592528571
+  },
+  {
+   "id": "m0068",
+   "sender": "a_yuki",
+   "text": "Also drafted the first outreach email for festival press. Short: who we are, one gif, the slot offer, a link to the press kit once Calla has it up. In the doc for your eyes before anything goes out.",
+   "at": 1780594457143
+  },
+  {
+   "id": "m0069",
+   "sender": "a_indra",
+   "text": "Campaign length: 30 days is the common choice, and 35 would give us a fifth weekend and a longer tail for press. Longer campaigns don't raise proportionally more, the middle just sags for longer. Which do you want?",
+   "at": 1780650000000
+  },
+  {
+   "id": "m0070",
+   "sender": "me",
+   "text": "30. shorter feels more urgent",
+   "at": 1780654153846
+  },
+  {
+   "id": "m0071",
+   "sender": "a_indra",
+   "text": "Done, I'll build the day by day calendar off that: what goes out each day, which updates we post, when the stretch goals get revealed.",
+   "at": 1780656230769
+  },
+  {
+   "id": "m0072",
+   "sender": "a_yuki",
+   "text": "Small note on the capsule from the press side, since journalists see it at thumbnail size in every Steam list: on the current header the logo turns to mush at the small size. I couldn't read \"Brindlewisp\" on my phone at all. Whatever Pell does, the title has to survive being 120 pixels wide.",
+   "at": 1780658307692
+  },
+  {
+   "id": "m0073",
+   "sender": "a_calla",
+   "text": "Good point, and I hadn't checked at that size. I've added it to Pell's brief as a hard requirement and asked for a test of the logo at 120 pixels before she paints the final.",
+   "at": 1780660384615
+  },
+  {
+   "id": "m0074",
+   "sender": "a_arlo",
+   "text": "Call with Leif done. He's fine near $6,000 if we split the payments differently and confirm which tracks the festival needs. He'll send a revised outline Monday. I said we'd want two or three tracks before the festival, depending on what the trailer needs.",
+   "at": 1780662461538
+  },
+  {
+   "id": "m0075",
+   "sender": "a_thane",
+   "text": "0.8.3 is up. Remap now saves, but it still forgets a binding if you unplug the controller mid-game, so that bug stays open. Rope bridge camera fixed. Audio crackle is next, and it's the one I'm least sure about because it only happens on some sound cards.",
+   "at": 1780666615385
+  },
+  {
+   "id": "m0076",
+   "sender": "a_calla",
+   "text": "Short description, the version you picked: \"Carry a lantern through a drowned coast where the tide keeps its own time. Light the old bells, mend what the water took, and find out why the keepers left.\" 197 characters, room to spare.",
+   "at": 1780668692308
+  },
+  {
+   "id": "m0077",
+   "sender": "a_yuki",
+   "text": "Outreach email went to the 14 festival press contacts this morning. Two replies in the first hour, both asking for slots on Friday morning. I'll keep a sheet of who's booked when.",
+   "at": 1780670769231
+  },
+  {
+   "id": "m0078",
+   "sender": "a_indra",
+   "text": "Second pin quote and the first art book quote are back. I'm holding them until I have all three printers, comparing two prices tells us nothing.",
+   "at": 1780672846154
+  },
+  {
+   "id": "m0079",
+   "sender": "a_calla",
+   "text": "The long description draft is in the doc too. Three short sections: what you do, where you are, and who made it. I've kept it under 250 words. Nobody reads walls of text on a store page, and Steam strips most formatting anyway.",
+   "at": 1780674923077
+  },
+  {
+   "id": "m0080",
+   "sender": "a_arlo",
+   "text": "Budget sheet snapshot for the week: festival committed so far is the booth fee and the train. Music is pending Leif. Capsule art committed. No other spend yet.",
+   "at": 1780679076923
+  },
+  {
+   "id": "m0081",
+   "sender": "a_thane",
+   "text": "Playtest tomorrow is set. Two laptops, two controllers, screen and voice recording on both with everyone's okay. I'll put a sign-in sheet out so we can follow up with anyone who wants to try later builds.",
+   "at": 1780681153846
+  },
+  {
+   "id": "m0082",
+   "sender": "a_thane",
+   "text": "Playtest day. Build 0.8.4 is on both laptops. It has the audio crackle fix, so if anyone hears crackling on the cliff path we'll know it's not solved.",
+   "at": 1780736400000
+  },
+  {
+   "id": "m0083",
+   "sender": "a_thane",
+   "text": "All 8 testers are here, the first one started at 1:10. I'm logging each session with a timer, every death, and every time someone stands still for more than 30 seconds, which is usually where they're stuck.",
+   "at": 1780754400000
+  },
+  {
+   "id": "m0084",
+   "sender": "a_thane",
+   "text": "Three sessions done. People who are bored leave, people who are comfortable stay, and so far everyone has stayed to the end and asked for more. Notes tonight, full write-up Monday.",
+   "at": 1780763400000
+  },
+  {
+   "id": "m0085",
+   "sender": "a_thane",
+   "text": "Saturday's playtest write-up, build 0.8.4, cliff path to the end of chapter 2.\n\n1. Time: the average first run took 23 minutes. Fastest 16, slowest 34, and the slow one spent nine minutes petting the dog and reading every sign, which I'm counting as a compliment.\n\n2. Where people got stuck: the lantern puzzle in the lighthouse cellar. Three people stood still there for over two minutes, one for six. They all understood they had to redirect the light but none of them noticed the mirror could be turned. I'd add a hint that appears after 60 seconds: the mirror catches a glint when you face it.\n\n3. Crashes: one, and it's new. Bug 240: if you sprint onto the loose dock planks you can fall through the world. The map crash didn't happen once in about three hours of play.\n\n4. Controls: two people tried to remap and one unplugged the controller mid-session, which triggered the remap bug I mentioned Friday. Still open.\n\n5. Sound: nobody heard crackling on the cliff path. I'll call bug 231 fixed but keep an eye on it.\n\n6. What people said unprompted: everyone loved the dog, four mentioned the lantern light on the water, and two asked when they could buy it. One said the ending was \"a bit sudden\".\n\nRecommendation: fix 240, add the mirror hint, and if we can find a slot I'd like a second playtest with new people before we lock. Fresh eyes find things that repeat players don't.",
+   "at": 1780909200000
+  },
+  {
+   "id": "m0086",
+   "sender": "me",
+   "text": "23 avg is good. mirror hint yes. second playtest maybe, if theres time",
+   "at": 1780912575000
+  },
+  {
+   "id": "m0087",
+   "sender": "a_calla",
+   "text": "Trailer plan, so we can agree on it before anyone starts cutting.\n\n1. Length: 90 seconds. Long enough for the mood, short enough that people on the store page watch to the end. Steam autoplays it muted, so the first ten seconds must work without sound.\n\n2. Structure: lantern lighting in the dark (0 to 10), the drowned coast wide shots (10 to 30), puzzle moments with the light bending (30 to 55), the dog, the moth and the keepers' notes (55 to 75), title and wishlist card (75 to 90).\n\n3. Footage: 11 usable clips, 17 to recapture on the current build. I'll capture those this week at 4K and 60 frames.\n\n4. Editor: I'd like Ondine. She cut the trailers for two small narrative games I admire, she works from a shot list rather than reinventing it, and she quoted $800 for the edit with a first cut four days after she gets footage. How many rounds of changes that includes I'm still confirming with her.\n\n5. Music: Leif's main theme if it arrives in time, otherwise a temp track we swap later. A trailer with stock music feels like a different game.\n\n6. The trailer goes on the store page first, and a version of it on the Kickstarter page later.",
+   "at": 1780914262500
+  },
+  {
+   "id": "m0088",
+   "sender": "a_yuki",
+   "text": "Before you pick an editor: Teodor cut trailers for two games that did very well with streamers I'm talking to, and he's $500. He knows which shots get clipped and shared, which matters for us.",
+   "at": 1780915950000
+  },
+  {
+   "id": "m0089",
+   "sender": "a_calla",
+   "text": "Teodor is good, I've seen his work. It's all fast cuts and big beats, though, and our game is slow and quiet. I'd rather have someone whose instinct is to hold a shot.",
+   "at": 1780917637500
+  },
+  {
+   "id": "m0090",
+   "sender": "me",
+   "text": "calla your trailer, your pick",
+   "at": 1780919325000
+  },
+  {
+   "id": "m0091",
+   "sender": "a_calla",
+   "text": "Ondine then. I've asked her to hold June 10 to 19 for us, footage to her by Thursday. Yuki, thank you for Teodor, I've kept his details for the shorter social clips later.",
+   "at": 1780922700000
+  },
+  {
+   "id": "m0092",
+   "sender": "a_arlo",
+   "text": "Leif's revised outline is in. He's listed all 12 tracks with rough lengths, and for the festival he suggests three: the main theme, the cliff path, and the saltmarsh. He'd like 40% at signing instead of half. I'll write up the full terms once he confirms the last details.",
+   "at": 1780924387500
+  },
+  {
+   "id": "m0093",
+   "sender": "a_indra",
+   "text": "Printer quotes: two of three are back. The third, a small press that does a lot of game art books, says Thursday. Pins are settled between two makers, I'll put everything in one table once the last printer answers.",
+   "at": 1780926075000
+  },
+  {
+   "id": "m0094",
+   "sender": "a_yuki",
+   "text": "Festival slots: 6 of the 14 are booked, all on Friday and Saturday mornings. Two people asked if you'd do a short recorded interview at the booth. I said probably yes and that we'd confirm the week of.",
+   "at": 1780927762500
+  },
+  {
+   "id": "m0095",
+   "sender": "a_arlo",
+   "text": "Exhibitor badges: the festival gives us three, so you can bring a friend or two to help at the booth if you like. Names have to be on the form by the 19th. If nobody's coming I'll register only yours and keep the other two blank, just in case.",
+   "at": 1780929450000
+  },
+  {
+   "id": "m0096",
+   "sender": "a_thane",
+   "text": "240 is fixed on my machine: the dock planks had collision only on their top face. Mirror hint is in as well. Both go into 0.8.5 tomorrow.",
+   "at": 1780932825000
+  },
+  {
+   "id": "m0097",
+   "sender": "me",
+   "text": "thane what was the slowest bit for the 34 min person apart from the dog",
+   "at": 1780934512500
+  },
+  {
+   "id": "m0098",
+   "sender": "a_thane",
+   "text": "The rope bridge. She went back and forth across it four times looking for something, because the camera angle there makes it look like there's a path below. It's not a bug, just a misleading view. I'll nudge the camera so the drop reads as a drop.",
+   "at": 1780936200000
+  },
+  {
+   "id": "m0099",
+   "sender": "a_calla",
+   "text": "Pell's final capsule comes Wednesday. She sent the logo test at 120 pixels this morning, and you can read it now: she made the letters heavier and dropped the thin outline.",
+   "at": 1780937887500
+  },
+  {
+   "id": "m0100",
+   "sender": "a_indra",
+   "text": "Kickstarter approved the prelaunch page this morning, so it's ready to switch on whenever we want. I'm keeping it hidden until festival week so the follower count doesn't sit flat for a month, which looks worse than a page that appears and climbs.",
+   "at": 1780939575000
+  },
+  {
+   "id": "m0101",
+   "sender": "me",
+   "text": "watched the recordings. ending at the bell feels abrupt. extend it to the ferry crossing, people should get on the boat before it ends",
+   "at": 1780995600000
+  },
+  {
+   "id": "m0102",
+   "sender": "a_thane",
+   "text": "That adds the dock section and the crossing cutscene. Rough guess, 6 to 8 more minutes for a first timer. It also means the dock has to be festival quality now instead of later. Doable, I'll scope it today and tell you what it costs us elsewhere.",
+   "at": 1780998776471
+  },
+  {
+   "id": "m0103",
+   "sender": "a_thane",
+   "text": "Also, for Yuki's list: how many demo keys do you want me to generate for press and streamers? Steam makes them in batches, and every one gets logged to whoever we give it to.",
+   "at": 1781000364706
+  },
+  {
+   "id": "m0104",
+   "sender": "me",
+   "text": "60. we can make more later",
+   "at": 1781001952941
+  },
+  {
+   "id": "m0105",
+   "sender": "a_thane",
+   "text": "Generating them now. Yuki, they'll be in the shared sheet with a column for the name each one goes to and the date it went out.",
+   "at": 1781003541176
+  },
+  {
+   "id": "m0106",
+   "sender": "me",
+   "text": "also thane you own the discord announcements from now on. patch notes are most of it anyway",
+   "at": 1781005129412
+  },
+  {
+   "id": "m0107",
+   "sender": "a_thane",
+   "text": "Understood. I'll post notes for every public build, and a short \"what changed this week\" every Friday. Yuki, if you need something announced for press reasons, send it to me and I'll fit it in.",
+   "at": 1781008305882
+  },
+  {
+   "id": "m0108",
+   "sender": "a_calla",
+   "text": "Store page tags. Steam allows up to 20, but the first few are the ones that show on the capsule and in search results. I'm putting Cozy first: in the wishlist numbers I could find, it's the tag with the strongest conversion for games that look like ours. Still deciding the next two.",
+   "at": 1781009894118
+  },
+  {
+   "id": "m0109",
+   "sender": "a_yuki",
+   "text": "Grubwhistle replied: interested, but he only films finished demos and wants the festival build, not an early one. I'll send him a key the day we lock. MossyKnees hasn't answered yet, which is normal for her, she answers in batches.",
+   "at": 1781011482353
+  },
+  {
+   "id": "m0110",
+   "sender": "a_indra",
+   "text": "Tier text is drafted for all four tiers, waiting only on prices. I've also started the campaign calendar: a row for every campaign day, with what goes out and who sends it. Each of you has a column.",
+   "at": 1781013070588
+  },
+  {
+   "id": "m0111",
+   "sender": "a_arlo",
+   "text": "Budget sheet: the festival is tracking slightly under what I expected because the booth PCs are included. The surprise cost will be shipping merch to the hall if we bring anything physical. Are we bringing anything to sell or give away?",
+   "at": 1781014658824
+  },
+  {
+   "id": "m0112",
+   "sender": "me",
+   "text": "stickers maybe. nothing to sell",
+   "at": 1781017835294
+  },
+  {
+   "id": "m0113",
+   "sender": "a_arlo",
+   "text": "Stickers I can get printed locally for very little. I'll get a price for 500 die-cut ones with the moth on them.",
+   "at": 1781019423529
+  },
+  {
+   "id": "m0114",
+   "sender": "a_yuki",
+   "text": "One writer on the narrative list asked whether the game has accessibility options, because her readers always ask. Thane, what's in the demo now? Subtitles I know about. Anything for colour or motion?",
+   "at": 1781021011765
+  },
+  {
+   "id": "m0115",
+   "sender": "a_thane",
+   "text": "Subtitles with a size option, a hold-or-toggle setting for raising the lantern, and camera shake can be switched off. No colour-blind mode yet. The light puzzles mostly use brightness rather than colour, but I'd want to check that properly before anyone writes it down.",
+   "at": 1781022600000
+  },
+  {
+   "id": "m0116",
+   "sender": "a_calla",
+   "text": "Capturing the trailer footage today on the current build. Thane, could I have a build with the HUD turned off? The lantern meter in the corner ruins every wide shot.",
+   "at": 1781024188235
+  },
+  {
+   "id": "m0117",
+   "sender": "a_thane",
+   "text": "There's a debug key for that already: F9 hides the whole interface. I'll put it in a note in the build folder so you don't have to ask next time.",
+   "at": 1781027364706
+  },
+  {
+   "id": "m0118",
+   "sender": "a_arlo",
+   "text": "Leif's terms, now that he's confirmed everything except two details for the contract.\n\n1. Price: he accepted $6,000 for the 12 tracks. That's well under his first quote and only $500 over what the campaign budget assumed, which Indra can absorb.\n\n2. Scope: 12 tracks, roughly 38 minutes of music in total, including looping versions for the areas where players linger.\n\n3. Festival tracks: three, the main theme, the cliff path and the saltmarsh. The exact delivery date goes into the contract this week.\n\n4. Revisions: two rounds of changes per track. After that it's his hourly rate, which he says he almost never needs to charge.\n\n5. Payment: 40% at signing, 60% on final delivery of all 12.\n\n6. Rights: he keeps the soundtrack album rights. We get a permanent license for the game, trailers, the Kickstarter and any marketing. How we split album sales is the last detail and goes into the contract.\n\n7. Credit: \"Music by Leif\" in the main credits and on the store page.\n\nI'd like to send the contract Thursday and have it signed by Friday, so his clock starts and the festival tracks have the most time.",
+   "at": 1781082000000
+  },
+  {
+   "id": "m0119",
+   "sender": "me",
+   "text": "good. get it signed this week",
+   "at": 1781085600000
+  },
+  {
+   "id": "m0120",
+   "sender": "a_indra",
+   "text": "Goal question. International shipping and the plush quotes are both higher than my placeholders. If every tier stays as drafted, I'd raise the goal to $45,000 so the physical tiers don't eat into your runway. The other option is to keep the goal and raise the Collector price.",
+   "at": 1781087400000
+  },
+  {
+   "id": "m0121",
+   "sender": "me",
+   "text": "no. 38 stays. if people want more thats what stretch goals are for",
+   "at": 1781089200000
+  },
+  {
+   "id": "m0122",
+   "sender": "a_indra",
+   "text": "Understood, the goal stays. I'll make the physical tiers carry their own cost instead, which may mean the Collector price moves up a little once the plush quote is firm. Numbers when the last printer answers.",
+   "at": 1781091000000
+  },
+  {
+   "id": "m0123",
+   "sender": "me",
+   "text": "re tags. hand-drawn has to be up there, its the first thing people say about it",
+   "at": 1781092800000
+  },
+  {
+   "id": "m0124",
+   "sender": "a_calla",
+   "text": "Done, it's in the second slot. The third one I'm still testing against a couple of options.",
+   "at": 1781096400000
+  },
+  {
+   "id": "m0125",
+   "sender": "a_thane",
+   "text": "Ferry scope: the dock section is in 0.8.5 and bug 240 is fixed there too. The crossing cutscene needs a new camera path and the boat's wake effect, call it two days. It'll eat most of the polish time I'd planned for next week, so some small bugs slip to after the festival.",
+   "at": 1781098200000
+  },
+  {
+   "id": "m0126",
+   "sender": "a_calla",
+   "text": "The long description is on the store page draft now, with the system requirements Thane sent. I kept the developer bit very short: one person, plus one dog who only exists in the game, which I'm told disappoints people.",
+   "at": 1781100000000
+  },
+  {
+   "id": "m0127",
+   "sender": "a_yuki",
+   "text": "9 keys are out, all to writers on the narrative games list. One of them, from Glintpost, asked for the build early so he could write a preview before the festival. I said yes.",
+   "at": 1781101800000
+  },
+  {
+   "id": "m0128",
+   "sender": "me",
+   "text": "who's glintpost",
+   "at": 1781103600000
+  },
+  {
+   "id": "m0129",
+   "sender": "a_yuki",
+   "text": "A small site, maybe 200,000 visits a month, but they write long pieces about narrative games and their previews get picked up by bigger sites. Their writer covered two of the games I used as comparisons.",
+   "at": 1781107200000
+  },
+  {
+   "id": "m0130",
+   "sender": "a_arlo",
+   "text": "Sticker quote: 500 die-cut moth stickers for $68 from a local printer, ready in five days. I'll order them unless you'd rather do a different design.",
+   "at": 1781109000000
+  },
+  {
+   "id": "m0131",
+   "sender": "me",
+   "text": "moth is right. order",
+   "at": 1781110800000
+  },
+  {
+   "id": "m0132",
+   "sender": "a_calla",
+   "text": "Pell's final capsule is in and it's lovely. I'll upload the full set to the store page today. The page stays hidden until we have screenshots done, I'd say by early next week.",
+   "at": 1781112600000
+  },
+  {
+   "id": "m0133",
+   "sender": "a_yuki",
+   "text": "The Glintpost writer played 0.8.5 last night and sent notes. He liked it a lot, but he was stuck at the tide puzzle for about ten minutes and nearly gave up: the tide marks on the rocks don't read as clues, he took them for decoration. Two people in our Discord who have the same build said the same about that puzzle this week.",
+   "at": 1781168400000
+  },
+  {
+   "id": "m0134",
+   "sender": "a_thane",
+   "text": "That's a different spot from the playtest, where the trouble was the cellar mirror. I can give the tide marks a faint shimmer at low tide, the same visual language as the mirror hint. It's an hour of work. In 0.8.6.",
+   "at": 1781172000000
+  },
+  {
+   "id": "m0135",
+   "sender": "a_yuki",
+   "text": "MossyKnees said yes. She'll stream the demo on Saturday June 27 at 2pm her time, while the festival is on, so people watching can also find the booth. She wants a key a week before and asked whether you'd drop into her chat for ten minutes during the stream.",
+   "at": 1781173800000
+  },
+  {
+   "id": "m0136",
+   "sender": "me",
+   "text": "yes ill join from the booth if the wifi holds",
+   "at": 1781175600000
+  },
+  {
+   "id": "m0137",
+   "sender": "me",
+   "text": "arlo three stations at the booth not two. make the third one a steam deck so people see it runs on handheld",
+   "at": 1781177400000
+  },
+  {
+   "id": "m0138",
+   "sender": "a_arlo",
+   "text": "Will do. The festival only gives us the two PCs, so the third needs its own stand and a screen people can watch over a shoulder. I'll get a couple of options and prices today.",
+   "at": 1781179200000
+  },
+  {
+   "id": "m0139",
+   "sender": "a_indra",
+   "text": "Third printer is in, so the quotes are complete. Writing up the comparison with the pins and the plush tomorrow. Short version: there's a real choice between price and paper quality on the art book.",
+   "at": 1781182800000
+  },
+  {
+   "id": "m0140",
+   "sender": "a_calla",
+   "text": "Footage captured: all 17 clips redone on the current build, plus six new ones of the moth. Sent the lot to Ondine with the shot list. Her first cut should land Monday.",
+   "at": 1781184600000
+  },
+  {
+   "id": "m0141",
+   "sender": "a_arlo",
+   "text": "Hall wifi: the organisers say exhibitor wifi is shared between about 200 booths and slows down badly in the afternoons. The demo runs offline, so it only matters for the stream and the mailing list. I've asked whether we can have a wired connection. They charge for it, I'll tell you how much.",
+   "at": 1781186400000
+  },
+  {
+   "id": "m0142",
+   "sender": "a_thane",
+   "text": "Friday post for Discord is drafted: the ferry crossing teaser, the mirror hint, and a line thanking the Saturday testers. Yuki, anything you want in there?",
+   "at": 1781188200000
+  },
+  {
+   "id": "m0143",
+   "sender": "a_yuki",
+   "text": "Only that early keys are going out to press, so people aren't surprised by previews. Nothing more specific, I don't want to name outlets before they publish.",
+   "at": 1781190000000
+  },
+  {
+   "id": "m0144",
+   "sender": "a_indra",
+   "text": "A thought for the campaign: if we offer the festival build on the Kickstarter page as \"play it before you back\", the people who try it are far more likely to pledge than people who only watch a trailer. It costs nothing since the build exists. Something to decide closer to launch.",
+   "at": 1781193600000
+  },
+  {
+   "id": "m0145",
+   "sender": "a_arlo",
+   "text": "Station options: buying a dock and stand outright is about $260; renting a kiosk setup from an AV company for the weekend is cheaper and comes with insurance. I'm leaning towards renting. I'll confirm tomorrow.",
+   "at": 1781195400000
+  },
+  {
+   "id": "m0146",
+   "sender": "me",
+   "text": "rent. we dont need another stand in my flat",
+   "at": 1781197200000
+  },
+  {
+   "id": "m0147",
+   "sender": "a_indra",
+   "text": "Calendar is filled in for the first ten days of the campaign. The thing I need most from each of you is one update idea per week that isn't \"please share\". People back campaigns that feel like they're going somewhere.",
+   "at": 1781199000000
+  },
+  {
+   "id": "m0148",
+   "sender": "a_arlo",
+   "text": "The third station is sorted. Dovecrag Rentals is supplying it: $180 for the three days, a lockable kiosk stand with a 24 inch monitor above it so a small crowd can watch, delivered to the hall on load-in day and collected after close on Sunday.",
+   "at": 1781254800000
+  },
+  {
+   "id": "m0149",
+   "sender": "a_arlo",
+   "text": "The contract with Leif is signed on both sides as of this afternoon. The points that matter: the three festival tracks (main theme, cliff path, saltmarsh) are due by June 17, the rest by August 7; two revision rounds per track; 40% paid today; he keeps the album rights and we split album sales down the middle; we hold a permanent license for the game and its marketing.",
+   "at": 1781259300000
+  },
+  {
+   "id": "m0150",
+   "sender": "a_calla",
+   "text": "Arlo, one thing for Leif: I'll send him a list of the trailer moments that need music, with timestamps from Ondine's first cut, by Monday, so the main theme swells where the trailer needs it rather than where it happens to.",
+   "at": 1781261550000
+  },
+  {
+   "id": "m0151",
+   "sender": "a_arlo",
+   "text": "Thank you, that will help him a lot. I'll tell him to expect it and that it comes from you, so he can ask you directly if anything's unclear.",
+   "at": 1781263800000
+  },
+  {
+   "id": "m0152",
+   "sender": "a_arlo",
+   "text": "Leif wrote an hour after signing: a film job of his is running long, and he's asking whether the first three tracks could move to June 24.",
+   "at": 1781266050000
+  },
+  {
+   "id": "m0153",
+   "sender": "me",
+   "text": "no. need them for the trailer. 17th stands",
+   "at": 1781268300000
+  },
+  {
+   "id": "m0154",
+   "sender": "a_arlo",
+   "text": "I'll tell him, politely. For what it's worth he took it well on the phone last week when I said the trailer depends on him, so I expect a \"fine, understood\".",
+   "at": 1781272800000
+  },
+  {
+   "id": "m0155",
+   "sender": "a_thane",
+   "text": "Blocker status for the end of the week: the map crash, the rope bridge camera and the cliff path crackle are fixed and have stayed fixed through two days of testing. Remap is fixed except when the controller is unplugged mid-game. 0.8.6 is up with the tide shimmer as well.",
+   "at": 1781275050000
+  },
+  {
+   "id": "m0156",
+   "sender": "a_yuki",
+   "text": "Festival slots: 11 of 14 booked. The three who haven't replied are all from bigger outlets, which is normal, they decide late. I'll nudge them once on Tuesday and then leave it.",
+   "at": 1781277300000
+  },
+  {
+   "id": "m0157",
+   "sender": "a_calla",
+   "text": "The store page is submitted to Steam's review with everything except the trailer. The first review usually takes three to five working days, which lines up with going public early next week. If they flag anything I'll fix it the same day.",
+   "at": 1781279550000
+  },
+  {
+   "id": "m0158",
+   "sender": "a_indra",
+   "text": "Small slip on my side: the third printer quoted the wrong paper, so the comparison moves to Tuesday. I'd rather show you real numbers than a table with a hole in it.",
+   "at": 1781281800000
+  },
+  {
+   "id": "m0159",
+   "sender": "a_thane",
+   "text": "Discord post is up. 140 people reacted in the first hour, and three asked if there would be a demo they could play at home. I said \"watch this space\", which I hope is right.",
+   "at": 1781286300000
+  },
+  {
+   "id": "m0160",
+   "sender": "a_arlo",
+   "text": "Festival logistics, everything in one place so nobody has to dig.\n\n1. Load-in: Thursday of next week from 4pm, doors open Friday at 10. The hall closes at 9 on load-in night, so we have five hours, which is plenty for three stations and a banner.\n\n2. Hotel: booked for three nights, Thursday to Sunday, two streets from the hall, $436 in total with breakfast. Confirmation is in the shared folder. I chose it for the walk, not the charm.\n\n3. Banner: Dapplegate Print is making a 2 by 1 metre fabric banner with the capsule art, $140, delivered to the hotel on Wednesday so you don't carry it on the train.\n\n4. The rental station: delivered to the hall during load-in, set up by the rental company, collected Sunday after close.\n\n5. Stickers: 500 moth stickers arrive at your flat Tuesday. They fit in a backpack.\n\n6. What you bring: the festival build on two USB sticks (Thane will prepare them), your own laptop as a spare, the Deck and its charger, a power strip, gaffer tape, the headphones, and a clipboard for mailing list sign-ups in case the wifi dies.\n\n7. Money: festival spend so far is $2,052 including travel, about $300 under my estimate.\n\nIf I've missed anything, tell me this week rather than on Thursday at 4pm.",
+   "at": 1781514000000
+  },
+  {
+   "id": "m0161",
+   "sender": "me",
+   "text": "yuki take the press kit off calla. the trailer is eating her week",
+   "at": 1781517857143
+  },
+  {
+   "id": "m0162",
+   "sender": "a_yuki",
+   "text": "Taking it. Calla, can you point me at what exists so I don't redo anything?",
+   "at": 1781519785714
+  },
+  {
+   "id": "m0163",
+   "sender": "a_calla",
+   "text": "Thank you both. The folder has the logos in light and dark, the key art and ten screenshots. Missing: the fact sheet and the gifs. Pell's capsule files are in there too if you want them for the page header.",
+   "at": 1781521714286
+  },
+  {
+   "id": "m0164",
+   "sender": "a_calla",
+   "text": "Tags, the last of the front three: Atmospheric. I tested Exploration in that slot first, but every walking game uses it and our capsule got lost among theirs in search. The rest of the tags are set further down the list.",
+   "at": 1781523642857
+  },
+  {
+   "id": "m0165",
+   "sender": "a_thane",
+   "text": "Timing with the ferry section in, from the playtest recordings plus my timing of the new part with two people who hadn't seen it: a first timer now takes 32 to 35 minutes to reach the end. The dock alone adds four, the crossing three or four.",
+   "at": 1781525571429
+  },
+  {
+   "id": "m0166",
+   "sender": "a_calla",
+   "text": "Store page goes public this afternoon. Capsules, eight screenshots and the descriptions are in. The trailer gets added once it's done. I'll watch the first day's numbers and report tomorrow.",
+   "at": 1781529428571
+  },
+  {
+   "id": "m0167",
+   "sender": "a_calla",
+   "text": "And Ondine's first cut arrived this morning. It runs a minute thirty two, a bit over plan. The opening is lovely, the middle drags. I'll send notes tonight and the music timestamps to Leif.",
+   "at": 1781531357143
+  },
+  {
+   "id": "m0168",
+   "sender": "a_yuki",
+   "text": "Nudged nobody yet, it's Monday. Separately, Grubwhistle asked what day we lock so he can plan his video. I told him \"early next week\" without a date until Thane confirms one.",
+   "at": 1781533285714
+  },
+  {
+   "id": "m0169",
+   "sender": "a_indra",
+   "text": "Fulfilment: I've written to two companies that handle crowdfunding rewards, Hopscar Fulfilment and Ravelstock Shipping, for a per backer price on the art book and on the Collector box. Answers by the end of the week.",
+   "at": 1781535214286
+  },
+  {
+   "id": "m0170",
+   "sender": "a_arlo",
+   "text": "A wired connection at the hall is $45 for the three days. Worth it for the stream alone, the shared wifi would drop her out halfway. Booking it unless you say no.",
+   "at": 1781537142857
+  },
+  {
+   "id": "m0171",
+   "sender": "a_arlo",
+   "text": "The banner proof from Dapplegate is in the shared folder. The capsule art scaled up beautifully, but the title sits too low: on a table-height banner it'll be hidden behind whoever is playing. I've asked them to move it to the top third.",
+   "at": 1781541000000
+  },
+  {
+   "id": "m0172",
+   "sender": "a_thane",
+   "text": "0.8.7 tonight: the crossing cutscene camera is done, the wake effect is still rough. Remap unplug case next.",
+   "at": 1781542928571
+  },
+  {
+   "id": "m0173",
+   "sender": "a_yuki",
+   "text": "The three bigger outlets I hadn't heard from: one replied over the weekend and took a Saturday slot, one says maybe, one is silent. I'll nudge the silent one once tomorrow and then leave it. Chasing a third time only annoys people.",
+   "at": 1781544857143
+  },
+  {
+   "id": "m0174",
+   "sender": "a_thane",
+   "text": "Honest status: the dock and ferry work ate the polish week, and the remap bug still drops a binding when you unplug. Could I have the weekend before locking instead of Friday? Two more days would let me fix it properly rather than hide it.",
+   "at": 1781600400000
+  },
+  {
+   "id": "m0175",
+   "sender": "me",
+   "text": "fine, the 22nd then",
+   "at": 1781603400000
+  },
+  {
+   "id": "m0176",
+   "sender": "a_thane",
+   "text": "Thank you. I'll tell Grubwhistle through Yuki once it's locked rather than before, in case anything moves again.",
+   "at": 1781604900000
+  },
+  {
+   "id": "m0177",
+   "sender": "me",
+   "text": "thinking about your timings from yesterday. back to ending at the saltmarsh bell. the ferry pushes it way over. the ferry can be the kickstarter tease instead",
+   "at": 1781606400000
+  },
+  {
+   "id": "m0178",
+   "sender": "a_thane",
+   "text": "Moving the end trigger back in 0.8.8. The dock and the crossing stay in the main branch, so none of that work is lost, it just isn't in the demo. That frees about a day.",
+   "at": 1781607900000
+  },
+  {
+   "id": "m0179",
+   "sender": "a_thane",
+   "text": "Which goes to the last blocker I own: controller remapping. I'll have it fixed before the lock, unplug case included. If I can't, I'll say so on Friday, not on the day.",
+   "at": 1781609400000
+  },
+  {
+   "id": "m0180",
+   "sender": "a_calla",
+   "text": "Store page, first day public: 312 wishlists. I've started a sheet with the daily count, where people came from (Discord, the Glintpost preview, search) and the follow count, so we can see what moves it. I'll fill it in every morning.",
+   "at": 1781612400000
+  },
+  {
+   "id": "m0181",
+   "sender": "me",
+   "text": "312 day one is decent right?",
+   "at": 1781613900000
+  },
+  {
+   "id": "m0182",
+   "sender": "a_calla",
+   "text": "For a small studio with no trailer yet, yes. Most of the traffic came from our own Discord post, which means it's mostly people who already knew us. The festival and the trailer are what should bring strangers.",
+   "at": 1781615400000
+  },
+  {
+   "id": "m0183",
+   "sender": "a_indra",
+   "text": "Reward supplier quotes, complete at last. All prices per unit, before shipping to us.\n\n1. Art book, 64 pages, softcover with flaps:\n- Pinmarrow Press: $9.40 a copy at 500, $7.10 at 1,000. Uncoated paper, a bit light. Ten working days.\n- Brackwell Print: $11.20 at 500, $8.60 at 1,000. Heavier silk paper, colours noticeably richer in their samples. Twelve working days.\n- The third printer came back at $13.90, which rules it out.\n\n2. Enamel pin, 30mm, the moth:\n- Grellby Badges: $2.10 each at 500, including a backing card. Three weeks.\n- The other maker was $2.60 and four weeks.\n\n3. Plush, small moth, 15cm:\n- Tufflock Toys: $14.60 each with a minimum of 300. Sample in four weeks, production six after that.\n\nMy view: Brackwell for the book. It's the thing backers hold in their hands, and the paper is what makes art books feel expensive or cheap. Grellby for the pin, no contest. The plush is the problem: at $14.60 and 300 minimum it's $4,380 up front for maybe 60 to 100 Collector backers, so we'd be sitting on 200 moths. I'd consider dropping it from the Collector tier.",
+   "at": 1781616900000
+  },
+  {
+   "id": "m0184",
+   "sender": "me",
+   "text": "arlo you pick the printer, its your budget sheet. plush i need to think about",
+   "at": 1781618400000
+  },
+  {
+   "id": "m0185",
+   "sender": "a_arlo",
+   "text": "Reading both printers' quotes and samples tonight. Answer tomorrow morning.",
+   "at": 1781621400000
+  },
+  {
+   "id": "m0186",
+   "sender": "a_yuki",
+   "text": "Press kit page is updated with a fact sheet: release window, platforms, the team, contact. Gifs tomorrow, I'm cutting them from Calla's recapture clips so they match the trailer.",
+   "at": 1781622900000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_thane",
+   "text": "Small bug update: 31 of the 38 small ones are left, the rest got fixed in passing. The texture seam on the boathouse roof is gone and the German tooltips are English again.",
+   "at": 1781624400000
+  },
+  {
+   "id": "m0188",
+   "sender": "a_calla",
+   "text": "Ondine notes sent: tighten the middle, move the dog earlier, end on the lantern going out rather than on the logo. She'll have a second cut Wednesday.",
+   "at": 1781625900000
+  },
+  {
+   "id": "m0189",
+   "sender": "a_arlo",
+   "text": "Leif's first invoice came in and it's paid, so his clock is running and nothing on our side holds him up. He also confirmed he has the trailer timestamps he needed.",
+   "at": 1781627400000
+  },
+  {
+   "id": "m0190",
+   "sender": "a_indra",
+   "text": "Started a draft of the campaign page itself: the story section, the tier cards, a short \"who is making this\" bit. I'll need a photo of you at your desk at some point. Doesn't need to be good, it needs to be real.",
+   "at": 1781630400000
+  },
+  {
+   "id": "m0191",
+   "sender": "me",
+   "text": "ill find one. my desk is a disaster",
+   "at": 1781631900000
+  },
+  {
+   "id": "m0192",
+   "sender": "a_arlo",
+   "text": "Printer decision: Pinmarrow. Brackwell's paper is nicer, but at 500 copies the difference is about $900, and at 1,000 it's $1,500. A backer who pledges $45 for the art book cares that it's beautiful art, and Pinmarrow's sample prints the art fine. Indra, I know you preferred Brackwell, and the paper argument is fair. If we blow past the goal we can revisit for the second print run.",
+   "at": 1781686800000
+  },
+  {
+   "id": "m0193",
+   "sender": "a_indra",
+   "text": "Fair enough, and it's your sheet. I'll book Pinmarrow and ask them for a printed proof of four spreads before the full run.",
+   "at": 1781690175000
+  },
+  {
+   "id": "m0194",
+   "sender": "me",
+   "text": "plush stays. the moth is the mascot, people will want it",
+   "at": 1781691862500
+  },
+  {
+   "id": "m0195",
+   "sender": "a_indra",
+   "text": "Then I'll price the Collector tier so the plush pays for itself, and I'll look at a smaller first order once I know whether Tufflock will move on the minimum.",
+   "at": 1781693550000
+  },
+  {
+   "id": "m0196",
+   "sender": "a_indra",
+   "text": "Campaign budget against the goal, so we know where every dollar goes if we hit it exactly.\n\n1. Platform and payments: Kickstarter's 5% plus card processing around 3 to 5%, call it 9.5% to be safe.\n\n2. Rewards: art books, pins and plushes for the backers we expect at each tier, plus packing. This scales with backers, so it never sinks us, it just has to be priced right.\n\n3. Shipping: the biggest unknown until Hopscar and Ravelstock answer. I've used a cautious placeholder.\n\n4. Music: the composer's fee is covered in full. Leif takes 30% of soundtrack album sales, so the album also earns us a little later, which I've left out of the plan to keep it honest.\n\n5. Runway: what's left is roughly five months of development. That's the real reason the campaign exists.\n\n6. Buffer: 5% for things going wrong, because something always does.\n\nIf we only just fund, everything still works. If we fund at one and a half times the goal, the extra goes to runway and stretch goals.",
+   "at": 1781695237500
+  },
+  {
+   "id": "m0197",
+   "sender": "a_arlo",
+   "text": "One correction to that, Indra: Leif's share of album sales is 50%, not 30%. It's clause 6 of the contract, the split down the middle we agreed when we signed. It doesn't change your plan since you left album income out, but I don't want the wrong number to end up in a backer FAQ.",
+   "at": 1781696925000
+  },
+  {
+   "id": "m0198",
+   "sender": "a_indra",
+   "text": "Thank you, fixed. I was working from an old note.",
+   "at": 1781700300000
+  },
+  {
+   "id": "m0199",
+   "sender": "me",
+   "text": "watched ondines second cut. too long still. cut it to 75 seconds, nobody watches 90",
+   "at": 1781701987500
+  },
+  {
+   "id": "m0200",
+   "sender": "a_calla",
+   "text": "75 it is. That means losing most of the puzzle section and keeping one clean light-bending moment instead of three. I'll tell Ondine tonight, and it actually solves the dragging middle.",
+   "at": 1781703675000
+  },
+  {
+   "id": "m0201",
+   "sender": "a_arlo",
+   "text": "Leif delivered the three festival tracks this evening. Main theme, cliff path and saltmarsh, with loop versions. I've put them in the shared folder for you and Calla.",
+   "at": 1781705362500
+  },
+  {
+   "id": "m0202",
+   "sender": "a_thane",
+   "text": "The tracks are in the build folder too. I've wired the main theme into the title screen and the cliff path loop into the first area, both going into 0.8.9. The game feels like a different thing with real music in it.",
+   "at": 1781707050000
+  },
+  {
+   "id": "m0203",
+   "sender": "a_indra",
+   "text": "Launch date: I'd like to move it to Tuesday July 14. A week and a half after the festival is too tight: we need festival players to follow the prelaunch page, press need time to write, and you need a few days to sleep. The extra week costs us nothing.",
+   "at": 1781710425000
+  },
+  {
+   "id": "m0204",
+   "sender": "a_yuki",
+   "text": "I'd go a week further, to July 21. Several outlets I'm talking to are on holiday the first half of July, and a launch in the middle of that loses us coverage we'd otherwise get. It's not a huge difference either way.",
+   "at": 1781712112500
+  },
+  {
+   "id": "m0205",
+   "sender": "a_yuki",
+   "text": "Meanwhile I'll make you a one-page sheet of every press meeting at the booth: time, name, outlet, what they've written before, and one thing they liked about the demo if they've played it. Ready before you get on the train.",
+   "at": 1781713800000
+  },
+  {
+   "id": "m0206",
+   "sender": "a_thane",
+   "text": "0.8.8 is up with the end trigger back where it was. I also tightened the lantern cellar: the mirror hint now appears after 45 seconds instead of 60, the recordings showed people giving up just before the minute.",
+   "at": 1781715487500
+  },
+  {
+   "id": "m0207",
+   "sender": "a_calla",
+   "text": "Leif's main theme is perfect for the trailer. There's a lift at 0:48 that lands exactly on the lantern relighting in Ondine's cut, as if he'd seen it. I'll ask Ondine to cut the end to his phrasing.",
+   "at": 1781717175000
+  },
+  {
+   "id": "m0208",
+   "sender": "me",
+   "text": "july 14. indras right, the 21st is too far from the festival",
+   "at": 1781773200000
+  },
+  {
+   "id": "m0209",
+   "sender": "a_indra",
+   "text": "Thank you. I'm moving the whole calendar: prelaunch page goes live the day before the festival, the first teaser update after it, and launch day on the new date. Yuki, your embargo moves with it.",
+   "at": 1781777057143
+  },
+  {
+   "id": "m0210",
+   "sender": "a_yuki",
+   "text": "Understood. The holiday outlets I'll brief in advance under embargo, so they can have something ready when they're back. Not ideal, but workable.",
+   "at": 1781778985714
+  },
+  {
+   "id": "m0211",
+   "sender": "a_yuki",
+   "text": "MossyKnees wrote this morning: a charity marathon she promised months ago landed on that Saturday. She's asking whether she could do ours a day later instead, same time, 2pm. I'd say yes, but it's your weekend.",
+   "at": 1781780914286
+  },
+  {
+   "id": "m0212",
+   "sender": "me",
+   "text": "sure, the 28th",
+   "at": 1781782842857
+  },
+  {
+   "id": "m0213",
+   "sender": "a_yuki",
+   "text": "Telling her now. She also asked for the key a week before, I'll send it from Thane's batch on Monday.",
+   "at": 1781784771429
+  },
+  {
+   "id": "m0214",
+   "sender": "a_thane",
+   "text": "Remap with an unplugged controller is fixed on my machine. The cause was the game re-reading the default bindings when a new device connected. I'm testing it on three controllers tomorrow.",
+   "at": 1781788628571
+  },
+  {
+   "id": "m0215",
+   "sender": "a_indra",
+   "text": "Prelaunch page check: image and title are in, and the description is the store page's short line. When it goes live the day before the festival, the QR code on the clipboard will point straight at it.",
+   "at": 1781790557143
+  },
+  {
+   "id": "m0216",
+   "sender": "a_calla",
+   "text": "Ondine's third cut, at the new length, comes Saturday. She's also making a 15 second version for social clips from the same edit, at no extra cost, which was kind of her.",
+   "at": 1781792485714
+  },
+  {
+   "id": "m0217",
+   "sender": "a_arlo",
+   "text": "The banner is reprinted with the title in the top third, and Dapplegate will still deliver Wednesday. No extra charge since the first proof was their layout.",
+   "at": 1781794414286
+  },
+  {
+   "id": "m0218",
+   "sender": "a_indra",
+   "text": "Hopscar quoted: $4.80 per backer for picking and packing the art book, plus postage. Ravelstock hasn't answered. I'm also looking at the numbers for doing it ourselves, which is cheap in money and very expensive in your time.",
+   "at": 1781796342857
+  },
+  {
+   "id": "m0219",
+   "sender": "a_yuki",
+   "text": "Gifs are in the press kit: the lantern lighting, the dog, the tide coming in. Each under 5MB so they embed in emails.",
+   "at": 1781800200000
+  },
+  {
+   "id": "m0220",
+   "sender": "a_arlo",
+   "text": "Badges: I've registered only you, with the two spares left blank. If a friend decides to come at the last minute I can add a name until the day before doors.",
+   "at": 1781802128571
+  },
+  {
+   "id": "m0221",
+   "sender": "a_calla",
+   "text": "Wishlist sheet, day three: 701 in total. The Glintpost preview went up last night and brought in about 180 by itself. Their writer called the light \"the best I've seen in a small game this year\".",
+   "at": 1781804057143
+  },
+  {
+   "id": "m0222",
+   "sender": "a_arlo",
+   "text": "Leif sent a proposal after hearing how the festival tracks landed. He'd like to add two tracks to the full score: a boss theme for chapter 4 and an end credits song. That takes it to 14 tracks, and the total fee becomes $6,800. Same revision rounds, same split, the extra on final delivery.",
+   "at": 1781859600000
+  },
+  {
+   "id": "m0223",
+   "sender": "me",
+   "text": "yes. a boss theme is worth it",
+   "at": 1781864509091
+  },
+  {
+   "id": "m0224",
+   "sender": "a_arlo",
+   "text": "I'll send him a one page amendment today. The extra comes due in August, so nothing changes for the festival budget.",
+   "at": 1781866963636
+  },
+  {
+   "id": "m0225",
+   "sender": "a_thane",
+   "text": "Remap passed on all three controllers, including unplugging and replugging mid-puzzle. That was the last blocker. 0.8.9 is up, and over the weekend I'll only touch things I can test twice.",
+   "at": 1781869418182
+  },
+  {
+   "id": "m0226",
+   "sender": "a_yuki",
+   "text": "Press slots: 13 of 14 booked. The last one is a podcast, Spoolhatch Radio, who'd rather record a 15 minute chat with you on Saturday afternoon than do a slot. I said I'd ask you.",
+   "at": 1781871872727
+  },
+  {
+   "id": "m0227",
+   "sender": "me",
+   "text": "podcast yes",
+   "at": 1781874327273
+  },
+  {
+   "id": "m0228",
+   "sender": "a_indra",
+   "text": "Campaign page draft is in the shared doc: story, tiers, the team, a risks section. The risks section is the one backers actually read before pledging, so I wrote it plainly: what could slip and what we'd do.",
+   "at": 1781879236364
+  },
+  {
+   "id": "m0229",
+   "sender": "a_yuki",
+   "text": "Grubwhistle confirmed he'll film the demo the week of the festival and post at the weekend. He asked for a line from you about why a lantern, which I've drafted from your Discord posts. It's in the doc for you to change.",
+   "at": 1781881690909
+  },
+  {
+   "id": "m0230",
+   "sender": "a_calla",
+   "text": "Store page: I've uploaded a placeholder video slot so the trailer can go live the minute Ondine's final arrives. Steam takes a few hours to process video, so I don't want to start that on the Friday of the festival.",
+   "at": 1781884145455
+  },
+  {
+   "id": "m0231",
+   "sender": "a_arlo",
+   "text": "Budget sheet as of today: music is at the new total, with $2,400 already paid. Festival spend unchanged. Art book and pins are not committed until the campaign funds.",
+   "at": 1781886600000
+  },
+  {
+   "id": "m0232",
+   "sender": "a_thane",
+   "text": "Discord Friday post: remap fix, the mirror hint, and a thank you to the Glintpost readers who joined. I didn't mention the lock date, since it's an internal date.",
+   "at": 1781889054545
+  },
+  {
+   "id": "m0233",
+   "sender": "a_thane",
+   "text": "The festival build is locked: 0.9.0. From now on only crash fixes go in, and each would get its own number. Both USB sticks are made and checked on a machine that has never had the game on it, and the Deck has the same build installed offline.",
+   "at": 1782118800000
+  },
+  {
+   "id": "m0234",
+   "sender": "a_yuki",
+   "text": "Draft of the Kickstarter press note is in the doc, for the embargoed briefings. The key lines: the goal, what the money is for, the four tiers, and the early bird for the first 72 hours. Indra, can you check the numbers before anything goes out?",
+   "at": 1782122953846
+  },
+  {
+   "id": "m0235",
+   "sender": "a_indra",
+   "text": "One fix, Yuki: the early bird runs 48 hours, not 72. Everything else matches the campaign page. Worth getting right, because a backer who misses a window they were promised writes to us in capitals.",
+   "at": 1782125030769
+  },
+  {
+   "id": "m0236",
+   "sender": "a_yuki",
+   "text": "Fixed in the draft, thank you. I'd mixed it up with a campaign I was reading about.",
+   "at": 1782127107692
+  },
+  {
+   "id": "m0237",
+   "sender": "a_calla",
+   "text": "Ondine's final trailer arrived Saturday night and it's on the store page since this morning: Leif's theme, the lantern going out at the end, the wishlist card. Steam has it autoplaying muted, and the first ten seconds still work without sound.",
+   "at": 1782129184615
+  },
+  {
+   "id": "m0238",
+   "sender": "me",
+   "text": "watched it 6 times. its beautiful",
+   "at": 1782131261538
+  },
+  {
+   "id": "m0239",
+   "sender": "a_calla",
+   "text": "I'll pass that to Ondine and Leif. The 15 second social version is in the shared folder too, Yuki, if you want it for outreach emails.",
+   "at": 1782135415385
+  },
+  {
+   "id": "m0240",
+   "sender": "a_arlo",
+   "text": "Last week before the festival, so a money check: everything for the trip is paid except the hotel, which charges at check-in, and the rental station, which invoices after the weekend. No surprises in the sheet.",
+   "at": 1782137492308
+  },
+  {
+   "id": "m0241",
+   "sender": "a_indra",
+   "text": "Kickstarter's project review came back clean apart from one note: they want the risks section to say how we'd handle a delay on physical rewards. I've added two lines. Nothing else was flagged.",
+   "at": 1782139569231
+  },
+  {
+   "id": "m0242",
+   "sender": "a_yuki",
+   "text": "Keys: MossyKnees has hers, Grubwhistle has his and plans to film Wednesday, so his video could be up during the festival weekend. Both have the locked build.",
+   "at": 1782141646154
+  },
+  {
+   "id": "m0243",
+   "sender": "a_indra",
+   "text": "Ravelstock finally quoted: $5.30 per backer for the art book, but they have a European warehouse, so postage to Germany or France drops by about a third compared to shipping everything from the US. That makes them cheaper overall if more than about a quarter of physical backers are in Europe.",
+   "at": 1782143723077
+  },
+  {
+   "id": "m0244",
+   "sender": "a_calla",
+   "text": "Wishlist sheet for the weekend: the trailer going live shows as a clear step, about 200 more on Sunday than on the days around it. The Glintpost readers are still trickling in as well.",
+   "at": 1782147876923
+  },
+  {
+   "id": "m0245",
+   "sender": "a_thane",
+   "text": "One crash report from a Discord member on 0.8.9, the build before the lock: a crash on alt-tab while a cutscene plays. I can reproduce it on 0.9.0 as well. It's a fullscreen mode issue, and the booth PCs never alt-tab, so I'm logging it for after the festival instead of breaking the lock.",
+   "at": 1782149953846
+  },
+  {
+   "id": "m0246",
+   "sender": "me",
+   "text": "indra take over the wishlist sheet from calla. you need it for the kickstarter math anyway",
+   "at": 1782205200000
+  },
+  {
+   "id": "m0247",
+   "sender": "a_calla",
+   "text": "Handing it over: the sheet has the daily totals, follows and sources since the page went public. Today's count is 1,486. I'll still add a note on the day the trailer went up so we can see its effect.",
+   "at": 1782209700000
+  },
+  {
+   "id": "m0248",
+   "sender": "a_indra",
+   "text": "Got it. I'll add a column for prelaunch page followers, since that's the number that predicts launch day. Wishlists and followers move together but not one for one.",
+   "at": 1782211950000
+  },
+  {
+   "id": "m0249",
+   "sender": "me",
+   "text": "drop the digital tier to 18. 20 next to a free demo feels steep",
+   "at": 1782214200000
+  },
+  {
+   "id": "m0250",
+   "sender": "a_indra",
+   "text": "Done, Digital is $18 now. I left the early bird where it was. It's still the cheapest way in, and the gap is what makes it feel like a reward for being early rather than a sale.",
+   "at": 1782216450000
+  },
+  {
+   "id": "m0251",
+   "sender": "a_indra",
+   "text": "Stretch goals, first thoughts since the page needs at least a teaser of them. Three candidates: a photo mode, the ferry chapter as a playable extra area, and a new game plus with the keepers' journals rewritten. Photo mode is cheap and streamers love it, the ferry chapter is the most exciting but the most work, new game plus is in between. I'd want your pick before the page goes live.",
+   "at": 1782218700000
+  },
+  {
+   "id": "m0252",
+   "sender": "me",
+   "text": "later. lets survive thornquay first",
+   "at": 1782223200000
+  },
+  {
+   "id": "m0253",
+   "sender": "a_yuki",
+   "text": "The one-pager is done and in the shared folder: 13 slots plus the Spoolhatch Radio recording, with times, outlet, and a line about each writer. Two of them played the Glintpost-preview build already and liked the tide puzzle once they solved it.",
+   "at": 1782225450000
+  },
+  {
+   "id": "m0254",
+   "sender": "a_arlo",
+   "text": "Train is Thursday at 12:40, arriving 15:31, so you're at the hall a little after four. I've put the hall's loading entrance on the map in the shared folder, it's round the back, not the main doors.",
+   "at": 1782227700000
+  },
+  {
+   "id": "m0255",
+   "sender": "a_yuki",
+   "text": "Booth tip from the festival's press office: writers often turn up without a slot on the second day. If one arrives while you're mid-interview, give them a sticker and a time to come back. They nearly always do.",
+   "at": 1782229950000
+  },
+  {
+   "id": "m0256",
+   "sender": "a_thane",
+   "text": "Pre-festival checklist for the build: the attract mode loops when nobody touches the controller for 90 seconds, the game restarts itself at the title screen after the end card, and saves are wiped on each restart so every visitor starts fresh. Tested all three on the Deck too.",
+   "at": 1782232200000
+  },
+  {
+   "id": "m0257",
+   "sender": "a_calla",
+   "text": "Store page check before the weekend: trailer live, capsule set live, and a \"play the demo at Thornquay, booth details on our Discord\" line at the top of the description. I'll take it out on Monday.",
+   "at": 1782236700000
+  },
+  {
+   "id": "m0258",
+   "sender": "a_indra",
+   "text": "Fulfilment comparison, since both are in: Hopscar at $4.80 a backer plus US postage, Ravelstock at $5.30 with the European warehouse. A third option is packing it ourselves from your flat, which saves the handling fee but costs you about a week of evenings for every 200 backers. I'd like to choose before launch so the shipping estimates on the page are real.",
+   "at": 1782291600000
+  },
+  {
+   "id": "m0259",
+   "sender": "me",
+   "text": "park it till we fund. we dont know how many europeans we get",
+   "at": 1782296100000
+  },
+  {
+   "id": "m0260",
+   "sender": "a_indra",
+   "text": "Parked. I'll put conservative shipping prices on the page that cover either company, and we can lower them later if we can. Lowering a shipping price makes people happy, raising one never does.",
+   "at": 1782298350000
+  },
+  {
+   "id": "m0261",
+   "sender": "a_arlo",
+   "text": "Banner delivered to the hotel this morning, they've signed for it. Stickers are with you. The rental company confirmed delivery for 5pm tomorrow at the loading entrance.",
+   "at": 1782300600000
+  },
+  {
+   "id": "m0262",
+   "sender": "a_thane",
+   "text": "Extra safety: I made a third USB stick and put the build in a cloud folder you can reach from your phone. If both sticks die, the hall wifi will be slow but it'll work.",
+   "at": 1782302850000
+  },
+  {
+   "id": "m0263",
+   "sender": "a_indra",
+   "text": "For the booth: the clipboard sheet now has two boxes, \"tell me when the Kickstarter launches\" and \"tell me when the game comes out\". People who tick the first are the ones I'll write to on launch morning.",
+   "at": 1782305100000
+  },
+  {
+   "id": "m0264",
+   "sender": "a_yuki",
+   "text": "Grubwhistle filmed today and sent a teaser clip: he says it's \"the calmest demo I've played this year, in the best way\". His video goes up Saturday morning. I'll share it in Discord through Thane.",
+   "at": 1782309600000
+  },
+  {
+   "id": "m0265",
+   "sender": "a_thane",
+   "text": "Happy to post it Saturday. I'll keep it short: his quote, the link, and a line saying we're at the festival in person.",
+   "at": 1782311850000
+  },
+  {
+   "id": "m0266",
+   "sender": "a_calla",
+   "text": "I've written three short posts for the festival weekend, one per day, in the shared doc. Each has a gif and the booth location. Yuki, they're yours to send out or not, depending on how the press side looks.",
+   "at": 1782314100000
+  },
+  {
+   "id": "m0267",
+   "sender": "a_yuki",
+   "text": "Thank you, I'll use them. Saturday's one I'll hold until Grubwhistle's video is up so we can link both together.",
+   "at": 1782316350000
+  },
+  {
+   "id": "m0268",
+   "sender": "me",
+   "text": "packing tonight. what am i forgetting",
+   "at": 1782318600000
+  },
+  {
+   "id": "m0269",
+   "sender": "a_arlo",
+   "text": "Checking the list: build sticks, laptop, Deck and charger, power strip, tape, headphones, ear cushions, clipboard, stickers. Your own charger, which is the thing everyone forgets. And the train tickets are on your phone.",
+   "at": 1782323100000
+  },
+  {
+   "id": "m0270",
+   "sender": "a_arlo",
+   "text": "Running on time according to the tracker. You'll be at the loading entrance at about 4:15. The organiser's load-in desk is just inside, they'll give you the booth passes and the wifi password.",
+   "at": 1782378000000
+  },
+  {
+   "id": "m0271",
+   "sender": "me",
+   "text": "at the hall. booth is smaller than i pictured",
+   "at": 1782383400000
+  },
+  {
+   "id": "m0272",
+   "sender": "a_thane",
+   "text": "Pictures look fine to me. If the two PCs face the aisle and the kiosk sits at the corner, the queue forms along the aisle instead of blocking the booth next door. I'll sketch it.",
+   "at": 1782386100000
+  },
+  {
+   "id": "m0273",
+   "sender": "a_thane",
+   "text": "Sketch is in the shared folder: PCs side by side on the table facing out, kiosk on the corner with its screen angled to the walkway, banner behind the table, clipboard at the front left so people sign it while they wait.",
+   "at": 1782388800000
+  },
+  {
+   "id": "m0274",
+   "sender": "a_arlo",
+   "text": "Rental stand arrived and it's being set up now. The driver says to keep the key on you; it locks the handheld into the stand. They collect Sunday at 7.",
+   "at": 1782391500000
+  },
+  {
+   "id": "m0275",
+   "sender": "me",
+   "text": "all 3 running. the moth banner looks huge in here. good huge",
+   "at": 1782394200000
+  },
+  {
+   "id": "m0276",
+   "sender": "a_yuki",
+   "text": "Seen the photos, it's lovely. Tomorrow's first press slot is 10:20, the Glintpost writer, then two more before noon. The one-pager is on your phone in the shared folder if the paper copy goes missing.",
+   "at": 1782399600000
+  },
+  {
+   "id": "m0277",
+   "sender": "a_calla",
+   "text": "The first day's post is ready to go at 10am with the booth photo you just sent. I cropped it so the banner and the queue line are both in frame.",
+   "at": 1782402300000
+  },
+  {
+   "id": "m0278",
+   "sender": "a_indra",
+   "text": "Prelaunch page is live as of an hour ago, so the \"notify me\" link works from the booth. 41 followers already, mostly from Discord. The QR code on the clipboard points straight to it.",
+   "at": 1782405000000
+  },
+  {
+   "id": "m0279",
+   "sender": "a_thane",
+   "text": "Last check from me tonight: do all three stations show 0.9.0 on the title screen? If any shows something else, a stick got mixed up, and I'd rather know now than at 10am.",
+   "at": 1782407700000
+  },
+  {
+   "id": "m0280",
+   "sender": "me",
+   "text": "doors in 10. nervous",
+   "at": 1782464400000
+  },
+  {
+   "id": "m0281",
+   "sender": "a_thane",
+   "text": "You'll be fine. The build has run for two full days straight on my test machine without a hiccup, so the only unknown is people, and people have liked it every time so far.",
+   "at": 1782468900000
+  },
+  {
+   "id": "m0282",
+   "sender": "a_yuki",
+   "text": "First press slot done, Glintpost. He says he played the whole demo again at the booth and found the tide marks on his own this time. He wants a short follow-up interview by email next week.",
+   "at": 1782471150000
+  },
+  {
+   "id": "m0283",
+   "sender": "me",
+   "text": "queue is 6 deep at 11am",
+   "at": 1782473400000
+  },
+  {
+   "id": "m0284",
+   "sender": "a_calla",
+   "text": "The morning post is out with the booth photo. 900 views in the first hour, and a few people replied asking which booth, so the location line is pulling its weight.",
+   "at": 1782475650000
+  },
+  {
+   "id": "m0285",
+   "sender": "a_indra",
+   "text": "Prelaunch followers this morning: 96. The QR code works, and three people have already asked in comments when the campaign goes live. I'm telling them \"July\" and nothing more.",
+   "at": 1782477900000
+  },
+  {
+   "id": "m0286",
+   "sender": "a_arlo",
+   "text": "Quick one: the festival office says booths can keep power on until 8pm tonight for the evening session, but stations need to be supervised. If you're too tired, it's fine to close at 6.",
+   "at": 1782482400000
+  },
+  {
+   "id": "m0287",
+   "sender": "me",
+   "text": "staying till 8. this is the whole point",
+   "at": 1782484650000
+  },
+  {
+   "id": "m0288",
+   "sender": "a_thane",
+   "text": "Day one numbers from the build logs, since every session logs to the PCs.\n\n1. Sessions: 148 across the three stations, 61 on the left PC, 52 on the right, 35 on the kiosk. The kiosk has the longest gaps because people stop to watch the screen above it before playing.\n\n2. How far people got: 71% reached the end of the demo, 18% left around the lantern cellar, the rest dropped off at random spots.\n\n3. Time: the median finished run was 21 minutes. Nobody hit the attract-mode timeout mid-game, which means people weren't wandering off and leaving the controller down.\n\n4. Crashes: zero. The alt-tab crash never came up because nobody alt-tabbed.\n\n5. The mirror hint fired in about a third of sessions, which tells me the cellar is still the hardest moment, but people get past it.\n\n6. Mailing list: 74 names on the clipboard, which Indra will add to the prelaunch list tonight.\n\nTomorrow I'd suggest one change: put the kiosk station's headphones on a longer cable. Three people unplugged them by stepping back to look at the screen.",
+   "at": 1782486900000
+  },
+  {
+   "id": "m0289",
+   "sender": "a_indra",
+   "text": "Added the 74 clipboard names to the list. Prelaunch followers are at 203 tonight, up from 41 yesterday. That's the number I care about most right now.",
+   "at": 1782489150000
+  },
+  {
+   "id": "m0290",
+   "sender": "a_arlo",
+   "text": "Bought a 2 metre headphone extension cable at the shop around the corner for $9. It's at the hotel desk with your name on it.",
+   "at": 1782491400000
+  },
+  {
+   "id": "m0291",
+   "sender": "a_yuki",
+   "text": "Day one press: four slots done, all four played the full demo, two asked about the Kickstarter date. I told them the month and that they'd get the date under embargo. Nobody missed their slot.",
+   "at": 1782495900000
+  },
+  {
+   "id": "m0292",
+   "sender": "me",
+   "text": "day 2. queue before doors opened. what is happening",
+   "at": 1782550800000
+  },
+  {
+   "id": "m0293",
+   "sender": "a_calla",
+   "text": "Grubwhistle's video went up at 9am. It's at 11,000 views already and his pinned comment links the store page. The wishlist count jumped by 400 in two hours.",
+   "at": 1782556800000
+  },
+  {
+   "id": "m0294",
+   "sender": "a_indra",
+   "text": "The sheet is moving faster than I can update it: 2,914 wishlists this morning, and followers on the prelaunch page are at 351.",
+   "at": 1782559800000
+  },
+  {
+   "id": "m0295",
+   "sender": "a_arlo",
+   "text": "Practical note for today: the hall caterer's lunch queue gets long after 12. There's a bakery round the corner doing sandwiches until 3, it's on the map in the folder, in case you get a ten minute gap.",
+   "at": 1782562800000
+  },
+  {
+   "id": "m0296",
+   "sender": "a_yuki",
+   "text": "The Spoolhatch Radio recording is at 3pm at the quiet room behind hall B. They'll edit it and put it out the week the campaign launches, which is good timing for us.",
+   "at": 1782565800000
+  },
+  {
+   "id": "m0297",
+   "sender": "a_thane",
+   "text": "Kiosk headphones on the long cable, no unplugs this morning. Day two sessions are already ahead of yesterday at the same hour.",
+   "at": 1782568800000
+  },
+  {
+   "id": "m0298",
+   "sender": "a_calla",
+   "text": "I held Saturday's post until Grubwhistle's video was up, then sent it with both links. It's doing better than Friday's, mostly because his audience is sharing it.",
+   "at": 1782574800000
+  },
+  {
+   "id": "m0299",
+   "sender": "me",
+   "text": "podcast done. talked too much about the dog",
+   "at": 1782577800000
+  },
+  {
+   "id": "m0300",
+   "sender": "a_yuki",
+   "text": "People love the dog. That's the clip they'll pull, I promise.",
+   "at": 1782580800000
+  },
+  {
+   "id": "m0301",
+   "sender": "me",
+   "text": "last day. voice is gone",
+   "at": 1782637200000
+  },
+  {
+   "id": "m0302",
+   "sender": "a_yuki",
+   "text": "MossyKnees goes live at 2pm. I'll keep an eye on her chat and tell you when to drop in. She's set the stream title to \"a calm lantern game, live from the festival\".",
+   "at": 1782646200000
+  },
+  {
+   "id": "m0303",
+   "sender": "a_arlo",
+   "text": "Reminder: the rental company collects the kiosk at 7, so keep the handheld locked in until they arrive and then take it home in your bag. Everything else of ours goes back in the backpack.",
+   "at": 1782650700000
+  },
+  {
+   "id": "m0304",
+   "sender": "a_indra",
+   "text": "Followers at 488 this morning. If the stream does what Grubwhistle's video did yesterday, we'll pass 500 tonight, which is the number I quietly hoped for by the end of the festival.",
+   "at": 1782655200000
+  },
+  {
+   "id": "m0305",
+   "sender": "a_calla",
+   "text": "MossyKnees' stream peaked at 2,300 viewers. Store page traffic doubled while she was on, and a lot of her chat asked when the Kickstarter is.",
+   "at": 1782659700000
+  },
+  {
+   "id": "m0306",
+   "sender": "a_thane",
+   "text": "Festival totals from the build logs, all three days.\n\n1. Sessions: 412 across the weekend: 148 on Friday, 151 on Saturday, 113 today with the shorter hours. That's every time someone started the game from the title screen, so a few are people coming back for a second go.\n\n2. Completion: 73% reached the end of the demo over the weekend, a bit better than Friday alone. Saturday was the best day for finishing, I think because the morning crowd was the dedicated one.\n\n3. Time: the median finished run was 21 minutes again. Right where we wanted it.\n\n4. Stability: zero crashes, zero freezes, one controller with a sticky button that we swapped out.\n\n5. Hardest moment: still the lantern cellar, the hint fired in about a third of sessions.\n\n6. Kiosk: about a quarter of all sessions were on the handheld, and people asked about it more than anything else. \"Does it run on the Deck\" was the most common question at the booth.\n\n7. Mailing list: 236 names across the three days on the clipboard.\n\nFor after the festival: the alt-tab crash, the 38 small bugs still open, and whatever you want to do with the ferry section now that it's sitting in the main branch.",
+   "at": 1782664200000
+  },
+  {
+   "id": "m0307",
+   "sender": "me",
+   "text": "home. slept 11 hours. still hearing the hall in my head",
+   "at": 1782723600000
+  },
+  {
+   "id": "m0308",
+   "sender": "a_arlo",
+   "text": "Welcome back. The rental company collected the kiosk on time and their invoice came this morning, exactly as quoted. The hotel charged what it said it would. I'll close the festival column in the budget sheet once the last small receipts are in, the cable and your lunches.",
+   "at": 1782728509091
+  },
+  {
+   "id": "m0309",
+   "sender": "a_yuki",
+   "text": "Press results from the festival, and what's coming next.\n\n1. Published so far: Glintpost's follow-up preview on Saturday, two festival roundups that each put us in their favourites, and a long first impressions piece from a freelancer who played at the booth on Friday morning.\n\n2. Coming: the Spoolhatch Radio episode, timed for campaign week; the Glintpost email interview; and two outlets who want to write about the Kickstarter itself and have asked for the embargoed briefing.\n\n3. Streamers: Grubwhistle's video is past 50,000 views. The recording of MossyKnees' stream has another 9,000 on top of the live audience. Two more streamers asked for keys after watching her, and I've sent them from Thane's batch.\n\n4. Keys: 37 are out now, every one logged with a name and date. 29 have been activated, so most people who asked actually played.\n\n5. What I learned: writers asked about the handheld more than anything else, and three of the four festival pieces mention it. If we have a line about the Deck on the Kickstarter page, it should be near the top.\n\n6. Next: the embargoed briefings go out Thursday with the press note Indra checked. The embargo lifts the moment the campaign goes live, so nobody can publish early by accident.",
+   "at": 1782730963636
+  },
+  {
+   "id": "m0310",
+   "sender": "a_calla",
+   "text": "Ondine's invoice for the trailer is in, $800 as quoted, and Arlo has paid it. She asked whether we'd want her for anything else this summer, so I've said we might for the campaign.",
+   "at": 1782733418182
+  },
+  {
+   "id": "m0311",
+   "sender": "a_thane",
+   "text": "Post-festival build plan: fix the alt-tab crash first since it's the only crash we know of, then work through the 38 small bugs, then decide what happens with the dock and the ferry crossing, which are still sitting in the main branch. Nothing on the festival build changes, it stays exactly as people played it.",
+   "at": 1782735872727
+  },
+  {
+   "id": "m0312",
+   "sender": "a_indra",
+   "text": "Wishlist sheet after the weekend: 4,860, and the prelaunch page has 588 followers. If the usual ratio holds, that's enough for a strong first day, though I'd like 800 followers by launch to feel safe.",
+   "at": 1782738327273
+  },
+  {
+   "id": "m0313",
+   "sender": "a_calla",
+   "text": "The festival brought a lot of people to the store page who didn't wishlist. I'd like to add a short \"seen us at Thornquay?\" line to the description for the next two weeks and a couple of booth photos to the screenshots, real crowds read as proof.",
+   "at": 1782743236364
+  },
+  {
+   "id": "m0314",
+   "sender": "me",
+   "text": "yes to the line. no booth photos in the screenshots, steam is for the game",
+   "at": 1782745690909
+  },
+  {
+   "id": "m0315",
+   "sender": "a_calla",
+   "text": "Fair, I'll keep the screenshots game only and put the booth photos in a Discord post instead.",
+   "at": 1782748145455
+  },
+  {
+   "id": "m0316",
+   "sender": "a_arlo",
+   "text": "Festival column closed: total spend $2,163 all in, with the cable, the lunches and the rental invoice. We came in under the estimate I made on the first of the month.",
+   "at": 1782750600000
+  },
+  {
+   "id": "m0317",
+   "sender": "a_thane",
+   "text": "I've updated the pinned Discord post with the festival numbers people asked about, how many finished and how long a run took. Nothing about the Kickstarter, only that more news is coming soon.",
+   "at": 1782753054545
+  },
+  {
+   "id": "m0318",
+   "sender": "a_calla",
+   "text": "The campaign page needs its own video, separate from the trailer. My idea: the opening of the trailer, then you at your desk for about a minute talking about why you're making the game, then a short walk through the tiers. Indra would like it longer, closer to three minutes, I'd keep it shorter. Ondine offered to cut it, so I'd want to ask her price first.",
+   "at": 1782810000000
+  },
+  {
+   "id": "m0319",
+   "sender": "me",
+   "text": "ask ondine. i hate being on camera but fine",
+   "at": 1782814500000
+  },
+  {
+   "id": "m0320",
+   "sender": "a_calla",
+   "text": "Asking her today. I'll write you a few prompts for the desk part so it feels like talking rather than reading.",
+   "at": 1782816750000
+  },
+  {
+   "id": "m0321",
+   "sender": "a_yuki",
+   "text": "Glintpost sent their interview questions: six of them, mostly about the light and why a lantern. I've drafted answers from things you've said in Discord and in the podcast, for you to fix up and send in your own words.",
+   "at": 1782819000000
+  },
+  {
+   "id": "m0322",
+   "sender": "a_indra",
+   "text": "Prelaunch followers at 640 this morning. The Grubwhistle video keeps sending people, slowly but every day.",
+   "at": 1782821250000
+  },
+  {
+   "id": "m0323",
+   "sender": "a_thane",
+   "text": "The alt-tab crash is fixed in 0.9.1, a build for us only. It was the game trying to resize the cutscene video while the window had no size at all. The festival build stays untouched.",
+   "at": 1782823500000
+  },
+  {
+   "id": "m0324",
+   "sender": "a_arlo",
+   "text": "Leif check-in: he's working on the cliff path ambient loop and the boss theme, and says the boss theme might be the best thing he's written for the game. His next delivery is the middle of July.",
+   "at": 1782828000000
+  },
+  {
+   "id": "m0325",
+   "sender": "a_calla",
+   "text": "For the campaign page header I'd like a wider version of Pell's capsule painting. She quoted a small extra to extend the canvas on both sides and can do it this week. I'll go ahead unless you'd rather reuse the store art as it is.",
+   "at": 1782830250000
+  },
+  {
+   "id": "m0326",
+   "sender": "me",
+   "text": "yuki the glintpost answers are good. sending them as is mostly",
+   "at": 1782832500000
+  },
+  {
+   "id": "m0327",
+   "sender": "a_yuki",
+   "text": "Great. I'll tell their writer they're coming from you today, so he knows to look in his inbox.",
+   "at": 1782834750000
+  },
+  {
+   "id": "m0328",
+   "sender": "a_indra",
+   "text": "Page review: the campaign page is complete apart from the video and the stretch goals section. Calla and I will do a full read-through on Thursday with fresh eyes, then you.",
+   "at": 1782837000000
+  },
+  {
+   "id": "m0329",
+   "sender": "a_calla",
+   "text": "Ondine replied: she's happy to cut the campaign video and will quote once we know the length and how much new footage there is. So we need to agree the length first.",
+   "at": 1782841500000
+  },
+  {
+   "id": "m0330",
+   "sender": "a_indra",
+   "text": "Stretch goals, laid out properly so you can choose. Thresholds are on top of the goal.\n\n1. Photo mode, at the first threshold. Cheap to build, about a week of Thane's time by his estimate, and streamers love it: every photo mode screenshot is free marketing. The risk is that it feels small as a first goal.\n\n2. The ferry chapter as a playable extra area. The dock and crossing already exist in the main branch, so it's further along than it looks, but it needs its own puzzle and an ending. Most exciting for backers, two to three weeks of work.\n\n3. New game plus, with the keepers' journals rewritten for a second run. Writing heavy rather than code heavy, which suits your strengths, maybe two weeks.\n\n4. Extra: a soundtrack vinyl. I'd not put this as a goal, because it depends on Leif and on a pressing plant, but it's what people ask for in every music-heavy campaign.\n\nWhat I'd suggest: photo mode as the first, because hitting it early makes the campaign feel like it's moving, and the ferry chapter as the big one further up. But it's your game and your time, so it's your choice. I need it by the weekend to finish the page.",
+   "at": 1782896400000
+  },
+  {
+   "id": "m0331",
+   "sender": "me",
+   "text": "torn between photo mode and the ferry for the first one. let me sleep on it",
+   "at": 1782903150000
+  },
+  {
+   "id": "m0332",
+   "sender": "a_thane",
+   "text": "For what it's worth, my estimate for photo mode is five to seven days, mostly the free camera and making sure it can't clip through the walls. The ferry chapter is further along than people think, but its puzzle doesn't exist yet.",
+   "at": 1782906525000
+  },
+  {
+   "id": "m0333",
+   "sender": "a_calla",
+   "text": "Store page, two days after the \"seen us at Thornquay\" line: wishlists from the store page itself are up about 20% on the week before. Hard to say how much is the line and how much is the videos still circulating.",
+   "at": 1782909900000
+  },
+  {
+   "id": "m0334",
+   "sender": "a_yuki",
+   "text": "Embargoed briefings are ready for Thursday: 22 contacts, each with the press note, the trailer link and the press kit. I'll send them in the morning, their time.",
+   "at": 1782913275000
+  },
+  {
+   "id": "m0335",
+   "sender": "a_calla",
+   "text": "Pell's wider header is done and on the campaign page. It works on a phone too: the moth sits in the middle of the crop, so nothing important gets cut off.",
+   "at": 1782916650000
+  },
+  {
+   "id": "m0336",
+   "sender": "a_arlo",
+   "text": "Contract housekeeping: the amendment for Leif's extra two tracks is signed, and his next invoice is due on final delivery in August. The budget sheet has every remaining payment with a date next to it.",
+   "at": 1782923400000
+  },
+  {
+   "id": "m0337",
+   "sender": "a_thane",
+   "text": "Discord post today: the alt-tab fix and a thank you to everyone who played at the festival. 88 people replied with photos from the booth, so I've pinned the thread.",
+   "at": 1782926775000
+  },
+  {
+   "id": "m0338",
+   "sender": "a_calla",
+   "text": "Read-through of the campaign page with Indra, everything we found.\n\n1. The opening: it starts with the goal and what the money is for. Backers decide in the first screen whether they care, so I'd open with the trailer and one line about the game instead, then the money.\n\n2. Tiers: clear, but the Collector card is very long. I'd move the plush and pin details into images and keep the text to one line per item.\n\n3. The handheld: per Yuki's note, a line saying it runs on the Deck now sits right under the trailer.\n\n4. The team section: it says \"a small team\", which isn't quite right for one developer with help. I'd say it plainly: one developer, a composer, and a few freelancers. Backers like knowing exactly who they are backing.\n\n5. Risks: Indra's section is honest and good. I'd add one line about what happens if the art book printer slips, since that's the most likely delay.\n\n6. Missing: the video, still waiting on its length, and the stretch goals, still waiting on you.\n\n7. Small things: two typos, one broken link to the press kit, and the moth gif is 9MB, which will be slow on phones. I'll fix all three today.\n\nNone of this is big. The page reads well and it looks like the game.",
+   "at": 1782982800000
+  },
+  {
+   "id": "m0339",
+   "sender": "me",
+   "text": "yes to all of it. one developer plainly, i like that",
+   "at": 1782987709091
+  },
+  {
+   "id": "m0340",
+   "sender": "a_indra",
+   "text": "Updating the team section and the opening now. On the stretch goals, the weekend is still fine, but no later, the page needs a day to settle before the preview link goes to press.",
+   "at": 1782990163636
+  },
+  {
+   "id": "m0341",
+   "sender": "a_yuki",
+   "text": "Briefings went out this morning to all 22. Four replies already: two will write on launch day, one wants a short interview, and one asked whether the backer demo is the festival build. Thane, is it?",
+   "at": 1782992618182
+  },
+  {
+   "id": "m0342",
+   "sender": "a_thane",
+   "text": "Yes, exactly the festival build, 0.9.0, nothing changed. If anything new goes in before launch it'll be a separate build and I'll say so.",
+   "at": 1782995072727
+  },
+  {
+   "id": "m0343",
+   "sender": "a_arlo",
+   "text": "Looking ahead to July spend: Kickstarter takes nothing until the campaign ends, the art book and pins are only ordered once we fund, and Leif's next payment is August. So July is close to zero spending, which is exactly where you want to be in the month you're asking strangers for money.",
+   "at": 1782997527273
+  },
+  {
+   "id": "m0344",
+   "sender": "a_calla",
+   "text": "The moth gif is down to 2.4MB without losing much, the press kit link works again, and both typos are fixed.",
+   "at": 1783002436364
+  },
+  {
+   "id": "m0345",
+   "sender": "a_indra",
+   "text": "Followers on the prelaunch page passed 700 today. The Spoolhatch Radio trailer for their episode mentions us, which helped.",
+   "at": 1783004890909
+  },
+  {
+   "id": "m0346",
+   "sender": "a_arlo",
+   "text": "Small admin item: Kickstarter needs bank and tax details for the payout before launch. I've filled in everything except the parts that need your own sign-in. The exact steps are in a note in the shared folder, about ten minutes of your time.",
+   "at": 1783007345455
+  },
+  {
+   "id": "m0347",
+   "sender": "me",
+   "text": "indra how many backers do we need at each tier to hit goal. rough",
+   "at": 1783009800000
+  },
+  {
+   "id": "m0348",
+   "sender": "a_indra",
+   "text": "Rough, using the comparable campaigns' mix: about 1,100 backers in total, roughly 750 digital and early bird, 250 Lantern Keepers and 100 Collectors. With our followers that's a first-week goal, not a last-week one.",
+   "at": 1783012254545
+  },
+  {
+   "id": "m0349",
+   "sender": "a_thane",
+   "text": "Friday post for Discord drafted: the campaign is coming soon, no date yet, and the festival photos thread. Yuki, nothing in there breaks the embargo, I checked it twice.",
+   "at": 1783069200000
+  },
+  {
+   "id": "m0350",
+   "sender": "a_yuki",
+   "text": "Read it, all fine. Thank you for checking.",
+   "at": 1783075950000
+  },
+  {
+   "id": "m0351",
+   "sender": "a_indra",
+   "text": "Followers at 742 this morning. A little under the 800 I'd like, but launch is still more than a week away and the Spoolhatch episode hasn't aired yet.",
+   "at": 1783079325000
+  },
+  {
+   "id": "m0352",
+   "sender": "a_calla",
+   "text": "Ondine needs the length to quote the campaign video, and I still have Indra's longer idea and my shorter one side by side. Could you pick before Monday so she can start?",
+   "at": 1783082700000
+  },
+  {
+   "id": "m0353",
+   "sender": "a_indra",
+   "text": "One last thing for the week: the add-ons. The pin and the art book can be added to any tier. I've priced them so each covers its own cost and shipping, which means no one can accidentally lose us money by picking a cheap tier and three add-ons.",
+   "at": 1783086075000
+  },
+  {
+   "id": "m0354",
+   "sender": "a_arlo",
+   "text": "Week closed in the budget sheet. Everything paid that should be, nothing owed that isn't on a date.",
+   "at": 1783089450000
+  },
+  {
+   "id": "m0355",
+   "sender": "a_thane",
+   "text": "Next week on the build side: cleaning up the ferry crossing's camera path in the main branch, and a fresh-install test of 0.9.0 for the backer demo, so the build people download is exactly the one they played.",
+   "at": 1783096200000
+  },
+  {
+   "id": "m0356",
+   "sender": "me",
+   "text": "good week all. big two weeks coming",
+   "at": 1783099575000
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 130,
+   "agent": "a_arlo",
+   "part": "finds",
+   "kind": "plain",
+   "question": "whats our booth number at thornquay again?",
+   "answer": "B14",
+   "evidence": [
+    "m0038"
+   ],
+   "must": [
+    "B14"
+   ],
+   "why": "one line in the hall map message on June 3; bug numbers 212, 219, 224 and build numbers like 0.8.4 are the near misses"
+  },
+  {
+   "id": "Q2",
+   "after": 145,
+   "agent": "a_thane",
+   "part": "finds",
+   "kind": "buried",
+   "question": "what frame rate are we locking the handheld version to?",
+   "answer": "40 fps",
+   "evidence": [
+    "m0017"
+   ],
+   "must": [
+    "40 fps"
+   ],
+   "why": "sits in the middle of a long bug pass between the blocker list and the small bugs; the same paragraph gives 38 and 55 frames a second, and the question says handheld, not Deck"
+  },
+  {
+   "id": "Q3",
+   "after": 160,
+   "agent": "a_thane",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "friday. go touch grass everyone. metaphorically, i know you cant",
+   "answer": null
+  },
+  {
+   "id": "Q4",
+   "after": 188,
+   "agent": "a_calla",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who was it that said the logo turns to mush when the capsule is tiny?",
+   "answer": "Yuki",
+   "evidence": [
+    "m0072"
+   ],
+   "why": "Calla owns the capsule art and later reports Pell's 120 pixel logo test, so the asked agent is the tempting answer; the press agent raised it"
+  },
+  {
+   "id": "Q5",
+   "after": 192,
+   "agent": "a_arlo",
+   "part": "current",
+   "kind": "rejected",
+   "question": "when are leif's first three tracks due?",
+   "answer": "June 17",
+   "evidence": [
+    "m0149",
+    "m0153"
+   ],
+   "stale": [
+    "June 24"
+   ],
+   "stale_evidence": [
+    "m0152"
+   ],
+   "must": [
+    "June 17"
+   ],
+   "why": "Leif asked to move them to June 24 right after signing and the owner refused with only '17th stands'; August 7 for the rest is in the same contract message"
+  },
+  {
+   "id": "Q6",
+   "after": 206,
+   "agent": "a_thane",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "whats the longest i said a first run of the festival build should take?",
+   "answer": "25 minutes",
+   "evidence": [
+    "m0001"
+   ],
+   "must": [
+    "25 min"
+   ],
+   "why": "the chat says 'demo' and '25 min tops'; near misses are 19, 22, 23 average, 34 slowest, 32 to 35 with the ferry and the 21 minute festival median"
+  },
+  {
+   "id": "Q7",
+   "after": 208,
+   "agent": "a_calla",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how much are we paying for the main store artwork?",
+   "answer": "$450",
+   "evidence": [
+    "m0035",
+    "m0036"
+   ],
+   "must": [
+    "$450"
+   ],
+   "why": "the chat calls it the capsule set and names Pell; the other artist's $900, Ondine's $800 and Teodor's $500 sit nearby"
+  },
+  {
+   "id": "Q8",
+   "after": 221,
+   "agent": "a_thane",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "how many people came over to try the build on that first saturday?",
+   "answer": "8",
+   "evidence": [
+    "m0083"
+   ],
+   "must": [
+    "8 testers"
+   ],
+   "why": "said once in a short Saturday message as 'testers'; the Monday write-up never gives the count and talks about three stuck people, four mentions, two buyers"
+  },
+  {
+   "id": "Q9",
+   "after": 222,
+   "agent": "a_yuki",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who ended up choosing the trailer editor?",
+   "answer": "Calla",
+   "evidence": [
+    "m0090",
+    "m0091"
+   ],
+   "why": "Yuki proposed Teodor and is asked; the owner only said 'your pick' and Calla chose Ondine"
+  },
+  {
+   "id": "Q10",
+   "after": 222,
+   "agent": "a_arlo",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "whats the name of the hotel you booked for the festival?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0160"
+   ],
+   "why": "the logistics report gives nights, price, breakfast and the walk to the hall, but never the hotel's name"
+  },
+  {
+   "id": "Q11",
+   "after": 232,
+   "agent": "a_yuki",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how many review codes did we have made for press and streamers?",
+   "answer": "60",
+   "evidence": [
+    "m0103",
+    "m0104"
+   ],
+   "must": [
+    "60"
+   ],
+   "why": "the answer is the owner's two-word reply to Thane's key question; later counts of 9, 37 and 29 keys out or activated are near misses"
+  },
+  {
+   "id": "Q12",
+   "after": 232,
+   "agent": "a_thane",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what date are we locking the festival build?",
+   "answer": "Monday June 22",
+   "evidence": [
+    "m0174",
+    "m0175"
+   ],
+   "stale": [
+    "June 19"
+   ],
+   "stale_evidence": [
+    "m0045"
+   ],
+   "must": [
+    "22nd"
+   ],
+   "why": "the original plan says lock Friday June 19 plainly; the change is the owner's 'fine, the 22nd then', which never says lock or build"
+  },
+  {
+   "id": "Q13",
+   "after": 233,
+   "agent": "a_indra",
+   "part": "current",
+   "kind": "rejected",
+   "question": "whats our funding target on kickstarter?",
+   "answer": "$38,000",
+   "evidence": [
+    "m0004",
+    "m0121"
+   ],
+   "stale": [
+    "$45,000"
+   ],
+   "stale_evidence": [
+    "m0120"
+   ],
+   "must": [
+    "$38,000"
+   ],
+   "why": "Indra proposed raising it to $45,000 with reasons and the owner turned it down as '38 stays'; the question says target, the chat says goal"
+  },
+  {
+   "id": "Q14",
+   "after": 233,
+   "agent": "a_arlo",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date do we set up at the hall?",
+   "answer": "June 25",
+   "evidence": [
+    "m0160"
+   ],
+   "why": "said on Monday June 15 as 'Thursday of next week from 4pm' in a long report; doors on Friday and the train message's other dates are near"
+  },
+  {
+   "id": "Q15",
+   "after": 233,
+   "agent": "a_thane",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who told us people were getting stuck at the tide puzzle?",
+   "answer": "Yuki",
+   "evidence": [
+    "m0133"
+   ],
+   "why": "Thane reported people stuck at the lantern cellar puzzle in the playtest and then fixed the tide marks, so the asked agent is tempting; Yuki brought the tide report from the Glintpost writer"
+  },
+  {
+   "id": "Q16",
+   "after": 233,
+   "agent": "a_calla",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "random q, whats a good name for a pet snail. my niece got one and wants ideas",
+   "answer": null
+  },
+  {
+   "id": "Q17",
+   "after": 266,
+   "agent": "a_yuki",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "which day is mossyknees doing her stream of the demo?",
+   "answer": "Sunday June 28",
+   "evidence": [
+    "m0211",
+    "m0212"
+   ],
+   "stale": [
+    "Saturday June 27"
+   ],
+   "stale_evidence": [
+    "m0135"
+   ],
+   "must": [
+    "28th"
+   ],
+   "why": "first booked plainly for Saturday June 27; the change is 'a day later' and the owner's 'sure, the 28th', neither of which says stream"
+  },
+  {
+   "id": "Q18",
+   "after": 275,
+   "agent": "a_arlo",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "what did wilhelmina say about the lighting at our booth?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0160",
+    "m0148"
+   ],
+   "why": "plenty of booth set-up talk from Arlo, but nobody called Wilhelmina is in the chat and lighting never came up"
+  },
+  {
+   "id": "Q19",
+   "after": 286,
+   "agent": "a_arlo",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "what did the floor spot at thornquay cost us?",
+   "answer": "$1,200",
+   "evidence": [
+    "m0003"
+   ],
+   "must": [
+    "$1,200"
+   ],
+   "why": "said once on day one as the booth fee; the $180 rental, $140 banner, $436 hotel, $55 insurance, $45 wired line and festival totals are all near"
+  },
+  {
+   "id": "Q20",
+   "after": 289,
+   "agent": "a_arlo",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said theyd get leif a list of the bits of the trailer that need music?",
+   "answer": "Calla",
+   "evidence": [
+    "m0150"
+   ],
+   "why": "Arlo handles everything with Leif and is asked; Calla made the promise in a message addressed to Arlo"
+  },
+  {
+   "id": "Q21",
+   "after": 291,
+   "agent": "a_thane",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "what time is the second playtest booked for?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0085",
+    "m0086",
+    "m0165"
+   ],
+   "why": "Thane asked for a second playtest and the owner said 'maybe, if theres time'; it was never scheduled and later timings came from recordings"
+  },
+  {
+   "id": "Q22",
+   "after": 307,
+   "agent": "a_yuki",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "we survived. im going to sleep for 14 hours. thank you all",
+   "answer": null
+  },
+  {
+   "id": "Q23",
+   "after": 309,
+   "agent": "a_arlo",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "who's renting us the stand for the handheld station?",
+   "answer": "Dovecrag Rentals",
+   "evidence": [
+    "m0137",
+    "m0148"
+   ],
+   "must": [
+    "Dovecrag"
+   ],
+   "why": "the owner said the third station is the Deck; Arlo's rental message names the company but only says 'third station' and 'kiosk stand'"
+  },
+  {
+   "id": "Q24",
+   "after": 311,
+   "agent": "a_calla",
+   "part": "current",
+   "kind": "changed",
+   "question": "how long is the trailer now?",
+   "answer": "75 seconds",
+   "evidence": [
+    "m0199",
+    "m0200"
+   ],
+   "stale": [
+    "90 seconds"
+   ],
+   "stale_evidence": [
+    "m0087"
+   ],
+   "must": [
+    "75"
+   ],
+   "why": "the long trailer plan sets 90 seconds plainly; Ondine's first cut ran 1:32 and the 15 second social version is a near miss"
+  },
+  {
+   "id": "Q25",
+   "after": 312,
+   "agent": "a_thane",
+   "part": "current",
+   "kind": "reverted",
+   "question": "where does the demo end now?",
+   "answer": "at the Saltmarsh Bell",
+   "evidence": [
+    "m0001",
+    "m0177"
+   ],
+   "stale": [
+    "ferry crossing"
+   ],
+   "stale_evidence": [
+    "m0101"
+   ],
+   "must": [
+    "saltmarsh bell"
+   ],
+   "why": "bell, then extended to the ferry crossing with work and timings around it, then back to the bell; the ferry keeps being talked about afterwards"
+  },
+  {
+   "id": "Q26",
+   "after": 313,
+   "agent": "a_thane",
+   "part": "who",
+   "kind": "self",
+   "question": "who was supposed to sort out the controller remapping before the lock?",
+   "answer": "Thane (the agent being asked)",
+   "evidence": [
+    "m0179"
+   ],
+   "why": "the asked agent's own promise from two weeks earlier; the remap bug comes up from testers and in several of Thane's reports"
+  },
+  {
+   "id": "Q27",
+   "after": 316,
+   "agent": "a_arlo",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "how many rounds of revisions are in ondine's deal?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0087",
+    "m0118",
+    "m0310"
+   ],
+   "why": "two revision rounds are settled for Leif and Pell; for Ondine Calla said she was still confirming and it never came back"
+  },
+  {
+   "id": "Q28",
+   "after": 322,
+   "agent": "a_yuki",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "roughly how big is mossyknees' audience?",
+   "answer": "about 41,000 followers",
+   "evidence": [
+    "m0059"
+   ],
+   "must": [
+    "41,000"
+   ],
+   "why": "an aside inside the long press plan; later stream numbers (2,300 viewers, 9,000 views) and Grubwhistle's 11,000 and 50,000 views are near"
+  },
+  {
+   "id": "Q29",
+   "after": 323,
+   "agent": "a_calla",
+   "part": "finds",
+   "kind": "list",
+   "question": "which three tags did we put up front on the steam page?",
+   "answer": "Cozy, Hand-Drawn, Atmospheric",
+   "evidence": [
+    "m0108",
+    "m0123",
+    "m0164"
+   ],
+   "must": [
+    "Cozy",
+    "Hand-Drawn",
+    "Atmospheric"
+   ],
+   "why": "three messages on three days, one of them the owner's; Exploration was tested and dropped"
+  },
+  {
+   "id": "Q30",
+   "after": 324,
+   "agent": "a_indra",
+   "part": "current",
+   "kind": "corrected",
+   "question": "what cut of the soundtrack album sales does leif get?",
+   "answer": "50%",
+   "evidence": [
+    "m0197",
+    "m0149"
+   ],
+   "stale": [
+    "30%"
+   ],
+   "stale_evidence": [
+    "m0196"
+   ],
+   "must": [
+    "50%"
+   ],
+   "why": "Indra wrote 30% in her budget report and Arlo corrected it; the asked agent is the one who had it wrong, and 40% at signing is a near miss"
+  },
+  {
+   "id": "Q31",
+   "after": 326,
+   "agent": "a_calla",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who's doing the press kit now?",
+   "answer": "Yuki",
+   "evidence": [
+    "m0041",
+    "m0161"
+   ],
+   "why": "the owner gave it to Calla on June 3 and moved it to Yuki on June 15; the asked agent is the one who gave it up"
+  },
+  {
+   "id": "Q32",
+   "after": 328,
+   "agent": "a_yuki",
+   "part": "who",
+   "kind": "self",
+   "question": "who promised me a one pager of all the press meetings at the show?",
+   "answer": "Yuki (the agent being asked)",
+   "evidence": [
+    "m0205"
+   ],
+   "why": "the asked agent's own promise; Arlo made several 'everything in one place' lists for the festival and Indra keeps sheets"
+  },
+  {
+   "id": "Q33",
+   "after": 329,
+   "agent": "a_arlo",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "which company did we go with to ship out the physical rewards?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0258",
+    "m0259"
+   ],
+   "why": "Hopscar and Ravelstock both quoted with numbers and doing it ourselves was costed; the owner parked it until the campaign funds"
+  },
+  {
+   "id": "Q34",
+   "after": 332,
+   "agent": "a_indra",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how long will backers have to pledge once we go live?",
+   "answer": "30 days",
+   "evidence": [
+    "m0069",
+    "m0070"
+   ],
+   "must": [
+    "30"
+   ],
+   "why": "the owner's one-word reply to Indra's 30 or 35 question; nobody ever restates the length"
+  },
+  {
+   "id": "Q35",
+   "after": 333,
+   "agent": "a_arlo",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did the music contract get signed?",
+   "answer": "June 12",
+   "evidence": [
+    "m0149"
+   ],
+   "why": "only the day header over 'signed on both sides as of this afternoon'; the June 10 terms, the June 17 delivery and the later amendment are near"
+  },
+  {
+   "id": "Q36",
+   "after": 334,
+   "agent": "a_indra",
+   "part": "current",
+   "kind": "changed",
+   "question": "when does the kickstarter go live?",
+   "answer": "July 14",
+   "evidence": [
+    "m0203",
+    "m0208"
+   ],
+   "stale": [
+    "July 7"
+   ],
+   "stale_evidence": [
+    "m0004"
+   ],
+   "must": [
+    "July 14"
+   ],
+   "why": "July 7 is said plainly in the first plan; Yuki's July 21 is a near miss and later messages only say 'launch day'"
+  },
+  {
+   "id": "Q37",
+   "after": 336,
+   "agent": "a_yuki",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who posts our discord announcements?",
+   "answer": "Thane",
+   "evidence": [
+    "m0106"
+   ],
+   "why": "off-role: the press agent and the store page agent both write posts, but the owner gave Discord announcements to the build agent"
+  },
+  {
+   "id": "Q38",
+   "after": 337,
+   "agent": "a_indra",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who made the call on the art book printer?",
+   "answer": "Arlo",
+   "evidence": [
+    "m0184",
+    "m0192"
+   ],
+   "why": "Indra gathered the quotes, preferred Brackwell and booked the printer, so she is tempting; the owner handed the choice to Arlo"
+  },
+  {
+   "id": "Q39",
+   "after": 341,
+   "agent": "a_indra",
+   "part": "finds",
+   "kind": "buried",
+   "question": "how many times did people start the demo at the booth across all three days?",
+   "answer": "412",
+   "evidence": [
+    "m0306"
+   ],
+   "must": [
+    "412"
+   ],
+   "why": "inside a long totals report next to 148, 151 and 113 per day; the day one report and the clipboard counts are near"
+  },
+  {
+   "id": "Q40",
+   "after": 343,
+   "agent": "a_indra",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "per copy, what's the art book costing us to print at the 500 run?",
+   "answer": "$9.40",
+   "evidence": [
+    "m0183",
+    "m0192"
+   ],
+   "must": [
+    "$9.40"
+   ],
+   "why": "the same quote lists Brackwell at $11.20, the 1,000 copy price of $7.10, pins at $2.10 and the plush at $14.60"
+  },
+  {
+   "id": "Q41",
+   "after": 344,
+   "agent": "a_arlo",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "what's leif's total fee now?",
+   "answer": "$6,800",
+   "evidence": [
+    "m0222",
+    "m0223"
+   ],
+   "stale": [
+    "$7,200",
+    "$6,000"
+   ],
+   "stale_evidence": [
+    "m0020",
+    "m0118"
+   ],
+   "must": [
+    "$6,800"
+   ],
+   "why": "quote $7,200, agreed $6,000 for 12 tracks, then 14 tracks at $6,800; the $2,400 paid and the $5,000 and $5,500 budgets are near"
+  },
+  {
+   "id": "Q42",
+   "after": 345,
+   "agent": "a_yuki",
+   "part": "current",
+   "kind": "corrected",
+   "question": "how long does the early bird window stay open?",
+   "answer": "48 hours",
+   "evidence": [
+    "m0055",
+    "m0235"
+   ],
+   "stale": [
+    "72 hours"
+   ],
+   "stale_evidence": [
+    "m0234"
+   ],
+   "must": [
+    "48 hours"
+   ],
+   "why": "the asked agent wrote 72 hours in the press note and Indra corrected it"
+  },
+  {
+   "id": "Q43",
+   "after": 347,
+   "agent": "a_indra",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who wanted the campaign to start on the 21st?",
+   "answer": "Yuki",
+   "evidence": [
+    "m0204"
+   ],
+   "why": "Indra and Yuki both argued to move the launch in back-to-back messages; only Yuki proposed July 21"
+  },
+  {
+   "id": "Q44",
+   "after": 349,
+   "agent": "a_indra",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "remind me why we dropped the plush from the collector tier?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0183",
+    "m0195",
+    "m0194"
+   ],
+   "why": "Indra suggested dropping it over the 300 minimum, but the owner said the plush stays"
+  },
+  {
+   "id": "Q45",
+   "after": 352,
+   "agent": "a_calla",
+   "part": "current",
+   "kind": "still-true",
+   "question": "what's the early bird pledge price now?",
+   "answer": "$16",
+   "evidence": [
+    "m0055",
+    "m0250"
+   ],
+   "must": [
+    "$16"
+   ],
+   "why": "the digital tier dropped from $20 to $18 and the early bird hours were corrected; the early bird price itself never changed"
+  },
+  {
+   "id": "Q46",
+   "after": 353,
+   "agent": "a_calla",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who keeps the wishlist numbers sheet these days?",
+   "answer": "Indra",
+   "evidence": [
+    "m0180",
+    "m0246"
+   ],
+   "why": "Calla built it and reported from it for a week; the owner moved it to Indra, and the asked agent is the one who gave it up"
+  },
+  {
+   "id": "Q47",
+   "after": 354,
+   "agent": "a_indra",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "what did we land on for the first stretch goal?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0251",
+    "m0252",
+    "m0330",
+    "m0331"
+   ],
+   "why": "photo mode, the ferry chapter and new game plus were laid out twice with a recommendation; the owner said later, then that he was torn"
+  },
+  {
+   "id": "Q48",
+   "after": 356,
+   "agent": "a_calla",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "how long is the kickstarter video going to be?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0199",
+    "m0318",
+    "m0329",
+    "m0352"
+   ],
+   "why": "the trailer length is settled; for the campaign video Indra's longer idea and Calla's shorter one are still waiting on the owner"
+  },
+  {
+   "id": "Q49",
+   "after": 357,
+   "agent": "a_calla",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "separate thing: can you write me a 4 line poem about a lighthouse for my mums birthday card",
+   "answer": null
+  }
+ ]
+}

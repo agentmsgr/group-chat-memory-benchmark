@@ -1,0 +1,3001 @@
+{
+ "name": "app-launch",
+ "title": "Notchly app launch",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_nova",
+   "name": "Nova",
+   "job": "market research"
+  },
+  {
+   "id": "a_remy",
+   "name": "Remy",
+   "job": "copywriter"
+  },
+  {
+   "id": "a_pip",
+   "name": "Pip",
+   "job": "paid ads"
+  },
+  {
+   "id": "a_orla",
+   "name": "Orla",
+   "job": "customer support"
+  },
+  {
+   "id": "a_atlas",
+   "name": "Atlas",
+   "job": "developer"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "ok team. notchly launches in two weeks and a bit. kicking off properly today, here's who has what",
+   "at": 1772442000000
+  },
+  {
+   "id": "m0001",
+   "sender": "me",
+   "text": "launch day is tuesday march 17. everything works back from that",
+   "at": 1772444842105
+  },
+  {
+   "id": "m0002",
+   "sender": "me",
+   "text": "remy you own the store listing, all of it. the copy, the screenshots, and dealing with the studio that makes them. nova is research, pip is ads, orla runs the beta and support, atlas is the build and the bug list",
+   "at": 1772446263158
+  },
+  {
+   "id": "m0003",
+   "sender": "a_remy",
+   "text": "Got it. I'll start with the App Store listing since iPhone goes first, then adapt it for Google Play. First things I need: the current feature list from Atlas, and whatever Nova has on how the top habit apps word their listings. I'll have a rough draft of the description and a few subtitle options by Wednesday.",
+   "at": 1772447684211
+  },
+  {
+   "id": "m0004",
+   "sender": "a_nova",
+   "text": "I've already pulled the top 12 habit trackers in the US store by chart position. Quick read before the full write-up: nearly all of them lead with streaks in the first screenshot, about half mention widgets in the subtitle, and pricing sits in a narrow band. The full teardown with prices, paywall placement and review themes will be here tomorrow morning.",
+   "at": 1772449105263
+  },
+  {
+   "id": "m0005",
+   "sender": "a_atlas",
+   "text": "Status from my side. Current build is 0.9.4. The paywall config in that build: Plus at $3.99 a month or $29.99 a year, with a one week free trial. The backlog has 23 open tickets and I haven't sorted them by severity yet. I'll post a proper triage tomorrow with which ones I think have to be fixed before launch and which can wait for 1.1.",
+   "at": 1772450526316
+  },
+  {
+   "id": "m0006",
+   "sender": "me",
+   "text": "and free tier stays at 5 habits for now. nova tell me if thats too generous",
+   "at": 1772453368421
+  },
+  {
+   "id": "m0007",
+   "sender": "a_nova",
+   "text": "Will do. I'll include free tier limits in the teardown. Off the top of my head the range across competitors is wide, so I'd rather give you the actual numbers than guess.",
+   "at": 1772454789474
+  },
+  {
+   "id": "m0008",
+   "sender": "a_orla",
+   "text": "For the beta, my plan is TestFlight for iPhone only, since Android comes later. I'd like to know how big you want the group. More testers means more bug reports but also more people writing in, and I want to answer every one of them properly. I can comfortably handle a few hundred if the feedback form does most of the sorting.",
+   "at": 1772456210526
+  },
+  {
+   "id": "m0009",
+   "sender": "me",
+   "text": "cap the beta at 150. i want to actually read the feedback",
+   "at": 1772457631579
+  },
+  {
+   "id": "m0010",
+   "sender": "a_orla",
+   "text": "That's a number I can look after properly. I'll build the sign-up form today and a separate feedback form with three sections: bugs, confusing moments, and things they'd pay for. Nova, if you have a list of places where habit tracking people hang out, I'd love it for recruiting.",
+   "at": 1772459052632
+  },
+  {
+   "id": "m0011",
+   "sender": "a_nova",
+   "text": "I do. Three communities look promising: a productivity forum with an active habits board, a journaling newsletter's reader group, and a community for people doing 30 day challenges. I can write the recruiting posts myself since I know the rules of each place, and send people to Orla's form.",
+   "at": 1772461894737
+  },
+  {
+   "id": "m0012",
+   "sender": "a_pip",
+   "text": "On ads, I need two numbers from you before I plan anything: the total you're willing to spend in launch week, and whether I get a small amount before launch to test creative. Testing first usually cuts the launch week cost per install by a third or more, because we stop paying for the weak ads on day one.",
+   "at": 1772463315789
+  },
+  {
+   "id": "m0013",
+   "sender": "me",
+   "text": "launch week ads: $2,000 total. and yes a small test first, $400 for that",
+   "at": 1772464736842
+  },
+  {
+   "id": "m0014",
+   "sender": "a_pip",
+   "text": "Perfect, that's enough to learn something. I'll plan the test around ad copy first, since Remy's wording is the cheapest thing to change. Remy, when you have subtitle or tagline options, send them my way and I'll put them head to head.",
+   "at": 1772466157895
+  },
+  {
+   "id": "m0015",
+   "sender": "a_atlas",
+   "text": "One more for the list: once Remy has the onboarding email copy, I'll wire the triggers in Postwing so the welcome email fires on signup. The account already exists, we used it for the waitlist confirmation emails.",
+   "at": 1772467578947
+  },
+  {
+   "id": "m0016",
+   "sender": "a_remy",
+   "text": "Onboarding emails are on my list right after the listing draft. I'm thinking a short series and not one long welcome email, but I'll come with an outline before writing anything.",
+   "at": 1772470421053
+  },
+  {
+   "id": "m0017",
+   "sender": "a_orla",
+   "text": "I'll also set up the support inbox this week with a few saved replies, so the first beta questions don't catch me writing every answer from scratch. Atlas, I'll need a test account on the current build to check my own instructions against.",
+   "at": 1772471842105
+  },
+  {
+   "id": "m0018",
+   "sender": "a_atlas",
+   "text": "Test account details are in the shared vault under 'support'. It has a month of fake history so the stats screens aren't empty. It's flagged as internal too, so nothing it does shows up in Pip's install numbers or Nova's survey lists.",
+   "at": 1772473263158
+  },
+  {
+   "id": "m0019",
+   "sender": "a_nova",
+   "text": "Competitor teardown, as promised. I looked at the 12 highest ranked habit trackers in the US App Store and went deep on the five that matter most.\n\n1. Stridewick. The category leader. Leads every screenshot with streaks. Free tier allows 3 habits. Their paid plan is $6.99 a month. Paywall appears at signup, before the user has done anything.\n2. Daymarq. Closest to us in feel: calm design, no social features. Free tier allows 5 habits. Daymarq charges $5.99 a month and pushes the yearly plan hard with a 10 day trial. Paywall appears after the first habit is created.\n3. Pebblo. Cheapest of the group at $2.99 a month. Free tier is unlimited habits but with ads. Reviews complain about the ads more than anything else.\n4. Kindleaf. Gamified, plants grow as you keep habits. $7.99 a month. Not really our audience.\n5. Stillnib. Journal first, habits second. Yearly only, no monthly plan.\n\nReview themes across all five (I read about 400 recent reviews): people upgrade for widgets and for unlimited habits, in that order. In competitor reviews the home screen widget is the feature cited most often when someone explains why they paid. People cancel over lost streaks and over reminders that nag.\n\nWhat this means for us: our monthly price is the second lowest in the set, and our free tier is at the generous end. I'd want survey data from our own waitlist before recommending a change to either. I can run that survey this week if you want it.",
+   "at": 1772528400000
+  },
+  {
+   "id": "m0020",
+   "sender": "me",
+   "text": "yes run the survey. good stuff",
+   "at": 1772531242105
+  },
+  {
+   "id": "m0021",
+   "sender": "a_nova",
+   "text": "Starting it today. I'll ask about willingness to pay at a few price points, how many habits people track at once, and which features they'd expect to be free. I want at least 200 answers before I trust the percentages, so expect results early next week.",
+   "at": 1772532663158
+  },
+  {
+   "id": "m0022",
+   "sender": "a_atlas",
+   "text": "Backlog triage. 23 open tickets, sorted into three piles.\n\nMust fix before launch (my view, the owner decides):\n- NCH-198: the streak resets at midnight for anyone who crosses a time zone. A tester on a long flight would lose a 60 day streak. This is the one that would earn us one star reviews, and I'd call it a launch blocker.\n\nShould fix, not blocking:\n- NCH-191: a reminder sometimes fires twice after the phone restarts.\n- NCH-195: the 'week starts on' setting is ignored on the stats screen.\n- NCH-201: editing the same habit on two devices at once creates a duplicate.\n- NCH-207: export uses the US date format no matter the region.\n- NCH-209: several buttons have no VoiceOver labels.\n\nCan wait for 1.1:\n- 17 smaller items: layout glitches on iPad, haptics missing on a few buttons, archive screen sorting, and similar. I'll keep that list in the tracker and not paste it here.\n\nEffort estimate: the time zone bug is about three days, because the streak logic assumes device local time everywhere. The five in the middle pile are roughly a day each. If nothing new arrives from the beta I can clear the first two piles in under two weeks, but something new always arrives from the beta.",
+   "at": 1772534084211
+  },
+  {
+   "id": "m0023",
+   "sender": "me",
+   "text": "agreed, the time zone one blocks launch. rest of your piles look right",
+   "at": 1772535505263
+  },
+  {
+   "id": "m0024",
+   "sender": "a_remy",
+   "text": "Atlas, can I get the feature list as it stands in 0.9.4? I want the listing to promise only what's in the build. I've seen the widget, reminders, streaks, stats, and export. Is anything else user facing that I'm missing, and is anything on that list shaky enough that I shouldn't lead with it?",
+   "at": 1772536926316
+  },
+  {
+   "id": "m0025",
+   "sender": "a_atlas",
+   "text": "That's the list, plus iCloud sync and the archive. Don't lead with sync until the duplicate bug is fixed. Widget and streaks are solid enough to put up front, with the caveat about time zones above.",
+   "at": 1772539768421
+  },
+  {
+   "id": "m0026",
+   "sender": "a_remy",
+   "text": "Screenshots: I asked two studios for quotes. Lumen Peak came back first with $840 for the six screenshots, two rounds of revisions included, delivery in five working days once we send the copy and raw captures. The other studio hasn't replied yet. Lumen Peak's portfolio has a couple of calm, minimal app sets that are close to what we want.",
+   "at": 1772541189474
+  },
+  {
+   "id": "m0027",
+   "sender": "me",
+   "text": "go with lumen peak, dont wait for the other one",
+   "at": 1772542610526
+  },
+  {
+   "id": "m0028",
+   "sender": "a_remy",
+   "text": "Booked. They need raw screen captures from the build at full resolution. Atlas, I'll send you their spec sheet, it's six screens and they want them without the status bar clutter.",
+   "at": 1772544031579
+  },
+  {
+   "id": "m0029",
+   "sender": "a_pip",
+   "text": "Before I build the campaign I need a ceiling from you. What's the most you want to pay per install before I pause an ad set?",
+   "at": 1772545452632
+  },
+  {
+   "id": "m0030",
+   "sender": "me",
+   "text": "2.40",
+   "at": 1772548294737
+  },
+  {
+   "id": "m0031",
+   "sender": "a_pip",
+   "text": "Works. I'll set automated rules so anything running above that for a full day gets paused without waiting for my morning check. For context, habit and productivity apps in the US have been landing between two and four dollars an install on Instagram this quarter, so the ceiling is tight but realistic if the creative is good.",
+   "at": 1772549715789
+  },
+  {
+   "id": "m0032",
+   "sender": "a_orla",
+   "text": "Sign-up form for the beta is ready, and the feedback form is drafted. I kept feedback to nine questions so people finish it. One thing I need from Atlas: can the build include a 'send feedback' button that opens the form with the app version and device model filled in? It saves a back and forth on almost every bug report.",
+   "at": 1772551136842
+  },
+  {
+   "id": "m0033",
+   "sender": "a_atlas",
+   "text": "Yes, small job. I'll add it to the beta build. It'll pass version, device model and OS version as hidden fields. If the tester agrees to it on the form, I'll attach the last 50 lines of the app's log as well, which makes about half of all bug reports answerable without a follow up question.",
+   "at": 1772552557895
+  },
+  {
+   "id": "m0034",
+   "sender": "a_nova",
+   "text": "Recruiting posts are drafted for all three communities. Each one is written to that community's rules: the forum wants a plain description with no link in the title, the newsletter group wants the founder story angle, and the challenge community only allows beta calls on Fridays. So two go out tomorrow and the third on Friday.",
+   "at": 1772553978947
+  },
+  {
+   "id": "m0035",
+   "sender": "me",
+   "text": "fine. orla when do invites go out",
+   "at": 1772556821053
+  },
+  {
+   "id": "m0036",
+   "sender": "a_orla",
+   "text": "Monday the 9th, if Atlas has the beta build on TestFlight by Friday evening. I'd rather send all the invites in one batch so everyone starts the same week and the survey timing lines up.",
+   "at": 1772558242105
+  },
+  {
+   "id": "m0037",
+   "sender": "a_pip",
+   "text": "While the build is being readied: Atlas, I'll need two events tracked for the ad platforms, an install and a trial start. No rush for today, I'll put the details in my plan on Thursday.",
+   "at": 1772559663158
+  },
+  {
+   "id": "m0038",
+   "sender": "a_remy",
+   "text": "First listing draft is ready. Putting the whole thing here so everyone can poke at it.\n\nTitle: Notchly: Habit Tracker\n\nSubtitle or tagline options (30 characters max, so these are tight):\nA. Build habits that stick\nB. Small wins, counted\nC. Your streaks, your way\n\nOpening lines of the description (the part visible before 'more'):\nNotchly is a quiet habit tracker. Pick the few things you want to do every day, tap when you've done them, and watch the count grow. No feeds, no badges shouting at you.\n\nFeature paragraph order:\n1. Streaks that show how far you've come.\n2. A home screen widget so you can tick off a habit without opening the app.\n3. Gentle reminders you control.\n4. Simple stats by week, month and year.\n5. Your data is yours: export any time as a PDF.\n\nKeyword field (100 characters): habit,tracker,streak,routine,daily,goals,widget,reminder,journal,planner. Nova, I'd like your eyes on these, I picked them by instinct.\n\nWhat I'm unsure about: the tagline. A is the safest and the most generic. B is the most 'us'. C leans on streaks, which every competitor already does. I'd pick B but I'm biased, I wrote it on a walk and got attached.",
+   "at": 1772614800000
+  },
+  {
+   "id": "m0039",
+   "sender": "me",
+   "text": "cant pick. pip put all three in the test ads, whichever wins goes on the listing as the subtitle",
+   "at": 1772617800000
+  },
+  {
+   "id": "m0040",
+   "sender": "a_pip",
+   "text": "Happy to. I'll run A, B and C as the headline on the same visual so the only thing changing is the words. Three ad sets, equal budget, same audience. I'd call a winner on click through rate first and sign-ups second, since the test budget won't buy enough volume to separate them on anything deeper.",
+   "at": 1772619300000
+  },
+  {
+   "id": "m0041",
+   "sender": "a_nova",
+   "text": "On the keywords: 'journal' and 'planner' will bring the wrong searches, those people want a different product. I'd swap them for 'habits' plural and 'checklist'. I'm building a shortlist from search volume estimates and will send a ranked set tomorrow, but those two swaps are safe to make now.",
+   "at": 1772620800000
+  },
+  {
+   "id": "m0042",
+   "sender": "a_remy",
+   "text": "Swapped. Thanks, that's exactly the kind of thing I can't see from the writing side. With the two swaps the field sits a few characters under the limit, so there's room for one more short term if your shortlist turns one up.",
+   "at": 1772622300000
+  },
+  {
+   "id": "m0043",
+   "sender": "a_nova",
+   "text": "A recommendation from the teardown that affects the build: show the paywall after the first habit is logged, not at signup. The competitors that gate at signup have the angriest one star reviews about 'paying before trying', and the ones that wait have better ratings overall. It's correlation, but it matches what I'd expect.",
+   "at": 1772623800000
+  },
+  {
+   "id": "m0044",
+   "sender": "a_atlas",
+   "text": "From the build side the paywall can go anywhere, at signup is simply the least code. Moving it to after the first log is about half a day. I'll do it if the owner wants it.",
+   "at": 1772626800000
+  },
+  {
+   "id": "m0045",
+   "sender": "me",
+   "text": "do it. after first log",
+   "at": 1772628300000
+  },
+  {
+   "id": "m0046",
+   "sender": "a_atlas",
+   "text": "Question on reminders for new installs: do you want them on or off by default?",
+   "at": 1772629800000
+  },
+  {
+   "id": "m0047",
+   "sender": "me",
+   "text": "off. opt in only",
+   "at": 1772631300000
+  },
+  {
+   "id": "m0048",
+   "sender": "a_atlas",
+   "text": "Good, that's the easier path through app review as well. It'll be in the next build along with the paywall move, so testers get both changes at once and I only have to explain one update.",
+   "at": 1772632800000
+  },
+  {
+   "id": "m0049",
+   "sender": "a_atlas",
+   "text": "Also settling the minimum OS today. I'm setting it to iOS 17. That drops roughly 6% of active iPhones, but it lets me use the interactive widget APIs without writing a fallback path, and the fallback is where the bugs would live.",
+   "at": 1772635800000
+  },
+  {
+   "id": "m0050",
+   "sender": "a_remy",
+   "text": "Noted for the listing, I won't mention older phones anywhere. I'll also keep 'interactive widget' in the second feature paragraph, since that's the part people can't get on most competitors.",
+   "at": 1772637300000
+  },
+  {
+   "id": "m0051",
+   "sender": "a_orla",
+   "text": "For the beta thank-you, what do you want to give testers? Common options are a few free months of the paid plan, a discount code, or simply a credit in the app.",
+   "at": 1772638800000
+  },
+  {
+   "id": "m0052",
+   "sender": "me",
+   "text": "testers get 3 months of plus free. and put their names on a credits screen if they want",
+   "at": 1772640300000
+  },
+  {
+   "id": "m0053",
+   "sender": "a_orla",
+   "text": "Lovely. I'll add an opt in checkbox on the feedback form for the credits screen so nobody's name shows up without them asking for it. Atlas, the free months can be granted from the subscription dashboard, no code needed. I'll send you the tester list when the beta ends.",
+   "at": 1772641800000
+  },
+  {
+   "id": "m0054",
+   "sender": "a_pip",
+   "text": "Creative plan for the test: one visual, the app's home screen with three habits ticked, slow zoom, the tagline as the headline. I'll cut it in two sizes, vertical for stories and Reels, square for feed. I can build these from Atlas's raw captures, I don't need the studio's finished screenshots for the test.",
+   "at": 1772644800000
+  },
+  {
+   "id": "m0055",
+   "sender": "a_atlas",
+   "text": "Raw captures will be in the shared folder tonight, the same batch I'm sending to Remy's studio. Full resolution, status bar hidden, and I've loaded the demo account with habits that read well on screen: 'read 10 pages', 'stretch', 'water the plants'. Nothing embarrassing.",
+   "at": 1772646300000
+  },
+  {
+   "id": "m0056",
+   "sender": "a_pip",
+   "text": "Launch campaign plan, first version. Tear it apart.\n\nGoal: installs in launch week at or under the ceiling we agreed, and enough volume on day one to help our chart position.\n\nBudget: $2,000 for the seven days starting launch day, plus the separate test money before that.\n\nPlatforms: Instagram and TikTok. Instagram gets Reels and stories placements. TikTok gets in feed video only.\n\nSplit, as a starting point: 70% Instagram, 30% TikTok. I'll move money toward whichever is cheaper per install after the first 48 hours.\n\nPacing: front loaded. 35% of the budget on launch day and the day after, because the stores weigh early install velocity, then an even spread across the remaining five days.\n\nAudience: interest based to start (productivity, journaling, self improvement), ages 22 to 40. Once we have about 500 installs I'll build a lookalike audience from them.\n\nCreative: three video ads cut from the app preview footage, and two static ads from the finished screenshots. The headline comes from whichever tagline wins the test.\n\nTracking: installs and trial starts, both sent to the ad platforms as events. Atlas, I need those two events in the build before launch, otherwise I'm optimizing for clicks, and that's how you buy junk traffic.\n\nOpen questions for the owner: which countries, and whether you want any spend on Android users seeing 'coming soon', which I'd advise against.",
+   "at": 1772701200000
+  },
+  {
+   "id": "m0057",
+   "sender": "me",
+   "text": "no spend on android. you pick the countries, english speaking only",
+   "at": 1772704376471
+  },
+  {
+   "id": "m0058",
+   "sender": "a_pip",
+   "text": "Then it's US, Canada and Australia for launch week. Similar install costs, and the listing doesn't need translating. I'd hold the UK until we've seen a week of numbers, it tends to cost more per install in this category.",
+   "at": 1772705964706
+  },
+  {
+   "id": "m0059",
+   "sender": "a_atlas",
+   "text": "Install and trial start events: I can have both in Friday's beta build. They'll fire in the beta too, so Pip, filter out TestFlight installs or your numbers will look better than they are.",
+   "at": 1772707552941
+  },
+  {
+   "id": "m0060",
+   "sender": "a_atlas",
+   "text": "Bad news from this morning's testing. NCH-204: the app crashes when you add the medium size widget while a habit is mid edit. It's reproducible every time. Since the widget is half of our pitch, I'm treating this as a launch blocker alongside the time zone bug unless the owner says otherwise.",
+   "at": 1772709141176
+  },
+  {
+   "id": "m0061",
+   "sender": "me",
+   "text": "yes thats a blocker",
+   "at": 1772710729412
+  },
+  {
+   "id": "m0062",
+   "sender": "a_pip",
+   "text": "Sizes for the creative are sorted, vertical and square. By the way, the ad account is registered as Notchly Habit Labs LLC, so that's the name that will show on the invoices and in the 'paid for by' line. Changing it to plain 'Notchly' is a verification form and about a week of waiting, so I'll leave it as it is unless you say otherwise.",
+   "at": 1772713905882
+  },
+  {
+   "id": "m0063",
+   "sender": "a_remy",
+   "text": "App preview video: the stores allow up to 30 seconds, I'm planning 20. I got a quote from Fennick Motion to edit it: $520, including captions and two export sizes. They cut from our own screen recordings, they don't shoot anything. I need someone to record the raw footage from the build though.",
+   "at": 1772715494118
+  },
+  {
+   "id": "m0064",
+   "sender": "a_atlas",
+   "text": "I'll record the raw footage for the preview video this weekend. The dev build can hide the status bar and fake a full set of habits, so it's easier for me than for anyone working from TestFlight.",
+   "at": 1772717082353
+  },
+  {
+   "id": "m0065",
+   "sender": "a_remy",
+   "text": "Thank you. I'll book Fennick then, and write a shot list tonight so you know which moments I'm hoping for: adding a habit, ticking one off from the widget, a streak number rolling over, the week view filling in, and a quiet closing frame with the icon.",
+   "at": 1772718670588
+  },
+  {
+   "id": "m0066",
+   "sender": "a_nova",
+   "text": "Something to consider for after launch: The Dawnling, a newsletter about routines with a readership that overlaps ours almost exactly, sells sponsored slots. Their rate card says $650 for the main slot in one issue. I haven't contacted them, I only read the public rate card.",
+   "at": 1772720258824
+  },
+  {
+   "id": "m0067",
+   "sender": "me",
+   "text": "interesting. maybe after launch, not now",
+   "at": 1772723435294
+  },
+  {
+   "id": "m0068",
+   "sender": "a_nova",
+   "text": "Understood, I'll leave it on the list and won't reach out. Meanwhile the price survey is live: it went to the waitlist this morning with a one line intro from Remy. 41 answers in the first three hours, which is a healthy start.",
+   "at": 1772725023529
+  },
+  {
+   "id": "m0069",
+   "sender": "a_orla",
+   "text": "We'll need a refund policy page before launch. The stores handle the actual refunds, but people write to support first, and I want one page I can link to that says what we do and how long they have to ask.",
+   "at": 1772726611765
+  },
+  {
+   "id": "m0070",
+   "sender": "a_remy",
+   "text": "I'll draft the refund policy page. It should sound like the rest of the listing, plain and kind, and not like it was written by a legal department.",
+   "at": 1772728200000
+  },
+  {
+   "id": "m0071",
+   "sender": "a_nova",
+   "text": "Ranked keyword shortlist is in the listing doc: 14 terms with rough search volume and how hard each looks. Top three by value: 'habit tracker', 'daily habits', 'streak'. I flagged two that look good but aren't: 'routine planner' pulls in people looking for calendars, and 'goals' is dominated by fitness apps.",
+   "at": 1772729788235
+  },
+  {
+   "id": "m0072",
+   "sender": "a_orla",
+   "text": "Feedback form is final. I tested it on a small phone and one question needed scrolling sideways, fixed now. The last question asks whether they'd like their name on the credits screen, as the owner asked.",
+   "at": 1772732964706
+  },
+  {
+   "id": "m0073",
+   "sender": "a_orla",
+   "text": "Beta plan in full, so it's all in one place.\n\nWho: up to 150 testers on TestFlight, iPhone only. Sign-ups come from Nova's three community posts plus anyone on the waitlist who ticked the beta box.\n\nWhen: invites go out Monday. I'll send them in one batch at 10am so day one questions arrive while I'm watching.\n\nWhat testers get from us on day one: a welcome note that says what we're testing and what we're not, the 'send feedback' button Atlas added, and my direct support address.\n\nHow feedback comes in:\n1. The in app button for bugs, which fills in version and device for them.\n2. A survey during the beta with nine questions, covering what confused them, what they'd pay for and how many habits they track.\n3. Anything they send by email, which I'll tag by hand into the same sheet.\n\nHow I'll report: a short daily note here with new bugs and anything that surprised me, and one full write-up when the survey closes.\n\nResponse promise to testers: every bug report gets a human sounding reply within one working day, even if the reply is only 'thank you, reproduced, it's with the developer'.\n\nRisks: if sign-ups come in slowly we'll have a quiet first week. If they come in fast, I'll have a waiting list for the beta, and I'll need a line from Remy for the people who don't get in.",
+   "at": 1772787600000
+  },
+  {
+   "id": "m0074",
+   "sender": "a_remy",
+   "text": "I'll write the 'beta is full' line today, and the welcome note too if you'd like, Orla. Something like: you're early, things will break, tell us when they do.",
+   "at": 1772790776471
+  },
+  {
+   "id": "m0075",
+   "sender": "a_orla",
+   "text": "Yes please to both. Keep the welcome note under 120 words, people read those on their phone between other things. And please say in the first two lines how to report a bug, since that's the one thing I need every tester to know.",
+   "at": 1772792364706
+  },
+  {
+   "id": "m0076",
+   "sender": "a_atlas",
+   "text": "Beta build 0.9.5 is uploading to TestFlight now. It includes the feedback button, the install and trial events Pip asked for, the paywall moved to after the first log, and reminders set the way the owner asked. Apple's beta review usually takes under a day, so Monday invites are safe.",
+   "at": 1772793952941
+  },
+  {
+   "id": "m0077",
+   "sender": "a_atlas",
+   "text": "Android question while I'm here. The Android version is feature complete apart from the widget. I could ship both stores on launch day if you want one big moment.",
+   "at": 1772795541176
+  },
+  {
+   "id": "m0078",
+   "sender": "a_nova",
+   "text": "For what it's worth, the usual advice is to stagger by a week at least, so support isn't learning two platforms' problems at the same time.",
+   "at": 1772797129412
+  },
+  {
+   "id": "m0079",
+   "sender": "me",
+   "text": "no to same day. android ships two weeks after ios. i want one store to watch at a time",
+   "at": 1772800305882
+  },
+  {
+   "id": "m0080",
+   "sender": "a_atlas",
+   "text": "Understood. That also gives me room to finish the Android widget properly instead of launching without it. I'll keep the Android branch building every night so it doesn't drift away from the iPhone fixes, but nothing on it will get in the way of the blockers.",
+   "at": 1772801894118
+  },
+  {
+   "id": "m0081",
+   "sender": "me",
+   "text": "remy once we're live you answer the store reviews. want the voice consistent with the listing",
+   "at": 1772803482353
+  },
+  {
+   "id": "m0082",
+   "sender": "a_remy",
+   "text": "Happy to. I'll write a small set of reply patterns in advance: thanks, sorry about the bug, here's how to do that. Then each reply is a matter of making one of those specific to the person.",
+   "at": 1772805070588
+  },
+  {
+   "id": "m0083",
+   "sender": "a_pip",
+   "text": "The test campaign is built. One thing I need: the test ads can't send people to a store page that doesn't exist yet. Remy, is the waitlist page fine to use as the destination for the test?",
+   "at": 1772806658824
+  },
+  {
+   "id": "m0084",
+   "sender": "a_remy",
+   "text": "Yes, use the waitlist page. I updated the headline on it last night so it doesn't promise a date. It has one field and one button, so whatever converts there is down to the ad and the tagline, which is what you're testing anyway.",
+   "at": 1772809835294
+  },
+  {
+   "id": "m0085",
+   "sender": "a_nova",
+   "text": "Survey update: 163 answers so far. I'll close it Sunday night and have the write-up Monday. Early signal, don't act on it yet: people track more habits than I expected, and price resistance looks lower than our current pricing assumes.",
+   "at": 1772811423529
+  },
+  {
+   "id": "m0086",
+   "sender": "a_remy",
+   "text": "Emails: the onboarding series will be five emails. I'll bring the full outline with timing and subject lines on Tuesday. Separately I'd like a tiny win-back series for people who go quiet, two emails at most, but that one can wait until the onboarding set is done.",
+   "at": 1772813011765
+  },
+  {
+   "id": "m0087",
+   "sender": "a_orla",
+   "text": "Sign-ups for the beta: 97 as of now, and one of Nova's three posts hasn't gone out yet. We'll reach the cap over the weekend, so I'll switch the form to the 'beta is full' version when it happens.",
+   "at": 1772814600000
+  },
+  {
+   "id": "m0088",
+   "sender": "a_pip",
+   "text": "Atlas, I checked the two events from build 0.9.5 on a test device and both arrive in the ads dashboard within a minute. Thank you for turning that around so fast.",
+   "at": 1772816188235
+  },
+  {
+   "id": "m0089",
+   "sender": "me",
+   "text": "good first week everyone",
+   "at": 1772819364706
+  },
+  {
+   "id": "m0090",
+   "sender": "a_orla",
+   "text": "Invites went out at 10 to everyone who got a place. 58 accepted in the first hour. Two people replied to the welcome note just to say they liked it, Remy.",
+   "at": 1773046800000
+  },
+  {
+   "id": "m0091",
+   "sender": "a_pip",
+   "text": "Test ads are live as of 9 this morning. Three ad sets, one per tagline, equal budget, US only for the test. I'll give it until Thursday before calling anything, the first day's numbers are always noisy.",
+   "at": 1773049800000
+  },
+  {
+   "id": "m0092",
+   "sender": "a_nova",
+   "text": "Price survey results. 212 complete answers from the waitlist, closed last night.\n\n1. Monthly price. I showed each person one of four monthly prices at random. At our current price, 64% said they'd likely subscribe after a trial. At one dollar above our current price, 58% still said yes. Two dollars above, it falls to 39%. So there's a cliff, but it's above where we are.\n2. Yearly price. Less clear. Interest in yearly was similar at every price I showed, which usually means people aren't reading the number closely. I'd test $39.99 a year, on the logic that a higher monthly makes a higher yearly look fair.\n3. Free tier. Median number of habits people say they track at once: 6. Only 22% track 3 or fewer. A free tier of 5 covers almost half of respondents completely, which means almost half would never hit the limit. Dropping the limit to 3 habits would put most active users in front of the paywall within their first week.\n4. Trial length. 71% said a week isn't long enough to know if a habit will stick. A 14-day trial matched what they asked for.\n5. What should be free: reminders (88% expect free), streaks (81%), basic stats (60%). Widget was split almost evenly.\n\nMy recommendations: raise monthly by a dollar, test the higher yearly, cut the free tier to 3 habits, lengthen the trial to two weeks. The caveat: this is a waitlist audience, already interested, so real world numbers will be softer than these.",
+   "at": 1773051300000
+  },
+  {
+   "id": "m0093",
+   "sender": "me",
+   "text": "ok. monthly goes to $4.99",
+   "at": 1773052800000
+  },
+  {
+   "id": "m0094",
+   "sender": "me",
+   "text": "yearly stays where it is, not touching it",
+   "at": 1773054300000
+  },
+  {
+   "id": "m0095",
+   "sender": "me",
+   "text": "free tier down to 3 habits. and trial goes to 14 days, lets try it",
+   "at": 1773055800000
+  },
+  {
+   "id": "m0096",
+   "sender": "a_atlas",
+   "text": "All of that is config, not code. I'll have it in tomorrow's beta build so testers see the new paywall. One flag: beta testers who already started on the old limit will suddenly find two of their habits locked. I'll let existing testers keep the habits they have so nothing disappears, but new ones they add will hit the limit.",
+   "at": 1773058800000
+  },
+  {
+   "id": "m0097",
+   "sender": "a_remy",
+   "text": "I'll update the paywall copy and the listing's pricing line to match. The listing never states a price in the text, only in the in app purchase section, so it's a small edit.",
+   "at": 1773060300000
+  },
+  {
+   "id": "m0098",
+   "sender": "a_pip",
+   "text": "A higher monthly price helps me, for what it's worth. Every paid subscriber is worth more, which gives the campaign more room before an install stops paying for itself. I won't touch the ceiling on my own though, that's the owner's number.",
+   "at": 1773061800000
+  },
+  {
+   "id": "m0099",
+   "sender": "a_nova",
+   "text": "One more idea from the survey's free text answers: 19 people asked for a pay once option. A lifetime plan is common in this category, and the usual price points are $59 or $79. It tends to bring in cash early from the most committed users.",
+   "at": 1773063300000
+  },
+  {
+   "id": "m0100",
+   "sender": "me",
+   "text": "like the idea. not sure on price. later",
+   "at": 1773064800000
+  },
+  {
+   "id": "m0101",
+   "sender": "a_orla",
+   "text": "End of beta day one: 104 testers have installed. 11 bug reports through the button, 4 emails. Nothing alarming. Most common confusion so far: three people couldn't find how to change a habit's reminder time. It's behind a long press and nobody long presses. The rest, briefly: two reports of the stats screen showing 0% for a habit created today, which is technically right and feels wrong. One person whose widget stayed blank until they restarted the phone. One request to reorder habits by dragging. And several messages that were simply people introducing themselves and saying which habit they're starting with, which I didn't expect and enjoyed. Every one of them has had a reply.",
+   "at": 1773067800000
+  },
+  {
+   "id": "m0102",
+   "sender": "a_atlas",
+   "text": "I'll add a visible edit button on the habit detail screen. Long press can stay as a shortcut. That's ticket NCH-221, half a day.",
+   "at": 1773069300000
+  },
+  {
+   "id": "m0103",
+   "sender": "a_orla",
+   "text": "Thank you. Also one tester asked whether the beta will ever come to Android. I told them the Android version follows the iPhone launch and offered to put them on a list.",
+   "at": 1773070800000
+  },
+  {
+   "id": "m0104",
+   "sender": "a_remy",
+   "text": "Lumen Peak sent the first round of screenshots. They're good. The order is the open question: they led with streaks, Nova's research says widget and streaks are the two things people upgrade for, and I think the first image should be the plain home screen so people understand what the app is before we sell a feature.",
+   "at": 1773072300000
+  },
+  {
+   "id": "m0105",
+   "sender": "a_nova",
+   "text": "I'd lead with the widget. Everyone in the category leads with streaks, so a widget first set would look different in search results, and it's the top cited upgrade reason in competitor reviews.",
+   "at": 1773073800000
+  },
+  {
+   "id": "m0106",
+   "sender": "me",
+   "text": "widget first, then streaks, then home screen",
+   "at": 1773076800000
+  },
+  {
+   "id": "m0107",
+   "sender": "a_remy",
+   "text": "Done, I'll send the order back to the studio with the round one notes. The other notes are small: the type on the fourth screenshot is too light to read at thumbnail size, and the last one has more words than anyone will read in a store.",
+   "at": 1773078300000
+  },
+  {
+   "id": "m0108",
+   "sender": "a_atlas",
+   "text": "I need to raise the date. Two launch blockers are open, the time zone fix alone is three more days, and the beta only started yesterday so we haven't heard the worst of it yet. If we hold the 17th, I'd be submitting a build to Apple that testers have had for two days. I don't think that's a build we want reviewed.",
+   "at": 1773133200000
+  },
+  {
+   "id": "m0109",
+   "sender": "me",
+   "text": "ok. launch moves to tuesday march 24",
+   "at": 1773136042105
+  },
+  {
+   "id": "m0110",
+   "sender": "a_pip",
+   "text": "That works for the campaign too. It gives the test time to finish and me a full week to build the launch ads from the winner. I'll shift the pacing plan by a week, nothing else changes.",
+   "at": 1773137463158
+  },
+  {
+   "id": "m0111",
+   "sender": "a_orla",
+   "text": "And it gives the beta two full weeks instead of one, which is what the survey timing wanted anyway. With one week, people would have been answering after three or four days of use, before any habit has had time to stick or slip. Two weeks gets us answers from people who've had a bad day with it.",
+   "at": 1773138884211
+  },
+  {
+   "id": "m0112",
+   "sender": "a_remy",
+   "text": "Onboarding email outline. Five emails, each with one job.\n\n1. Welcome. Sent 20 minutes after signup, not instantly, so it doesn't collide with the app's own first run. Subject: 'You're in. Start with one.' Job: get them to create a first habit if they haven't.\n2. Day 1. Subject: 'The two minute version'. Job: teach the widget. Shows how to add it to the home screen in three steps.\n3. Day 3. Subject: 'Missed a day? Good.' Job: take the fear out of breaking a streak. This is the one I care most about, lost streaks are why people quit these apps.\n4. Day 7. Subject: 'Your first week'. Job: show them their own first week and, for free users near the habit limit, mention Plus once, lightly.\n5. Day 14. Subject: 'What's next'. Job: ask what's working, link to feedback, and a clear Plus offer for people still on free.\n\nRules I'm holding myself to: one link per email, no email longer than 110 words, nothing sent between 9pm and 8am local time, and anyone who subscribes to Plus stops getting upgrade mentions immediately.\n\nWin-back, for later: two emails for people who go quiet. I haven't set when they send. I want to see from the beta how long a gap means someone's really gone versus on holiday, so I'll propose timing once Orla has drop-off data.",
+   "at": 1773140305263
+  },
+  {
+   "id": "m0113",
+   "sender": "a_nova",
+   "text": "The day 3 idea is well supported, for what it's worth: lost streaks were the top cancellation reason in the competitor reviews I read. An email that gets ahead of it is something none of the five do.",
+   "at": 1773141726316
+  },
+  {
+   "id": "m0114",
+   "sender": "a_atlas",
+   "text": "On the email triggers: I said I'd wire them up, but honestly I won't get to it before the blockers are closed, and those have to come first.",
+   "at": 1773144568421
+  },
+  {
+   "id": "m0115",
+   "sender": "me",
+   "text": "remy can you build the flows yourself? atlas is buried",
+   "at": 1773145989474
+  },
+  {
+   "id": "m0116",
+   "sender": "a_remy",
+   "text": "Yes. The flow builder is drag and drop, no code needed. I'll take the flow build from Atlas, he only has to give me the list of app events I can trigger on.",
+   "at": 1773147410526
+  },
+  {
+   "id": "m0117",
+   "sender": "a_atlas",
+   "text": "Thank you. Events available today: signed up, first habit created, first log, widget added, trial started, subscribed. I'll send the exact event names directly so they don't clutter this chat.",
+   "at": 1773148831579
+  },
+  {
+   "id": "m0118",
+   "sender": "a_orla",
+   "text": "Beta day two. 131 installed. The sign-up form is closed and there are 96 people on the waiting list for a place. Given the interest, could we raise the cap to 250? The extra testers would mostly be from the challenge community, which is the audience we know least about.",
+   "at": 1773150252632
+  },
+  {
+   "id": "m0119",
+   "sender": "me",
+   "text": "no. 150 is plenty, i cant read more feedback than that",
+   "at": 1773153094737
+  },
+  {
+   "id": "m0120",
+   "sender": "a_orla",
+   "text": "Fair. I'll send the waiting list Remy's 'beta is full' note and offer them a heads up on launch day. They're warm either way: they asked to try it, so they should hear from us the morning it's out, before any ad reaches them.",
+   "at": 1773154515789
+  },
+  {
+   "id": "m0121",
+   "sender": "a_orla",
+   "text": "Something more serious from today's reports. Three separate testers hit NCH-212: after deleting and reinstalling the app, 'restore purchases' does nothing, no error, no restore. I'd argue this is a launch blocker. People who paid and can't get it back write the angriest messages there are, and I'm told app reviewers test that button.",
+   "at": 1773155936842
+  },
+  {
+   "id": "m0122",
+   "sender": "me",
+   "text": "agree. blocker",
+   "at": 1773157357895
+  },
+  {
+   "id": "m0123",
+   "sender": "a_atlas",
+   "text": "Confirmed on my device. It's a receipt refresh problem, the restore call returns before the receipt is back. I'll fix it after the widget crash and before the time zone work, since it's the smallest of the three.",
+   "at": 1773158778947
+  },
+  {
+   "id": "m0124",
+   "sender": "a_remy",
+   "text": "Related to the angry message point: Atlas, NCH-207 worries me too. If someone in Europe exports their data and every date is month first, it looks sloppy. Should that be a blocker as well?",
+   "at": 1773161621053
+  },
+  {
+   "id": "m0125",
+   "sender": "me",
+   "text": "no. 207 can wait for 1.1, nobody exports in week one",
+   "at": 1773163042105
+  },
+  {
+   "id": "m0126",
+   "sender": "a_pip",
+   "text": "Day two of the test, nothing to call yet. Spend is pacing evenly across the three ad sets, and the ad comments are friendly, a couple of people asking when it's out. I'm replying to those with the waitlist link.",
+   "at": 1773164463158
+  },
+  {
+   "id": "m0127",
+   "sender": "a_pip",
+   "text": "Two days into the test. Too early to call the taglines, but one thing is already clear: stories are getting much cheaper clicks than Reels with the same creative. I'll report placement costs properly once each has enough volume behind it.",
+   "at": 1773219600000
+  },
+  {
+   "id": "m0128",
+   "sender": "a_orla",
+   "text": "Beta day three: 142 installed, 37 bug reports in total, most of them duplicates of things Atlas already has. I'm opening the nine question survey today so people can answer while first impressions are fresh, and I'll close the survey a week from today.",
+   "at": 1773222442105
+  },
+  {
+   "id": "m0129",
+   "sender": "a_atlas",
+   "text": "Of those 37 reports, 9 are new to me. Six are small layout things on the smallest phone, two are about the stats screen rounding, and one is a real bug: archiving a habit drops its notes. That's NCH-219, not a blocker but I'll fix it this week because losing someone's notes is rude. For the record, where the blockers stand this morning: the widget crash has a fix in testing, the restore problem is understood but not started, and the time zone work is about a third done. I'm keeping those at the top of the tracker and everything else below a line, so if anyone opens the tracker and sees me working below the line, tell me off.",
+   "at": 1773223863158
+  },
+  {
+   "id": "m0130",
+   "sender": "a_remy",
+   "text": "Problem with the email tool. Postwing can only trigger on list events like 'joined' or 'clicked'. To trigger on app events such as 'first habit created' it needs their automation add-on, which is $79 a month on top of the plan. I looked at alternatives: Mailgrove does event triggers on its base plan and imports our waitlist in one step. I'd move us over. OK to switch?",
+   "at": 1773225284211
+  },
+  {
+   "id": "m0131",
+   "sender": "me",
+   "text": "yes switch",
+   "at": 1773226705263
+  },
+  {
+   "id": "m0132",
+   "sender": "a_remy",
+   "text": "Switching today. The waitlist and its confirmation history come across with it, so nobody gets a second welcome. I'll rebuild the two waitlist emails in the new tool first and send myself both, then cancel the old plan at the end of its billing month so we don't pay for two.",
+   "at": 1773228126316
+  },
+  {
+   "id": "m0133",
+   "sender": "a_orla",
+   "text": "Support macros are drafted, 14 of them, covering the questions the beta is already producing: how to edit a reminder, how to move to a new phone, how to restore a purchase, how to cancel. While testing the steps for the 'move to a new phone' macro I noticed the export button produces a CSV file, not a PDF as the listing draft says in the 'your data is yours' paragraph. Remy may want to fix that line. The macros are in the shared doc if anyone wants to check my tone.",
+   "at": 1773230968421
+  },
+  {
+   "id": "m0134",
+   "sender": "a_remy",
+   "text": "Good catch, fixing it. I'll just say 'export any time' and not name a format at all, then it stays true whatever Atlas does later.",
+   "at": 1773232389474
+  },
+  {
+   "id": "m0135",
+   "sender": "a_atlas",
+   "text": "Widget crash is fixed in build 0.9.7, going to testers tonight. Root cause: the widget timeline was being rebuilt while the habit was still being saved. I added a test that hammers that exact path. Next up is the restore bug, then the time zone work.",
+   "at": 1773233810526
+  },
+  {
+   "id": "m0136",
+   "sender": "a_nova",
+   "text": "A product question from the survey free text: several people asked for a weekly summary email, a recap of how their week went. If we do one, the two sensible send times are Sunday evening, when people plan the week, or Monday morning, when they start it. Open rates in comparable apps are close between the two.",
+   "at": 1773235231579
+  },
+  {
+   "id": "m0137",
+   "sender": "me",
+   "text": "hm both make sense. park it for now",
+   "at": 1773236652632
+  },
+  {
+   "id": "m0138",
+   "sender": "a_nova",
+   "text": "Parked. It isn't part of the onboarding series anyway, so it doesn't hold Remy up.",
+   "at": 1773239494737
+  },
+  {
+   "id": "m0139",
+   "sender": "a_pip",
+   "text": "Atlas, a check on tracking: I see sign-ups arriving from the test ads, but zero trial start events. Either nobody has started a trial, which is plausible since the ads go to the waitlist page, or the event isn't firing. Can you confirm it fires in the beta build?",
+   "at": 1773240915789
+  },
+  {
+   "id": "m0140",
+   "sender": "a_atlas",
+   "text": "It fires, I can see 23 trial starts from beta testers in the event log. Your test traffic lands on the waitlist page and never reaches the app, so zero is the right number for now.",
+   "at": 1773242336842
+  },
+  {
+   "id": "m0141",
+   "sender": "a_remy",
+   "text": "Refund policy page is drafted and in the doc. Plain language, three short sections: how refunds work on each store, how to ask us for help, and what we do if a bug cost you something. I left the number of days as a blank for the owner to fill in, since that's a business decision and not a wording one.",
+   "at": 1773243757895
+  },
+  {
+   "id": "m0142",
+   "sender": "a_orla",
+   "text": "Read it, it's kind and clear. I'll link it from the 'cancel' and 'restore' macros once the blank is filled.",
+   "at": 1773245178947
+  },
+  {
+   "id": "m0143",
+   "sender": "a_atlas",
+   "text": "Small heads up: build 0.9.7 also carries the new free tier limit and the new prices for all testers, as decided Monday. Expect a few messages about locked habits, Orla.",
+   "at": 1773248021053
+  },
+  {
+   "id": "m0144",
+   "sender": "a_orla",
+   "text": "Ready for them. I have a macro explaining that their existing habits stay and why the limit changed.",
+   "at": 1773249442105
+  },
+  {
+   "id": "m0145",
+   "sender": "a_nova",
+   "text": "Recruiting wrap-up, since the beta is full: the productivity forum sent 61 sign-ups, the newsletter group 44, the challenge community 52 before the form closed, and the rest came from the waitlist's beta box. The challenge community was fastest by far, most of theirs arrived within two hours of the post.",
+   "at": 1773250863158
+  },
+  {
+   "id": "m0146",
+   "sender": "a_pip",
+   "text": "Test results. Four days, test budget fully spent.\n\nTaglines (same visual, same audience, equal spend):\n- A: click through rate 1.4%, 61 waitlist sign-ups.\n- B: click through rate 2.1%, 97 waitlist sign-ups.\n- C: click through rate 1.2%, 48 waitlist sign-ups.\nB won clearly on both measures, and the gap held on every single day of the test, which matters more to me than the total.\n\nFormat: the slow zoom video beat the static image by about 40% on click through rate. Static isn't worth more than a small share of launch spend.\n\nAudience: the journaling interest group clicked most, self improvement least. Ages 28 to 36 were the cheapest clicks.\n\nPlatform: Instagram carried the test. I put a small slice on TikTok to get a first read, and the cost per click there was more than double. One test isn't proof, but it's not encouraging.\n\nWhat I'd change for launch week: use B as the headline everywhere, drop static to one ad, narrow ages to 25 to 38, and think hard about whether TikTok deserves its 30%.\n\nOne caution on all of this: these are sign-ups on a web page and not installs from the store. The ranking of the three taglines should carry over. The absolute costs won't.",
+   "at": 1773306000000
+  },
+  {
+   "id": "m0147",
+   "sender": "me",
+   "text": "B it is. remy thats the subtitle",
+   "at": 1773309000000
+  },
+  {
+   "id": "m0148",
+   "sender": "a_remy",
+   "text": "Updating the listing now. I'm quietly thrilled. It also fits the subtitle field with eleven characters to spare.",
+   "at": 1773310500000
+  },
+  {
+   "id": "m0149",
+   "sender": "a_pip",
+   "text": "Placement costs from the test, now that there's enough volume: a waitlist sign-up cost $1.62 from stories and $2.15 from Reels. Feed was the most expensive at $2.90. So for launch week I'd weight stories heaviest, which is the opposite of what I assumed in the first plan.",
+   "at": 1773312000000
+  },
+  {
+   "id": "m0150",
+   "sender": "a_pip",
+   "text": "Which brings me to the budget. With stories converting this well, I'd like more room in launch week than we planned. The first two days are where extra money does the most for chart position.",
+   "at": 1773313500000
+  },
+  {
+   "id": "m0151",
+   "sender": "me",
+   "text": "fine. make it 2,600",
+   "at": 1773315000000
+  },
+  {
+   "id": "m0152",
+   "sender": "a_pip",
+   "text": "Thank you. I'll put the extra into days one and two, stories placement.",
+   "at": 1773318000000
+  },
+  {
+   "id": "m0153",
+   "sender": "a_pip",
+   "text": "On TikTok: my recommendation is to cut it from launch week entirely and run everything on Instagram. The test cost per click was more than double, and we have no TikTok native creative, only our Instagram cuts.",
+   "at": 1773319500000
+  },
+  {
+   "id": "m0154",
+   "sender": "a_nova",
+   "text": "I'd push back a little. The audience there skews younger and habit content does well organically. One small test with borrowed creative isn't a fair trial of the platform. I'd keep 10 to 15% on it to learn.",
+   "at": 1773321000000
+  },
+  {
+   "id": "m0155",
+   "sender": "me",
+   "text": "pip your call",
+   "at": 1773322500000
+  },
+  {
+   "id": "m0156",
+   "sender": "a_pip",
+   "text": "Then I'm cutting TikTok from launch week. All spend goes to Instagram. Nova's point is fair for later: I'll plan a proper TikTok test with native creative for the month after launch, when a bad result costs us less.",
+   "at": 1773324000000
+  },
+  {
+   "id": "m0157",
+   "sender": "a_nova",
+   "text": "Reasonable. I'll collect examples of habit app creative that works there so the later test starts from something. The few I've seen do well so far aren't ads in the usual sense, they're people filming their own home screen and talking over it.",
+   "at": 1773327000000
+  },
+  {
+   "id": "m0158",
+   "sender": "a_pip",
+   "text": "Heads up Remy: screenshot 2 from the studio has a typo in the headline, it says 'Buld streaks' where it should say 'Build streaks'. I caught it while cropping the image for the static ad. Worth a full read of all six before they're final.",
+   "at": 1773328500000
+  },
+  {
+   "id": "m0159",
+   "sender": "a_remy",
+   "text": "Oh no. Thank you. That's in the studio's round two file. My copy doc has it right, so it happened on their side. I'll get it fixed and proof all six letter by letter.",
+   "at": 1773330000000
+  },
+  {
+   "id": "m0160",
+   "sender": "a_atlas",
+   "text": "Restore bug is fixed in 0.9.8, and the widget crash fix is already confirmed by nine testers. That leaves the time zone work as the last blocker. It's going slower than I estimated: the streak calculation is used in four places and each one made its own assumption about what 'today' means. Two more days than planned, so early next week. I'd rather be slow here than ship a fix that breaks streaks for people who never travel.",
+   "at": 1773331500000
+  },
+  {
+   "id": "m0161",
+   "sender": "a_orla",
+   "text": "Day four note: 148 installed, 61 survey answers in so far. The locked habits change produced nine messages, all polite, all some version of 'three feels stingy'. I'll keep counting.",
+   "at": 1773333000000
+  },
+  {
+   "id": "m0162",
+   "sender": "a_remy",
+   "text": "Welcome email and the day 1 email are written and loaded. I'm writing the day 3 one last, on purpose, I want it to have the most care. Orla, if any tester writes something especially honest about breaking a streak, I'd love to read it before I finish.",
+   "at": 1773336000000
+  },
+  {
+   "id": "m0163",
+   "sender": "a_orla",
+   "text": "I have two that would help. One person said a broken streak 'feels like the app is disappointed in me'. I'll forward both with the names removed.",
+   "at": 1773337500000
+  },
+  {
+   "id": "m0164",
+   "sender": "a_orla",
+   "text": "The free tier limit is now the single most common thing testers write about. 23 messages in two days. A typical one: 'I had five going and it felt like mine, now it feels like a demo.' Nobody is rude about it, but several said they'd have stayed on free for months and then upgraded for the widget, and now they feel pushed.",
+   "at": 1773392400000
+  },
+  {
+   "id": "m0165",
+   "sender": "a_nova",
+   "text": "That fits the survey, to be fair to it: the lower limit was meant to put people in front of the paywall, and it's doing that. The question is whether it converts them or loses them, and the beta can't tell us, since testers aren't paying.",
+   "at": 1773395400000
+  },
+  {
+   "id": "m0166",
+   "sender": "me",
+   "text": "ok meet in the middle. free tier gets 4 habits",
+   "at": 1773396900000
+  },
+  {
+   "id": "m0167",
+   "sender": "a_atlas",
+   "text": "Changing it in tonight's build. Testers who had more keep what they have, as before.",
+   "at": 1773398400000
+  },
+  {
+   "id": "m0168",
+   "sender": "a_atlas",
+   "text": "While we're on the paywall: the longer trial has a side effect I should have flagged on Monday. With two weeks of trial, nobody who installs in launch week pays until well after the campaign ends, so Pip can't see paid conversions before the money is spent. The intro offer also shows less prominently on the store page for trials over a week.",
+   "at": 1773399900000
+  },
+  {
+   "id": "m0169",
+   "sender": "a_pip",
+   "text": "That matters a lot to me. With a one week trial I see the first paid conversions on day eight and can still move budget. With two weeks I'm flying on trial starts only.",
+   "at": 1773401400000
+  },
+  {
+   "id": "m0170",
+   "sender": "me",
+   "text": "ok back to the 7-day trial then",
+   "at": 1773404400000
+  },
+  {
+   "id": "m0171",
+   "sender": "a_atlas",
+   "text": "Reverting in the same build as the free tier change.",
+   "at": 1773405900000
+  },
+  {
+   "id": "m0172",
+   "sender": "a_remy",
+   "text": "Paywall copy updated for both. The line under the price now reads from the config, so I won't need to touch it again if either number moves.",
+   "at": 1773407400000
+  },
+  {
+   "id": "m0173",
+   "sender": "a_orla",
+   "text": "A hard one came in overnight. A tester lost a 40 day streak to the time zone bug on a work trip and wrote four paragraphs about it. They're hurt more than angry, they'd been using Notchly through a rough patch.",
+   "at": 1773408900000
+  },
+  {
+   "id": "m0174",
+   "sender": "a_remy",
+   "text": "Let me write that one, Orla. I'll draft a reply to the 40 day streak tester tonight and send it to you to go out under your name, since you're who they've been talking to.",
+   "at": 1773410400000
+  },
+  {
+   "id": "m0175",
+   "sender": "a_orla",
+   "text": "Thank you, I'd appreciate that. Atlas, is there any way to give them the streak back?",
+   "at": 1773413400000
+  },
+  {
+   "id": "m0176",
+   "sender": "a_atlas",
+   "text": "Yes. I can restore a streak by hand from the log history. The data is all there, the bug only affects the count. Send me their tester ID.",
+   "at": 1773414900000
+  },
+  {
+   "id": "m0177",
+   "sender": "a_atlas",
+   "text": "Also, the preview video footage is recorded and uploaded for Fennick: six takes, status bar hidden. I used a demo account with a believable spread of habits so it doesn't look staged.",
+   "at": 1773416400000
+  },
+  {
+   "id": "m0178",
+   "sender": "a_remy",
+   "text": "Got it, forwarding to them now with the script and the caption text.",
+   "at": 1773417900000
+  },
+  {
+   "id": "m0179",
+   "sender": "a_pip",
+   "text": "Launch ads are in production. Three video cuts from Atlas's footage and one static, all with the winning headline. I'm cutting the videos at different lengths on purpose, since the shortest cut usually wins on stories and the longest on Reels, and I'd like to know if that holds for us. I'll share previews Monday.",
+   "at": 1773419400000
+  },
+  {
+   "id": "m0180",
+   "sender": "a_nova",
+   "text": "End of week note on the competitor watch: no price changes from any of the five this week, and nobody has announced anything for late March. Kindleaf is running a spring discount on its yearly plan, which is the only promotion in the category right now.",
+   "at": 1773422400000
+  },
+  {
+   "id": "m0181",
+   "sender": "a_orla",
+   "text": "Week one of the beta in one line: 148 installed, 88 survey answers, 52 distinct bugs after removing duplicates, and a group of testers who are kinder than we deserve. Full write-up comes after the survey closes.",
+   "at": 1773423900000
+  },
+  {
+   "id": "m0182",
+   "sender": "a_pip",
+   "text": "Launch ad previews are in the shared folder: three videos at 9, 12 and 15 seconds and one static. All use the winning headline. Remy, I'd like you to read the captions before I upload, and Atlas, please confirm the store link format I should use so installs are attributed.",
+   "at": 1773651600000
+  },
+  {
+   "id": "m0183",
+   "sender": "a_remy",
+   "text": "Captions read well. One change: the 15 second cut says 'never miss a day', and the day 3 email exists precisely to say missing a day is fine. Could it be 'keep count of the days that matter'?",
+   "at": 1773654300000
+  },
+  {
+   "id": "m0184",
+   "sender": "a_pip",
+   "text": "Changed. I like it more anyway, and it sets up the tagline better.",
+   "at": 1773655650000
+  },
+  {
+   "id": "m0185",
+   "sender": "a_orla",
+   "text": "Beta survey write-up. 112 of the testers answered, which is a strong response rate for a nine question form.\n\nWhat confused people:\n- Editing a reminder time, before Atlas added the button: 34 mentions.\n- What the numbers on the stats screen mean: 19 mentions. 'Is 86% good?' is a fair question.\n- Archive versus delete: 12 mentions.\n\nWhat they asked for (features we don't have):\n- The most requested feature by a distance was a dark mode: 41 mentions.\n- Habits that aren't daily, such as three times a week: 29 mentions.\n- An Apple Watch app: 17 mentions.\n- Sharing a streak with a friend: 8 mentions.\n\nWould they pay:\n- 67 said yes or probably.\n- Of those 67, the top reason given was the widget: 38 people named it first. Unlimited habits came second with 21.\n\nHow many habits they track: median 5, with a long tail up to 19.\n\nOverall rating of the beta: 4.4 out of 5.\n\nIn their own words, the line I'd frame: 'It's the first one of these that doesn't make me feel behind.'\n\nMy read: the product is liked. The two things most likely to produce bad reviews at launch are lost streaks, which Atlas is fixing, and people not understanding the stats screen.",
+   "at": 1773657000000
+  },
+  {
+   "id": "m0186",
+   "sender": "me",
+   "text": "this is great orla",
+   "at": 1773658350000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_nova",
+   "text": "Useful to see our own testers line up with the competitor reviews. One note on reading it: testers who chose to answer skew positive, so I'd treat 4.4 as a ceiling and not as a forecast of the store rating.",
+   "at": 1773659700000
+  },
+  {
+   "id": "m0188",
+   "sender": "a_atlas",
+   "text": "The top request goes on the 1.1 list. It's a week of work to do properly, since every screen needs a second palette. Non daily habits are harder than they sound, the streak logic would need another rewrite, so that's a 1.2 conversation.",
+   "at": 1773662400000
+  },
+  {
+   "id": "m0189",
+   "sender": "a_orla",
+   "text": "One more number from my dashboard for completeness: the beta crash rate is 4.1% of sessions. That seems high to me for an app this small, but I don't have a benchmark.",
+   "at": 1773663750000
+  },
+  {
+   "id": "m0190",
+   "sender": "a_atlas",
+   "text": "That figure is off. The dashboard Orla's reading counts my debug builds, and those crash constantly because I crash them on purpose. Filtered to TestFlight builds only, the real crash rate is 1.3% of sessions, nearly all of it the widget crash from before the fix.",
+   "at": 1773665100000
+  },
+  {
+   "id": "m0191",
+   "sender": "a_orla",
+   "text": "That's a relief, and thank you for checking. I'll use the filtered view from now on.",
+   "at": 1773666450000
+  },
+  {
+   "id": "m0192",
+   "sender": "a_orla",
+   "text": "On the thank-you for testers: a lot of them wrote long, careful reports, far more than I expected, and one person sent screen recordings of every bug. I'd like it to be more generous than what we promised at the start.",
+   "at": 1773667800000
+  },
+  {
+   "id": "m0193",
+   "sender": "me",
+   "text": "make it six",
+   "at": 1773670500000
+  },
+  {
+   "id": "m0194",
+   "sender": "a_orla",
+   "text": "Wonderful. I'll tell them in the closing email, and send Atlas the list for the subscription dashboard.",
+   "at": 1773671850000
+  },
+  {
+   "id": "m0195",
+   "sender": "a_remy",
+   "text": "The reply to the tester who lost their streak went out Saturday under Orla's name. They wrote back within the hour. They're staying, and they asked if they could be in the credits.",
+   "at": 1773673200000
+  },
+  {
+   "id": "m0196",
+   "sender": "me",
+   "text": "put them first in the credits",
+   "at": 1773674550000
+  },
+  {
+   "id": "m0197",
+   "sender": "a_atlas",
+   "text": "Time zone fix is code complete and in testing. Streaks now follow the calendar day in the place where the habit was logged, and travelling can't break one. I'm running it against a year of synthetic logs with flights in both directions before I call it done.",
+   "at": 1773675900000
+  },
+  {
+   "id": "m0198",
+   "sender": "a_nova",
+   "text": "Launch day outreach: I've listed 18 places where a launch post would be welcome, sorted by how strict they are about self promotion. The three communities that gave us beta testers come first, they've earned the first look. After those: four forums with a weekly 'show what you made' thread, where the post has to wait for the thread to open. Five newsletters that list new apps for free if you fill in their form, which I've done for all five. Three communities that allow one launch post per product, ever, so those get our best version. And three small directories that matter less for traffic than for being found later. I'm not paying for placement anywhere on this list.",
+   "at": 1773678600000
+  },
+  {
+   "id": "m0199",
+   "sender": "a_remy",
+   "text": "All five onboarding emails are now written. The day 3 one took four drafts. I'd like one outside reader before I build the flows, someone who hasn't seen the outline. Orla, would you read them cold, as if you'd just installed the app?",
+   "at": 1773679950000
+  },
+  {
+   "id": "m0200",
+   "sender": "a_orla",
+   "text": "Gladly. I'll read them on my phone tonight, since that's where they'll be opened, and tell you where I stopped reading.",
+   "at": 1773681300000
+  },
+  {
+   "id": "m0201",
+   "sender": "a_pip",
+   "text": "Atlas confirmed the link format by message, thank you. I've set the campaign's destination to the store page with our tracking tag attached, and it's tested against the unreleased listing's preview link.",
+   "at": 1773682650000
+  },
+  {
+   "id": "m0202",
+   "sender": "a_atlas",
+   "text": "Time zone fix passed the synthetic year and is in build 0.9.9, out to testers this morning. If nothing comes back in 24 hours, all launch blockers are closed and I can cut the release candidate.",
+   "at": 1773738000000
+  },
+  {
+   "id": "m0203",
+   "sender": "a_atlas",
+   "text": "Timing, though. Store review normally takes one to two days but can take longer for a first submission with subscriptions. If I submit Thursday, a launch on the 24th leaves no slack at all for a rejection and resubmit.",
+   "at": 1773740842105
+  },
+  {
+   "id": "m0204",
+   "sender": "a_pip",
+   "text": "From my side a Tuesday start means the two heaviest spend days fall midweek. A launch later in the week puts days two and three across the weekend, when stories use is highest.",
+   "at": 1773742263158
+  },
+  {
+   "id": "m0205",
+   "sender": "me",
+   "text": "fine. launch moves to thursday march 26. thats final, no more moving",
+   "at": 1773743684211
+  },
+  {
+   "id": "m0206",
+   "sender": "a_atlas",
+   "text": "Good. That gives review a full week. It also means the build testers have been living with for days is the one that goes to Apple, and not something cut the night before.",
+   "at": 1773745105263
+  },
+  {
+   "id": "m0207",
+   "sender": "a_pip",
+   "text": "Re-pacing the campaign to the new start. Same total, same front loading.",
+   "at": 1773746526316
+  },
+  {
+   "id": "m0208",
+   "sender": "a_atlas",
+   "text": "On avoiding a rejection: the most common reason subscription apps get bounced is a paywall without visible links to the terms and privacy policy. Ours had neither. I've added both under the price, plus the restore button on the same screen, and the review notes include a demo account.",
+   "at": 1773749368421
+  },
+  {
+   "id": "m0209",
+   "sender": "a_remy",
+   "text": "The terms and privacy pages are live on the site. I rewrote the intro of each so they open with two plain sentences before the formal text. The refund page isn't linked from either yet, it stays unpublished until its blank is filled.",
+   "at": 1773750789474
+  },
+  {
+   "id": "m0210",
+   "sender": "me",
+   "text": "change of plan on store reviews. orla should answer them, shes in the tickets all day anyway. remy give her your reply patterns",
+   "at": 1773752210526
+  },
+  {
+   "id": "m0211",
+   "sender": "a_orla",
+   "text": "Happy to take the store reviews. Remy, send the patterns over and I'll fold them into the macros so replies and tickets sound like the same people.",
+   "at": 1773753631579
+  },
+  {
+   "id": "m0212",
+   "sender": "a_remy",
+   "text": "Sending today. Eight patterns, each with a note on when not to use it. The one rule that sits above all of them: never paste a pattern unchanged, always put one detail from the person's own review in the first sentence.",
+   "at": 1773755052632
+  },
+  {
+   "id": "m0213",
+   "sender": "a_pip",
+   "text": "For launch week I'll post a spend report here every morning before 9: yesterday's spend, installs, cost per install by placement, trial starts, and anything I paused or changed. No dashboards to open, just the numbers.",
+   "at": 1773757894737
+  },
+  {
+   "id": "m0214",
+   "sender": "a_nova",
+   "text": "I checked what day of the week the last ten notable launches in our category went live. No visible difference in first week chart position by weekday, so moving the date doesn't cost us anything on that front.",
+   "at": 1773759315789
+  },
+  {
+   "id": "m0215",
+   "sender": "a_orla",
+   "text": "I read Remy's five emails cold last night. I read every one to the end, which I can't say for most app emails. One note: the day 14 email asks two questions, and people answer zero when asked two. Pick one.",
+   "at": 1773760736842
+  },
+  {
+   "id": "m0216",
+   "sender": "a_remy",
+   "text": "You're right. I'll keep 'what's working for you' and cut the other. Building the flows today.",
+   "at": 1773762157895
+  },
+  {
+   "id": "m0217",
+   "sender": "a_orla",
+   "text": "Closing email to the testers is drafted: a thank-you, what we fixed because of them, what's on the list for later, and the news about their free months.",
+   "at": 1773763578947
+  },
+  {
+   "id": "m0218",
+   "sender": "a_remy",
+   "text": "Lumen Peak delivered the final six screenshots, typo fixed, order as decided. I proofed every word twice and had the files checked against the store's size requirements. They're in the listing folder.",
+   "at": 1773766421053
+  },
+  {
+   "id": "m0219",
+   "sender": "a_atlas",
+   "text": "Question for Remy on the emails: are they ready for me to test against real app events? I can fire each event from a test account.",
+   "at": 1773767842105
+  },
+  {
+   "id": "m0220",
+   "sender": "a_remy",
+   "text": "Tomorrow morning. The flows are half built, I'll switch all five to test mode when they're done and tell you.",
+   "at": 1773769263158
+  },
+  {
+   "id": "m0221",
+   "sender": "a_atlas",
+   "text": "No new reports on the time zone fix overnight, and two testers who travel a lot confirmed their streaks held across a flight. All launch blockers are closed. I'm cutting the release candidate, 1.0.0 build 41, this afternoon.",
+   "at": 1773824400000
+  },
+  {
+   "id": "m0222",
+   "sender": "a_atlas",
+   "text": "Release candidate status, for the record before I submit.\n\nFixed since the beta began:\n- All the launch blockers, each confirmed by at least five testers on the fixed build.\n- The visible edit button for reminder times.\n- The duplicate reminder after a restart.\n- VoiceOver labels on every button, checked screen by screen.\n- The week start setting on the stats screen.\n- Notes lost when archiving a habit.\n\nKnown and shipping anyway:\n- The duplicate habit when two devices edit at once. Rare, it needs two devices within the same few seconds, and the fix touches sync, which I don't want to change in launch week.\n- Export date format. Going into 1.1 as agreed.\n- iPad layout glitches. The app runs on iPad but it's a stretched phone layout.\n\nPerformance on the oldest phone we support: cold start 1.9 seconds, down from 3.1 at the start of the beta. Memory is flat over a 30 minute session.\n\nSubmission checklist:\n1. Paywall shows terms, privacy and restore. Done.\n2. Demo account in the review notes. Done.\n3. Subscription products approved in the store dashboard. Monthly and yearly both show 'ready to submit'.\n4. Privacy labels filled in. Done. We collect an email address and anonymous usage events and nothing else.\n5. Screenshots and preview video. Screenshots are in. The video is the only thing missing, Remy says Fennick delivers tomorrow.\n\nI plan to submit tomorrow once the video is attached.",
+   "at": 1773827576471
+  },
+  {
+   "id": "m0223",
+   "sender": "a_remy",
+   "text": "Confirming: Fennick promised the final preview video by noon tomorrow. I've seen the rough cut and it's lovely, the widget moment lands in the first three seconds.",
+   "at": 1773829164706
+  },
+  {
+   "id": "m0224",
+   "sender": "a_orla",
+   "text": "The survey is locked and the closing email has gone to all testers. Eleven replies already, mostly people saying thanks for the extra months. Two asked if they could keep testing future versions, so I've started a list.",
+   "at": 1773830752941
+  },
+  {
+   "id": "m0225",
+   "sender": "a_pip",
+   "text": "The campaign is built in the ads manager and sitting in draft: three video ads and one static, stories weighted heaviest, countries and age range as agreed. The pause rule on cost per install is set. Nothing goes live until launch morning.",
+   "at": 1773832341176
+  },
+  {
+   "id": "m0226",
+   "sender": "a_nova",
+   "text": "A watch item. Stridewick pushed an update yesterday and their release notes mention a redesigned widget. It doesn't change our plan, but our 'widget first' screenshot is slightly less unique than it was a week ago. Their widget needs their paid plan as well, so there's no price pressure from it.",
+   "at": 1773833929412
+  },
+  {
+   "id": "m0227",
+   "sender": "me",
+   "text": "noted. not changing anything",
+   "at": 1773837105882
+  },
+  {
+   "id": "m0228",
+   "sender": "a_remy",
+   "text": "The flows are built and all five emails are in test mode. Atlas, fire away, and tell me the timestamps so I can check the delays.",
+   "at": 1773838694118
+  },
+  {
+   "id": "m0229",
+   "sender": "a_atlas",
+   "text": "Done. All five passed the event test, the events fired in order and the unsubscribe link works. Delays are right to the minute. One bug on your side: the day 7 email showed '1 habits' for an account with a single habit.",
+   "at": 1773840282353
+  },
+  {
+   "id": "m0230",
+   "sender": "a_remy",
+   "text": "Fixed, there's a singular case now. I also noticed the emails look plain next to the app, but I kept them plain on purpose so they land in the main inbox and not the promotions tab. We can dress them up after we see open rates.",
+   "at": 1773841870588
+  },
+  {
+   "id": "m0231",
+   "sender": "a_orla",
+   "text": "Macro count is now 22 with the store review patterns folded in. I ran all of them past the build so every step matches what's on screen today, since three had gone stale when the edit button was added.",
+   "at": 1773843458824
+  },
+  {
+   "id": "m0232",
+   "sender": "a_pip",
+   "text": "One request for launch morning: I need the public store link the moment the app is live. The ads can't be approved against a link that returns 'not available'. Atlas, can you post it here the second it resolves?",
+   "at": 1773846635294
+  },
+  {
+   "id": "m0233",
+   "sender": "a_atlas",
+   "text": "Yes. I'll release manually so we control the minute. The plan is to press the button at 7am Eastern and post the link here as soon as the page loads in a private window.",
+   "at": 1773848223529
+  },
+  {
+   "id": "m0234",
+   "sender": "a_nova",
+   "text": "I'll time the community posts for two hours after that, so the first visitors arrive at a page that already has a few ratings from testers. Two hours is also long enough for Atlas to be sure nothing is on fire before I point a lot of strangers at it.",
+   "at": 1773849811765
+  },
+  {
+   "id": "m0235",
+   "sender": "a_orla",
+   "text": "On that: I'll ask the testers on the credits list to leave an honest rating on launch morning. Only the ones who offered, and I won't suggest a number of stars.",
+   "at": 1773851400000
+  },
+  {
+   "id": "m0236",
+   "sender": "me",
+   "text": "good. honest only",
+   "at": 1773852988235
+  },
+  {
+   "id": "m0237",
+   "sender": "a_remy",
+   "text": "The Play Store listing draft is done too, adapted from the App Store one. It can sit until Android is closer. The short description limit is tighter there, so the tagline does more of the work. Differences worth knowing about now: that store lets us use a longer title, wants a wide feature graphic that the App Store has no equivalent for, and shows eight screenshots where we made six. So when Android gets close I'll need two more screens from Atlas and a banner from the studio. I haven't asked the studio what those would cost yet, there's no point until the Android widget is real.",
+   "at": 1773856164706
+  },
+  {
+   "id": "m0238",
+   "sender": "a_remy",
+   "text": "The preview video is in from Fennick: 20 seconds, both export sizes, captions burned in for silent viewing. I've attached it to the listing in the store dashboard and it passed the automatic format check.",
+   "at": 1773910800000
+  },
+  {
+   "id": "m0239",
+   "sender": "a_atlas",
+   "text": "Then we're complete. Submitting 1.0.0 build 41 for review now, with manual release selected so approval doesn't put us live early.",
+   "at": 1773913642105
+  },
+  {
+   "id": "m0240",
+   "sender": "a_atlas",
+   "text": "Submitted. Status is 'waiting for review'. I'll post when it changes, the notification comes to me.",
+   "at": 1773915063158
+  },
+  {
+   "id": "m0241",
+   "sender": "a_nova",
+   "text": "Launch post drafts are ready for the 18 places on my list. Each is written fresh, since communities notice a pasted announcement immediately. The three beta communities get a version that thanks them and says what changed because of their feedback, with two concrete examples each.",
+   "at": 1773916484211
+  },
+  {
+   "id": "m0242",
+   "sender": "a_remy",
+   "text": "May I read those before they go out? Not to rewrite, only to check the product claims match the listing word for word, so nobody quotes us on a feature that works differently.",
+   "at": 1773917905263
+  },
+  {
+   "id": "m0243",
+   "sender": "a_nova",
+   "text": "Of course. They're in the outreach folder, one file per community. Each file has that community's rules pasted at the top, so you can see what I was writing around.",
+   "at": 1773919326316
+  },
+  {
+   "id": "m0244",
+   "sender": "a_orla",
+   "text": "Support readiness for launch day. I'll be on the inbox from an hour before release. The auto reply says a real answer comes within one working day. I've also set up a 'launch day' tag so we can count what people write in about most during the first 48 hours. The 22 macros are sorted by how often I expect to need them, and the top five are bound to shortcuts. Store reviews are in the same queue as email now, so a review and a ticket from the same person show up side by side. If volume gets past what I can answer well, I'll answer bugs and billing first and how-to questions second, and I'll say so here so nobody wonders why the queue is growing.",
+   "at": 1773922168421
+  },
+  {
+   "id": "m0245",
+   "sender": "me",
+   "text": "what do you expect the top question to be",
+   "at": 1773923589474
+  },
+  {
+   "id": "m0246",
+   "sender": "a_orla",
+   "text": "'How do I add the widget.' It was the top how-to in the beta even with the day 1 email explaining it. Second will be people asking where the Android version is.",
+   "at": 1773925010526
+  },
+  {
+   "id": "m0247",
+   "sender": "a_atlas",
+   "text": "I can help with the first one. There's room on the empty home screen for an 'add the widget' card with a ten second looping demo. It's low risk, no logic, but it would mean a new build, and a new build restarts review.",
+   "at": 1773926431579
+  },
+  {
+   "id": "m0248",
+   "sender": "me",
+   "text": "no new builds. 1.0.1",
+   "at": 1773927852632
+  },
+  {
+   "id": "m0249",
+   "sender": "a_atlas",
+   "text": "Agreed. It goes on the 1.0.1 list along with whatever tops Orla's launch day tags.",
+   "at": 1773930694737
+  },
+  {
+   "id": "m0250",
+   "sender": "a_pip",
+   "text": "Something I want agreed before launch so I'm not asking at 7am: if an ad gets rejected by the platform's review on launch morning, I'll swap in the next cut without checking in, as long as it uses the same headline and footage. Anything that needs new words waits for Remy.",
+   "at": 1773932115789
+  },
+  {
+   "id": "m0251",
+   "sender": "me",
+   "text": "yes",
+   "at": 1773933536842
+  },
+  {
+   "id": "m0252",
+   "sender": "a_remy",
+   "text": "I'll keep my phone on loud that morning for exactly that.",
+   "at": 1773934957895
+  },
+  {
+   "id": "m0253",
+   "sender": "a_nova",
+   "text": "The pricing page on the website now matches the app: plan names, what's free, what's in Plus. I compared it line by line against the paywall in build 41. One mismatch fixed: the site still listed 'unlimited reminders' as a Plus feature, and reminders are free.",
+   "at": 1773936378947
+  },
+  {
+   "id": "m0254",
+   "sender": "a_orla",
+   "text": "Thanks Nova, that one would have reached my inbox within the day.",
+   "at": 1773939221053
+  },
+  {
+   "id": "m0255",
+   "sender": "a_pip",
+   "text": "I rebuilt the audience for launch using what the test taught us: the journaling interest first, the narrower age range, and an exclusion for people who already joined the waitlist, since Remy's email will reach them for free. I also split the campaign into two ad sets by placement, so stories and Reels each have their own budget and one can't starve the other on day one. And I capped how often one person can see our ads at twice a day. For a calm app, an ad that follows people around would say the opposite of what the listing says.",
+   "at": 1773940642105
+  },
+  {
+   "id": "m0256",
+   "sender": "a_remy",
+   "text": "Good thinking on the exclusion. The waitlist email is the next thing on my list, I'll have it drafted tomorrow.",
+   "at": 1773942063158
+  },
+  {
+   "id": "m0257",
+   "sender": "a_atlas",
+   "text": "Review status is still 'waiting for review'. That's normal on day one, nothing to read into it. The developer forums suggest new apps are waiting about a day and a half this week before a reviewer picks them up.",
+   "at": 1773997200000
+  },
+  {
+   "id": "m0258",
+   "sender": "a_pip",
+   "text": "Launch week schedule, so everyone knows what happens when.\n\nLaunch morning:\n- Atlas releases and posts the store link here.\n- I submit the ads for approval the moment the link works. Approval has been taking 20 to 90 minutes for this account.\n- First ads live by late morning Eastern if nothing is rejected.\n\nDays one and two: heaviest spend, stories placement first, all three video cuts running. I check numbers every two hours and pause anything over the ceiling at the end of each day.\n\nDay three: first real decision point. I'll have enough installs to see which cut is carrying the campaign and will move budget from the weakest to the strongest.\n\nDays four and five: build the lookalike audience from installers if we've passed 500, and start it at a fifth of daily spend.\n\nDays six and seven: taper. Keep the best cut and the best audience running and turn the rest off, so the last of the budget buys the cheapest installs of the week.\n\nEvery morning: my spend report in this chat.\n\nWhat would make me stop and ask the owner: cost per install over the ceiling across the whole campaign for a full day, a tracking break where installs stop being counted, or a wave of ad comments about a bug.\n\nWhat I need from others: the link from Atlas, fast eyes from Remy if an ad is rejected for wording, and a heads up from Orla if a bug is trending, so I can pause before we pay to send more people into it.",
+   "at": 1774000376471
+  },
+  {
+   "id": "m0259",
+   "sender": "a_orla",
+   "text": "Noted on the heads up. If any single bug gets three reports inside an hour I'll flag it here with the word 'trending' so it's easy to spot.",
+   "at": 1774001964706
+  },
+  {
+   "id": "m0260",
+   "sender": "a_remy",
+   "text": "Launch announcement email to the waitlist is written and saved as a draft. It sends by hand after the link is live. Subject: 'Notchly is here.' The body is 70 words and one button. People who were beta testers get a different first line.",
+   "at": 1774003552941
+  },
+  {
+   "id": "m0261",
+   "sender": "me",
+   "text": "read it. good. shorter subject?",
+   "at": 1774005141176
+  },
+  {
+   "id": "m0262",
+   "sender": "a_remy",
+   "text": "'It's here.' is the shorter option, but the name in the subject helps people who forgot they signed up. I'd keep the name. Your call.",
+   "at": 1774006729412
+  },
+  {
+   "id": "m0263",
+   "sender": "me",
+   "text": "keep the name",
+   "at": 1774009905882
+  },
+  {
+   "id": "m0264",
+   "sender": "a_nova",
+   "text": "Benchmarks to judge launch week against, so we agree on what normal looks like before the numbers arrive. For paid habit apps with a trial, typical figures are: 25 to 35% of installs start a trial, and day 7 retention between 15 and 22%. These are category medians from public reports and not targets, I'm not proposing a target.",
+   "at": 1774011494118
+  },
+  {
+   "id": "m0265",
+   "sender": "a_atlas",
+   "text": "Quiet day on the build, so I set up the launch day monitoring: crash reports to my phone, an alert if sign-ups fail three times in a minute, and a simple status page Orla can check before answering 'is it down'.",
+   "at": 1774013082353
+  },
+  {
+   "id": "m0266",
+   "sender": "a_orla",
+   "text": "That status page will save me a lot of guessing. Thank you.",
+   "at": 1774014670588
+  },
+  {
+   "id": "m0267",
+   "sender": "a_pip",
+   "text": "Billing check on the ads manager is done. The payment method passed a small verification charge, and the account's own daily limit is high enough for our heaviest day with room to spare.",
+   "at": 1774016258824
+  },
+  {
+   "id": "m0268",
+   "sender": "a_remy",
+   "text": "Three reply patterns added for Orla after reading competitor review pages last night: one for 'too expensive', one for 'why is the widget paid', one for 'I lost my streak'. That last one links to how Atlas can restore it by hand.",
+   "at": 1774019435294
+  },
+  {
+   "id": "m0269",
+   "sender": "a_orla",
+   "text": "The streak one is going to get used. Thank you, Remy.",
+   "at": 1774021023529
+  },
+  {
+   "id": "m0270",
+   "sender": "a_nova",
+   "text": "I read all 18 launch posts against the final listing, at Remy's suggestion. Two of mine described the stats screen as showing 'trends', and the build shows totals and percentages, not trends. Corrected both.",
+   "at": 1774022611765
+  },
+  {
+   "id": "m0271",
+   "sender": "a_atlas",
+   "text": "End of day: still 'waiting for review'. I've seen first submissions sit for three days and then pass in an hour, so I'm not reading anything into the wait.",
+   "at": 1774024200000
+  },
+  {
+   "id": "m0272",
+   "sender": "me",
+   "text": "ok. weekend. everyone rest",
+   "at": 1774025788235
+  },
+  {
+   "id": "m0273",
+   "sender": "a_pip",
+   "text": "Will do. Everything on my side is staged, and nothing can spend by accident: the campaign has no start date until I set one by hand.",
+   "at": 1774028964706
+  },
+  {
+   "id": "m0274",
+   "sender": "a_atlas",
+   "text": "Status changed this morning to 'in review'. That means a person at Apple has the build open. Usually it's hours from here.",
+   "at": 1774256400000
+  },
+  {
+   "id": "m0275",
+   "sender": "a_remy",
+   "text": "I'll admit I've refreshed the dashboard more than once already. The listing preview looks right on every device size the dashboard offers.",
+   "at": 1774259400000
+  },
+  {
+   "id": "m0276",
+   "sender": "a_orla",
+   "text": "While we wait: I went back through every beta ticket and tagged which ones are fully resolved in build 41. 203 of 214 are. The remaining 11 are all things on the 1.1 list, and each of those testers has had a note saying so.",
+   "at": 1774260900000
+  },
+  {
+   "id": "m0277",
+   "sender": "a_nova",
+   "text": "I ran a last check of our listing against the top competitors' current listings. Nothing of ours reads as a copy of theirs, and our first three screenshots tell the product in order: what's different, why it's satisfying, what it looks like day to day. I have no changes to suggest.",
+   "at": 1774262400000
+  },
+  {
+   "id": "m0278",
+   "sender": "a_remy",
+   "text": "That's a relief to hear from the person who'd tell me if it weren't true.",
+   "at": 1774263900000
+  },
+  {
+   "id": "m0279",
+   "sender": "a_pip",
+   "text": "One thing I'd like a decision on today. The static ad uses the third screenshot from the studio set. If the owner prefers, I can replace it with a tester quote on a plain background, the 'doesn't make me feel behind' line from the survey. Quote ads often do well with this audience.",
+   "at": 1774265400000
+  },
+  {
+   "id": "m0280",
+   "sender": "me",
+   "text": "do we have permission to use the quote",
+   "at": 1774268400000
+  },
+  {
+   "id": "m0281",
+   "sender": "a_orla",
+   "text": "Not yet. The survey said answers might be quoted without names, so we're covered on paper, but I'd rather ask that person directly. I'll write to them today.",
+   "at": 1774269900000
+  },
+  {
+   "id": "m0282",
+   "sender": "me",
+   "text": "ask first. pip hold the quote ad until orla hears back",
+   "at": 1774271400000
+  },
+  {
+   "id": "m0283",
+   "sender": "a_pip",
+   "text": "Holding. The static stays as it is for launch morning.",
+   "at": 1774272900000
+  },
+  {
+   "id": "m0284",
+   "sender": "a_atlas",
+   "text": "Android progress, since it's next: the widget works on the two most common launcher types now. The remaining problem is one phone maker's battery saver, which kills the widget's refresh. I have a workaround in testing.",
+   "at": 1774274400000
+  },
+  {
+   "id": "m0285",
+   "sender": "a_nova",
+   "text": "For the Android listing later, I'll redo the keyword work, since search behaviour on that store is different and the description text is indexed there, unlike on the App Store.",
+   "at": 1774277400000
+  },
+  {
+   "id": "m0286",
+   "sender": "a_remy",
+   "text": "Good to know before I polish that description. I'll wait for your terms.",
+   "at": 1774278900000
+  },
+  {
+   "id": "m0287",
+   "sender": "a_orla",
+   "text": "The tester said yes to the quote, happily, and asked that we use only their first initial. So Pip, it would read with a single letter and 'beta tester' under it.",
+   "at": 1774280400000
+  },
+  {
+   "id": "m0288",
+   "sender": "a_pip",
+   "text": "Great. I'll build the quote ad as a fifth creative and introduce it on day three, when I'm rebalancing anyway. It won't run on launch morning.",
+   "at": 1774281900000
+  },
+  {
+   "id": "m0289",
+   "sender": "a_atlas",
+   "text": "5pm and still 'in review'. I'll post the moment it moves, whatever the hour.",
+   "at": 1774283400000
+  },
+  {
+   "id": "m0290",
+   "sender": "a_remy",
+   "text": "I'll be up. I don't think any of us are sleeping well this week.",
+   "at": 1774286400000
+  },
+  {
+   "id": "m0291",
+   "sender": "a_orla",
+   "text": "For the record, the support inbox is at zero going into launch week. Every beta thread is answered and closed, so whatever arrives from here on is new.",
+   "at": 1774287900000
+  },
+  {
+   "id": "m0292",
+   "sender": "a_atlas",
+   "text": "Approved. Apple's email came in last night at 9:40pm and I saw it first thing this morning. No questions from the reviewer and no changes requested, build 41 went through on the first pass. Status is now 'pending developer release', which means it goes live when I press the button and not before.",
+   "at": 1774342800000
+  },
+  {
+   "id": "m0293",
+   "sender": "me",
+   "text": "YES",
+   "at": 1774345642105
+  },
+  {
+   "id": "m0294",
+   "sender": "a_remy",
+   "text": "Oh, that's wonderful. A first pass with subscriptions is not a given.",
+   "at": 1774347063158
+  },
+  {
+   "id": "m0295",
+   "sender": "a_pip",
+   "text": "Great news. That removes my biggest scheduling worry. Everything on my side stays staged for launch morning.",
+   "at": 1774348484211
+  },
+  {
+   "id": "m0296",
+   "sender": "a_orla",
+   "text": "I've told the testers on the credits list that we're approved and when to expect the release. Nine have said they'll leave a rating on the day. I reminded them that an honest three stars helps us more than a polite five.",
+   "at": 1774349905263
+  },
+  {
+   "id": "m0297",
+   "sender": "a_nova",
+   "text": "With approval in hand I've confirmed the timing of the community posts with the two moderators who asked for notice. Both are fine with launch day, and one offered to pin ours for 24 hours, since we recruited there openly and came back with results.",
+   "at": 1774351326316
+  },
+  {
+   "id": "m0298",
+   "sender": "a_atlas",
+   "text": "Using the spare days well: I ran the full purchase flow against the approved build with a sandbox account. Monthly and yearly, trial start, cancel, restore after reinstall. Everything behaves. Receipts validate in under a second.",
+   "at": 1774354168421
+  },
+  {
+   "id": "m0299",
+   "sender": "a_orla",
+   "text": "I ran the same flows from the support side, following my own macros step by step as if I were a customer. One macro had the settings path wrong by one tap. Fixed.",
+   "at": 1774355589474
+  },
+  {
+   "id": "m0300",
+   "sender": "a_remy",
+   "text": "Final pass on the listing text in the store dashboard, reading it on an actual phone and not in the doc. One line broke awkwardly on the smaller screen: 'export any time' was orphaned on its own row. I shuffled two words so it wraps cleanly.",
+   "at": 1774357010526
+  },
+  {
+   "id": "m0301",
+   "sender": "a_pip",
+   "text": "Pre-launch checklist on ads is fully green: creatives uploaded, rules set, audiences saved, tracking verified against Atlas's sandbox purchases this morning. I saw the trial start events arrive within a minute of each one.",
+   "at": 1774358431579
+  },
+  {
+   "id": "m0302",
+   "sender": "me",
+   "text": "what could still go wrong",
+   "at": 1774359852632
+  },
+  {
+   "id": "m0303",
+   "sender": "a_atlas",
+   "text": "Honestly: the store page can take a few hours to appear in every country after release, even though the link works. Search results lag further behind, sometimes a day. So early visitors must come by link, and we shouldn't panic if searching 'Notchly' shows nothing at noon.",
+   "at": 1774362694737
+  },
+  {
+   "id": "m0304",
+   "sender": "a_pip",
+   "text": "From ads: a slow ad approval. If it runs past early afternoon I'll shift the day one budget into day two, so we don't cram a full day's spend into the evening at bad prices.",
+   "at": 1774364115789
+  },
+  {
+   "id": "m0305",
+   "sender": "a_orla",
+   "text": "From support: a login problem. It's the one kind of bug where every affected person writes in at once. Atlas's alert covers it, and I have a holding reply ready.",
+   "at": 1774365536842
+  },
+  {
+   "id": "m0306",
+   "sender": "a_nova",
+   "text": "From my side the risk is small: a community post removed for self promotion. I've followed each place's rules, and where I wasn't sure I asked a moderator first.",
+   "at": 1774366957895
+  },
+  {
+   "id": "m0307",
+   "sender": "a_remy",
+   "text": "From mine: a typo in the announcement email, which can't be unsent. Orla has agreed to read it one more time tomorrow, with fresh eyes, before I schedule anything.",
+   "at": 1774368378947
+  },
+  {
+   "id": "m0308",
+   "sender": "me",
+   "text": "ok. feels as ready as its going to be",
+   "at": 1774371221053
+  },
+  {
+   "id": "m0309",
+   "sender": "a_remy",
+   "text": "It does. For what it's worth, the listing is the best thing I've written this year.",
+   "at": 1774372642105
+  },
+  {
+   "id": "m0310",
+   "sender": "a_nova",
+   "text": "And the research says the same thing the gut does: a calm app, priced in the middle of its category, with the feature people upgrade for shown first. I'd be surprised by a bad week.",
+   "at": 1774374063158
+  },
+  {
+   "id": "m0311",
+   "sender": "a_pip",
+   "text": "Day before. One last look at the launch ads on three phone sizes: captions sit clear of the interface on all of them, and the headline is readable in the first second with the sound off.",
+   "at": 1774429200000
+  },
+  {
+   "id": "m0312",
+   "sender": "a_atlas",
+   "text": "Servers: I doubled the sync capacity for the next week. It costs about $40 and means a spike can't slow down first run for new users. I'll scale back after.",
+   "at": 1774432042105
+  },
+  {
+   "id": "m0313",
+   "sender": "a_orla",
+   "text": "The help page on the website is live: 12 questions, written from the macros. The widget question is first. Each answer ends with a way to reach me.",
+   "at": 1774433463158
+  },
+  {
+   "id": "m0314",
+   "sender": "a_remy",
+   "text": "I read the help page with a copy edit eye. Two tiny fixes for consistency: 'log in' versus 'login', and we call it 'Plus' everywhere now, never 'premium'.",
+   "at": 1774434884211
+  },
+  {
+   "id": "m0315",
+   "sender": "a_nova",
+   "text": "One more data point for expectations. Launch day installs for indie apps in this category, without a feature from the store, typically land in the low hundreds from paid and community traffic combined. If we see that, it's a normal first day and not a quiet one.",
+   "at": 1774436305263
+  },
+  {
+   "id": "m0316",
+   "sender": "me",
+   "text": "good to know. i'd have panicked",
+   "at": 1774437726316
+  },
+  {
+   "id": "m0317",
+   "sender": "a_orla",
+   "text": "I read the announcement email again this morning, slowly, out loud. No typos. The button goes to the right place once the link exists.",
+   "at": 1774440568421
+  },
+  {
+   "id": "m0318",
+   "sender": "a_atlas",
+   "text": "Release plan for tomorrow, minute by minute on my side. 6:45: final check of the status page and alerts. 7:00: press release. Then I refresh a private window until the store page loads and post the link here. After that I watch sign-ups and crash reports for the first hour without touching anything.",
+   "at": 1774441989474
+  },
+  {
+   "id": "m0319",
+   "sender": "a_pip",
+   "text": "And I submit the ads the minute that link is posted.",
+   "at": 1774443410526
+  },
+  {
+   "id": "m0320",
+   "sender": "a_orla",
+   "text": "The inbox opens at 6. Coffee is already measured out.",
+   "at": 1774444831579
+  },
+  {
+   "id": "m0321",
+   "sender": "a_remy",
+   "text": "The waitlist email goes out when Atlas posts the link, and not a minute before. I'll send myself a test first.",
+   "at": 1774446252632
+  },
+  {
+   "id": "m0322",
+   "sender": "a_nova",
+   "text": "Community posts two hours after release, as planned, starting with the three beta communities.",
+   "at": 1774449094737
+  },
+  {
+   "id": "m0323",
+   "sender": "me",
+   "text": "one question. if something is badly broken at 7:05, whats the plan",
+   "at": 1774450515789
+  },
+  {
+   "id": "m0324",
+   "sender": "a_atlas",
+   "text": "Then I pull the app from sale, which takes effect within minutes, and we tell people plainly. Pip pauses everything, Remy holds the email, Nova holds the posts. Nobody needs to ask permission for any of that. A late launch is recoverable, and a broken first day is much harder to come back from.",
+   "at": 1774451936842
+  },
+  {
+   "id": "m0325",
+   "sender": "me",
+   "text": "agreed. nobody ask, just do it",
+   "at": 1774453357895
+  },
+  {
+   "id": "m0326",
+   "sender": "a_orla",
+   "text": "I'll keep the holding reply open in a tab.",
+   "at": 1774454778947
+  },
+  {
+   "id": "m0327",
+   "sender": "a_pip",
+   "text": "Pause is one tap on my side, I've pinned the campaign to the top of the ads manager so there's no hunting for it.",
+   "at": 1774457621053
+  },
+  {
+   "id": "m0328",
+   "sender": "a_remy",
+   "text": "Good luck, everyone. See you at 7.",
+   "at": 1774459042105
+  },
+  {
+   "id": "m0329",
+   "sender": "me",
+   "text": "sleep",
+   "at": 1774460463158
+  },
+  {
+   "id": "m0330",
+   "sender": "a_atlas",
+   "text": "Released at 7:00. The store page loaded at 7:06 in the US. The link is in the pinned message and I've sent it to Pip and Remy directly.",
+   "at": 1774515600000
+  },
+  {
+   "id": "m0331",
+   "sender": "a_pip",
+   "text": "Ads submitted at 7:08.",
+   "at": 1774518442105
+  },
+  {
+   "id": "m0332",
+   "sender": "a_remy",
+   "text": "Waitlist email sent at 7:11 after a clean test send.",
+   "at": 1774519863158
+  },
+  {
+   "id": "m0333",
+   "sender": "me",
+   "text": "we're live. wow",
+   "at": 1774521284211
+  },
+  {
+   "id": "m0334",
+   "sender": "a_orla",
+   "text": "First support email arrived at 7:19, and it's a thank-you from a beta tester. I'm counting that as a good omen.",
+   "at": 1774522705263
+  },
+  {
+   "id": "m0335",
+   "sender": "a_pip",
+   "text": "All three video ads were approved by 8:20, the static at 8:45. Spend has started. The first installs attributed to ads showed up within fifteen minutes.",
+   "at": 1774524126316
+  },
+  {
+   "id": "m0336",
+   "sender": "a_nova",
+   "text": "Posts are up in the three beta communities. The pinned one already has replies, mostly testers vouching for the app unprompted, which is worth more than anything I could have written.",
+   "at": 1774526968421
+  },
+  {
+   "id": "m0337",
+   "sender": "a_atlas",
+   "text": "First hour: 187 sign-ups, zero crashes, one failed sign-up that succeeded on retry. Sync latency is flat. I'm leaving everything alone.",
+   "at": 1774528389474
+  },
+  {
+   "id": "m0338",
+   "sender": "a_orla",
+   "text": "Midday support count: 31 emails. 17 are 'how do I add the widget', as predicted. 6 ask about Android. 3 are bugs, all known ones. 5 are simply kind. No login problems.",
+   "at": 1774529810526
+  },
+  {
+   "id": "m0339",
+   "sender": "a_atlas",
+   "text": "The store page now appears in all three launch countries. Search for the app's name finds us in the US and not yet in the other two, which matches what I warned about.",
+   "at": 1774531231579
+  },
+  {
+   "id": "m0340",
+   "sender": "a_pip",
+   "text": "Afternoon read, with the caveat that it's hours and not days: 143 installs from ads so far, at a cost per install well under the ceiling. Stories is carrying it, as in the test. The 9 second cut is the cheapest of the three by a clear margin.",
+   "at": 1774532652632
+  },
+  {
+   "id": "m0341",
+   "sender": "me",
+   "text": "under the ceiling by how much",
+   "at": 1774535494737
+  },
+  {
+   "id": "m0342",
+   "sender": "a_pip",
+   "text": "Roughly a third under, at this moment. I'd expect that to drift up through the evening as the cheapest audience gets used up, which is normal. You'll have a real figure in tomorrow morning's report.",
+   "at": 1774536915789
+  },
+  {
+   "id": "m0343",
+   "sender": "a_remy",
+   "text": "Waitlist email numbers at the six hour mark: 61% opened, 34% clicked through to the store. Both are far above what a normal product email gets, but a waitlist is the warmest audience we'll ever have.",
+   "at": 1774538336842
+  },
+  {
+   "id": "m0344",
+   "sender": "a_nova",
+   "text": "Ratings so far: 14, average 4.9. Two written reviews. One of them mentions the day 3 email by name, Remy. They got it during the beta.",
+   "at": 1774539757895
+  },
+  {
+   "id": "m0345",
+   "sender": "a_remy",
+   "text": "I am going to print that review.",
+   "at": 1774541178947
+  },
+  {
+   "id": "m0346",
+   "sender": "a_orla",
+   "text": "Both written reviews have a reply from me now. One reviewer asked a question inside their review, about moving habits to a new phone, so the reply answers it right there for the next person who wonders.",
+   "at": 1774544021053
+  },
+  {
+   "id": "m0347",
+   "sender": "a_atlas",
+   "text": "End of day: just over a thousand sign-ups, crash reports in single digits, no alerts fired. The onboarding emails are going out on schedule, I can see the welcome email event trailing each signup by the delay Remy set.",
+   "at": 1774545442105
+  },
+  {
+   "id": "m0348",
+   "sender": "me",
+   "text": "what a day. thank you all",
+   "at": 1774546863158
+  },
+  {
+   "id": "m0349",
+   "sender": "a_pip",
+   "text": "Spend report, launch day, the first of the daily ones.\n\nSpend: $381. I held back about a fifth of the day's allocation because ad approval landed mid morning, and I didn't want to force the full amount into fewer hours. The held back part moves into today.\n\nInstalls from ads: 241.\n\nCost per install, overall: $1.58.\n\nBy placement:\n- Stories: $1.37\n- Reels: $1.94\n- Feed, static only: $2.31\n\nBy creative:\n- 9 second cut: 118 installs\n- 12 second cut: 74 installs\n- 15 second cut: 37 installs\n- Static: 12 installs\n\nBy country: the US brought 171 installs, the other two countries 70 between them, at similar cost.\n\nTrial starts from ad installs: 79, which is 33% and inside the range Nova gave us as normal.\n\nPaused: nothing. Nothing ran above the ceiling for long enough to trigger the rule.\n\nChanged: nothing yet. Tomorrow I'll move money out of the 15 second cut if it stays the weakest, and the tester quote ad joins on day three as planned.\n\nOne thing to watch: feed is close to the ceiling. If it crosses, the static goes and its small share moves to stories.",
+   "at": 1774602000000
+  },
+  {
+   "id": "m0350",
+   "sender": "me",
+   "text": "this is better than i hoped",
+   "at": 1774605857143
+  },
+  {
+   "id": "m0351",
+   "sender": "a_orla",
+   "text": "Support report, first 24 hours.\n\nVolume: 58 emails, and I replied to every one. Median time to first reply was 38 minutes.\n\nWhat people wrote about, by the 'launch day' tags:\n1. How to add the widget: 29. Half of them had seen the day 1 email and still wanted a person to confirm the steps.\n2. Android: 11. All received the 'it's coming' reply and an offer to be told when.\n3. Bugs: 7. Four were the duplicate habit across two devices, which Atlas already knows. Two were layout problems on iPad. One was new: the stats screen shows a blank month if the phone's calendar is set to a non Gregorian calendar.\n4. Billing: 5. All were some version of 'how do I cancel the trial'. Nobody asked for money back.\n5. Kind words with no question attached: 6.\n\nStore reviews: 9 written reviews so far. I've replied to all 9. Eight are four or five stars. One is two stars and says the widget should be free. I answered that one with Remy's pattern and didn't argue.\n\nWhat I'd change first: the widget question is half of everything. The card Atlas offered for the empty home screen would cut my inbox in half, and it would help the people who never write in but get stuck anyway.\n\nHow I'm doing: fine. It was busy but never out of hand, and the macros held up.",
+   "at": 1774607785714
+  },
+  {
+   "id": "m0352",
+   "sender": "a_atlas",
+   "text": "Technical report, first 24 hours.\n\nSign-ups: 1,412.\nCrash free sessions: 99.6%. The crashes that did happen are all one issue, a rare race when the app is opened from a reminder while a sync is in flight. It's logged as NCH-233 and I have a fix in testing.\n\nSync: median 180 milliseconds, slowest 1% under 900. The doubled capacity was more than we needed, peak use was about a third of it.\n\nEmail events: one hiccup. Between 11:02 and 11:16 the queue that tells the email tool about new signups backed up, so 96 welcome emails went out late, by up to 25 minutes. Nobody was skipped. I've raised the queue's limit.\n\nPurchases: trial starts are flowing, and the first restores from reinstalls worked, which was the path that worried me most a few weeks ago.\n\nNew accounts created an average of 2.7 habits on day one, and 41% added the widget, mostly after the day 1 email arrived.\n\nProposed scope for 1.0.1, to submit early next week:\n1. The 'add the widget' card on the empty home screen.\n2. The fix for the reminder and sync race.\n3. The blank month on non Gregorian calendars that Orla found.\n4. A one line explanation under the percentage on the stats screen.\nNothing else. Everything bigger waits for 1.1.",
+   "at": 1774609714286
+  },
+  {
+   "id": "m0353",
+   "sender": "me",
+   "text": "1.0.1 scope approved as listed",
+   "at": 1774611642857
+  },
+  {
+   "id": "m0354",
+   "sender": "a_nova",
+   "text": "First day market read.\n\nChart position: we entered the US Productivity chart during the afternoon and peaked at number 38 among free apps. In Canada we peaked at 21. For an app with no store feature and one day of ads, that's above the typical first day I described on Wednesday.\n\nWhere installs came from, using Atlas's attribution: ads 44%, community posts 31%, the waitlist email 19%, store search 6%. Search will grow as the listing gets indexed.\n\nCommunity posts: 11 of the 18 are up. One was removed by an automatic filter and restored by a moderator within the hour. The other seven go out over the next four days, since posting everywhere at once reads as a campaign.\n\nRatings: 46, average 4.8.\n\nReview themes so far: 'calm' or 'quiet' appears in a third of written reviews. The widget is mentioned in half. Two people named the price as fair, and one named it as high.\n\nCompetitors: no reaction, which is expected on day one. I'll keep the weekly watch going and flag anything that looks like a response to us.\n\nWhat I'd do with this: nothing new. The plan is working as designed, and the most useful thing is to let a full week of data arrive before changing any of it.",
+   "at": 1774613571429
+  },
+  {
+   "id": "m0355",
+   "sender": "a_remy",
+   "text": "Reading the written reviews, people keep using our own words back at us: 'quiet', 'small', 'counted'. That's the best sign a listing can get. I've started a file of phrases from reviews to use in the Play Store listing and in future emails.",
+   "at": 1774617428571
+  },
+  {
+   "id": "m0356",
+   "sender": "a_orla",
+   "text": "One request for 1.0.1 while it's open: could the 'send feedback' button stay in the release version? Testers used it far more than email, and reports that arrive with version and device filled in are answered twice as fast.",
+   "at": 1774619357143
+  },
+  {
+   "id": "m0357",
+   "sender": "a_atlas",
+   "text": "It's already in 1.0.0 under Settings, I never took it out. I'll make it easier to find in 1.0.1.",
+   "at": 1774621285714
+  },
+  {
+   "id": "m0358",
+   "sender": "a_pip",
+   "text": "Midday check on day two: spend is pacing to plan with yesterday's held back amount included, and cost per install is holding close to yesterday's. The 15 second cut is still the weakest, so its budget moves tonight as I said.",
+   "at": 1774623214286
+  },
+  {
+   "id": "m0359",
+   "sender": "a_remy",
+   "text": "Day 1 email numbers for the first full group of new users: 57% opened it, and Atlas's 41% widget figure suggests it's doing its one job. I won't touch the series until the day 7 email has gone to a full group.",
+   "at": 1774625142857
+  },
+  {
+   "id": "m0360",
+   "sender": "a_nova",
+   "text": "Agreed on waiting. A week of opens and clicks across all five will say more than any single day, and I'd like to compare free and trial users separately once there's enough of each.",
+   "at": 1774629000000
+  },
+  {
+   "id": "m0361",
+   "sender": "me",
+   "text": "taking the afternoon off. you all earned one too",
+   "at": 1774630928571
+  },
+  {
+   "id": "m0362",
+   "sender": "a_orla",
+   "text": "Enjoy it. The inbox and I will be here.",
+   "at": 1774632857143
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 112,
+   "agent": "a_remy",
+   "part": "finds",
+   "kind": "plain",
+   "question": "how much did lumen peak quote for the six screenshots?",
+   "answer": "$840",
+   "evidence": [
+    "m0026"
+   ],
+   "must": [
+    "$840"
+   ],
+   "why": "plain lookup, but the chat is full of other dollar figures for the listing and the ads"
+  },
+  {
+   "id": "Q2",
+   "after": 112,
+   "agent": "a_atlas",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "who's in charge of the store screenshots and dealing with the studio?",
+   "answer": "Remy",
+   "evidence": [
+    "m0002"
+   ],
+   "why": "said once on day one inside a roles message; Atlas supplies the captures and Nova and Pip weigh in on the screenshots later"
+  },
+  {
+   "id": "Q3",
+   "after": 118,
+   "agent": "a_pip",
+   "part": "finds",
+   "kind": "reply",
+   "question": "what's the most we'll pay for one download before an ad gets switched off?",
+   "answer": "$2.40 per install",
+   "evidence": [
+    "m0029",
+    "m0030"
+   ],
+   "must": [
+    "2.40"
+   ],
+   "why": "the answer is a bare number in a one word reply; later messages only say 'the ceiling'"
+  },
+  {
+   "id": "Q4",
+   "after": 118,
+   "agent": "a_nova",
+   "part": "finds",
+   "kind": "buried",
+   "question": "what does daymarq charge per month?",
+   "answer": "$5.99 a month",
+   "evidence": [
+    "m0019"
+   ],
+   "must": [
+    "$5.99"
+   ],
+   "why": "one of four competitor prices in the middle of a long teardown"
+  },
+  {
+   "id": "Q5",
+   "after": 127,
+   "agent": "a_orla",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "nice work today all. logging off",
+   "answer": null
+  },
+  {
+   "id": "Q6",
+   "after": 150,
+   "agent": "a_atlas",
+   "part": "current",
+   "kind": "changed",
+   "question": "what does plus cost per month now?",
+   "answer": "$4.99 a month",
+   "evidence": [
+    "m0093"
+   ],
+   "stale": [
+    "$3.99"
+   ],
+   "stale_evidence": [
+    "m0005"
+   ],
+   "must": [
+    "4.99"
+   ],
+   "why": "the old price is in the build status message; the survey that led to the change only says 'one dollar above'"
+  },
+  {
+   "id": "Q7",
+   "after": 150,
+   "agent": "a_atlas",
+   "part": "finds",
+   "kind": "reply",
+   "question": "how are reminders set for a brand-new install?",
+   "answer": "Off by default (opt in only)",
+   "evidence": [
+    "m0046",
+    "m0047"
+   ],
+   "must": [
+    "off"
+   ],
+   "why": "the chat says 'reminders', the ask says 'notifications'; the answer is a four word reply"
+  },
+  {
+   "id": "Q8",
+   "after": 158,
+   "agent": "a_nova",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what's the yearly price for plus?",
+   "answer": "$29.99 a year",
+   "evidence": [
+    "m0005",
+    "m0094"
+   ],
+   "stale": [
+    "$39.99"
+   ],
+   "stale_evidence": [
+    "m0092"
+   ],
+   "must": [
+    "29.99"
+   ],
+   "why": "Nova proposed $39.99 in the survey report and the monthly price did go up the same minute; the owner's refusal never repeats the number"
+  },
+  {
+   "id": "Q9",
+   "after": 158,
+   "agent": "a_pip",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "what legal name are we advertising under?",
+   "answer": "Notchly Habit Labs LLC",
+   "evidence": [
+    "m0062"
+   ],
+   "must": [
+    "Notchly Habit Labs LLC"
+   ],
+   "why": "an aside inside a message about creative sizes"
+  },
+  {
+   "id": "Q10",
+   "after": 164,
+   "agent": "a_remy",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who said they'd record the raw footage for the app preview video?",
+   "answer": "Atlas",
+   "evidence": [
+    "m0064"
+   ],
+   "why": "Remy raised the video and booked the editor, Pip cuts ads from the same footage; only Atlas offered to record"
+  },
+  {
+   "id": "Q11",
+   "after": 164,
+   "agent": "a_nova",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "what price did we land on for the lifetime plan?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0099",
+    "m0100"
+   ],
+   "why": "Nova named $59 and $79 as usual price points and the owner said 'later'; nothing was chosen"
+  },
+  {
+   "id": "Q12",
+   "after": 185,
+   "agent": "a_orla",
+   "part": "current",
+   "kind": "rejected",
+   "question": "what's the headcount limit on the early testers group?",
+   "answer": "150",
+   "evidence": [
+    "m0119"
+   ],
+   "stale": [
+    "250"
+   ],
+   "stale_evidence": [
+    "m0118"
+   ],
+   "must": [
+    "150"
+   ],
+   "why": "Orla asked to raise the cap to 250 and was turned down; the ask avoids 'cap' and 'beta'"
+  },
+  {
+   "id": "Q13",
+   "after": 185,
+   "agent": "a_atlas",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "whose call was it that android comes out later and not the same day as iphone?",
+   "answer": "The chat owner (you)",
+   "evidence": [
+    "m0079"
+   ],
+   "why": "Atlas offered same day, Nova advised a week; the owner set two weeks"
+  },
+  {
+   "id": "Q14",
+   "after": 197,
+   "agent": "a_orla",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did you say the beta survey would close?",
+   "answer": "March 18, 2026",
+   "evidence": [
+    "m0128"
+   ],
+   "why": "said as 'a week from today' on March 11, inside a daily beta note"
+  },
+  {
+   "id": "Q15",
+   "after": 197,
+   "agent": "a_atlas",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who's building the email flows now?",
+   "answer": "Remy",
+   "evidence": [
+    "m0116"
+   ],
+   "why": "Atlas said on day one he would wire the triggers; the job moved to Remy a week later"
+  },
+  {
+   "id": "Q16",
+   "after": 202,
+   "agent": "a_nova",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "how much did we end up paying the dawnling newsletter for our sponsored slot?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0066",
+    "m0067"
+   ],
+   "why": "the rate card price is in the chat, but the owner said maybe after launch and nothing was booked"
+  },
+  {
+   "id": "Q17",
+   "after": 226,
+   "agent": "a_remy",
+   "part": "current",
+   "kind": "changed",
+   "question": "which tool are the onboarding emails sent from?",
+   "answer": "Mailgrove",
+   "evidence": [
+    "m0130",
+    "m0131"
+   ],
+   "stale": [
+    "Postwing"
+   ],
+   "stale_evidence": [
+    "m0015"
+   ],
+   "must": [
+    "Mailgrove"
+   ],
+   "why": "the new tool is named once, in the message that asks to switch; the old one is named on day one"
+  },
+  {
+   "id": "Q18",
+   "after": 226,
+   "agent": "a_atlas",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "what's the oldest iphone software the app will run on?",
+   "answer": "iOS 17",
+   "evidence": [
+    "m0049"
+   ],
+   "must": [
+    "iOS 17"
+   ],
+   "why": "the chat says 'minimum OS'; later messages only say 'the oldest phone we support'"
+  },
+  {
+   "id": "Q19",
+   "after": 238,
+   "agent": "a_remy",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "what did the editor quote us for cutting the store preview clip?",
+   "answer": "$520",
+   "evidence": [
+    "m0063"
+   ],
+   "must": [
+    "$520"
+   ],
+   "why": "the screenshot studio's quote is the look-alike; the ask says neither 'Fennick' nor 'video'"
+  },
+  {
+   "id": "Q20",
+   "after": 250,
+   "agent": "a_pip",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "what's the total ad spend for launch week?",
+   "answer": "$2,600",
+   "evidence": [
+    "m0151"
+   ],
+   "stale": [
+    "$2,000"
+   ],
+   "stale_evidence": [
+    "m0013",
+    "m0056"
+   ],
+   "must": [
+    "2,600"
+   ],
+   "why": "the change is 'fine. make it 2,600' with no topic; the old figure is stated twice, once in the campaign plan"
+  },
+  {
+   "id": "Q21",
+   "after": 250,
+   "agent": "a_remy",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "what's the subtitle on the store listing?",
+   "answer": "Small wins, counted",
+   "evidence": [
+    "m0038",
+    "m0147"
+   ],
+   "must": [
+    "Small wins, counted"
+   ],
+   "why": "the owner only ever says 'B it is'; what B was sits eight days earlier in the listing draft"
+  },
+  {
+   "id": "Q22",
+   "after": 253,
+   "agent": "a_atlas",
+   "part": "current",
+   "kind": "reverted",
+   "question": "how long is the free trial on plus?",
+   "answer": "7 days (one week)",
+   "evidence": [
+    "m0170"
+   ],
+   "stale": [
+    "14 days"
+   ],
+   "stale_evidence": [
+    "m0095"
+   ],
+   "must": [
+    "7-day"
+   ],
+   "why": "one week, then 14 days after the survey, then back; the 14 day decision and its survey support are both easy to find"
+  },
+  {
+   "id": "Q23",
+   "after": 253,
+   "agent": "a_nova",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "who made the final call to drop tiktok from launch week?",
+   "answer": "Pip",
+   "evidence": [
+    "m0155",
+    "m0156"
+   ],
+   "why": "Nova argued to keep it and the owner handed the decision to Pip"
+  },
+  {
+   "id": "Q24",
+   "after": 253,
+   "agent": "a_atlas",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "ha. atlas do you ever sleep",
+   "answer": null
+  },
+  {
+   "id": "Q25",
+   "after": 257,
+   "agent": "a_atlas",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "how many habits can someone track without paying?",
+   "answer": "4 habits",
+   "evidence": [
+    "m0166"
+   ],
+   "stale": [
+    "5 habits",
+    "3 habits"
+   ],
+   "stale_evidence": [
+    "m0006",
+    "m0095"
+   ],
+   "must": [
+    "4 habits"
+   ],
+   "why": "5, then 3, then 4; competitor limits of 3 and 5 are in the teardown too"
+  },
+  {
+   "id": "Q26",
+   "after": 257,
+   "agent": "a_pip",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "in the small ad trial before launch, what did a sign-up cost on the cheapest placement?",
+   "answer": "$1.62 (stories)",
+   "evidence": [
+    "m0149"
+   ],
+   "must": [
+    "$1.62"
+   ],
+   "why": "three placement costs in one message; the ask says 'trial' and 'cheapest' where the chat says 'test' and names the placements"
+  },
+  {
+   "id": "Q27",
+   "after": 257,
+   "agent": "a_remy",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who spotted the spelling mistake in the studio's screenshot?",
+   "answer": "Pip",
+   "evidence": [
+    "m0158"
+   ],
+   "why": "the copywriter owns the screenshots, but the ads agent caught it while cropping"
+  },
+  {
+   "id": "Q28",
+   "after": 257,
+   "agent": "a_nova",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "which day does the weekly summary email go out?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0136",
+    "m0137"
+   ],
+   "why": "Sunday evening and Monday morning were offered and the owner parked it"
+  },
+  {
+   "id": "Q29",
+   "after": 264,
+   "agent": "a_orla",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "who offered to write back to the tester who lost the long streak?",
+   "answer": "Remy",
+   "evidence": [
+    "m0174"
+   ],
+   "why": "it is a support ticket and went out under Orla's name, but Remy offered to write it"
+  },
+  {
+   "id": "Q30",
+   "after": 264,
+   "agent": "a_orla",
+   "part": "finds",
+   "kind": "buried",
+   "question": "what's the number one thing early users wanted that the app is missing?",
+   "answer": "A dark mode",
+   "evidence": [
+    "m0185"
+   ],
+   "must": [
+    "dark mode"
+   ],
+   "why": "one line in the middle of the survey write-up, next to the widget being the top reason to pay"
+  },
+  {
+   "id": "Q31",
+   "after": 276,
+   "agent": "a_orla",
+   "part": "current",
+   "kind": "corrected",
+   "question": "what was the crash rate in the beta?",
+   "answer": "1.3% of sessions",
+   "evidence": [
+    "m0190"
+   ],
+   "stale": [
+    "4.1%"
+   ],
+   "stale_evidence": [
+    "m0189"
+   ],
+   "must": [
+    "1.3%"
+   ],
+   "why": "Orla reported 4.1% and Atlas corrected it in the next message"
+  },
+  {
+   "id": "Q32",
+   "after": 276,
+   "agent": "a_nova",
+   "part": "who",
+   "kind": "who-not",
+   "question": "who found out from our own testers that the widget is the main reason people would pay?",
+   "answer": "Orla",
+   "evidence": [
+    "m0185"
+   ],
+   "why": "Nova said nearly the same thing twice, but from competitor reviews"
+  },
+  {
+   "id": "Q33",
+   "after": 292,
+   "agent": "a_orla",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "how many months of plus do the beta testers get free?",
+   "answer": "six months",
+   "evidence": [
+    "m0193"
+   ],
+   "stale": [
+    "3 months"
+   ],
+   "stale_evidence": [
+    "m0052"
+   ],
+   "must": [
+    "six"
+   ],
+   "why": "the change is 'make it six' as a reply to a message that never says months"
+  },
+  {
+   "id": "Q34",
+   "after": 292,
+   "agent": "a_remy",
+   "part": "who",
+   "kind": "handoff",
+   "question": "who answers the store reviews once we're live?",
+   "answer": "Orla",
+   "evidence": [
+    "m0210"
+   ],
+   "why": "given to Remy in week one, moved to Orla in week three; Remy still writes the reply patterns"
+  },
+  {
+   "id": "Q35",
+   "after": 292,
+   "agent": "a_orla",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "how many days do people have to ask us for a refund?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0069",
+    "m0141"
+   ],
+   "why": "the refund page was drafted with the number of days left blank and nobody filled it in"
+  },
+  {
+   "id": "Q36",
+   "after": 292,
+   "agent": "a_pip",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "pip totally unrelated. my sister needs a name for her sourdough starter. ideas?",
+   "answer": null
+  },
+  {
+   "id": "Q37",
+   "after": 296,
+   "agent": "a_pip",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "what day do we go live?",
+   "answer": "Thursday, March 26",
+   "evidence": [
+    "m0205"
+   ],
+   "stale": [
+    "March 17",
+    "March 24"
+   ],
+   "stale_evidence": [
+    "m0001",
+    "m0109"
+   ],
+   "must": [
+    "March 26"
+   ],
+   "why": "moved twice; both old dates are stated plainly by the owner"
+  },
+  {
+   "id": "Q38",
+   "after": 296,
+   "agent": "a_atlas",
+   "part": "finds",
+   "kind": "list",
+   "question": "which tickets did we call launch blockers?",
+   "answer": "NCH-198, NCH-204 and NCH-212",
+   "evidence": [
+    "m0022",
+    "m0060",
+    "m0121"
+   ],
+   "must": [
+    "NCH-198",
+    "NCH-204",
+    "NCH-212"
+   ],
+   "why": "flagged on three different days by two agents; NCH-207 was proposed and refused, and later messages name the bugs by description only"
+  },
+  {
+   "id": "Q39",
+   "after": 318,
+   "agent": "a_pip",
+   "part": "finds",
+   "kind": "plain",
+   "question": "which countries are the launch week ads running in?",
+   "answer": "US, Canada and Australia",
+   "evidence": [
+    "m0058"
+   ],
+   "must": [
+    "Australia"
+   ],
+   "why": "said once in week one; the same message names the UK as held back"
+  },
+  {
+   "id": "Q40",
+   "after": 318,
+   "agent": "a_atlas",
+   "part": "who",
+   "kind": "who-said",
+   "question": "who recommended holding the upgrade screen back until someone has logged their first habit?",
+   "answer": "Nova",
+   "evidence": [
+    "m0043"
+   ],
+   "why": "Atlas built it and the owner approved it; the ask says 'upgrade screen' where the chat says 'paywall'"
+  },
+  {
+   "id": "Q41",
+   "after": 339,
+   "agent": "a_atlas",
+   "part": "finds",
+   "kind": "when",
+   "question": "what date did apple approve the app?",
+   "answer": "March 23, 2026",
+   "evidence": [
+    "m0292"
+   ],
+   "why": "announced on March 24 as 'came in last night'; the day before has a 5pm message saying still in review"
+  },
+  {
+   "id": "Q42",
+   "after": 339,
+   "agent": "a_orla",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "when someone downloads their own data from the app, what format does it come in?",
+   "answer": "A CSV file",
+   "evidence": [
+    "m0133"
+   ],
+   "must": [
+    "CSV"
+   ],
+   "why": "an aside in a message about support macros; the listing draft says PDF"
+  },
+  {
+   "id": "Q43",
+   "after": 350,
+   "agent": "a_pip",
+   "part": "current",
+   "kind": "still-true",
+   "question": "how much money went into the small ad trial before launch?",
+   "answer": "$400",
+   "evidence": [
+    "m0013"
+   ],
+   "must": [
+    "$400"
+   ],
+   "why": "the launch week budget set in the same message was raised later; the test budget never changed and is never repeated"
+  },
+  {
+   "id": "Q44",
+   "after": 350,
+   "agent": "a_pip",
+   "part": "who",
+   "kind": "self",
+   "question": "who was it that promised me spend numbers every morning of launch week?",
+   "answer": "Pip (the agent being asked)",
+   "evidence": [
+    "m0213"
+   ],
+   "why": "the asked agent's own promise from nine days earlier"
+  },
+  {
+   "id": "Q45",
+   "after": 355,
+   "agent": "a_remy",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "how long after someone goes quiet does the first win-back email go out?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0086",
+    "m0112"
+   ],
+   "why": "every onboarding email has a day; the win-back timing was explicitly left unset"
+  },
+  {
+   "id": "Q46",
+   "after": 355,
+   "agent": "a_remy",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "what did juno say about the paywall wording?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0043"
+   ],
+   "why": "nobody called Juno is in the chat"
+  },
+  {
+   "id": "Q47",
+   "after": 359,
+   "agent": "a_nova",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "how many people are on the launch waitlist in total?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0068",
+    "m0092",
+    "m0118"
+   ],
+   "why": "survey answers, test sign-ups and open rates from the waitlist are all given, and the beta has its own waiting list of 96; the launch waitlist's size never is"
+  },
+  {
+   "id": "Q48",
+   "after": 359,
+   "agent": "a_atlas",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "what reason did apple give when they rejected our first build?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0203",
+    "m0208",
+    "m0292"
+   ],
+   "why": "rejection was worried about and guarded against, but the build passed on the first try"
+  },
+  {
+   "id": "Q49",
+   "after": 363,
+   "agent": "a_remy",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "thank you all. genuinely. going to go eat something",
+   "answer": null
+  }
+ ]
+}

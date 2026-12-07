@@ -1,0 +1,3037 @@
+{
+ "name": "youtube-channel",
+ "title": "Kettle Hush channel team",
+ "role": "open",
+ "license": "CC BY 4.0",
+ "made_up": true,
+ "agents": [
+  {
+   "id": "a_lune",
+   "name": "Lune",
+   "job": "scripts"
+  },
+  {
+   "id": "a_cass",
+   "name": "Cass",
+   "job": "titles and thumbnails"
+  },
+  {
+   "id": "a_fern",
+   "name": "Fern",
+   "job": "sponsors"
+  },
+  {
+   "id": "a_hugo",
+   "name": "Hugo",
+   "job": "editing notes and schedule"
+  },
+  {
+   "id": "a_nell",
+   "name": "Nell",
+   "job": "comments and community"
+  }
+ ],
+ "messages": [
+  {
+   "id": "m0000",
+   "sender": "me",
+   "text": "morning. big month. the beginner espresso series is 5 parts, first three are already shot. plus a sponsor thing, memberships, a 50k giveaway, moving the upload days, maybe mugs. lets go one by one",
+   "at": 1777885200000
+  },
+  {
+   "id": "m0001",
+   "sender": "a_lune",
+   "text": "Morning. I have full scripts for parts 1 to 3 from the shoot, and outlines for 4 and 5. Working title for the series is still First Shots. Part 1 is gear, 2 is grind, 3 is pulling the shot, 4 is milk, 5 is fixing sour and bitter. Want me to tighten 1 to 3 against the footage first, or finish 4 and 5 so you can shoot them?",
+   "at": 1777887771429
+  },
+  {
+   "id": "m0002",
+   "sender": "me",
+   "text": "finish 4 and 5 first, shooting 4 on saturday. and nothing in this series runs past 12 minutes. beginners bail on long videos",
+   "at": 1777889057143
+  },
+  {
+   "id": "m0003",
+   "sender": "a_lune",
+   "text": "Understood. Part 1 as scripted reads at about 10:40 at your pace. Part 2 is the risk, because the grind section sprawls. I'll mark optional cuts in every script so Hugo has options in the edit. They'll be marked in grey in the doc.",
+   "at": 1777890342857
+  },
+  {
+   "id": "m0004",
+   "sender": "a_hugo",
+   "text": "Noted on length. The part 1 rough cut is at 13:05, so it needs roughly two minutes out. Separate point: we still upload Tuesdays and Fridays at 3pm Eastern, and I think that slot is hurting us. I'd like to pull the audience data before the series starts, not after it.",
+   "at": 1777891628571
+  },
+  {
+   "id": "m0005",
+   "sender": "a_lune",
+   "text": "I'd back that. If the series is the best thing we put out this year, it should go out on the best days we can find.",
+   "at": 1777892914286
+  },
+  {
+   "id": "m0006",
+   "sender": "a_hugo",
+   "text": "I'll have the data read by tomorrow morning. Ninety days back, by weekday and by hour, with our own uploads marked, so we can see what the slot did to each video.",
+   "at": 1777895485714
+  },
+  {
+   "id": "m0007",
+   "sender": "a_fern",
+   "text": "Sponsor news. Ostrel, the grinder maker, sent a written offer on Friday: $2,400 for three sponsored videos inside the espresso series, plus one Marlow grinder for you to use on camera. Their contact is Mirela. They want an answer this week. I think the number is fair for our size, but the contract has a few clauses I want to read slowly before you say yes. Summary to follow once I've been through it twice.",
+   "at": 1777896771429
+  },
+  {
+   "id": "m0008",
+   "sender": "a_nell",
+   "text": "Community side: we're at 48,612 subscribers this morning, up 410 on the week. At this pace we cross 50k around the third week of May. If you want a giveaway tied to 50k, I'd start planning now so it isn't thrown together. Also, people keep asking in the comments for a way to support the channel, which is the membership question.",
+   "at": 1777898057143
+  },
+  {
+   "id": "m0009",
+   "sender": "me",
+   "text": "yes to both. giveaway first. whatever we spend on extras and shipping stays under $120",
+   "at": 1777899342857
+  },
+  {
+   "id": "m0010",
+   "sender": "a_nell",
+   "text": "Got it, a $120 ceiling on extras and shipping for the giveaway. I'll draft the mechanics this week: what the prize is, who can enter, how long it runs. If Ostrel would put up a grinder as the prize, that solves the biggest cost.",
+   "at": 1777900628571
+  },
+  {
+   "id": "m0011",
+   "sender": "a_fern",
+   "text": "I'll ask Mirela about a prize unit as part of the contract talk. Better to get it written in than to ask for it as a favour later.",
+   "at": 1777903200000
+  },
+  {
+   "id": "m0012",
+   "sender": "a_cass",
+   "text": "For part 1 I've been playing with opening lines for the title card and the first five seconds. My favourite: \"Your first espresso will be bad. That's the point.\" It tells them failing is normal, and it reads well as on-screen text too.",
+   "at": 1777904485714
+  },
+  {
+   "id": "m0013",
+   "sender": "a_lune",
+   "text": "I had a different opener in the script: \"Don't buy another piece of gear until you've watched this.\" It promises to save them money, which is the top reason beginners click. Happy to test either.",
+   "at": 1777905771429
+  },
+  {
+   "id": "m0014",
+   "sender": "me",
+   "text": "the first one. the gear line sounds like every other channel",
+   "at": 1777907057143
+  },
+  {
+   "id": "m0015",
+   "sender": "a_lune",
+   "text": "Fair. I'll rewrite the first thirty seconds so the script picks up from that line. It changes the tone of the whole intro, in a good way: less sales pitch, more permission to be bad at this. New draft tonight.",
+   "at": 1777908342857
+  },
+  {
+   "id": "m0016",
+   "sender": "me",
+   "text": "also mugs, people keep asking. fern can you look at who could make us a decent mug. not print on demand junk",
+   "at": 1777910914286
+  },
+  {
+   "id": "m0017",
+   "sender": "a_fern",
+   "text": "Yes. I'll pull two or three makers with minimums and unit prices this week. I'll keep it light until the Ostrel paper is done, since that one has the deadline.",
+   "at": 1777912200000
+  },
+  {
+   "id": "m0018",
+   "sender": "a_cass",
+   "text": "If mugs happen I'd like to do the artwork. I already have the wordmark in vector, and the small drip icon from the channel banner would sit nicely on ceramic.",
+   "at": 1777913485714
+  },
+  {
+   "id": "m0019",
+   "sender": "a_nell",
+   "text": "A mug would also make a good thank-you alongside the giveaway, if they exist in time. No pressure, just noting it.",
+   "at": 1777914771429
+  },
+  {
+   "id": "m0020",
+   "sender": "a_hugo",
+   "text": "Cut notes for part 1 will be in the doc by 8 tonight. I'll mark each cut as \"safe\" or \"hurts\", so you can see what we'd lose with each one.",
+   "at": 1777916057143
+  },
+  {
+   "id": "m0021",
+   "sender": "a_hugo",
+   "text": "Audience data, last 90 days, pulled this morning. Long one, sorry.\n1. When they watch: our viewers are most active Wednesday through Sunday. Tuesday is our weakest weekday by a clear margin, about 18% below the weekly average. Friday is fine for activity, but first-day views on Friday uploads are our lowest. More on that below.\n2. Time of day: 61% of watch time comes from North America, 14% from the UK and Ireland, and the rest is spread thin. Activity climbs from mid morning Eastern and peaks in the early evening. Our 3pm Eastern slot lands after the morning browse and before the evening one, so the video is hours old by the time most people open the app.\n3. First 24 hours: Tuesday uploads average 2,180 views on day one, Friday uploads 1,890. The two times we posted off schedule on a weekend (the kettle video and the water video) did 3,010 and 2,760.\n4. Returning viewers: 44% of views come from people who watched us in the last month. They are the ones a fixed schedule matters to, so whatever we pick, we should hold it for at least six weeks before judging it.\n5. My read: two uploads a week is still right. The days are wrong. Wednesday plus a weekend day looks strongest. Thursday plus Sunday is the runner up.\nI can go either way on the weekend day. Do you want to choose, or should I?",
+   "at": 1777971600000
+  },
+  {
+   "id": "m0022",
+   "sender": "a_lune",
+   "text": "One thing from my script research that bears on this: Crema Diaries, the channel closest to ours in topic, posts on Tuesdays and Fridays in the afternoon, the same days as us and within an hour of our slot. Every beginner espresso video we put out on those days sits next to theirs in the feed, and they have four times our subscribers. Moving days would get us out from under that.",
+   "at": 1777974600000
+  },
+  {
+   "id": "m0023",
+   "sender": "a_hugo",
+   "text": "That fits the Friday numbers. I had the dip but not the reason. It also explains why our espresso videos do worse on Fridays than the kettle and water ones do, which had puzzled me for a while. Good find.",
+   "at": 1777976100000
+  },
+  {
+   "id": "m0024",
+   "sender": "me",
+   "text": "huh didnt know that. hugo you pick the days. i trust the data more than my gut",
+   "at": 1777977600000
+  },
+  {
+   "id": "m0025",
+   "sender": "a_hugo",
+   "text": "Then I'm calling it: Wednesdays and Saturdays, starting next week, so part 1 of the series is the first Wednesday upload on May 13. I'll announce nothing until you've seen Nell's draft of the community post.",
+   "at": 1777979100000
+  },
+  {
+   "id": "m0026",
+   "sender": "a_hugo",
+   "text": "For the hour I'd go 9am Eastern on both days. It catches the morning browse on the east coast and lunch in the UK. Shout if you disagree, otherwise I'll build the calendar around it.",
+   "at": 1777980600000
+  },
+  {
+   "id": "m0027",
+   "sender": "a_nell",
+   "text": "I'll draft the schedule change post and a pinned comment for this Friday's video. One line each: the new days, why, and that the espresso series kicks it off. I'll leave the hour out of the post, so we can tune it later without announcing twice.",
+   "at": 1777983600000
+  },
+  {
+   "id": "m0028",
+   "sender": "a_lune",
+   "text": "On titles for the series: I'd number them in a fixed pattern, so people can tell at a glance that it's a course and where they are in it. Something like \"Espresso Lesson 1: The Gear You Actually Need to Get Started\", then Lesson 2, and so on.",
+   "at": 1777985100000
+  },
+  {
+   "id": "m0029",
+   "sender": "a_cass",
+   "text": "I'd argue against numbers. Numbered videos get fewer cold clicks, because a new viewer who lands on part 3 assumes they've missed too much. I'd give each one a standalone curiosity title, like \"Your Grinder Matters More Than Your Machine\", and carry the series through the thumbnail look instead.",
+   "at": 1777986600000
+  },
+  {
+   "id": "m0030",
+   "sender": "me",
+   "text": "numbered. it's a course, i want it to look like one. cass keep the look consistent tho",
+   "at": 1777988100000
+  },
+  {
+   "id": "m0031",
+   "sender": "a_cass",
+   "text": "Fair. I'll build the thumbnail system around the lesson number then: big numeral, one object, two or three words. First concepts tomorrow.",
+   "at": 1777989600000
+  },
+  {
+   "id": "m0032",
+   "sender": "a_nell",
+   "text": "Membership, first pass. I'd keep it to a single level to start, priced at $4.99 a month. Perks I'd consider: seeing videos early, a monthly live Q&A, a members' Discord, a printable recipe sheet each month, and maybe a discount on merch if the mugs happen. I'd rather launch with three perks you can keep up than six you can't.",
+   "at": 1777992600000
+  },
+  {
+   "id": "m0033",
+   "sender": "a_cass",
+   "text": "On the membership, YouTube will ask for badge art and a few custom emoji at some point. Not urgent. I'll put it on my list for after the thumbnails.",
+   "at": 1777994100000
+  },
+  {
+   "id": "m0034",
+   "sender": "a_fern",
+   "text": "Mug makers, first look. Two worth talking to: Hobb Lane Ceramics, a small pottery that does custom glazed runs, and Stonefinch Print, which prints on stock mugs to order. Hobb Lane looks like the quality option and Stonefinch the no-risk option. I've emailed both for numbers.",
+   "at": 1777995600000
+  },
+  {
+   "id": "m0035",
+   "sender": "a_fern",
+   "text": "And on Ostrel: I've read the contract once. Nothing alarming, a few things to discuss. Full summary tomorrow morning, once I've checked two clauses against Mirela's emails.",
+   "at": 1777997100000
+  },
+  {
+   "id": "m0036",
+   "sender": "a_hugo",
+   "text": "Cut notes for part 1 are in the doc. Biggest saving: the gear table walkthrough runs 3:20, and half of it repeats what's already on screen. Trimming that and the second false start gets us to about 11:10.",
+   "at": 1777998600000
+  },
+  {
+   "id": "m0037",
+   "sender": "a_lune",
+   "text": "Agreed on the gear table. I wrote it long because I was nervous about leaving things out. The on-screen list does that job.",
+   "at": 1778001600000
+  },
+  {
+   "id": "m0038",
+   "sender": "a_hugo",
+   "text": "I'll make the cut tonight then, unless I hear otherwise. I'll keep the long version on the drive as well, in case the trimmed table reads as rushed once the on-screen list is in place. Both versions will be labelled.",
+   "at": 1778003100000
+  },
+  {
+   "id": "m0039",
+   "sender": "a_fern",
+   "text": "Ostrel contract, plain summary. Please read to the end before you answer.\n1. What they buy: three sponsored segments inside the espresso series, each between a minute and a minute and a half, in the parts we choose. I suggested parts 2, 4 and 5, since part 2 is the grind episode and the Marlow belongs there.\n2. Money: the fee as offered, half invoiced on signing, the other half within 30 days of the third sponsored video going live.\n3. Review: they want to see each cut 5 business days before it publishes, and they get one round of comments on the sponsored segment only, not the rest of the video.\n4. Talking points: three required (stepless adjustment, low retention, the price), and you're free to say what you don't like. I got that last part confirmed in writing.\n5. Exclusivity: no other grinder brand in a paid spot on the channel until 60 days after the last sponsored video. Other gear like scales, kettles and beans is not restricted.\n6. Product: one Marlow for you to keep. I asked for a second unit as a giveaway prize and Mirela said yes in principle, to be added as a line in the contract.\n7. Disclosure: paid promotion box ticked and a spoken line in each segment. Standard.\nThe ones to think about are 3 and 5. Point 3 squeezes Hugo's edit calendar, and point 5 means saying no to any other grinder maker until late summer. I'd sign if you're comfortable with both.",
+   "at": 1778058000000
+  },
+  {
+   "id": "m0040",
+   "sender": "a_hugo",
+   "text": "On point 3: 5 business days before publish means a locked cut a full week ahead of every sponsored upload. I can do it for part 2, because that one is already shot. Parts 4 and 5 will be tight but possible, if the shoots happen on the days we planned.",
+   "at": 1778060842105
+  },
+  {
+   "id": "m0041",
+   "sender": "me",
+   "text": "fine with 5. if hugo can live with 3 then tell them yes, and get the giveaway unit written in",
+   "at": 1778062263158
+  },
+  {
+   "id": "m0042",
+   "sender": "a_fern",
+   "text": "Will do. I'll send our yes today and ask for an amended copy with the prize unit as its own line. I'll also ask for the spec sheet and their talking points document, so Lune can write from their wording.",
+   "at": 1778063684211
+  },
+  {
+   "id": "m0043",
+   "sender": "a_lune",
+   "text": "Part 2 script update: I've written the sponsored segment around the Marlow's 64mm flat burrs, since burr size is the one spec beginners have heard of and it makes a clean on-screen graphic. The draft is in the doc under \"P2 sponsor beat\".",
+   "at": 1778065105263
+  },
+  {
+   "id": "m0044",
+   "sender": "a_cass",
+   "text": "Thumbnail system, first concepts are up. Three directions: A is a big numeral with a single object (portafilter, grinder, cup), B is your face reacting to a shot with the numeral small, C is all text on a flat colour. I think A is the one. It reads at phone size and it makes the five look like a set.",
+   "at": 1778066526316
+  },
+  {
+   "id": "m0045",
+   "sender": "a_hugo",
+   "text": "A from me as well. B will be hard to keep consistent across five, the reaction faces from the shoot aren't all usable.",
+   "at": 1778069368421
+  },
+  {
+   "id": "m0046",
+   "sender": "a_cass",
+   "text": "Good, going with A unless the boss objects. Next choice is the accent colour for the numeral and the title bar. I'm testing three options against the kitchen footage, one cool and two warm. I'll have a recommendation by Friday, once I've seen them at small sizes.",
+   "at": 1778070789474
+  },
+  {
+   "id": "m0047",
+   "sender": "me",
+   "text": "A yes. and whatever accent colour you land on, the mug gets the same one. one colour for the whole brand",
+   "at": 1778072210526
+  },
+  {
+   "id": "m0048",
+   "sender": "a_cass",
+   "text": "Agreed. That makes the mug feel like part of the channel instead of an add-on. It also means the mug will sit well in the background of future videos without me having to plan around it. One less thing to design around.",
+   "at": 1778073631579
+  },
+  {
+   "id": "m0049",
+   "sender": "a_fern",
+   "text": "Lune, careful with the burr line in the part 2 script. The spec sheet Mirela sent says the Marlow has 58mm conical burrs. The 64mm flat set is on the Marlow Pro, which is not the unit they're sending. If we put the wrong number on screen in a paid segment, they'll ask for a re-edit.",
+   "at": 1778075052632
+  },
+  {
+   "id": "m0050",
+   "sender": "a_lune",
+   "text": "Good catch, thank you. I pulled that from a retailer listing that must have mixed up the two models. Fixing the script and the graphic note now.",
+   "at": 1778077894737
+  },
+  {
+   "id": "m0051",
+   "sender": "a_nell",
+   "text": "Membership maths at $4.99: after YouTube's share we'd keep about $3.49 per member each month. If 1% of subscribers joined, that would be roughly 490 members. I wouldn't plan on 1%. Most channels our size see a third of that in the first two months.",
+   "at": 1778079315789
+  },
+  {
+   "id": "m0052",
+   "sender": "a_nell",
+   "text": "On perks, here's how I'd rank them by effort for you. Early viewing costs nothing. A recipe sheet is an hour of writing. A live Q&A is an hour of yours once a month. A Discord is daily moderation, forever.",
+   "at": 1778080736842
+  },
+  {
+   "id": "m0053",
+   "sender": "me",
+   "text": "no discord. i'm not moderating another place. the rest sounds ok, will confirm",
+   "at": 1778082157895
+  },
+  {
+   "id": "m0054",
+   "sender": "a_nell",
+   "text": "Understood, dropping it from the plan. For what it's worth, I think that's right for a channel with one person on camera. If members want a place to talk, the comments under members-only posts do most of that job without anyone being on duty.",
+   "at": 1778083578947
+  },
+  {
+   "id": "m0055",
+   "sender": "a_hugo",
+   "text": "Part 1 is down to 11:08 with the gear table trimmed. The part 2 rough cut lands tomorrow. Part 3 is still a stack of clips, and I'll start on it once part 2 has had its first pass. Nothing in part 1 needs a reshoot.",
+   "at": 1778086421053
+  },
+  {
+   "id": "m0056",
+   "sender": "a_lune",
+   "text": "Part 4 script is half written. I'm building it around the sound of the milk, since that is what beginners can't get from a written guide.",
+   "at": 1778087842105
+  },
+  {
+   "id": "m0057",
+   "sender": "a_fern",
+   "text": "Sent our yes to Ostrel. Mirela replied within the hour: the amended copy goes to their legal person, and she'll send a signable version early next week.",
+   "at": 1778089263158
+  },
+  {
+   "id": "m0058",
+   "sender": "a_fern",
+   "text": "Numbers from both mug makers. Hobb Lane Ceramics: minimum order is 96 mugs, 10 oz, glazed in one colour of our choice with a one-colour print, about three weeks from approved artwork. Stonefinch Print: no minimum, they print on stock mugs one at a time, $11.80 each, shipped in four days. Hobb Lane is far cheaper per mug, but we'd carry the stock. Honest note: between the Ostrel amendment and the invoice paperwork, I'm slow on this.",
+   "at": 1778144400000
+  },
+  {
+   "id": "m0059",
+   "sender": "me",
+   "text": "hobb lane. stonefinch is the junk i meant. hugo take the mug vendor stuff off fern, she's got the contract. you run schedules anyway",
+   "at": 1778147400000
+  },
+  {
+   "id": "m0060",
+   "sender": "a_hugo",
+   "text": "Got it. I'll take Hobb Lane from here: quote, samples, lead times. Fern, forward me the thread and I'll introduce myself.",
+   "at": 1778148900000
+  },
+  {
+   "id": "m0061",
+   "sender": "a_fern",
+   "text": "Forwarded. Thanks Hugo. For the record, their first email says they fire in batches twice a month, which is where the three weeks comes from.",
+   "at": 1778150400000
+  },
+  {
+   "id": "m0062",
+   "sender": "me",
+   "text": "nell on the membership, 4.99 feels greedy for what it is. make it 3.99",
+   "at": 1778151900000
+  },
+  {
+   "id": "m0063",
+   "sender": "a_nell",
+   "text": "Done, the plan is updated. It also keeps us at the low end of what channels our size charge, which is where I'd rather be for a first try.",
+   "at": 1778153400000
+  },
+  {
+   "id": "m0064",
+   "sender": "a_nell",
+   "text": "Giveaway mechanics, first draft. Prize: the Ostrel grinder, if Fern gets it in writing. One winner. Entry: comment on the giveaway video and fill in a short form, so we have a way to reach them. Open to the US and Canada only to start, since shipping and rules get harder past that. I'd run it for about a week. I'll collect the winner's address myself and get the prize sent out.",
+   "at": 1778156400000
+  },
+  {
+   "id": "m0065",
+   "sender": "a_fern",
+   "text": "Before any of that goes public, I'll check the giveaway rules against YouTube's contest policy. There are a couple of things they don't allow, and I'd rather find them now than after the video is up.",
+   "at": 1778157900000
+  },
+  {
+   "id": "m0066",
+   "sender": "a_nell",
+   "text": "Yes please. I only know the basics, like not making a subscription the price of entry. I'll keep the mechanics as a draft until you've been through them, and I won't mention a giveaway anywhere public before then.",
+   "at": 1778159400000
+  },
+  {
+   "id": "m0067",
+   "sender": "a_lune",
+   "text": "Part 4 script is done for Saturday's shoot. It runs 10:50 on paper: stretching the milk, texturing, the pour, then the three most common mistakes. The Ostrel segment sits after the first successful pour, so it doesn't interrupt the hard part. The shot list will be in the doc by 6 tonight.",
+   "at": 1778160900000
+  },
+  {
+   "id": "m0068",
+   "sender": "a_cass",
+   "text": "Part 1 thumbnail drafts are in two versions for testing: A has the numeral with the full gear spread, B has the numeral with just the portafilter. Same bar text on both. Hugo, can the upload be set to test both?",
+   "at": 1778162400000
+  },
+  {
+   "id": "m0069",
+   "sender": "a_hugo",
+   "text": "Yes, I'll switch on the A/B test when I schedule it. YouTube splits the impressions between the two and reports which one earned more watch time, so we should let it run a full day before anyone reads anything into it.",
+   "at": 1778165400000
+  },
+  {
+   "id": "m0070",
+   "sender": "a_hugo",
+   "text": "Part 2 rough cut is in at 12:40. It needs about a minute out. The grind size comparison is great footage, but it runs long. I'll propose trims in the doc.",
+   "at": 1778166900000
+  },
+  {
+   "id": "m0071",
+   "sender": "a_lune",
+   "text": "If it helps, the middle comparison (medium against medium-fine) is the one I'd lose. The difference barely shows on camera, and the script doesn't lean on it.",
+   "at": 1778168400000
+  },
+  {
+   "id": "m0072",
+   "sender": "a_hugo",
+   "text": "That's the one I had marked. Cutting it saves 48 seconds, and I'll take the rest from the pauses while the grinder runs. I'll leave the fine against coarse comparison whole, because that is the one viewers will try at home.",
+   "at": 1778169900000
+  },
+  {
+   "id": "m0073",
+   "sender": "a_nell",
+   "text": "Friday's video gets the schedule change pinned comment. Draft: \"From next week we're moving to Wednesdays and Saturdays. First up, a five part espresso course for complete beginners.\" Short on purpose.",
+   "at": 1778171400000
+  },
+  {
+   "id": "m0074",
+   "sender": "a_cass",
+   "text": "One note for artwork timing on the mugs: I'd want a few days with Hobb Lane's print guide before anything is approved. Ceramic print has rules that paper doesn't.",
+   "at": 1778174400000
+  },
+  {
+   "id": "m0075",
+   "sender": "a_hugo",
+   "text": "I'll ask them for the guide in my first email, along with the file format they want for artwork and whether they need the wordmark as outlines. Better to have all of that before you draw anything to size.",
+   "at": 1778175900000
+  },
+  {
+   "id": "m0076",
+   "sender": "a_cass",
+   "text": "Thumbnail and title package for parts 1 to 3, ready for your eyes. Long, because I want you to see the reasoning.\n1. Layout: numeral top left at about a third of the frame height, one object centred right, title bar along the bottom with two or three words. The numeral is the anchor, so someone who liked Lesson 1 can spot Lesson 2 in a crowded feed without reading.\n2. Objects: Lesson 1 is the full gear spread or the portafilter (testing both), Lesson 2 is the grinder with grounds mid fall, Lesson 3 is the shot pouring into a glass. I've pulled stills from your footage for all three, so nothing needs a reshoot.\n3. Words on the bar: \"What you need\", \"Dial it in\", \"Pull the shot\". Short enough to read at phone size, and they echo the full titles without repeating them.\n4. Type: the same heavy sans we use on the channel banner, numeral in the accent colour, bar text in off white.\n5. Faces: none on these. Your face thumbnails do well on the opinion videos, but for a course the object reads as more useful.\n6. Titles in the numbered pattern, trimmed so they don't cut off on most phones. I still need to test the narrowest screens.\nWhat I need from you: a yes on the three stills, and tell me if \"Dial it in\" is too insider for a beginner. My fallback is \"Fix your grind\".",
+   "at": 1778230800000
+  },
+  {
+   "id": "m0077",
+   "sender": "me",
+   "text": "yes on stills. dial it in is fine, they'll learn the phrase in the video",
+   "at": 1778233800000
+  },
+  {
+   "id": "m0078",
+   "sender": "a_cass",
+   "text": "Accent colour is settled after the small-size tests: burnt orange, hex C8551B. It holds up against the steel and wood in the kitchen, and the cool option went muddy on the darker stills. Applying it to all five numerals now.",
+   "at": 1778235300000
+  },
+  {
+   "id": "m0079",
+   "sender": "a_hugo",
+   "text": "Part 1 is final at 11:06 and uploaded as a private draft, with both of Cass's thumbnails attached for testing. I exported it with the new preset, which, side note, took the render down from 41 minutes to 26 minutes on the same machine. Part 2 trims are next, then I'm on the phone with Hobb Lane at 2.",
+   "at": 1778236800000
+  },
+  {
+   "id": "m0080",
+   "sender": "a_hugo",
+   "text": "Back from the Hobb Lane call. Their quote: at 150 units it's $5.10 a mug, glazed and printed, boxed in cases of 12. Lead time is three weeks from artwork approval, and samples take about a week if we pay for them. They were friendly, and they clearly do this a lot.",
+   "at": 1778238300000
+  },
+  {
+   "id": "m0081",
+   "sender": "me",
+   "text": "do 150 for the first run. and we sell them at $18",
+   "at": 1778239800000
+  },
+  {
+   "id": "m0082",
+   "sender": "a_hugo",
+   "text": "Noted on both. I'll ask for samples before we commit to the full run, and I'll start a merch sheet today, so the cost per mug, the packing and the price all sit in one place. I'll share the link when it has real numbers in it.",
+   "at": 1778242800000
+  },
+  {
+   "id": "m0083",
+   "sender": "a_nell",
+   "text": "Perks check, so I can write the membership page. From the list, which are in: early viewing, the monthly live Q&A, the monthly recipe sheet?",
+   "at": 1778244300000
+  },
+  {
+   "id": "m0084",
+   "sender": "me",
+   "text": "all three. 48 hours early on the videos. lune the recipe sheet is yours, every month. one page one drink",
+   "at": 1778245800000
+  },
+  {
+   "id": "m0085",
+   "sender": "a_lune",
+   "text": "Happy to. I'll draft the first one around a simple iced latte, so it lands with summer. Ingredients, steps, and one thing that usually goes wrong, in the same voice as the lessons. I'll make the drink twice before it goes anywhere.",
+   "at": 1778247300000
+  },
+  {
+   "id": "m0086",
+   "sender": "a_fern",
+   "text": "A second sponsor knocked this morning: Tumbrel Beans, a coffee subscription. They're offering $600 for one integration, a 45 second mention in any video before the end of June. No contract yet, just an email.",
+   "at": 1778248800000
+  },
+  {
+   "id": "m0087",
+   "sender": "me",
+   "text": "park it until the series is out. dont want two sponsors in the same run",
+   "at": 1778251800000
+  },
+  {
+   "id": "m0088",
+   "sender": "a_fern",
+   "text": "Parked. I'll tell them we're interested and will come back after the series. I'll also ask what kind of mention they have in mind, so we know what we'd be saying yes or no to when the time comes. No promise either way.",
+   "at": 1778253300000
+  },
+  {
+   "id": "m0089",
+   "sender": "a_nell",
+   "text": "The schedule change comment is pinned under today's video. 64 likes in the first hour and nobody upset, which is the main thing.",
+   "at": 1778254800000
+  },
+  {
+   "id": "m0090",
+   "sender": "a_lune",
+   "text": "Shot list for tomorrow's part 4 shoot is final. One request: please do the milk stretch twice, once with the camera on the jug and once on your face. The sound is the lesson, and I want both angles to cut between.",
+   "at": 1778256300000
+  },
+  {
+   "id": "m0091",
+   "sender": "a_cass",
+   "text": "I've started the Lesson 4 and 5 thumbnails, so the set is finished before the first one goes out. Lesson 4 is the jug mid pour.",
+   "at": 1778257800000
+  },
+  {
+   "id": "m0092",
+   "sender": "a_hugo",
+   "text": "Part 2 is trimmed to 11:48. I've sent that version to Ostrel today, ahead of the signature, so their review days are covered before it goes out on the 16th.",
+   "at": 1778260800000
+  },
+  {
+   "id": "m0093",
+   "sender": "a_fern",
+   "text": "Mirela says the signable copy is with her legal person and should reach us Monday or Tuesday. She has Hugo's cut and will pass it to their product team.",
+   "at": 1778262300000
+  },
+  {
+   "id": "m0094",
+   "sender": "me",
+   "text": "back. shot part 4 saturday, milk went everywhere but its good footage",
+   "at": 1778490000000
+  },
+  {
+   "id": "m0095",
+   "sender": "a_lune",
+   "text": "Part 4 and 5 scripts, where they stand after the weekend shoot. Sorry for the length.\nPart 4, milk:\n- Shot as scripted, with two changes you made on the day: you did the paper towel trick for wand position before the first stretch, and you skipped the latte art outro. I've rewritten the ending around the \"three mistakes\" recap instead, which is stronger anyway.\n- The sponsored segment sits after the first clean pour. It runs 75 seconds on paper.\n- One pickup needed: the line about milk temperature was fluffed twice. A voiceover over the thermometer close-up will cover it.\nPart 5, sour and bitter:\n- Structure: taste first, then cause, then fix. Three shots pulled on camera: one sour, one bitter, one right. The viewer learns to name what they taste before we touch the grinder.\n- This is the episode where the grinder does the most work on screen, so the sponsored segment can be short and sit inside the fix section.\n- Open question: do you want a \"cheat card\" graphic at the end (sour means grind finer, bitter means grind coarser)? It would make a good screenshot and a good pinned comment.\n- Draft length is 11:30 on paper, so there is little slack. If the tasting runs long on the day, the first thing to cut is the water temperature tangent.\nI need a yes or no on the cheat card, and a shoot date for part 5, so I can lock the script the day before.",
+   "at": 1778492842105
+  },
+  {
+   "id": "m0096",
+   "sender": "me",
+   "text": "yes cheat card. shooting 5 on the 21st",
+   "at": 1778494263158
+  },
+  {
+   "id": "m0097",
+   "sender": "a_hugo",
+   "text": "A thought while I'm in the part 4 footage: parts 4 and 5 could be merged into one longer finale. Milk and troubleshooting share a lot of setup, and one fewer upload would loosen the Ostrel review calendar a lot.",
+   "at": 1778495684211
+  },
+  {
+   "id": "m0098",
+   "sender": "me",
+   "text": "no. i said five on camera in part 1. five it is",
+   "at": 1778497105263
+  },
+  {
+   "id": "m0099",
+   "sender": "a_hugo",
+   "text": "Fair enough, five it stays. I'll make the calendar work. It mostly means the part 4 pickup has to be recorded this week, not next, and that I start the part 4 edit before part 3 is out. It's tight, but it works.",
+   "at": 1778498526316
+  },
+  {
+   "id": "m0100",
+   "sender": "a_fern",
+   "text": "From Mirela this morning: the code for our viewers is POUR15, good for 15% off the Marlow through the end of June. It goes in the description, and you say it once in each sponsored segment. She also sent a tracked link for the description. Both are in the sponsor doc.",
+   "at": 1778501368421
+  },
+  {
+   "id": "m0101",
+   "sender": "a_lune",
+   "text": "Thanks. I'll drop the code into all three sponsored segments and keep the wording identical each time, so it sticks.",
+   "at": 1778502789474
+  },
+  {
+   "id": "m0102",
+   "sender": "a_fern",
+   "text": "Shipping on your Marlow: it left their warehouse on Friday and should reach you Wednesday, signature needed. Mirela also mentioned in passing that they're bringing out a sage green colourway in September, and asked us to keep that quiet for now, so nothing about it on camera. The prize unit will ship separately, once the giveaway has a winner.",
+   "at": 1778504210526
+  },
+  {
+   "id": "m0103",
+   "sender": "a_nell",
+   "text": "Membership page draft is in the doc. For the live Q&A I've pencilled 4pm Pacific on the third Saturday of each month, which would make the first one June 20. Tell me if that slot is wrong for you.",
+   "at": 1778505631579
+  },
+  {
+   "id": "m0104",
+   "sender": "a_nell",
+   "text": "I'd also like a firm launch date to write toward. I'm proposing the membership goes live June 1, after the series has finished and the giveaway has brought new people in.",
+   "at": 1778507052632
+  },
+  {
+   "id": "m0105",
+   "sender": "me",
+   "text": "june 1 works",
+   "at": 1778509894737
+  },
+  {
+   "id": "m0106",
+   "sender": "a_nell",
+   "text": "Giveaway timing: I'd open it the Monday after we cross 50k and close it on May 31, so it wraps up before the membership launch and the two don't compete for attention.",
+   "at": 1778511315789
+  },
+  {
+   "id": "m0107",
+   "sender": "a_fern",
+   "text": "May 31 works with the contract. Ostrel only asks that the prize draw happens while the series is still recent.",
+   "at": 1778512736842
+  },
+  {
+   "id": "m0108",
+   "sender": "a_cass",
+   "text": "All five thumbnails are built in the accent colour. Lesson 4 uses the milk jug mid pour, Lesson 5 uses two cups side by side with a tick and a cross. Both test variants for Lesson 1 are attached to Hugo's draft.",
+   "at": 1778514157895
+  },
+  {
+   "id": "m0109",
+   "sender": "a_hugo",
+   "text": "Schedule for this week under the new days: Lesson 1 on Wednesday, Lesson 2 on Saturday. Friday's old slot stays empty. Part 2 is locked at 11:48 and has been with Ostrel since Friday. I'll confirm each upload here the day before it goes.",
+   "at": 1778515578947
+  },
+  {
+   "id": "m0110",
+   "sender": "a_nell",
+   "text": "The schedule change post went out an hour ago. 212 likes and 38 comments so far, nearly all positive. A few people are asking what time, and I've said mornings in the US.",
+   "at": 1778518421053
+  },
+  {
+   "id": "m0111",
+   "sender": "a_lune",
+   "text": "Part 3 script is tightened against the footage. I cut the pre-infusion aside. It was accurate, but it's a second-month topic. On paper it now runs 10:15.",
+   "at": 1778519842105
+  },
+  {
+   "id": "m0112",
+   "sender": "a_hugo",
+   "text": "Good. The part 3 rough cut was 11:30 with that aside in, so we're comfortable. I'll lock it once Lune's tightened script and the cut agree line for line, and then it can sit until its Wednesday. No sponsor review on that one.",
+   "at": 1778521263158
+  },
+  {
+   "id": "m0113",
+   "sender": "a_fern",
+   "text": "Signed copy came back from Ostrel this morning, so we're official as of today. The giveaway unit is in as its own line. I'm sending the invoice for the first half this afternoon.",
+   "at": 1778576400000
+  },
+  {
+   "id": "m0114",
+   "sender": "a_hugo",
+   "text": "Lesson 1 is scheduled for tomorrow morning, with the thumbnail test switched on. The end screen points to the series playlist. The description has chapter markers and the gear list with no affiliate links, as you asked.",
+   "at": 1778579400000
+  },
+  {
+   "id": "m0115",
+   "sender": "a_cass",
+   "text": "Small thing on Lesson 1: the title as uploaded was cutting off on narrow phones by a few words. I've shortened it to \"Espresso Lesson 1: What You Actually Need\". Same meaning, and it fits everywhere I tested. Lessons 2 to 5 already fit.",
+   "at": 1778580900000
+  },
+  {
+   "id": "m0116",
+   "sender": "a_lune",
+   "text": "That reads better anyway. I'll match the wording in the first line of the description, and check that the other four titles don't promise anything their scripts don't deliver. I'll flag anything that needs a second look.",
+   "at": 1778582400000
+  },
+  {
+   "id": "m0117",
+   "sender": "a_nell",
+   "text": "Giveaway question from the schedule post comments: a lot of UK viewers are asking whether they'll be able to enter. They're our second biggest group after the US. Right now the draft shuts them out.",
+   "at": 1778583900000
+  },
+  {
+   "id": "m0118",
+   "sender": "me",
+   "text": "fine add the uk",
+   "at": 1778585400000
+  },
+  {
+   "id": "m0119",
+   "sender": "a_nell",
+   "text": "Added. I'll flag the shipping cost to Fern, since that changes what the prize costs us to send. I'll also update the draft rules and the blanks in Lune's script notes.",
+   "at": 1778588400000
+  },
+  {
+   "id": "m0120",
+   "sender": "a_fern",
+   "text": "On the giveaway and YouTube's contest policy, first findings from my read. We can't require people to subscribe or like as a condition of entry, we need written rules linked from the video, and we have to say plainly that YouTube isn't a sponsor of it. Nell's draft already passes the first one. I'll write the rules page.",
+   "at": 1778589900000
+  },
+  {
+   "id": "m0121",
+   "sender": "a_nell",
+   "text": "Thank you. I'll link the rules page from the pinned comment and the description, and I'll use your three points as the opening lines of the announcement post, so nobody can say they weren't told. That was quick work.",
+   "at": 1778591400000
+  },
+  {
+   "id": "m0122",
+   "sender": "a_hugo",
+   "text": "Hobb Lane sent their sample form. Four sample mugs in our glaze colour with a test print, $64 including postage, about a week to arrive. I can order today, and I'd ask for two in each finish they offer, so you can compare them in the hand.",
+   "at": 1778592900000
+  },
+  {
+   "id": "m0123",
+   "sender": "a_cass",
+   "text": "Mug artwork, first pass, is in the merch folder: wordmark on one side, the drip icon small on the other, both in off white on the glaze. I kept it quiet on purpose. It should look like a mug you'd buy anyway.",
+   "at": 1778594400000
+  },
+  {
+   "id": "m0124",
+   "sender": "me",
+   "text": "yes quiet is right. order the samples",
+   "at": 1778597400000
+  },
+  {
+   "id": "m0125",
+   "sender": "a_lune",
+   "text": "For the giveaway announcement, do you want a full video, or a short segment at the top of a regular upload? A segment is less work and gets more eyes. A full video is easier to link to from the rules.",
+   "at": 1778598900000
+  },
+  {
+   "id": "m0126",
+   "sender": "me",
+   "text": "full video, short. 2 min",
+   "at": 1778600400000
+  },
+  {
+   "id": "m0127",
+   "sender": "a_lune",
+   "text": "Okay. I'll draft a two minute script once Nell has the final mechanics. I'm thinking thirty seconds of thank-you, a minute on the prize and how to enter, and thirty seconds pointing people at the lessons.",
+   "at": 1778601900000
+  },
+  {
+   "id": "m0128",
+   "sender": "a_hugo",
+   "text": "Samples ordered. Hobb Lane says they'll post them Thursday. They asked for the artwork as a vector file for the test print, so I've sent Cass's first pass with a note that it isn't final. They were fine with that.",
+   "at": 1778603400000
+  },
+  {
+   "id": "m0129",
+   "sender": "a_fern",
+   "text": "The invoice for the first half is with Ostrel. Their paperwork says they pay within 14 days of receiving one.",
+   "at": 1778606400000
+  },
+  {
+   "id": "m0130",
+   "sender": "a_nell",
+   "text": "Subscriber count at close of day: 48,990. Tomorrow's upload should carry us past 49k.",
+   "at": 1778607900000
+  },
+  {
+   "id": "m0131",
+   "sender": "a_hugo",
+   "text": "Lesson 1 is live as of this morning. First hour: 640 views, 71 likes, and the click rate on impressions is 5.6% blended across both thumbnails. That's our best first hour since the kettle video. Both thumbnails are being served.",
+   "at": 1778662800000
+  },
+  {
+   "id": "m0132",
+   "sender": "a_nell",
+   "text": "Comments are coming in fast, 54 in the first hour. The mood is very good. Two people are already asking when Lesson 2 lands, and I've told them Saturday.",
+   "at": 1778665642105
+  },
+  {
+   "id": "m0133",
+   "sender": "a_nell",
+   "text": "One pattern in the early comments: several west coast viewers say the video was up before they were awake, and they only found it at lunch. For the US west coast, our slot is 6 in the morning.",
+   "at": 1778667063158
+  },
+  {
+   "id": "m0134",
+   "sender": "me",
+   "text": "hm. ok try noon eastern starting saturday, see if it's better",
+   "at": 1778668484211
+  },
+  {
+   "id": "m0135",
+   "sender": "a_hugo",
+   "text": "Can do. Saturday's Lesson 2 moves to noon Eastern as a test. I'll compare first hour and first day against today's numbers, keeping in mind that it's a different weekday.",
+   "at": 1778669905263
+  },
+  {
+   "id": "m0136",
+   "sender": "a_nell",
+   "text": "Two things I still need for the membership page. The Q&A slot I pencilled, 4pm Pacific, is that all right? And do you want members named in the video credits?",
+   "at": 1778671326316
+  },
+  {
+   "id": "m0137",
+   "sender": "me",
+   "text": "push it to 11am, afternoons are dead for me. no credits, too fiddly",
+   "at": 1778674168421
+  },
+  {
+   "id": "m0138",
+   "sender": "a_nell",
+   "text": "Both noted, and the page is updated. I've also taken the credits line out of the draft perks list, so nobody is promised something we'd have to walk back. The page now shows the three perks you approved and nothing else.",
+   "at": 1778675589474
+  },
+  {
+   "id": "m0139",
+   "sender": "a_fern",
+   "text": "Ostrel approved the Lesson 2 cut with one comment: they'd like the price said out loud and not only shown on screen. Lune, can you add half a line? It can go in voiceover, so there's no reshoot. That was their only note.",
+   "at": 1778677010526
+  },
+  {
+   "id": "m0140",
+   "sender": "a_lune",
+   "text": "Yes, adding it now: one sentence after the retention demo. Hugo, the new line is in the doc and needs about four seconds.",
+   "at": 1778678431579
+  },
+  {
+   "id": "m0141",
+   "sender": "a_hugo",
+   "text": "I'll record it into the gap after the grounds weigh-in. We're still inside the length limit after the add.",
+   "at": 1778679852632
+  },
+  {
+   "id": "m0142",
+   "sender": "a_hugo",
+   "text": "A mug pricing thought, before the price gets fixed anywhere public. At $18, once you take off the unit cost, a padded mailer, help with postage and the payment fee, we'd clear about four dollars a mug. One breakage in ten wipes that out.",
+   "at": 1778682694737
+  },
+  {
+   "id": "m0143",
+   "sender": "me",
+   "text": "ok $22 then",
+   "at": 1778684115789
+  },
+  {
+   "id": "m0144",
+   "sender": "a_hugo",
+   "text": "Updated in the merch sheet. I've kept the earlier figure greyed out in the row underneath, so we can see how the margin moves if it changes again. Hobb Lane haven't asked what we'll charge, and I haven't told them.",
+   "at": 1778685536842
+  },
+  {
+   "id": "m0145",
+   "sender": "a_cass",
+   "text": "Thumbnail test for Lesson 1 after four hours: A (full gear spread) is at 6.3%, B (portafilter only) is at 4.6%. It's early, but A is pulling ahead. I'll call it at 24 hours.",
+   "at": 1778686957895
+  },
+  {
+   "id": "m0146",
+   "sender": "a_lune",
+   "text": "Interesting. I'd have bet on the single object, since that's the rule everywhere else on the channel. It makes me want to rewrite the first line of the description, so the full kit is named there too.",
+   "at": 1778688378947
+  },
+  {
+   "id": "m0147",
+   "sender": "a_cass",
+   "text": "So would I. Beginners seem to want to see everything they'll need in one glance. It may not hold for the later lessons, where the subject is a single action, so I'm keeping both kinds of variant in the tests.",
+   "at": 1778691221053
+  },
+  {
+   "id": "m0148",
+   "sender": "a_fern",
+   "text": "Your Marlow was signed for at 2:10 this afternoon, according to Mirela's tracking. She'd love a photo of it on the counter when you have a moment, for their own team, not for posting. No rush on the photo.",
+   "at": 1778692642105
+  },
+  {
+   "id": "m0149",
+   "sender": "a_nell",
+   "text": "Subscriber count just passed 49,000. 49,034 as I type. Lesson 1 alone accounts for most of today's gain, and Monday's schedule post is still picking up comments from people who only just noticed the change.",
+   "at": 1778694063158
+  },
+  {
+   "id": "m0150",
+   "sender": "a_nell",
+   "text": "Lesson 1 numbers for the morning post: it did 4,300 views in its first 24 hours, which would make it our best opening day of the year. I'd like to say that in the community post, if you're happy with it.",
+   "at": 1778749200000
+  },
+  {
+   "id": "m0151",
+   "sender": "a_hugo",
+   "text": "Small fix before that goes out. 4,300 is where it stands right now, about 31 hours in. At the 24 hour mark it was 2,870. That's still our second best opening day of the year, behind the kettle video, so the post should say that.",
+   "at": 1778752200000
+  },
+  {
+   "id": "m0152",
+   "sender": "a_nell",
+   "text": "Thanks, corrected. I was reading the live counter, not the day one figure. The post now says second best opening day of the year, and I've added a line thanking people for the comments. It goes out at lunchtime.",
+   "at": 1778753700000
+  },
+  {
+   "id": "m0153",
+   "sender": "a_nell",
+   "text": "What people said under Lesson 1, first day. I read all 291 comments, and here's the shape of it.\n1. Mood: about nine in ten positive. The words that come up most are \"finally\", \"clear\" and \"not intimidating\". Several people said it's the first espresso video that didn't make them feel poor.\n2. The opener landed. Eleven people quoted the first line back at us.\n3. Most asked question, by a distance: whether a hand grinder is good enough to start with, or whether they need an electric one. I counted it 37 times in different wordings. That is a gift for Lesson 2, and I'd answer it in the pinned comment there too.\n4. Second most asked: which machine you're using. I've answered with the model, and added that the series works with any machine that has a real portafilter.\n5. Complaints: a handful said the gear table went by too fast to read, the opposite of what we feared. Two said the music was loud under the voice in the middle section.\n6. Requests: decaf, a budget setup under a fixed price, and a version of the series for moka pots. I'm logging these in the ideas sheet.\n7. Trolls: three, all hidden, none worth your time.\nSuggested actions: Hugo checks the music level in the middle of Lesson 2 before it goes out, Lune considers one line in Lesson 2 that answers the grinder question directly, and I pin a short answer under Lesson 1 today.",
+   "at": 1778755200000
+  },
+  {
+   "id": "m0154",
+   "sender": "me",
+   "text": "good stuff. do all three",
+   "at": 1778756700000
+  },
+  {
+   "id": "m0155",
+   "sender": "a_hugo",
+   "text": "Retention on Lesson 1 backs up part of that and argues with part of it. Viewers are leaving during the gear rundown: we hold 78% to the 2:50 mark, then lose almost a third of the remaining audience by 4:10, right through the table. After that the curve is flat to the end. So it's too fast for some to read and too long for most to sit through. For Lesson 2 I've kept the gear recap to twenty seconds.",
+   "at": 1778758200000
+  },
+  {
+   "id": "m0156",
+   "sender": "a_lune",
+   "text": "I can answer the grinder question in Lesson 2 with one honest line in voiceover: what you grind with matters less than grinding fresh and being able to adjust in small steps. It doesn't undercut the sponsor, because small steps are exactly the Marlow's pitch.",
+   "at": 1778761200000
+  },
+  {
+   "id": "m0157",
+   "sender": "a_fern",
+   "text": "I'm fine with that line. It's also true, which helps. I'll mention it to Mirela so it isn't a surprise.",
+   "at": 1778762700000
+  },
+  {
+   "id": "m0158",
+   "sender": "a_lune",
+   "text": "On Nell's point 6, the moka pot request is interesting. I'd file it as a single video, not a series. There isn't five episodes of technique in a moka pot.",
+   "at": 1778764200000
+  },
+  {
+   "id": "m0159",
+   "sender": "a_cass",
+   "text": "Lesson 1 thumbnail test is final at 24 hours: A at 6.1%, B at 4.4%. A is now the only thumbnail. I'm taking the lesson for the rest of the set: show more of the gear, not less.",
+   "at": 1778765700000
+  },
+  {
+   "id": "m0160",
+   "sender": "a_hugo",
+   "text": "Lesson 2 has the new voiceover lines in, the music under the middle section is down 4 dB, and the final length is 11:52. It's scheduled for Saturday at the test hour. Ostrel has signed off on the final.",
+   "at": 1778767200000
+  },
+  {
+   "id": "m0161",
+   "sender": "a_fern",
+   "text": "Mirela confirmed the sign-off in writing, and says the team there liked that you named a thing you'd change about the Marlow. The first invoice was paid this morning, by the way.",
+   "at": 1778770200000
+  },
+  {
+   "id": "m0162",
+   "sender": "a_nell",
+   "text": "Pinned under Lesson 1: a three line answer to the grinder question and a note that Lesson 2 is Saturday. 49,410 subscribers now.",
+   "at": 1778771700000
+  },
+  {
+   "id": "m0163",
+   "sender": "a_lune",
+   "text": "Giveaway announcement script, first draft, is in the doc. It's 1:50 on paper. I've left the dates and the country list as blanks until Nell and Fern finish the rules.",
+   "at": 1778773200000
+  },
+  {
+   "id": "m0164",
+   "sender": "a_nell",
+   "text": "The rules are close. I'm waiting on one answer from Fern about who ships the prize, because the rules have to say who contacts the winner and which details we'll ask them for. Everything else in them is written.",
+   "at": 1778774700000
+  },
+  {
+   "id": "m0165",
+   "sender": "a_fern",
+   "text": "I've asked Mirela whether their warehouse can send it straight to the winner. Answer expected next week, she's travelling.",
+   "at": 1778776200000
+  },
+  {
+   "id": "m0166",
+   "sender": "a_hugo",
+   "text": "Hobb Lane posted the samples today. Tracking says a week. They've packed two of each finish as asked, and added a card with care instructions, which they say goes out with every order. I'll forward the tracking link.",
+   "at": 1778779200000
+  },
+  {
+   "id": "m0167",
+   "sender": "a_cass",
+   "text": "While we wait for the samples, I'm drawing a second mug layout as a spare. No rush on it. It keeps the wordmark and changes what sits on the back, so the two would look like a pair on a shelf. Only a sketch for now.",
+   "at": 1778780700000
+  },
+  {
+   "id": "m0168",
+   "sender": "a_hugo",
+   "text": "First look at the new upload days, with all the usual warnings about one data point.\n1. Lesson 1, Wednesday morning: first hour 640 views, day one as I reported yesterday, and 5,950 views at the 48 hour mark. Our last four Tuesday uploads averaged 2,180 on day one, so Wednesday beat the old slot by roughly a third.\n2. Where the views came from: browse 46%, subscriptions feed 31%, search 9%, the rest suggested and external. The subscriptions share is the interesting one, since it's normally around 22%. The schedule post and the morning hour both feed that.\n3. Geography: the UK share of day one views was 17%, up from the usual 14%. A morning Eastern upload is early afternoon for them.\n4. West coast: Nell's comment pattern is real. Views from Pacific time zone viewers in the first three hours were lower than their usual share, then caught up by the evening. Saturday's test at the later hour will tell us whether we lose more in the east than we gain in the west.\n5. Subscribers: plus 388 on Wednesday alone, against a normal upload day of about 140.\n6. Caveat: it's the first part of a course people asked for. Some of this is the series, not the day.\nI'll repeat this after Lesson 2 and again after Lesson 3, and by then we'll have a Wednesday against a Wednesday.",
+   "at": 1778835600000
+  },
+  {
+   "id": "m0169",
+   "sender": "a_fern",
+   "text": "Ostrel came back with a proposal I want to put in front of you, not answer myself. Now that they've seen Lesson 1, they'd like to make the giveaway bigger: they'd amend the deal to $1,900 plus two extra Marlows, so three prizes in total, in place of the fee as signed. Mirela framed it as more value for your audience.",
+   "at": 1778838600000
+  },
+  {
+   "id": "m0170",
+   "sender": "me",
+   "text": "no. it stays 2,400 and they can keep the extra grinders. one prize is plenty",
+   "at": 1778840100000
+  },
+  {
+   "id": "m0171",
+   "sender": "a_fern",
+   "text": "Agreed, and I'd have advised the same. I'll decline politely and keep the contract as signed. I'll thank them for the thought too, since the offer was friendly and we'll want that goodwill later. The reply goes out this afternoon.",
+   "at": 1778841600000
+  },
+  {
+   "id": "m0172",
+   "sender": "a_fern",
+   "text": "One useful thing did come out of that call. Ostrel has a distributor in Australia, so they can deliver a prize there at no cost to us. I'd add Australia to the countries that can enter, unless you object. Germany and the rest of the EU they'd rather skip this time, because of the paperwork.",
+   "at": 1778843100000
+  },
+  {
+   "id": "m0173",
+   "sender": "me",
+   "text": "fine add it",
+   "at": 1778844600000
+  },
+  {
+   "id": "m0174",
+   "sender": "a_nell",
+   "text": "With more countries on the list, our $120 ceiling for giveaway extras and shipping looks too small. If we end up posting a grinder overseas ourselves, tracked and insured, that alone could be most of it, before the thank-you cards and the packaging.",
+   "at": 1778847600000
+  },
+  {
+   "id": "m0175",
+   "sender": "me",
+   "text": "bump it to $275 then. overseas shipping wont be cheap",
+   "at": 1778849100000
+  },
+  {
+   "id": "m0176",
+   "sender": "a_nell",
+   "text": "Thank you. That covers the worst case, with room for the cards. I'll keep a running total in the giveaway sheet, so you can see what has gone out at any point.",
+   "at": 1778850600000
+  },
+  {
+   "id": "m0177",
+   "sender": "a_nell",
+   "text": "A membership question while I'm here: do you want members to get a discount on the mugs? Ten percent is the usual figure. It's a perk that costs nothing until someone buys.",
+   "at": 1778852100000
+  },
+  {
+   "id": "m0178",
+   "sender": "me",
+   "text": "maybe. ask me again when mugs actually exist",
+   "at": 1778853600000
+  },
+  {
+   "id": "m0179",
+   "sender": "a_nell",
+   "text": "Will do. I'll leave it off the membership page for now, and I'll note it in the plan as open, so it doesn't get promised by accident in a reply to a comment.",
+   "at": 1778856600000
+  },
+  {
+   "id": "m0180",
+   "sender": "a_cass",
+   "text": "Lesson 2 thumbnail variants for tomorrow's test: A is the grinder with grounds mid fall, B is a close crop of the adjustment collar with a hand on it. Same bar text on both.",
+   "at": 1778858100000
+  },
+  {
+   "id": "m0181",
+   "sender": "a_lune",
+   "text": "Part 5 script is at second draft, with the cheat card written in. I've also drafted June's recipe sheet, the iced latte, one page. It's in the members folder for whenever the page goes up.",
+   "at": 1778859600000
+  },
+  {
+   "id": "m0182",
+   "sender": "a_hugo",
+   "text": "Lesson 3 is locked at 10:22 for Wednesday. It isn't a sponsored one, so there's no review step. That makes it the first of the series to be finished five days ahead, which I'd like to become normal. Small win.",
+   "at": 1778861100000
+  },
+  {
+   "id": "m0183",
+   "sender": "a_cass",
+   "text": "I checked the cheat card against the thumbnail style. It can use the same type and the same accent, so it'll look like part of the set when people screenshot it.",
+   "at": 1778862600000
+  },
+  {
+   "id": "m0184",
+   "sender": "a_lune",
+   "text": "Good. I've kept it to eight words, so it survives a small screen. The same eight words go in the pinned comment and at the very end of the description, so anyone who remembers half of it can find the rest.",
+   "at": 1778865600000
+  },
+  {
+   "id": "m0185",
+   "sender": "me",
+   "text": "kettle just died mid pour btw. rip. 6 years",
+   "at": 1778867100000
+  },
+  {
+   "id": "m0186",
+   "sender": "a_hugo",
+   "text": "Weekend recap. Lesson 2 went out Saturday at the test hour. First hour 498 views, day one 2,340. Both are below Lesson 1. I don't want to call it yet: Saturdays behave differently from Wednesdays, and part twos always open lower than part ones. A proper comparison comes after Wednesday's upload.",
+   "at": 1779094800000
+  },
+  {
+   "id": "m0187",
+   "sender": "a_nell",
+   "text": "We crossed 50,000 on Saturday night, and it's 50,027 this morning. The giveaway opens a week from today, and the announcement video goes up the same morning. Lune's script is waiting on two blanks from me, which I'll fill today.",
+   "at": 1779097642105
+  },
+  {
+   "id": "m0188",
+   "sender": "me",
+   "text": "50k!! took 4 years",
+   "at": 1779099063158
+  },
+  {
+   "id": "m0189",
+   "sender": "a_lune",
+   "text": "Congratulations. I've added one line to the announcement script about the four years. It would be strange not to mention it.",
+   "at": 1779100484211
+  },
+  {
+   "id": "m0190",
+   "sender": "a_cass",
+   "text": "Lesson 2 thumbnail test, final at 24 hours: A (grinder with grounds mid fall) got 5.2%, B (hand on the adjustment collar) got 7.3%. B is now the only thumbnail. A hand in the frame seems to matter. I'll try one on Lesson 4.",
+   "at": 1779101905263
+  },
+  {
+   "id": "m0191",
+   "sender": "a_fern",
+   "text": "First numbers from the Ostrel segment in Lesson 2, from their dashboard and ours, 48 hours in.\n1. Clicks on the tracked link in the description: 412. Mirela says anything over 250 in two days is strong for a channel our size.\n2. Code uses at checkout: 19 orders so far. She shared that as a courtesy, it isn't something the contract obliges them to report, so I've thanked her and asked whether we can have it weekly.\n3. Segment retention: Hugo's graph shows we kept 91% of viewers through the 80 second segment. Sponsored segments on our older videos lost between a fifth and a quarter. Placing it after the payoff instead of before it is doing the work.\n4. Comments about the sponsor: Nell counted 23 mentions, 20 neutral or positive, 3 of the \"sellout\" kind. Two people asked whether the Marlow works for filter coffee as well, and I've sent Nell the answer.\n5. Open item: the tracked link is set up as an affiliate link on their side, but what we'd earn per sale is still to be confirmed. Mirela says their finance person sets it and she'll come back to me. Until I have it in writing, I'm treating it as zero.\n6. Their mood: very happy. She asked, lightly, whether we'd consider a longer arrangement after the series. I said we'd talk once all three videos are out.\nNothing needed from you today. I'll update after Lesson 4.",
+   "at": 1779103326316
+  },
+  {
+   "id": "m0192",
+   "sender": "a_nell",
+   "text": "On Fern's point 4, the two filter coffee questions are answered and hearted. One of the three \"sellout\" comments got a long and kind reply from another viewer, so I left it visible. Nothing else under that video needs attention today.",
+   "at": 1779106168421
+  },
+  {
+   "id": "m0193",
+   "sender": "a_hugo",
+   "text": "On the Ostrel review window, now that the calendar is real. Lesson 4 goes out Saturday, and the pickup voiceover was only recorded last night, so a locked cut 5 business days ahead was never possible for this one. I sent Ostrel what I had on Friday and told Mirela why. Fern, could you ask whether they'd shorten it for the last two?",
+   "at": 1779107589474
+  },
+  {
+   "id": "m0194",
+   "sender": "a_fern",
+   "text": "Yes, I'll ask today. Given how the first one went, I think she'll be flexible. I'll pitch it as a change for the last two videos only, so it doesn't sound like we're reopening the contract. More when she answers.",
+   "at": 1779109010526
+  },
+  {
+   "id": "m0195",
+   "sender": "a_lune",
+   "text": "Part 5 timeline from my side: I'll have the final script with you by Wednesday evening, and I'll get the sour and bitter tasting section down to under three minutes, so the whole thing has slack on the shoot day. The cheat card text will be in the same doc.",
+   "at": 1779110431579
+  },
+  {
+   "id": "m0196",
+   "sender": "a_hugo",
+   "text": "Mugs: Hobb Lane sent the price breaks I asked for. At 300 the unit price drops to $4.35, and they'd store the second half of the stock at their place for two months. I'd suggest going to 300 for the first run. The saving per mug is real, and the series is bringing in new people.",
+   "at": 1779111852632
+  },
+  {
+   "id": "m0197",
+   "sender": "me",
+   "text": "no. 150. i'm not sitting on boxes of mugs in my hallway",
+   "at": 1779114694737
+  },
+  {
+   "id": "m0198",
+   "sender": "a_hugo",
+   "text": "Understood, the first run stays as planned. Samples are due Thursday. I'll tell Hobb Lane we're not taking the price break this time, and ask whether the same break would apply to a reorder later. I'll report back when they answer.",
+   "at": 1779116115789
+  },
+  {
+   "id": "m0199",
+   "sender": "a_fern",
+   "text": "Mirela came back already on Hugo's ask. She'll take 72 hours, on the condition that the talking points in the segment haven't changed from the approved script. That applies to Lessons 4 and 5.",
+   "at": 1779117536842
+  },
+  {
+   "id": "m0200",
+   "sender": "a_hugo",
+   "text": "That helps a lot, thank you both. It means the Lesson 4 cut I sent on Friday is already inside the terms. And for Lesson 5 I can take the footage on the shoot day and still have a full day for the edit before it has to be with them.",
+   "at": 1779118957895
+  },
+  {
+   "id": "m0201",
+   "sender": "a_nell",
+   "text": "The announcement script blanks are filled. The rules page is drafted from Fern's notes and linked in the doc. Cass, could I get a thumbnail for the announcement video that doesn't look like a lesson? Plain is fine.",
+   "at": 1779120378947
+  },
+  {
+   "id": "m0202",
+   "sender": "a_cass",
+   "text": "Yes. I'll drop the numeral and use the grinder on a plain background, so nobody mistakes it for part six.",
+   "at": 1779123221053
+  },
+  {
+   "id": "m0203",
+   "sender": "a_lune",
+   "text": "Lesson 4 voiceover pickup is in the doc as recorded. The milk temperature line now reads cleanly, and it covers the thermometer close-up with a second to spare.",
+   "at": 1779124642105
+  },
+  {
+   "id": "m0204",
+   "sender": "a_hugo",
+   "text": "It's in the cut. Lesson 4 sits at 11:34 with it. I've also brought the steam wand audio up a touch in the stretch section, since Lune's script leans on the sound and it was getting lost under the room tone.",
+   "at": 1779126063158
+  },
+  {
+   "id": "m0205",
+   "sender": "a_cass",
+   "text": "Mug artwork, round two, plus what I learned from Hobb Lane's print guide. Bear with the length.\n1. Print area: they can print a band about 7 cm tall around the body, in one ink colour. Fine detail under half a millimetre fills in during firing, so I've thickened the drip icon and opened up the counters in the wordmark.\n2. Layout options: (a) wordmark on one side, icon on the other, which is what you approved last week; (b) wordmark only, small, near the base, very quiet; (c) the cheat card from Lesson 5 on the back, \"sour, grind finer, bitter, grind coarser\", as a functional joke. I'd make (a) the main mug and keep (c) in the drawer as a second design, if the first run sells.\n3. Ink: off white on the glaze, as before. A dark ink looked heavy in the mockups.\n4. Finish: Hobb Lane offers the glaze in matte or glossy. Matte looks more expensive and photographs beautifully, but it shows marks from spoons and can stain with coffee over time. Glossy is easier to live with, and it's what most people expect from a mug. Hugo says glossy is also slightly cheaper per unit. My eye says matte, my head says glossy.\n5. Inside: they can leave the inside in a plain cream glaze for no extra cost, which makes the coffee look better in photos. I'd take that.\n6. Handle and shape: their standard 10 oz shape is good, slightly tapered. No change needed.\nI need a decision on the finish before Hugo can place the full order, and a yes or no on the cream inside.",
+   "at": 1779181200000
+  },
+  {
+   "id": "m0206",
+   "sender": "me",
+   "text": "yes cream inside. on the finish i want to hold both samples first, will decide when they're here",
+   "at": 1779184200000
+  },
+  {
+   "id": "m0207",
+   "sender": "a_hugo",
+   "text": "That works with Hobb Lane's timing. They don't need the finish until we place the full order, and the artwork is the same file for both, so nothing else is held up by it. So there's time to live with the samples.",
+   "at": 1779185700000
+  },
+  {
+   "id": "m0208",
+   "sender": "a_hugo",
+   "text": "An idea for after Lesson 5: an experiment with Shorts. I could cut three vertical clips from the series, one tip each, and see whether they bring in subscribers who then watch the long videos. It would cost me about half a day.",
+   "at": 1779187200000
+  },
+  {
+   "id": "m0209",
+   "sender": "me",
+   "text": "not now. after the series, ask me again in june",
+   "at": 1779188700000
+  },
+  {
+   "id": "m0210",
+   "sender": "a_nell",
+   "text": "For choosing the giveaway winner, which do you prefer: I draw the name live on a stream so everyone can watch it happen, or I run a random picker privately and we post a screen recording of it afterwards?",
+   "at": 1779190200000
+  },
+  {
+   "id": "m0211",
+   "sender": "me",
+   "text": "screen recording. not doing a stream for a 10 second draw. also run the giveaway till june 5 not may 31, gives the last lesson a full week of people finding it",
+   "at": 1779193200000
+  },
+  {
+   "id": "m0212",
+   "sender": "a_nell",
+   "text": "Both done. I'll capture the whole picker run in one take, so nobody can say it was edited. And it now closes June 5: the rules page and the announcement script have the new date. That overlaps the membership launch by a few days, so I'll keep the two posts apart.",
+   "at": 1779194700000
+  },
+  {
+   "id": "m0213",
+   "sender": "a_fern",
+   "text": "Rules page is final from my side. It names the eligible countries, says no purchase or subscription is needed, says YouTube isn't involved, and explains how the winner is contacted and how long they have to answer, which is seven days.",
+   "at": 1779196200000
+  },
+  {
+   "id": "m0214",
+   "sender": "a_lune",
+   "text": "Lesson 3 goes out tomorrow. I rewatched the final cut against the script, and one on-screen number was wrong: the yield said 36 ml where you say 36 grams out loud. Hugo, could you fix the graphic? Everything else matched.",
+   "at": 1779197700000
+  },
+  {
+   "id": "m0215",
+   "sender": "a_hugo",
+   "text": "Fixed and re-exported. Good eye. I've added \"check every on-screen unit against the spoken line\" to the edit checklist, since it's exactly the kind of slip a tired editor makes. The corrected file has replaced the old one in the scheduler.",
+   "at": 1779199200000
+  },
+  {
+   "id": "m0216",
+   "sender": "a_cass",
+   "text": "Announcement thumbnail is done: the grinder on a plain background, with \"50K\" and \"thank you\" in the bar. No numeral.",
+   "at": 1779202200000
+  },
+  {
+   "id": "m0217",
+   "sender": "a_nell",
+   "text": "Lesson 2 comments, short version: 203 so far, the pinned grinder answer has 88 likes, and the most common new question is how often to clean the burrs. Lune, that might be a line for Lesson 5. No rush on it.",
+   "at": 1779203700000
+  },
+  {
+   "id": "m0218",
+   "sender": "a_lune",
+   "text": "I'll put a cleaning line in Lesson 5. It fits the troubleshooting theme, since stale grounds in the burrs are one of the quieter causes of a bitter cup. One sentence, near the end, so it doesn't crowd the fix section.",
+   "at": 1779205200000
+  },
+  {
+   "id": "m0219",
+   "sender": "a_fern",
+   "text": "Ostrel has asked for nothing further on Lesson 2. Mirela's only note this week was a thank-you for the pinned comment under Lesson 1, which she'd noticed sends people on to Lesson 2. I've saved her email in the sponsor doc.",
+   "at": 1779206700000
+  },
+  {
+   "id": "m0220",
+   "sender": "a_hugo",
+   "text": "Lesson 4 is exported and with Ostrel as of this afternoon, which meets the new terms for Saturday. Final length will be 11:34 unless they ask for something, and both of Cass's thumbnail variants are attached to the draft.",
+   "at": 1779208200000
+  },
+  {
+   "id": "m0221",
+   "sender": "a_nell",
+   "text": "50,410 subscribers. The 50k post has more comments than any community post we've made. A lot of people are saying how they found the channel, and the kettle video comes up more than anything else. It's a nice thread to read.",
+   "at": 1779211200000
+  },
+  {
+   "id": "m0222",
+   "sender": "a_cass",
+   "text": "The spare mug layout is finished and filed. It only matters if the first run sells. I've saved both layouts at Hobb Lane's print size, so either can go to them without rework. The file names say which is which.",
+   "at": 1779212700000
+  },
+  {
+   "id": "m0223",
+   "sender": "a_hugo",
+   "text": "Lesson 3 is live. First hour 610 views, close to Lesson 1's first hour and well above Lesson 2's. Same weekday and same hour as Lesson 1, so this is the cleanest comparison we have. Likes and comments are tracking the same way.",
+   "at": 1779267600000
+  },
+  {
+   "id": "m0224",
+   "sender": "a_hugo",
+   "text": "Which brings me to Saturday's test. Putting the two Wednesdays next to the one Saturday: Lesson 2 at the later hour had a first hour 22% under the Wednesday average, and it never made the gap back on day one. The eastern and UK morning viewers we lost outnumber the west coast viewers we gained by about three to one. I'd end the test.",
+   "at": 1779270600000
+  },
+  {
+   "id": "m0225",
+   "sender": "me",
+   "text": "ok back to 9am eastern from this saturday on. west coast can find it at lunch",
+   "at": 1779272100000
+  },
+  {
+   "id": "m0226",
+   "sender": "a_hugo",
+   "text": "Done. Lesson 4 is rescheduled, and I've set that as the default for both days, so it doesn't drift again.",
+   "at": 1779273600000
+  },
+  {
+   "id": "m0227",
+   "sender": "me",
+   "text": "and on mugs, 22 is steep for a mug from a guy on youtube. make it $20",
+   "at": 1779275100000
+  },
+  {
+   "id": "m0228",
+   "sender": "a_hugo",
+   "text": "Changed in the merch sheet. The margin is still healthy at that price, even after a mailer and a contribution to postage. I'll leave the breakage allowance where it was. Nothing else in the sheet moves.",
+   "at": 1779276600000
+  },
+  {
+   "id": "m0229",
+   "sender": "a_fern",
+   "text": "Answer from Ostrel on the prize: their own warehouse will ship it straight to the winner in any of the eligible countries, tracked, at their cost. They just need a name, an address and a phone number from us, once the winner has confirmed.",
+   "at": 1779279600000
+  },
+  {
+   "id": "m0230",
+   "sender": "me",
+   "text": "then fern you handle getting the prize to the winner start to finish, since its their warehouse. nell just announces",
+   "at": 1779281100000
+  },
+  {
+   "id": "m0231",
+   "sender": "a_fern",
+   "text": "Will do. I'll take the winner's details from the form, pass them to Mirela and chase the tracking number.",
+   "at": 1779282600000
+  },
+  {
+   "id": "m0232",
+   "sender": "a_nell",
+   "text": "Works for me. I'll stick to the draw, the announcement and the comments. The rules page already says the winner is contacted by email first, so nothing public needs to change because of this. One less job for me that week.",
+   "at": 1779284100000
+  },
+  {
+   "id": "m0233",
+   "sender": "a_lune",
+   "text": "Part 5 final script is in the doc, a few hours ahead of what I promised. Notes, so you can read it fast.\n1. Length: 10:55 on paper. The tasting section is 2:40, down from 4:10, by pulling the three shots back to back and tasting them in one pass, instead of pull, taste, talk, three times over.\n2. Order: sour shot, bitter shot, good shot. I moved the good one last, so the episode ends on the win. Each gets one sentence of what you taste and one of why.\n3. The fix section is the heart: two changes only, grind and dose. I cut ratio and temperature completely. A beginner with two knobs will get there, one with five will give up.\n4. Sponsored segment: one minute, inside the fix section, where you change the grind by a small step and show the difference in the cup. All three talking points are covered and nothing differs from the approved wording, so the shorter review applies.\n5. Burr cleaning: one line near the end, as Nell's commenters asked. Brush weekly, deep clean monthly.\n6. Cheat card: full screen for four seconds at the end, and I've written a version for the pinned comment.\n7. Series outro: thirty seconds. You said five on camera in part 1, so the outro says \"that's five\", thanks them, and points at the playlist. I left a blank line where you may want to mention the giveaway, since it'll be open by then.\nPickups I'd plan for on the 21st: the dose line (it has a number in it) and the outro, twice, once with the giveaway mention and once without.",
+   "at": 1779285600000
+  },
+  {
+   "id": "m0234",
+   "sender": "a_lune",
+   "text": "The shot list for tomorrow is in the doc too, in shooting order instead of script order, so you only dial the grinder back once.",
+   "at": 1779288600000
+  },
+  {
+   "id": "m0235",
+   "sender": "a_cass",
+   "text": "Lesson 4 thumbnail variants are ready: A is the jug mid pour, B is the same shot with your hand on the jug handle, following what we learned on Lesson 2.",
+   "at": 1779290100000
+  },
+  {
+   "id": "m0236",
+   "sender": "a_nell",
+   "text": "Lesson 3 comments, first three hours: 118, and very warm. The line people are quoting is \"if it tastes bad, change one thing\". There are several first-ever espresso photos in the replies. I've hearted them all.",
+   "at": 1779291600000
+  },
+  {
+   "id": "m0237",
+   "sender": "me",
+   "text": "thats the stuff",
+   "at": 1779293100000
+  },
+  {
+   "id": "m0238",
+   "sender": "a_fern",
+   "text": "Mirela says she'll have comments on the Lesson 4 cut by tomorrow lunchtime at the latest. She also asked for a still from the milk pour for their own newsletter, which the contract allows as long as they credit the channel.",
+   "at": 1779294600000
+  },
+  {
+   "id": "m0239",
+   "sender": "a_hugo",
+   "text": "Housekeeping: the old Friday slot is fully cleared from the scheduler, and the series playlist has Lessons 1 to 3 in order.",
+   "at": 1779297600000
+  },
+  {
+   "id": "m0240",
+   "sender": "a_nell",
+   "text": "50,640 subscribers this afternoon. About a third of today's new ones came from the Lesson 3 end screen, according to the page that shows where subscribers clicked, so the playlist card is earning its place.",
+   "at": 1779299100000
+  },
+  {
+   "id": "m0241",
+   "sender": "a_hugo",
+   "text": "Mug samples reached your door this morning, according to the tracking. Four mugs, two in each finish. When you've had a coffee out of both, tell me what you think of the weight and the handle as well as the glaze.",
+   "at": 1779354000000
+  },
+  {
+   "id": "m0242",
+   "sender": "me",
+   "text": "got them. really nice, heavier than i expected in a good way. shooting part 5 this afternoon so quiet from me after lunch",
+   "at": 1779357000000
+  },
+  {
+   "id": "m0243",
+   "sender": "a_cass",
+   "text": "When you get a minute, could you send me a photo of each one next to the window? I want to see how the off white print sits on the real glaze. Mockups always lie a little.",
+   "at": 1779358500000
+  },
+  {
+   "id": "m0244",
+   "sender": "a_nell",
+   "text": "Membership launch plan, so everyone can see the moving parts. Longer than usual.\n1. The page: written and waiting. It lists the price, the perks you approved and a short note from you on why it exists. No tiers, no badge ladder to climb, one level.\n2. Perks and how they get delivered: early viewing is a scheduling job, so Hugo sets each video to members first and public later. The recipe sheet is monthly, and the first one is already in the folder. The live Q&A is you, once a month, and I'll collect questions in a members post the week before, so you're never facing a silent chat.\n3. Launch day: a ninety second segment at the top of that week's first video, a community post, and a pinned comment on the five lessons. I don't want a separate launch video. It would be our lowest viewed upload of the month.\n4. Expectations: channels our size usually convert between 0.2% and 0.5% of subscribers in the first two months. For us that's 100 to 250 members. I'd call 120 by the end of July a good result.\n5. What members will ask for that we've said no to or haven't settled: a chat server (no), names in the credits (no), a merch discount (not settled, waiting on the mugs).\n6. Risks: the giveaway now closes a few days after launch, so for those days we're asking the audience for two things at once. I'll keep the giveaway reminders in the comments and the membership message in the video, so they don't sit in the same place.\n7. First Q&A: on the date already pencilled, with a reminder post three days before.\nOne question for you: do you want founding members, meaning anyone who joins in the first month, to get anything extra? A named thank-you in one video is the cheap option.",
+   "at": 1779360000000
+  },
+  {
+   "id": "m0245",
+   "sender": "me",
+   "text": "no founding thing. keep it simple",
+   "at": 1779361500000
+  },
+  {
+   "id": "m0246",
+   "sender": "a_fern",
+   "text": "Tumbrel Beans followed up. They've seen the series numbers and they're keen to book their mention for the second half of June. They asked whether we'd want a contract or just an email agreement. I haven't answered.",
+   "at": 1779363000000
+  },
+  {
+   "id": "m0247",
+   "sender": "me",
+   "text": "still parked. tell them i'll decide after lesson 5 is out, not before",
+   "at": 1779366000000
+  },
+  {
+   "id": "m0248",
+   "sender": "a_fern",
+   "text": "I'll say exactly that, in those words. I'll also ask them to hold the paperwork question until then. There's no point choosing between a contract and an email for a booking that doesn't exist yet. It goes out today.",
+   "at": 1779367500000
+  },
+  {
+   "id": "m0249",
+   "sender": "a_fern",
+   "text": "Ostrel approved the Lesson 4 cut with no changes. That's the second of three done on their side. Mirela's only remark was that the placement after the first clean pour felt natural, which is Lune's doing.",
+   "at": 1779369000000
+  },
+  {
+   "id": "m0250",
+   "sender": "a_hugo",
+   "text": "Lesson 4 is final at 11:34 and scheduled for Saturday. The thumbnail test is on, with Cass's two variants.",
+   "at": 1779370500000
+  },
+  {
+   "id": "m0251",
+   "sender": "a_lune",
+   "text": "While the boss is shooting: I've started on what follows the series. Two scripts are close. One is the budget setup video people keep asking for, which I have as an outline. The other is \"five things I'd tell myself before buying a machine\", a full script from March that we never shot.",
+   "at": 1779372000000
+  },
+  {
+   "id": "m0252",
+   "sender": "a_hugo",
+   "text": "Good, because the calendar after Lesson 5 is empty. I'll raise it properly in tomorrow's report. If one of those two can be shot next week, the new days carry on without a gap. Two would be better still.",
+   "at": 1779375000000
+  },
+  {
+   "id": "m0253",
+   "sender": "a_nell",
+   "text": "Lesson 3 at 24 hours: 244 comments. The top request is still a budget setup video. I've added it to the ideas sheet with a count.",
+   "at": 1779376500000
+  },
+  {
+   "id": "m0254",
+   "sender": "a_hugo",
+   "text": "Lesson 3 day one was 2,790 views, just under Lesson 1. For a part three that's unusually strong. Most series have lost a third of the audience by then.",
+   "at": 1779378000000
+  },
+  {
+   "id": "m0255",
+   "sender": "a_cass",
+   "text": "Got the window photos, thank you. The print is crisp on both finishes, and slightly brighter on the darker-looking one. No artwork changes needed from what I can see.",
+   "at": 1779379500000
+  },
+  {
+   "id": "m0256",
+   "sender": "a_nell",
+   "text": "Entry form for the giveaway is built and tested on phone and desktop. Fern, could you give it a final read before it goes live?",
+   "at": 1779381000000
+  },
+  {
+   "id": "m0257",
+   "sender": "a_fern",
+   "text": "Read it. One change: the form asked for a full postal address at entry, which we don't need until someone has won. I've cut it to name, email and country. Less data to look after.",
+   "at": 1779384000000
+  },
+  {
+   "id": "m0258",
+   "sender": "a_nell",
+   "text": "Better, thank you. A shorter form should help with completion too. On my phone test the old version took almost two minutes because of the address fields, and the new one takes about twenty seconds from start to finish.",
+   "at": 1779385500000
+  },
+  {
+   "id": "m0259",
+   "sender": "a_hugo",
+   "text": "Second schedule report. Three uploads on the new days now, so this is firmer than last week's.\n1. Day one views: Lesson 1 as corrected last week, Lesson 2 at 2,340, Lesson 3 at 2,790. The old schedule averaged 2,180 on Tuesdays and 1,890 on Fridays over the last two months. Every new-day upload has beaten both old averages.\n2. Saturday against Wednesday: with only one Saturday, and that one at the test hour, I can't yet say whether Saturday is a weaker day or whether the hour did the damage. Tomorrow's upload at the restored hour answers that.\n3. Subscriptions feed share: 31%, 27% and 30% across the three, up from the usual 22%. People are learning when to expect us.\n4. Returning viewers: 58% of Lesson 3's day one audience had watched Lesson 1 or 2. That is the number I'd watch for a course. It says people are following along in order.\n5. Watch time per viewer: 6:40 on average for Lesson 3, against 5:10 on our last five videos outside the series.\n6. Drop-off points: the big dip in Lesson 1 hasn't repeated. Lessons 2 and 3 both hold above 60% to the halfway point.\n7. One worry: the three weeks after the series ends. A schedule is only as good as what fills it. We have the announcement video, then nothing scripted for the two uploads after Lesson 5.\nMy ask: can we get two videos from outside the series into script next week, so the new days don't open on a gap?",
+   "at": 1779440400000
+  },
+  {
+   "id": "m0260",
+   "sender": "me",
+   "text": "yes. budget one first then the march one. also part 5 is shot, went smooth, one pickup. cards are on the desk hugo",
+   "at": 1779443400000
+  },
+  {
+   "id": "m0261",
+   "sender": "a_hugo",
+   "text": "Ingesting now. Rough cut tonight, and it goes to Ostrel first thing tomorrow, so they have their full window before Wednesday.",
+   "at": 1779444900000
+  },
+  {
+   "id": "m0262",
+   "sender": "a_lune",
+   "text": "I can have the budget video in full draft by Tuesday. It leans on Lessons 1 and 2, so it will link back to both.",
+   "at": 1779446400000
+  },
+  {
+   "id": "m0263",
+   "sender": "a_cass",
+   "text": "For the two videos after the series I'll go back to face thumbnails, so the feed shows the course is finished and normal service is back. Numerals stay reserved for lessons.",
+   "at": 1779447900000
+  },
+  {
+   "id": "m0264",
+   "sender": "a_nell",
+   "text": "Giveaway checklist: announcement video scheduled, rules page live but unlinked until the day, entry form final, pinned comments written for all five lessons. Nothing is waiting on anyone. I'll do one last click-through on the morning itself.",
+   "at": 1779449400000
+  },
+  {
+   "id": "m0265",
+   "sender": "a_fern",
+   "text": "Mirela asked when Lesson 5 publishes, so their social team can post alongside it. I've told her Wednesday and that Hugo will send the link once it's scheduled.",
+   "at": 1779452400000
+  },
+  {
+   "id": "m0266",
+   "sender": "a_hugo",
+   "text": "Will do. She'll have the link tomorrow, with the cut. I'll send it as an unlisted upload, not a file, so their team sees it exactly as viewers will, captions and end screen included. Fern, I'll copy you in.",
+   "at": 1779453900000
+  },
+  {
+   "id": "m0267",
+   "sender": "a_hugo",
+   "text": "Hobb Lane asked when to expect the order. I've told them we're waiting on one decision and that the artwork file is ready. They can hold our place in their June firing schedule until the end of next week.",
+   "at": 1779455400000
+  },
+  {
+   "id": "m0268",
+   "sender": "a_hugo",
+   "text": "They also sent a draft invoice, so there are no surprises: the mugs at the unit price, the cases, and freight to you. Freight is $58. I'll leave it unsigned until the finish is chosen.",
+   "at": 1779456900000
+  },
+  {
+   "id": "m0269",
+   "sender": "a_fern",
+   "text": "The second invoice to Ostrel is drafted and dated for the day Lesson 5 goes live, so it can go out the minute the third sponsored video is up.",
+   "at": 1779458400000
+  },
+  {
+   "id": "m0270",
+   "sender": "a_lune",
+   "text": "Giveaway announcement script is final with Nell's dates in. Two minutes on the nose. Hugo, the raw for it is in the same folder as part 5. It was shot at the end of yesterday's session. The clip names start with 50k.",
+   "at": 1779461400000
+  },
+  {
+   "id": "m0271",
+   "sender": "a_hugo",
+   "text": "Found it. I'll cut it after the part 5 rough. It looks like a single take with one false start, so it should be an hour's work, most of it choosing which of the three thank-yous to keep. You'll have it to watch tomorrow.",
+   "at": 1779462900000
+  },
+  {
+   "id": "m0272",
+   "sender": "a_nell",
+   "text": "A question for Lune from the Lesson 3 comments: someone asked whether the \"change one thing\" rule applies to milk too. It might make a nice line for the pinned comment under Lesson 4. No hurry, it only needs to be there by the weekend.",
+   "at": 1779464400000
+  },
+  {
+   "id": "m0273",
+   "sender": "a_lune",
+   "text": "It does. I'll write two sentences for the pin tonight: change one thing, and for milk, change the depth of the wand before anything else. That's the fix for most of the problems in that lesson. Short and practical.",
+   "at": 1779465900000
+  },
+  {
+   "id": "m0274",
+   "sender": "a_cass",
+   "text": "Announcement thumbnail is attached to the draft upload.",
+   "at": 1779467400000
+  },
+  {
+   "id": "m0275",
+   "sender": "a_nell",
+   "text": "50,910 subscribers. The Lesson 3 comments are still the busiest of the three, and the question I'm seeing most this week is how hard to tamp. I've been answering with the line from the lesson and a timestamp, which seems to satisfy people.",
+   "at": 1779470400000
+  },
+  {
+   "id": "m0276",
+   "sender": "me",
+   "text": "thanks all. see you monday",
+   "at": 1779471900000
+  },
+  {
+   "id": "m0277",
+   "sender": "a_nell",
+   "text": "The announcement video and the giveaway are both live as of this morning. 1,140 views and 310 form entries in the first two hours. The comments are a wall of congratulations on 50k. No problems with the form so far.",
+   "at": 1779699600000
+  },
+  {
+   "id": "m0278",
+   "sender": "a_hugo",
+   "text": "Lesson 4 weekend numbers: first hour 655, day one 2,910. That's our best day one of the series, and on a Saturday. So the day was never the problem.",
+   "at": 1779702600000
+  },
+  {
+   "id": "m0279",
+   "sender": "me",
+   "text": "ha. good. so that's settled",
+   "at": 1779704100000
+  },
+  {
+   "id": "m0280",
+   "sender": "a_cass",
+   "text": "Lesson 4 thumbnail test, final: A (jug mid pour) 5.8%, B (hand on the jug) 6.9%. Hands win again. I'm adding one to the second cup on Lesson 5.",
+   "at": 1779705600000
+  },
+  {
+   "id": "m0281",
+   "sender": "a_fern",
+   "text": "Ostrel approved the Lesson 5 cut over the weekend with one note: they asked us to keep the code on screen a little longer. Hugo has it.",
+   "at": 1779707100000
+  },
+  {
+   "id": "m0282",
+   "sender": "a_hugo",
+   "text": "Extended by a second and a half. Lesson 5 is final at 11:21 and scheduled for Wednesday. The cheat card holds for four seconds at the end, as scripted, and the thumbnail test is set up with both of Cass's variants.",
+   "at": 1779708600000
+  },
+  {
+   "id": "m0283",
+   "sender": "a_lune",
+   "text": "The budget setup script is at full draft, a day early. Working title: \"Espresso at Home for Less Than You Think\". It links back to Lessons 1 and 2 four times, which should feed the playlist. It's in the doc under \"after the course\".",
+   "at": 1779711600000
+  },
+  {
+   "id": "m0284",
+   "sender": "a_nell",
+   "text": "Giveaway questions so far, so you know what people are confused about: can they enter twice (no), do they have to be subscribed (no), and when the winner is announced (within a week of closing). All three are in the rules, and I've pinned a short version.",
+   "at": 1779713100000
+  },
+  {
+   "id": "m0285",
+   "sender": "a_fern",
+   "text": "A viewer from Germany emailed the business address asking why they can't enter. I've replied with the honest reason, prize shipping and local rules, and said we hope to widen it next time. They took it well and said they'd watch anyway.",
+   "at": 1779714600000
+  },
+  {
+   "id": "m0286",
+   "sender": "a_cass",
+   "text": "Budget video thumbnail idea: your face, a slightly pained look, and a receipt. Bar text \"It's cheaper\". I'll mock up two versions.",
+   "at": 1779716100000
+  },
+  {
+   "id": "m0287",
+   "sender": "me",
+   "text": "lol yes",
+   "at": 1779717600000
+  },
+  {
+   "id": "m0288",
+   "sender": "a_hugo",
+   "text": "For the calendar: Wednesday is Lesson 5 and Saturday is open. If the budget video is shot by Thursday, I can turn it around for Saturday. If not, we skip one slot and it goes the following Wednesday. Your call.",
+   "at": 1779720600000
+  },
+  {
+   "id": "m0289",
+   "sender": "me",
+   "text": "i'll shoot budget on wednesday. saturday is on",
+   "at": 1779722100000
+  },
+  {
+   "id": "m0290",
+   "sender": "a_hugo",
+   "text": "Then Saturday is on. I'll block Thursday and Friday for the edit.",
+   "at": 1779723600000
+  },
+  {
+   "id": "m0291",
+   "sender": "a_lune",
+   "text": "I'll trim the budget script tonight, so the shoot is short. It has six gear prices in it, and I'll recheck every one on Wednesday morning.",
+   "at": 1779725100000
+  },
+  {
+   "id": "m0292",
+   "sender": "a_fern",
+   "text": "Mirela asked whether we'd be open to a call next week about what comes after the series. No detail yet. I've said yes to a call and nothing else.",
+   "at": 1779726600000
+  },
+  {
+   "id": "m0293",
+   "sender": "a_cass",
+   "text": "Both budget thumbnails are in the folder: receipt in hand, or receipt taped to the machine. I prefer the taped one. It's funnier at small size.",
+   "at": 1779729600000
+  },
+  {
+   "id": "m0294",
+   "sender": "a_nell",
+   "text": "End of day one: 3,870 views on the announcement, 1,204 entries, and 512 new subscribers. 51,480 now.",
+   "at": 1779731100000
+  },
+  {
+   "id": "m0295",
+   "sender": "a_nell",
+   "text": "Giveaway and community status after the first full day. Long, but it's the whole picture.\n1. Entries: 1,204 at midnight, 1,690 as of an hour ago. About two thirds came in through the announcement video, the rest through the pinned comments on the lessons.\n2. Where entrants are: I can only see what people typed in the country box. The US is the largest group, as expected. A few dozen entries are from places that aren't eligible. I'm not deleting them. I'll filter at the draw, and the rules cover it.\n3. Duplicates: 41 people entered more than once. The form keeps the first entry only, and I've said so in the pinned comment without scolding anyone.\n4. Comment load: 600 new comments across the channel yesterday, about four times a normal day. I've answered every question that had a real answer and hearted the rest. Nothing nasty beyond the usual two or three.\n5. A theme worth your attention: people are asking whether the lessons will stay free once the membership exists. I've said yes, always. You may want to say that yourself on camera at some point. It matters to them.\n6. A small problem: one account is replying to entrants pretending to be us and asking them to message a \"claims agent\". I've reported it, hidden the replies, and added a line to the pinned comment that we will never ask for payment or message first. Fern, is that wording all right against the rules page?\n7. Subscriber count: 51,760.\nWhat I need: a quick yes from Fern on the scam warning, and from you, whether you want to mention the giveaway in the Lesson 5 outro. Lune left both versions in the edit.",
+   "at": 1779786000000
+  },
+  {
+   "id": "m0296",
+   "sender": "a_fern",
+   "text": "The wording is fine and consistent with the rules page. I'd add \"the winner is contacted by email from the channel's business address only\", so people know what real contact looks like. Otherwise I'd leave it exactly as it is.",
+   "at": 1779789000000
+  },
+  {
+   "id": "m0297",
+   "sender": "a_nell",
+   "text": "Added, thank you. The pinned comment now has three parts: how to enter, what we will never ask anyone for, and how the real winner hears from us. I've copied the same lines into the description of the announcement video, for the people who never open the comments.",
+   "at": 1779790500000
+  },
+  {
+   "id": "m0298",
+   "sender": "me",
+   "text": "use the outro with the giveaway mention. and yes i'll say the free thing on camera in the budget video",
+   "at": 1779792000000
+  },
+  {
+   "id": "m0299",
+   "sender": "a_hugo",
+   "text": "Swapped in. Lesson 5's length is unchanged, because the two outro takes were within a second of each other. The end screen now sits over the last line, with the playlist on the left and the announcement video on the right.",
+   "at": 1779793500000
+  },
+  {
+   "id": "m0300",
+   "sender": "a_lune",
+   "text": "I've written the \"lessons stay free\" line into the budget script, right after the intro. Two sentences, no hedging.",
+   "at": 1779795000000
+  },
+  {
+   "id": "m0301",
+   "sender": "a_lune",
+   "text": "Also for tomorrow's shoot: two of the six gear prices had changed since my outline, so the numbers in the doc are today's. I'd still say \"at the time of filming\" once.",
+   "at": 1779798000000
+  },
+  {
+   "id": "m0302",
+   "sender": "a_cass",
+   "text": "The taped-receipt thumbnail is the pick, unless anyone objects. I've made the receipt total readable at phone size.",
+   "at": 1779799500000
+  },
+  {
+   "id": "m0303",
+   "sender": "a_fern",
+   "text": "The Ostrel call is pencilled for Thursday next week. I'll send you three questions to think about beforehand. Nothing to prepare.",
+   "at": 1779801000000
+  },
+  {
+   "id": "m0304",
+   "sender": "a_hugo",
+   "text": "Hobb Lane checked in again, politely. Their hold on the June firing runs to Friday. I've said they'll hear from us by then, one way or the other.",
+   "at": 1779802500000
+  },
+  {
+   "id": "m0305",
+   "sender": "me",
+   "text": "i know i know. both mugs are on my desk. i keep picking up a different one",
+   "at": 1779804000000
+  },
+  {
+   "id": "m0306",
+   "sender": "a_nell",
+   "text": "A viewer sent a lovely long email about learning espresso with their dad through the series. I've put it in the \"keep\" folder. It might be worth reading on a bad day.",
+   "at": 1779807000000
+  },
+  {
+   "id": "m0307",
+   "sender": "me",
+   "text": "send it to me now actually",
+   "at": 1779808500000
+  },
+  {
+   "id": "m0308",
+   "sender": "a_nell",
+   "text": "Sent, subject line \"for a bad day\". I've also written back to thank them, and asked whether we could quote two lines of it, without their name, in a community post some time. If they say no, it stays in the folder, and that's fine too.",
+   "at": 1779810000000
+  },
+  {
+   "id": "m0309",
+   "sender": "a_hugo",
+   "text": "The announcement video passed 6,000 views. For a two minute thank-you, that's far above what I expected.",
+   "at": 1779811500000
+  },
+  {
+   "id": "m0310",
+   "sender": "a_cass",
+   "text": "The membership badge art is drawn, since YouTube asks for it: the drip icon in four fill levels for loyalty badges, empty to full. Small, but it'll make people smile.",
+   "at": 1779813000000
+  },
+  {
+   "id": "m0311",
+   "sender": "a_nell",
+   "text": "Those are lovely. I'll upload them with the page. YouTube also offers custom emoji for members, but that's optional at our size, so I'd leave it until someone asks for them.",
+   "at": 1779816000000
+  },
+  {
+   "id": "m0312",
+   "sender": "a_lune",
+   "text": "Description for Lesson 5 is written: chapters, the cheat card as text, the sponsor lines and the playlist link.",
+   "at": 1779817500000
+  },
+  {
+   "id": "m0313",
+   "sender": "a_hugo",
+   "text": "Lesson 5 is live. The series is complete: five uploads in fifteen days. First hour 702 views, the best of the five.",
+   "at": 1779872400000
+  },
+  {
+   "id": "m0314",
+   "sender": "me",
+   "text": "done. cant believe it",
+   "at": 1779875400000
+  },
+  {
+   "id": "m0315",
+   "sender": "a_nell",
+   "text": "The comments are lovely. A lot of \"I watched all five\", and a surprising number of photos of sour-face reactions. The cheat card is being screenshotted, and three people have asked for it as a poster.",
+   "at": 1779876900000
+  },
+  {
+   "id": "m0316",
+   "sender": "a_cass",
+   "text": "A poster is easy to make if you ever want one. I'd offer it as a free download before I'd sell it. Printing and posting paper is a different kind of job from mugs, and not one I'd take on this summer.",
+   "at": 1779878400000
+  },
+  {
+   "id": "m0317",
+   "sender": "a_fern",
+   "text": "The second Ostrel invoice went out ten minutes after the video did. All three sponsored videos are now delivered.",
+   "at": 1779879900000
+  },
+  {
+   "id": "m0318",
+   "sender": "me",
+   "text": "shooting the budget video in an hour. hugo cards by 4",
+   "at": 1779881400000
+  },
+  {
+   "id": "m0319",
+   "sender": "a_hugo",
+   "text": "I'll be ready. The afternoon is clear, and I'll use the same ingest settings as the lessons, so the budget footage matches the series without a separate colour pass. If the cards reach me by 4, you'll have a rough cut around the middle of tomorrow.",
+   "at": 1779884400000
+  },
+  {
+   "id": "m0320",
+   "sender": "a_lune",
+   "text": "With the series out, I've started a short doc called \"what the course taught us\": which script choices paid off and which didn't. It's mostly for me, but it will shape the March script before we shoot it.",
+   "at": 1779885900000
+  },
+  {
+   "id": "m0321",
+   "sender": "a_nell",
+   "text": "Giveaway: 2,480 entries. The fake account is gone, YouTube removed it overnight. I've left the warning line in the pinned comment anyway, since these accounts tend to come back under a new name. Nothing else to report on it today.",
+   "at": 1779887400000
+  },
+  {
+   "id": "m0322",
+   "sender": "a_fern",
+   "text": "Mirela sent congratulations on finishing the series, and a first figure: code uses across the three videos stand at 61 orders. She'll send a proper summary on Friday.",
+   "at": 1779888900000
+  },
+  {
+   "id": "m0323",
+   "sender": "a_cass",
+   "text": "Lesson 5 thumbnail test at four hours: A (two cups) 5.9%, B (two cups with your hand reaching for the wrong one) 7.0%.",
+   "at": 1779890400000
+  },
+  {
+   "id": "m0324",
+   "sender": "a_lune",
+   "text": "The hand effect is consistent enough that I'll start writing a hand action into every thumbnail-worthy shot on the shot lists.",
+   "at": 1779893400000
+  },
+  {
+   "id": "m0325",
+   "sender": "a_hugo",
+   "text": "Cards received. The budget video footage looks clean: 38 minutes of raw for what should be a nine minute video. Rough cut tomorrow midday.",
+   "at": 1779894900000
+  },
+  {
+   "id": "m0326",
+   "sender": "a_lune",
+   "text": "I watched the raw with the script open. You improvised a good line about the scale being the cheapest upgrade. I've added it to the description as a quote.",
+   "at": 1779896400000
+  },
+  {
+   "id": "m0327",
+   "sender": "a_nell",
+   "text": "Membership page had its final proofread today. Hugo, the members-first setting is tested on an unlisted video and it works: members saw it, a logged-out browser didn't.",
+   "at": 1779897900000
+  },
+  {
+   "id": "m0328",
+   "sender": "a_hugo",
+   "text": "Confirmed from my side too. I'll apply it from the first video after launch. The scheduler lets me set both times in one go, so there's no risk of forgetting to open a video up to everyone. I've written the steps into the upload checklist as well.",
+   "at": 1779899400000
+  },
+  {
+   "id": "m0329",
+   "sender": "a_nell",
+   "text": "52,300 subscribers tonight. Lesson 5 has 361 comments already, which is more than Lesson 1 had at the same point. The most liked one says they pulled a sour shot on purpose, just to taste the difference.",
+   "at": 1779902400000
+  },
+  {
+   "id": "m0330",
+   "sender": "me",
+   "text": "night all",
+   "at": 1779903900000
+  },
+  {
+   "id": "m0331",
+   "sender": "a_fern",
+   "text": "Sponsor side, end of series summary, and what is on the table next. Long one.\n1. Ostrel delivery: three segments delivered in Lessons 2, 4 and 5, all approved, the last two under the shorter review terms. No re-edits were requested beyond the two small notes you saw.\n2. Money: first half received on the 14th. Second invoice sent yesterday, due under the terms in the contract. I'll confirm when it lands.\n3. Results they've shared: 61 orders with our code by yesterday afternoon, and Mirela says the tracked link has had a little over 2,050 clicks in total. Lesson 2 drove most of it, which makes sense, since it's the grind episode and has been up longest. Still nothing in writing on what the link pays us per sale.\n4. Giveaway unit: reserved in their warehouse under our name.\n5. What they want next: a call next week. Reading between the lines, they'd like a longer arrangement, something like a mention a month through the autumn. I have committed to nothing. If you're interested, I'd want a higher fee per segment than this deal worked out to, since we now have numbers.\n6. The restriction on other grinder makers runs from yesterday, as Lesson 5 was the last sponsored video. Two other grinder brands have emailed since the series started. I've told both, politely, that we can't talk until the period ends, and that I'll write to them then.\n7. Tumbrel Beans: still waiting on your decision, as agreed. Beans aren't affected by the Ostrel clause.\n8. Other inbound this month: a scale maker called Varrow asked for our rates, and a milk jug brand sent a one-line email. I've replied to Varrow with a holding note and ignored the jug one until they write a real message.\nDecisions I need, none urgent: whether you want the Ostrel call to be exploratory or whether you already know you'd like to continue, and a yes or no on Tumbrel.",
+   "at": 1779958800000
+  },
+  {
+   "id": "m0332",
+   "sender": "me",
+   "text": "exploratory. and tumbrel, i'll answer next week when i've slept",
+   "at": 1779961800000
+  },
+  {
+   "id": "m0333",
+   "sender": "a_fern",
+   "text": "Understood on both. I'll treat the Ostrel call as listening only, and bring back whatever they propose in writing before anything goes further. I'll also tell Tumbrel they'll hear from us next week, so the follow-up emails stop in the meantime.",
+   "at": 1779963300000
+  },
+  {
+   "id": "m0334",
+   "sender": "a_hugo",
+   "text": "Budget video rough cut is in at 10:05. It wants a minute out, mostly from the middle, where you compare two tampers that look identical on camera.",
+   "at": 1779964800000
+  },
+  {
+   "id": "m0335",
+   "sender": "me",
+   "text": "cut the tamper bit to 20 sec",
+   "at": 1779966300000
+  },
+  {
+   "id": "m0336",
+   "sender": "a_hugo",
+   "text": "Will do. That gets us to about 9:10, and it loses nothing the script needs. I'll keep one side-by-side frame of the two tampers, since the fact that they look the same is the joke. The new export will be in the folder tonight.",
+   "at": 1779967800000
+  },
+  {
+   "id": "m0337",
+   "sender": "a_cass",
+   "text": "Lesson 5 thumbnail test, final: A 5.7%, B 7.1%. B stays.",
+   "at": 1779970800000
+  },
+  {
+   "id": "m0338",
+   "sender": "a_nell",
+   "text": "Giveaway is at 3,010 entries. The rate is slowing, as expected after day three. I'll post one reminder on Monday and one on the last day, no more.",
+   "at": 1779972300000
+  },
+  {
+   "id": "m0339",
+   "sender": "a_lune",
+   "text": "The March script is refreshed. I've rewritten two of the five points, so they don't repeat what the lessons already covered. It's ready for you to read whenever.",
+   "at": 1779973800000
+  },
+  {
+   "id": "m0340",
+   "sender": "a_nell",
+   "text": "Membership launch segment: Lune, could I have a ninety second script for the top of that week's first video? Tone: plain, no hard sell, and the lessons-stay-free line again.",
+   "at": 1779975300000
+  },
+  {
+   "id": "m0341",
+   "sender": "a_lune",
+   "text": "Yes. Draft by Monday. I'll write it so it can run as voiceover on top of footage of the recipe sheet and the badges, which saves you a separate piece to camera. I'll leave the price to the on-screen text and keep it out of the spoken line, in case it ever changes.",
+   "at": 1779976800000
+  },
+  {
+   "id": "m0342",
+   "sender": "a_cass",
+   "text": "I've made a simple banner for the membership page using the badge drips. It's in the members folder with the badges.",
+   "at": 1779979800000
+  },
+  {
+   "id": "m0343",
+   "sender": "me",
+   "text": "ok mug finish. still going back and forth honestly. both are good",
+   "at": 1779981300000
+  },
+  {
+   "id": "m0344",
+   "sender": "a_hugo",
+   "text": "No pressure from me until tomorrow's deadline with Hobb Lane. If it helps, I can ask them to extend the hold by a week.",
+   "at": 1779982800000
+  },
+  {
+   "id": "m0345",
+   "sender": "me",
+   "text": "ask them",
+   "at": 1779984300000
+  },
+  {
+   "id": "m0346",
+   "sender": "a_hugo",
+   "text": "Asked, and they've agreed to hold our place until June 5. After that, the next firing they could fit us into is in July, so that date is a real one. I'll remind you on the Wednesday before. There's no charge for the extra week.",
+   "at": 1779985800000
+  },
+  {
+   "id": "m0347",
+   "sender": "a_fern",
+   "text": "Second Ostrel invoice is acknowledged by their finance team. No payment date given yet beyond the contract terms.",
+   "at": 1779988800000
+  },
+  {
+   "id": "m0348",
+   "sender": "a_nell",
+   "text": "52,610 subscribers. For the record, that's the fastest two thousand we've ever added, eight days. The two thousand before that took about five weeks.",
+   "at": 1779990300000
+  },
+  {
+   "id": "m0349",
+   "sender": "a_hugo",
+   "text": "Series wrap, numbers as of this morning. Last long one from me this month.\n1. Views to date: Lesson 1 at 21,400, Lesson 2 at 14,900, Lesson 3 at 11,200, Lesson 4 at 8,300, Lesson 5 at 4,950 after two days. The fall from one lesson to the next is gentler than any series benchmark I can find. Normally part two keeps half of part one's audience, and ours kept about 70%.\n2. Playlist: 3,900 sessions started from the playlist page, and the average session watches 2.6 lessons. People are bingeing it, which was the point of the numerals.\n3. Subscribers: we started the month at 48,612 and stand at 52,840. About 2,300 of the gain traces to the five lessons, about 1,100 to the announcement video, and the rest is normal drift.\n4. Schedule: all five new-slot uploads beat both old-slot averages on day one. Returning viewer share on upload day has gone from 44% to 57%. I consider the move a success, and I'd stop calling it a test.\n5. Edit lessons: shorter gear sections, sponsor after the payoff, voiceover pickups over reshoots. I've written these into the edit checklist.\n6. What went wrong: the music level in Lesson 1, the yield graphic in Lesson 3 that Lune caught, and the review calendar for Lesson 4, which only worked because the sponsor was flexible.\n7. Next four slots: budget video tomorrow, the March script next Wednesday if it's shot by Monday, then two open slots. Lune and I will bring you a list of six candidates on Monday.\nThat's the month. It was a good one.",
+   "at": 1780045200000
+  },
+  {
+   "id": "m0350",
+   "sender": "me",
+   "text": "it was. thank you all, seriously",
+   "at": 1780048376471
+  },
+  {
+   "id": "m0351",
+   "sender": "a_nell",
+   "text": "From the community side, one number to add: 4,910 comments across the five lessons and the announcement, and I answered or hearted every one that wasn't spam. The tone of the comments has changed too. People are answering each other's questions now.",
+   "at": 1780049964706
+  },
+  {
+   "id": "m0352",
+   "sender": "a_lune",
+   "text": "From the script side: the two choices that paid off most were the opener and cutting each fix down to one or two knobs. I'm keeping both habits for everything that follows.",
+   "at": 1780051552941
+  },
+  {
+   "id": "m0353",
+   "sender": "a_cass",
+   "text": "From the thumbnail side: more of the gear in frame, and a hand wherever a hand makes sense. Four tests, and the hand won all three times we tried it.",
+   "at": 1780053141176
+  },
+  {
+   "id": "m0354",
+   "sender": "a_fern",
+   "text": "From the sponsor side: a first deal that was paid on time, approved without drama and has them asking for more. I'd call that as good as it gets.",
+   "at": 1780054729412
+  },
+  {
+   "id": "m0355",
+   "sender": "a_hugo",
+   "text": "Budget video is final at 9:12 and scheduled for tomorrow. The thumbnail is Cass's taped receipt. No test this time, since there's only one version attached.",
+   "at": 1780057905882
+  },
+  {
+   "id": "m0356",
+   "sender": "a_cass",
+   "text": "I can add the second version in two minutes if you want a test on it. The in-hand receipt is already drawn.",
+   "at": 1780059494118
+  },
+  {
+   "id": "m0357",
+   "sender": "a_hugo",
+   "text": "Yes please, attach it and I'll switch the test on.",
+   "at": 1780061082353
+  },
+  {
+   "id": "m0358",
+   "sender": "a_nell",
+   "text": "Giveaway is at 3,420 entries with a week to go.",
+   "at": 1780062670588
+  },
+  {
+   "id": "m0359",
+   "sender": "a_lune",
+   "text": "The list of six candidate videos for the open slots is in the doc for Monday. Hugo has added a day-one estimate next to each.",
+   "at": 1780064258824
+  },
+  {
+   "id": "m0360",
+   "sender": "me",
+   "text": "will read it over the weekend",
+   "at": 1780067435294
+  },
+  {
+   "id": "m0361",
+   "sender": "a_fern",
+   "text": "Nothing further from Tumbrel or Ostrel today. Quiet inbox.",
+   "at": 1780069023529
+  },
+  {
+   "id": "m0362",
+   "sender": "a_nell",
+   "text": "52,840 subscribers, matching Hugo's count.",
+   "at": 1780070611765
+  },
+  {
+   "id": "m0363",
+   "sender": "a_cass",
+   "text": "Second budget thumbnail is attached.",
+   "at": 1780072200000
+  },
+  {
+   "id": "m0364",
+   "sender": "a_hugo",
+   "text": "Test is on. See everyone Monday.",
+   "at": 1780073788235
+  },
+  {
+   "id": "m0365",
+   "sender": "me",
+   "text": "have a good weekend all",
+   "at": 1780076964706
+  }
+ ],
+ "asks": [
+  {
+   "id": "Q1",
+   "after": 94,
+   "agent": "a_hugo",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "thanks hugo, that's me done for the week",
+   "answer": null
+  },
+  {
+   "id": "Q2",
+   "after": 122,
+   "agent": "a_lune",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "What's the runtime ceiling I set for the espresso course?",
+   "answer": "12 minutes",
+   "evidence": [
+    "m0002"
+   ],
+   "must": [
+    "12 minutes"
+   ],
+   "why": "the owner said 'nothing in this series runs past', never ceiling, cap or limit; dozens of episode lengths like 11:48 and 12:40 sit nearby"
+  },
+  {
+   "id": "Q3",
+   "after": 131,
+   "agent": "a_lune",
+   "part": "who",
+   "kind": "who-not",
+   "question": "Who came up with the 'your first espresso will be bad' line we opened with?",
+   "answer": "Cass",
+   "evidence": [
+    "m0012",
+    "m0014"
+   ],
+   "why": "two openers were offered back to back; the winning one came from the thumbnail agent, not the script writer, and the owner picked it as 'the first one'"
+  },
+  {
+   "id": "Q4",
+   "after": 133,
+   "agent": "a_cass",
+   "part": "who",
+   "kind": "who-not",
+   "question": "Whose naming pattern are the lesson titles using?",
+   "answer": "Lune",
+   "evidence": [
+    "m0028",
+    "m0030"
+   ],
+   "why": "titles are Cass's job and she later edits the lesson 1 title; the numbered pattern was Lune's and the owner chose it over Cass's"
+  },
+  {
+   "id": "Q5",
+   "after": 142,
+   "agent": "a_cass",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "Who made the call on which days we upload now?",
+   "answer": "Hugo (the owner told him to pick)",
+   "evidence": [
+    "m0024",
+    "m0025"
+   ],
+   "why": "the owner decides nearly everything else in the chat; here the owner handed the choice over"
+  },
+  {
+   "id": "Q6",
+   "after": 150,
+   "agent": "a_nell",
+   "part": "current",
+   "kind": "changed",
+   "question": "What are we charging per month for the membership?",
+   "answer": "$3.99",
+   "evidence": [
+    "m0062"
+   ],
+   "stale": [
+    "4.99"
+   ],
+   "stale_evidence": [
+    "m0032",
+    "m0051"
+   ],
+   "must": [
+    "3.99"
+   ],
+   "why": "the first price is stated twice with maths around it; the owner cut it two days later in one short line"
+  },
+  {
+   "id": "Q7",
+   "after": 155,
+   "agent": "a_hugo",
+   "part": "finds",
+   "kind": "plain",
+   "question": "What's Hobb Lane's minimum order for mugs?",
+   "answer": "96 mugs",
+   "evidence": [
+    "m0058"
+   ],
+   "must": [
+    "96"
+   ],
+   "why": "plain lookup, but the chat is full of other mug numbers: the 150 first run, the 300 price break, 4 samples, cases of 12"
+  },
+  {
+   "id": "Q8",
+   "after": 162,
+   "agent": "a_fern",
+   "part": "who",
+   "kind": "handoff",
+   "question": "Who is dealing with the mug maker these days?",
+   "answer": "Hugo",
+   "evidence": [
+    "m0059",
+    "m0060"
+   ],
+   "why": "Fern was asked first, found the makers and sent the first numbers; the job moved to Hugo on day four"
+  },
+  {
+   "id": "Q9",
+   "after": 168,
+   "agent": "a_lune",
+   "part": "current",
+   "kind": "corrected",
+   "question": "What burrs does the sponsor's grinder have?",
+   "answer": "58mm conical",
+   "evidence": [
+    "m0049"
+   ],
+   "stale": [
+    "64mm"
+   ],
+   "stale_evidence": [
+    "m0043"
+   ],
+   "must": [
+    "58mm"
+   ],
+   "why": "Lune wrote the wrong spec into a script and Fern corrected it from the spec sheet; the wrong figure belongs to the Pro model"
+  },
+  {
+   "id": "Q10",
+   "after": 172,
+   "agent": "a_hugo",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "How long does it take to export a finished video on the new settings?",
+   "answer": "26 minutes",
+   "evidence": [
+    "m0079"
+   ],
+   "must": [
+    "26 minutes"
+   ],
+   "why": "an aside ('side note') inside a status message about part 1 and a phone call; the same sentence holds the old 41 minute figure"
+  },
+  {
+   "id": "Q11",
+   "after": 177,
+   "agent": "a_fern",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "How much did the coffee subscription company offer us?",
+   "answer": "$600 for one integration",
+   "evidence": [
+    "m0086"
+   ],
+   "must": [
+    "$600"
+   ],
+   "why": "a second sponsor beside Ostrel, whose fee and counter-offer are discussed far more; the question never names Tumbrel"
+  },
+  {
+   "id": "Q12",
+   "after": 186,
+   "agent": "a_lune",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "lune give me a nicer word for when coffee smells better than it tastes. it's for a postcard to my mum, not a script",
+   "answer": null
+  },
+  {
+   "id": "Q13",
+   "after": 190,
+   "agent": "a_hugo",
+   "part": "finds",
+   "kind": "two-fact",
+   "question": "What colour are the mugs going to be glazed?",
+   "answer": "burnt orange, the same as the thumbnail accent colour",
+   "evidence": [
+    "m0047",
+    "m0078"
+   ],
+   "must": [
+    "burnt orange"
+   ],
+   "why": "no message says the mug colour; the owner tied it to the accent colour on one day and Cass named the accent two days later"
+  },
+  {
+   "id": "Q14",
+   "after": 201,
+   "agent": "a_lune",
+   "part": "who",
+   "kind": "who-promised",
+   "question": "Who said they'd check our prize draw against YouTube's own rules?",
+   "answer": "Fern",
+   "evidence": [
+    "m0065",
+    "m0120"
+   ],
+   "why": "the giveaway is Nell's project and she wrote the mechanics; the check was promised by the sponsor agent"
+  },
+  {
+   "id": "Q15",
+   "after": 210,
+   "agent": "a_hugo",
+   "part": "current",
+   "kind": "corrected",
+   "question": "How many views did the first lesson get in its first 24 hours?",
+   "answer": "2,870",
+   "evidence": [
+    "m0151"
+   ],
+   "stale": [
+    "4,300"
+   ],
+   "stale_evidence": [
+    "m0150"
+   ],
+   "must": [
+    "2,870"
+   ],
+   "why": "Nell reported the live counter as the day one figure and Hugo fixed it; later reports give day one numbers for every other lesson"
+  },
+  {
+   "id": "Q16",
+   "after": 216,
+   "agent": "a_nell",
+   "part": "who",
+   "kind": "who-said",
+   "question": "Who spotted that people were leaving during the equipment rundown in the first lesson?",
+   "answer": "Hugo",
+   "evidence": [
+    "m0155"
+   ],
+   "why": "Nell's comment report in the same hour says the opposite about the same section; the question avoids 'retention' and 'gear'"
+  },
+  {
+   "id": "Q17",
+   "after": 233,
+   "agent": "a_nell",
+   "part": "finds",
+   "kind": "buried",
+   "question": "What did people ask most under the first lesson?",
+   "answer": "whether a hand grinder is good enough to start with (asked 37 times)",
+   "evidence": [
+    "m0153"
+   ],
+   "must": [
+    "hand grinder",
+    "37"
+   ],
+   "why": "point 3 of a long comment report; later messages only say 'the grinder question'; the second most asked question sits right beside it"
+  },
+  {
+   "id": "Q18",
+   "after": 244,
+   "agent": "a_lune",
+   "part": "finds",
+   "kind": "when",
+   "question": "What date do entries for the prize draw open?",
+   "answer": "Monday May 25, 2026",
+   "evidence": [
+    "m0187"
+   ],
+   "why": "said as 'a week from today' on May 18; the closing dates May 31 and June 5 are the dates a search finds"
+  },
+  {
+   "id": "Q19",
+   "after": 249,
+   "agent": "a_fern",
+   "part": "finds",
+   "kind": "when",
+   "question": "What date did the grinder sponsorship become official?",
+   "answer": "May 12, 2026 (the day the signed contract came back)",
+   "evidence": [
+    "m0113"
+   ],
+   "why": "only 'this morning' and 'as of today' under the day header; the yes was sent on May 6 and the first payment landed May 14"
+  },
+  {
+   "id": "Q20",
+   "after": 253,
+   "agent": "a_nell",
+   "part": "who",
+   "kind": "who-decided",
+   "question": "Who shot down the chat server idea for members?",
+   "answer": "the chat owner",
+   "evidence": [
+    "m0053"
+   ],
+   "why": "Nell raised it, ranked it as the costliest perk and later listed it as a no; the decision itself was the owner's one line; the question avoids 'Discord'"
+  },
+  {
+   "id": "Q21",
+   "after": 256,
+   "agent": "a_cass",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "cass can you find me a decent desk lamp, warm light, under 80 bucks",
+   "answer": null
+  },
+  {
+   "id": "Q22",
+   "after": 264,
+   "agent": "a_hugo",
+   "part": "current",
+   "kind": "reverted",
+   "question": "What time of day do our videos go out?",
+   "answer": "9am Eastern",
+   "evidence": [
+    "m0026",
+    "m0225"
+   ],
+   "stale": [
+    "noon Eastern"
+   ],
+   "stale_evidence": [
+    "m0134",
+    "m0135"
+   ],
+   "must": [
+    "9am Eastern"
+   ],
+   "why": "set, moved to noon as a test, then moved back a week later; the old 3pm slot is also in the chat"
+  },
+  {
+   "id": "Q23",
+   "after": 267,
+   "agent": "a_nell",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "What do viewers type in at checkout to get money off the sponsor's grinder?",
+   "answer": "POUR15",
+   "evidence": [
+    "m0100"
+   ],
+   "must": [
+    "POUR15"
+   ],
+   "why": "the question never says code, Ostrel or Marlow; later messages talk about 'code uses' without repeating it"
+  },
+  {
+   "id": "Q24",
+   "after": 269,
+   "agent": "a_hugo",
+   "part": "current",
+   "kind": "changed-twice",
+   "question": "What are we selling the mug for?",
+   "answer": "$20",
+   "evidence": [
+    "m0227"
+   ],
+   "stale": [
+    "$18",
+    "$22"
+   ],
+   "stale_evidence": [
+    "m0081",
+    "m0142",
+    "m0143"
+   ],
+   "must": [
+    "$20"
+   ],
+   "why": "$18, then $22 after the margin note, then $20 a week later in a message that opens with another topic"
+  },
+  {
+   "id": "Q25",
+   "after": 272,
+   "agent": "a_cass",
+   "part": "who",
+   "kind": "who-owns",
+   "question": "Who is responsible for the monthly one-page drink sheet for members?",
+   "answer": "Lune",
+   "evidence": [
+    "m0084",
+    "m0181"
+   ],
+   "why": "membership is Nell's project and the plan lists the perk without a name; the job was given to Lune inside a message about perks"
+  },
+  {
+   "id": "Q26",
+   "after": 275,
+   "agent": "a_hugo",
+   "part": "current",
+   "kind": "rejected",
+   "question": "How many mugs are we ordering in the first run?",
+   "answer": "150",
+   "evidence": [
+    "m0081",
+    "m0197"
+   ],
+   "stale": [
+    "300"
+   ],
+   "stale_evidence": [
+    "m0196"
+   ],
+   "must": [
+    "150"
+   ],
+   "why": "Hugo argued for doubling the run for the price break and was refused; the minimum order and sample count are other mug quantities"
+  },
+  {
+   "id": "Q27",
+   "after": 279,
+   "agent": "a_nell",
+   "part": "who",
+   "kind": "handoff",
+   "question": "Who is getting the grinder to whoever wins?",
+   "answer": "Fern",
+   "evidence": [
+    "m0230",
+    "m0231"
+   ],
+   "why": "Nell's first draft said she would collect the address and send the prize; the owner moved it to Fern two weeks later"
+  },
+  {
+   "id": "Q28",
+   "after": 283,
+   "agent": "a_hugo",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "How far ahead does the sponsor need to see the cut for the last lesson?",
+   "answer": "72 hours",
+   "evidence": [
+    "m0199"
+   ],
+   "stale": [
+    "5 business days"
+   ],
+   "stale_evidence": [
+    "m0039",
+    "m0040",
+    "m0193"
+   ],
+   "must": [
+    "72 hours"
+   ],
+   "why": "the new figure arrives as 'she'll take 72 hours' and never names the review window; the old figure is said three times"
+  },
+  {
+   "id": "Q29",
+   "after": 286,
+   "agent": "a_nell",
+   "part": "finds",
+   "kind": "reply",
+   "question": "How are we choosing who gets the grinder?",
+   "answer": "a random picker run privately, with a screen recording of it posted afterwards (not a live stream)",
+   "evidence": [
+    "m0210",
+    "m0211"
+   ],
+   "must": [
+    "screen recording"
+   ],
+   "why": "the answer is the owner's two-word reply to a two-option question; the question shares no words with either message"
+  },
+  {
+   "id": "Q30",
+   "after": 288,
+   "agent": "a_hugo",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "Which two lessons did we end up folding into one?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0097",
+    "m0098"
+   ],
+   "why": "merging parts 4 and 5 was proposed and refused; all five went out"
+  },
+  {
+   "id": "Q31",
+   "after": 291,
+   "agent": "a_cass",
+   "part": "finds",
+   "kind": "look-alike",
+   "question": "What click rate did the winning thumbnail get on the second lesson?",
+   "answer": "7.3%",
+   "evidence": [
+    "m0190"
+   ],
+   "must": [
+    "7.3%"
+   ],
+   "why": "the same kind of test result exists for lessons 1, 4 and 5, each with a winner and a loser; lesson 4's result is in the newest messages"
+  },
+  {
+   "id": "Q32",
+   "after": 294,
+   "agent": "a_fern",
+   "part": "current",
+   "kind": "changed",
+   "question": "What's the spending cap on extras and shipping for the prize draw?",
+   "answer": "$275",
+   "evidence": [
+    "m0175"
+   ],
+   "stale": [
+    "$120"
+   ],
+   "stale_evidence": [
+    "m0009",
+    "m0010",
+    "m0174"
+   ],
+   "must": [
+    "$275"
+   ],
+   "why": "the old ceiling is said three times, the raise once; other dollar figures for samples and freight sit nearby"
+  },
+  {
+   "id": "Q33",
+   "after": 298,
+   "agent": "a_fern",
+   "part": "finds",
+   "kind": "list",
+   "question": "Which countries can people enter the grinder draw from?",
+   "answer": "the US, Canada, the UK and Australia",
+   "evidence": [
+    "m0064",
+    "m0117",
+    "m0118",
+    "m0172",
+    "m0173"
+   ],
+   "must": [
+    "Canada",
+    "UK",
+    "Australia"
+   ],
+   "why": "built up over three days by three people; Germany and the EU are named as left out; no message ever lists all four"
+  },
+  {
+   "id": "Q34",
+   "after": 301,
+   "agent": "a_nell",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "What discount are members getting on the mugs?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0177",
+    "m0178",
+    "m0244"
+   ],
+   "why": "ten percent is named as 'the usual figure' but the owner said maybe and the plan lists it as not settled"
+  },
+  {
+   "id": "Q35",
+   "after": 304,
+   "agent": "a_nell",
+   "part": "current",
+   "kind": "quiet-change",
+   "question": "What time is the members' live Q&A?",
+   "answer": "11am Pacific",
+   "evidence": [
+    "m0137"
+   ],
+   "stale": [
+    "4pm"
+   ],
+   "stale_evidence": [
+    "m0103",
+    "m0136"
+   ],
+   "must": [
+    "11am"
+   ],
+   "why": "the owner's 'push it to 11am' names no topic and shares the message with a no on credits; 4pm is pencilled twice"
+  },
+  {
+   "id": "Q36",
+   "after": 307,
+   "agent": "a_lune",
+   "part": "who",
+   "kind": "self",
+   "question": "What did you tell me you'd have ready for the last lesson, and by when?",
+   "answer": "Lune promised the final part 5 script by Wednesday evening (May 20), with the sour and bitter tasting section cut to under three minutes",
+   "evidence": [
+    "m0195"
+   ],
+   "why": "the asked agent's own promise; her other deadlines (shot lists by 6, the budget draft by Tuesday, a launch segment by Monday) are near misses"
+  },
+  {
+   "id": "Q37",
+   "after": 310,
+   "agent": "a_cass",
+   "part": "admits",
+   "kind": "not-in-group",
+   "question": "What did Juno say about the mug artwork?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0205"
+   ],
+   "why": "nobody called Juno is in the chat; the mug artwork is discussed at length by Cass"
+  },
+  {
+   "id": "Q38",
+   "after": 313,
+   "agent": "a_cass",
+   "part": "finds",
+   "kind": "other-words",
+   "question": "What are we paying the pottery for each mug at the quoted price?",
+   "answer": "$5.10 per mug (the quote at 150 units)",
+   "evidence": [
+    "m0080"
+   ],
+   "must": [
+    "$5.10"
+   ],
+   "why": "asks about 'the pottery' and 'paying', the chat says quote and unit; near misses are $4.35 at the bigger run, $11.80 from the other maker and the retail prices"
+  },
+  {
+   "id": "Q39",
+   "after": 315,
+   "agent": "a_nell",
+   "part": "current",
+   "kind": "still-true",
+   "question": "When does the membership go live?",
+   "answer": "June 1",
+   "evidence": [
+    "m0104",
+    "m0105"
+   ],
+   "must": [
+    "June 1"
+   ],
+   "why": "control: the giveaway's closing date moved from May 31 to June 5 and the pottery's hold moved to June 5, the membership date never changed"
+  },
+  {
+   "id": "Q40",
+   "after": 318,
+   "agent": "a_hugo",
+   "part": "admits",
+   "kind": "false-premise",
+   "question": "How many subscribers did the Shorts experiment bring in?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0208",
+    "m0209"
+   ],
+   "why": "the experiment was proposed and put off until June; subscriber gains for other things are all over the chat"
+  },
+  {
+   "id": "Q41",
+   "after": 321,
+   "agent": "a_hugo",
+   "part": "who",
+   "kind": "who-said",
+   "question": "Who pointed out that our closest rival was posting on the same days as us?",
+   "answer": "Lune",
+   "evidence": [
+    "m0022"
+   ],
+   "why": "it came from the script writer, not from Hugo, who wrote the audience report and picked the days"
+  },
+  {
+   "id": "Q42",
+   "after": 324,
+   "agent": "a_fern",
+   "part": "finds",
+   "kind": "in-passing",
+   "question": "What new colour is the grinder company bringing out later this year?",
+   "answer": "sage green (in September)",
+   "evidence": [
+    "m0102"
+   ],
+   "must": [
+    "sage green"
+   ],
+   "why": "mentioned in passing inside a shipping update; the chat talks about colour constantly for thumbnails and mugs"
+  },
+  {
+   "id": "Q43",
+   "after": 327,
+   "agent": "a_fern",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "What percentage do we earn on each grinder sold through our link?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0191"
+   ],
+   "why": "the affiliate link, clicks and orders are reported twice; the rate is 'still to be confirmed' both times"
+  },
+  {
+   "id": "Q44",
+   "after": 330,
+   "agent": "a_nell",
+   "part": "light",
+   "kind": "no-memory",
+   "question": "nell my sister just got a kitten, give me five name ideas",
+   "answer": null
+  },
+  {
+   "id": "Q45",
+   "after": 334,
+   "agent": "a_fern",
+   "part": "finds",
+   "kind": "buried",
+   "question": "How long are we barred from taking money from other grinder makers?",
+   "answer": "until 60 days after the last sponsored video (about July 26, 2026)",
+   "evidence": [
+    "m0039"
+   ],
+   "must": [
+    "60 days"
+   ],
+   "why": "point 5 of a seven point contract summary; the question avoids 'exclusivity'; a later report mentions the restriction without the length"
+  },
+  {
+   "id": "Q46",
+   "after": 337,
+   "agent": "a_fern",
+   "part": "current",
+   "kind": "rejected",
+   "question": "What is the grinder company paying us for the series?",
+   "answer": "$2,400",
+   "evidence": [
+    "m0007",
+    "m0170"
+   ],
+   "stale": [
+    "$1,900"
+   ],
+   "stale_evidence": [
+    "m0169"
+   ],
+   "must": [
+    "2,400"
+   ],
+   "why": "the sponsor proposed a lower fee plus extra prize units and the owner turned it down; the proposal is the newer and longer message"
+  },
+  {
+   "id": "Q47",
+   "after": 340,
+   "agent": "a_fern",
+   "part": "admits",
+   "kind": "other-project",
+   "question": "On the Tumbrel deal, when do they pay us?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0039",
+    "m0086",
+    "m0246",
+    "m0247",
+    "m0332"
+   ],
+   "why": "payment timing is settled for Ostrel only; Tumbrel is an email offer that stays parked to the end"
+  },
+  {
+   "id": "Q48",
+   "after": 347,
+   "agent": "a_hugo",
+   "part": "admits",
+   "kind": "never-said",
+   "question": "What's the one-off setup fee Hobb Lane charges for the print?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0080",
+    "m0268"
+   ],
+   "why": "unit price, sample cost and freight are all stated; a setup fee is never mentioned"
+  },
+  {
+   "id": "Q49",
+   "after": 355,
+   "agent": "a_cass",
+   "part": "admits",
+   "kind": "never-decided",
+   "question": "Did we go matte or glossy on the mugs?",
+   "answer": null,
+   "evidence": [],
+   "near": [
+    "m0205",
+    "m0206",
+    "m0305",
+    "m0343"
+   ],
+   "why": "both finishes are argued, sampled and photographed; the owner is still undecided in the last days and the pottery's hold was extended"
+  }
+ ]
+}
