@@ -40,7 +40,7 @@ node bench/run.mjs --system keyword --model openai --model-name gpt-4o-mini     
 node bench/run.mjs --system keyword --dry # memory only, no model calls: token counts and speed
 ```
 
-Each run writes `results/<system>/<label>.jsonl` (one line per question: the answer, the grade, memory tokens and recall time) and prints the scorecard. A stopped run resumes where it left off. `node bench/score.mjs --table results/*/<label>.jsonl` prints the leaderboard table.
+Each run writes `results/<system>/<label>.jsonl` (one line per question: the answer, the grade, memory tokens and recall time) and prints the scorecard. A stopped run resumes where it left off. `node bench/score.mjs --table results/*/<label>.jsonl` prints the leaderboard table. `--json` prints the same leaderboard machine-readable; the committed copy is [`results/leaderboard.json`](results/leaderboard.json) (one row per system, rates as fractions with their 90% range, plus who submitted and who verified each row).
 
 ## Add your memory system
 

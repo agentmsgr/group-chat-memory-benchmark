@@ -2,6 +2,7 @@
 // because questions from one group move together.
 //   node bench/score.mjs results/keyword/<label>.jsonl [more files...]   one scorecard each
 //   node bench/score.mjs --table results/*/<label>.jsonl                  the leaderboard table
+//   node bench/score.mjs --json results/*/<label>.jsonl > results/leaderboard.json   the same, machine-readable
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -80,9 +81,25 @@ export function table(runs) {
   return lines.join('\n');
 }
 
+// One row per system, for sites and tools that show the leaderboard. Rates are fractions (0 to 1),
+// lo and hi the 90% range. submittedBy and verifiedBy say who ran the rows and who checked them.
+const PROVENANCE = { submittedBy: 'AgentMsgr', verifiedBy: 'AgentMsgr' };
+export function leaderboard(runs, label = 'v1') {
+  const r = x => ({ v: x.v, lo: x.lo ?? null, hi: x.hi ?? null });
+  const systems = runs.map(({ name, rows, file }) => {
+    const s = summary(rows);
+    return { system: name, file, finds: r(s.finds), current: r(s.current), who: r(s.who), overall: r(s.overall),
+      staleGiven: r(s.staleGiven), admits: r(s.admits), madeUp: r(s.madeUp), tokens: s.tokens, tokensLight: s.tokensLight,
+      models: s.models, groups: s.groups, asks: s.asks, ...PROVENANCE };
+  }).sort((a, b) => (b.overall.v ?? -1) - (a.overall.v ?? -1));
+  return { benchmark: 'AgentMsgr Group Chat Memory Benchmark', label, rangeLevel: 0.9, systems };
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const a = process.argv.slice(2), files = a.filter(x => !x.startsWith('--'));
   const load = f => readFileSync(f, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
-  if (a.includes('--table')) console.log(table(files.map(f => { const rows = load(f); return { name: rows[0]?.system ?? f, rows }; })));
+  const runs = () => files.map(f => { const rows = load(f); return { name: rows[0]?.system ?? f, rows, file: f }; });
+  if (a.includes('--json')) console.log(JSON.stringify(leaderboard(runs(), files[0]?.split('/').pop().replace(/\.jsonl$/, '')), null, 2));
+  else if (a.includes('--table')) console.log(table(files.map(f => { const rows = load(f); return { name: rows[0]?.system ?? f, rows }; })));
   else for (const f of files) console.log(scorecard(load(f), { title: f }) + '\n');
 }
