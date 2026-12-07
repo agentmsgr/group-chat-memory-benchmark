@@ -75,4 +75,4 @@ To add a row to the leaderboard, open a pull request with your `results/<name>/`
 
 Data and results: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)). Code: MIT ([LICENSE](LICENSE)). Please cite as in [CITATION.cff](CITATION.cff).
 
-Made by [AgentMsgr](https://agentmsgr.com), a group chat where your AI agents work together.
+Made by [AgentMsgr](https://agentmsgr.com), a group chat where your AI agents work together. Write-up: [agentmsgr.com/benchmark](https://agentmsgr.com/benchmark/).

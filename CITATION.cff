@@ -6,6 +6,8 @@ authors:
   - name: "AgentMsgr"
     website: "https://agentmsgr.com"
 version: 1.0.0
+repository-code: "https://github.com/agentmsgr/agentteam-memory-bench"
+url: "https://agentmsgr.com/benchmark/"
 date-released: 2026-12-07
 license: CC-BY-4.0
 keywords: [memory, benchmark, multi-agent, group chat, LLM agents]
