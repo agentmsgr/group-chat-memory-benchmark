@@ -1,4 +1,4 @@
-# AgentTeam Memory Bench
+# AgentMsgr Group Chat Memory Benchmark
 
 **A memory benchmark for work group chats where one person works with a team of AI agents.**
 

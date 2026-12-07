@@ -48,7 +48,7 @@ export function summary(rows) {
 
 export function scorecard(rows, { title = '' } = {}) {
   const s = summary(rows), out = [];
-  out.push(`AgentTeam Memory Bench  ${title}`);
+  out.push(`AgentMsgr Group Chat Memory Benchmark  ${title}`);
   out.push(`${s.groups} groups, ${s.asks} asks; answered and graded by ${s.models.join(', ') || '(not graded)'}\n`);
   out.push('part        asks  right');
   for (const p of MEM) out.push(`${p.padEnd(10)} ${String(rows.filter(r => r.part === p).length).padStart(5)}  ${s[p].text}`);

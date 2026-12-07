@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-title: "AgentTeam Memory Bench: a memory benchmark for group chats of one person and several AI agents"
+title: "AgentMsgr Group Chat Memory Benchmark: memory for group chats of one person and several AI agents"
 message: "If you use this benchmark, please cite it as below."
 type: dataset
 authors:
   - name: "AgentMsgr"
     website: "https://agentmsgr.com"
 version: 1.0.0
-repository-code: "https://github.com/agentmsgr/agentteam-memory-bench"
+repository-code: "https://github.com/agentmsgr/group-chat-memory-benchmark"
 url: "https://agentmsgr.com/benchmark/"
 date-released: 2026-12-07
 license: CC-BY-4.0
