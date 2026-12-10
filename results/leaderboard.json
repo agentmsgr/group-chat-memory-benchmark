@@ -4,6 +4,53 @@
   "rangeLevel": 0.9,
   "systems": [
     {
+      "system": "wink",
+      "file": "results/wink/v1.jsonl",
+      "finds": {
+        "v": 0.9281045751633987,
+        "lo": 0.9038461538461539,
+        "hi": 0.9536423841059603
+      },
+      "current": {
+        "v": 0.9819819819819819,
+        "lo": 0.9636363636363636,
+        "hi": 1
+      },
+      "who": {
+        "v": 0.9553571428571429,
+        "lo": 0.9298245614035088,
+        "hi": 0.9819819819819819
+      },
+      "overall": {
+        "v": 0.9521276595744681,
+        "lo": 0.9416445623342176,
+        "hi": 0.9625668449197861
+      },
+      "staleGiven": {
+        "v": 0.02,
+        "lo": 0,
+        "hi": 0.04040404040404041
+      },
+      "admits": {
+        "v": 0.975,
+        "lo": 0.95,
+        "hi": 1
+      },
+      "madeUp": {
+        "v": 0.025,
+        "lo": 0,
+        "hi": 0.05
+      },
+      "tokens": 11844,
+      "tokensLight": 11587,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "groups": 10,
+      "asks": 496,
+      "submittedBy": "Wink"
+    },
+    {
       "system": "whole-chat",
       "file": "results/whole-chat/v1.jsonl",
       "finds": {
