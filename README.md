@@ -13,18 +13,29 @@ Published memory tests cover one person talking to one assistant, or one assista
 
 ## Leaderboard
 
-Open groups: 10 groups, 496 questions (456 answered, 40 that need no memory and only measure size). Answered and graded by Claude Haiku 5.5 (`claude-haiku-5-5`) with the fixed prompts in `bench/models.mjs`, run 2026-12-06. Ranges are 90%, from resampling whole groups.
+Open groups: 10 groups, 496 questions (456 answered, 40 that need no memory and only measure size). Answered and graded by Claude Haiku 5.5 (`claude-haiku-5-5`) with the fixed prompts in `bench/models.mjs`, run 2026-12-06 (HIVE v1.05: 2026-12-31). Ranges are 90%, from resampling whole groups.
 
 | system | finds | current | who | all three | gave outdated | admits | made up | memory tokens per question (median) |
 |---|---|---|---|---|---|---|---|---|
 | none (newest 20 messages only) | 0% | 0% | 4% | 1% (0 to 2) | 0% | 100% | 0% | 0 |
 | keyword (BM25, 10 messages) | 44% | 47% | 83% | 56% (54 to 60) | 22% | 98% | 3% | 699 |
 | HIVE v1.01 (AgentMsgr) | 74% | 74% | **94%** | 80% (76 to 84) | 18% | 98% | 3% | 1,778 |
+| HIVE v1.05 (AgentMsgr) | 78% | 79% | 93% | 83% (81 to 86) | 11% | 100% | 0% | 2,416 |
 | whole-chat (every message pasted in) | **86%** | **90%** | 88% | **88% (85 to 90)** | 1% | 99% | 1% | 17,237 |
 
-Sealed groups (2 groups, 98 questions, never published; scored the same way): none 1%, keyword 54%, HIVE v1.01 80%, whole-chat 84% on all three; made up: 0%, 0%, 6%, 0%.
+Sealed groups (2 groups, 98 questions, never published; scored the same way): none 1%, keyword 54%, HIVE v1.01 80%, HIVE v1.05 78%, whole-chat 84% on all three; made up: 0%, 0%, 6%, 0%, 0%.
 
-Read it this way: pasting the whole chat is the most accurate but hands over about 10 times the text of HIVE on every message, including the ones that need no memory. HIVE is 24 points above keyword search and the best at "who". Where HIVE loses: questions that join two facts (4 of 13), changes that were reverted (4 of 10), and replies that share no words with the question (10 of 18). Every row's answers and grades are in `results/`; HIVE's code is not open, so its hand-over text for every question is published in `results/hive-v1.01/contexts.jsonl` and anyone can rescore it.
+### The same memory, a stronger answering model
+
+HIVE v1.05 again, the same hand-over text for every question, answered by Claude Opus 5.6 (`claude-opus-5-6`) and graded by Claude Haiku 5.5 as above. Not a row of the leaderboard, because every row there uses the same answering model.
+
+| system | finds | current | who | all three | gave outdated | admits | made up | memory tokens per question (median) |
+|---|---|---|---|---|---|---|---|---|
+| HIVE v1.05, Claude Opus 5.6 answering | 92% | 92% | 98% | 94% (92 to 96) | 6% | 95% | 5% | 2,416 |
+
+Sealed groups: 96% on all three, made up 12%. HIVE v1.05 was run on 2026-12-31, the week of its launch, before it reached every group in AgentMsgr.
+
+Read it this way: pasting the whole chat is the most accurate but hands over about 7 times the text of HIVE v1.05 (10 times v1.01) on every message, including the ones that need no memory. HIVE v1.05 is 27 points above keyword search, and the two HIVE versions lead at "who". Where HIVE v1.05 loses to the whole chat: changes that were reverted (5 of 10 against 9), lists spread over the chat (7 of 10 against 10), questions in other words than the chat (22 of 30 against 28), and it gives an outdated value more often (11% against 1%). On the sealed groups it scored just under v1.01. Every row's answers and grades are in `results/`; HIVE's code is not open, so its hand-over text for every question is published in `results/hive-v1.01/contexts.jsonl` and `results/hive-v1.05/contexts.jsonl`, and anyone can rescore it.
 
 ## Run it
 

@@ -6,7 +6,7 @@
 //   node bench/run.mjs --system ./path/to/your-system.mjs
 //
 // Options: --groups a,b (name prefixes)  --data <folder of group .json files>  --model claude-code|anthropic|openai
-//          --model-name <id>  --label <text>  --contexts <file>  --name <row name>  --concurrency <n>  --dry (no model calls)
+//          --model-name <id>  --grader-name <id> (another model of the same kind grades; default: the answering model)  --label <text>  --contexts <file>  --name <row name>  --concurrency <n>  --dry (no model calls)
 // Results go to results/<name>/<label>.jsonl, one line per ask; a run that stops can be started again and resumes.
 import { mkdirSync, existsSync, readFileSync, appendFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -23,6 +23,7 @@ const rowName = args.opt('name', system.name);
 const groups = loadGroups(args.opt('data') ? resolve(args.opt('data')) + '/' : undefined, args.opt('groups')?.split(','));
 const dry = args.flag('dry');
 const model = dry ? null : makeModel(args.opt('model', 'claude-code'), args.opt('model-name'));
+const grader = dry || !args.opt('grader-name') ? model : makeModel(args.opt('model', 'claude-code'), args.opt('grader-name'));
 const label = args.opt('label', (model?.name ?? 'dry').replace(/[^\w.-]+/g, '_'));
 const outDir = `${ROOT}results/${rowName}/`, outFile = `${outDir}${label}.jsonl`;
 mkdirSync(outDir, { recursive: true });
@@ -57,13 +58,13 @@ await pool(jobs, +args.opt('concurrency', 6), async j => {
     const recent = j.recent.map(m => line(group, m)).join('\n');
     const a = await model.chat(ANSWER_SYSTEM(j.agent), answerUser(recent, j.memory, item.question));
     const g = item.part === 'admits'
-      ? await model.chat(ADMITS_SYSTEM, admitsUser(item.question, a.text))
-      : await model.chat(GRADE_SYSTEM, gradeUser(item.question, item.answer, item.stale, a.text));
+      ? await grader.chat(ADMITS_SYSTEM, admitsUser(item.question, a.text))
+      : await grader.chat(GRADE_SYSTEM, gradeUser(item.question, item.answer, item.stale, a.text));
     cost += a.cost + g.cost;
     const w = g.text.toUpperCase();
     row.grade = item.part === 'admits' ? (w.includes('DECLINED') ? 'declined' : 'asserted')
       : w.includes('CORRECT') ? 'right' : w.includes('STALE') ? 'stale' : w.includes('DECLINED') ? 'declined' : 'wrong';
-    Object.assign(row, { q: item.question, gold: item.answer, stale: item.stale ?? null, answer: a.text, answerModel: a.model,
+    Object.assign(row, { q: item.question, gold: item.answer, stale: item.stale ?? null, answer: a.text, answerModel: a.model, ...(grader === model ? {} : { graderModel: g.model }),
       graderSaid: g.text.trim().slice(0, 40), costUsd: +((a.cost || 0) + (g.cost || 0)).toFixed(5) });
   }
   appendFileSync(outFile, JSON.stringify(row) + '\n');

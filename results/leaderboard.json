@@ -52,6 +52,54 @@
       "verifiedBy": "AgentMsgr"
     },
     {
+      "system": "hive-v1.05",
+      "file": "results/hive-v1.05/v1.jsonl",
+      "finds": {
+        "v": 0.7843137254901961,
+        "lo": 0.7320261437908496,
+        "hi": 0.8376623376623377
+      },
+      "current": {
+        "v": 0.7927927927927928,
+        "lo": 0.7657657657657657,
+        "hi": 0.8141592920353983
+      },
+      "who": {
+        "v": 0.9285714285714286,
+        "lo": 0.8938053097345132,
+        "hi": 0.963963963963964
+      },
+      "overall": {
+        "v": 0.8297872340425532,
+        "lo": 0.8063660477453581,
+        "hi": 0.8575268817204301
+      },
+      "staleGiven": {
+        "v": 0.11,
+        "lo": 0.07216494845360824,
+        "hi": 0.14563106796116504
+      },
+      "admits": {
+        "v": 1,
+        "lo": 1,
+        "hi": 1
+      },
+      "madeUp": {
+        "v": 0,
+        "lo": 0,
+        "hi": 0
+      },
+      "tokens": 2416,
+      "tokensLight": 1998,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "groups": 10,
+      "asks": 496,
+      "submittedBy": "AgentMsgr",
+      "verifiedBy": "AgentMsgr"
+    },
+    {
       "system": "hive-v1.01",
       "file": "results/hive-v1.01/v1.jsonl",
       "finds": {
